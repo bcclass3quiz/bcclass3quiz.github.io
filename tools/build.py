@@ -129,6 +129,8 @@ def _prep(md):
         is_item = re.match(r"^\s*([-*]|\d+\.) ", ln)
         if is_item and prev.strip() and not re.match(r"^\s*([-*]|\d+\.) ", prev):
             out.append("")
+        if ln.startswith("|") and prev.strip() and not prev.startswith("|"):
+            out.append("")
         out.append(ln); prev = ln
     return "\n".join(out)
 

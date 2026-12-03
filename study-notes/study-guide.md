@@ -4,7 +4,7 @@
 - **What it does:** explains the rules in plain language, chapter by chapter, and says why they matter.
 - **Driven trucks for years?** The [quick cheat sheet](quick-cheat-sheet.md) will probably be enough.
 
-- **Source:** page numbers (p.) point to the Insurance Corporation of British Columbia (ICBC) guide *Driving Commercial Vehicles*, which is the official source.
+- **Source:** page numbers (p.) point to the ICBC (Insurance Corporation of British Columbia) guide *Driving Commercial Vehicles*, which is the official source.
 - **Use it alongside the guide,** not instead of it.
 - **Unofficial:** this is a study aid, not produced or endorsed by ICBC. Rules change, so check the current guide.
 
@@ -16,7 +16,7 @@
 
 **What's covered**
 - **Class 3 study chapters:** 1, 2, 3, 4, 5, 7, 8, 9, 10 and 11.
-- **Not covered here yet:** chapters 8 and 9 (air brakes). Read those in the guide.
+- **Air brakes (chapters 8 and 9)** are covered here too. Class 3 trucks often have them, and they're on the test.
 
 ---
 
@@ -96,22 +96,22 @@
 ### Retarders (engine brakes)
 - **What it does:** slows the truck without using the service brakes. (p.22)
 - **Four main types:** engine, exhaust, hydraulic driveline and electric driveline. (p.22)
-- They work best at **high engine revolutions per minute (r.p.m.) and low road speed**.
+- They work best at **high engine r.p.m. and low road speed**.
 - On slippery roads they can **lock the drive wheels** and cause a skid or jackknife.
 - Many towns post signs banning engine brakes. **Obey them.**
 
 ### Slippery roads
-- On ice without anti-lock brakes, use **extremely light** brake pressure. A slowly turning wheel stops better than a locked, sliding one. (p.23)
+- On ice without ABS (anti-lock brakes), use **extremely light** brake pressure. A slowly turning wheel stops better than a locked, sliding one. (p.23)
 - Ease off the pedal **just before** you stop so the truck doesn't jerk back. (p.23)
 - Put chains on at a **chain-up area before the hill**. Never let air out of the tires to fit chains. (p.23)
 
-### Anti-lock brakes and traction control
-**Anti-lock braking system (ABS)** (p.25, p.26)
+### ABS and traction control
+**ABS (anti-lock braking system)** (p.25, p.26)
 - Stops the wheels from locking, so you can still **steer** while braking hard.
 - Does **not** let you stop sooner. On gravel it can take longer.
 - In an emergency, press **firmly and steadily**. Don't pump.
 
-**Automatic traction control (ATC)** (p.27)
+**ATC (automatic traction control)** (p.27)
 - Limits wheel spin when you **accelerate** on slippery roads.
 
 ### Jackknifes and other situations
@@ -186,7 +186,7 @@
 - **Light colours:** (p.61)
   - **Red:** emergency vehicles.
   - **Blue:** police only (police have both).
-  - **Amber:** needs a Commercial Vehicle Safety and Enforcement (CVSE) permit. Used by tow trucks, construction and snow equipment, pilot cars and oversize loads.
+  - **Amber:** needs a CVSE (Commercial Vehicle Safety and Enforcement) permit. Used by tow trucks, construction and snow equipment, pilot cars and oversize loads.
 
 ### Engine and gears
 - **No synchronizers:** heavy manual transmissions usually don't have them, so you **double-clutch** (press the clutch twice for each shift). (p.47)
@@ -224,7 +224,7 @@
 
 ### Tires and wheels
 **Tires are defective with less tread than** (p.58, p.59):
-- **Front tires** on vehicles 5,500 kg gross vehicle weight and up: **3 mm** (1/8 in).
+- **Front tires** on vehicles 5,500 kg GVW (gross vehicle weight) and up: **3 mm** (1/8 in).
 - **Rear and trailer tires:** **1.6 mm** (1/16 in).
 - **Winter tires:** **3.5 mm**.
 - A cut or snag longer than **2.5 cm** that shows the cords also makes a tire defective.
@@ -248,7 +248,7 @@
 ### Fires
 - **Never open the hood** on an engine fire; it feeds the fire air. Aim the extinguisher from underneath or through the grille, with the wind at your back. (p.66)
 - **Never use water** on fuel or oil fires; it spreads them. (p.67)
-- Extinguisher types: **BC** covers class B (flammable liquids like grease, oil and gasoline) and class C (electrical) fires; **ABC** adds class A (ordinary materials like paper, wood and cloth). Don't use a **carbon dioxide (CO₂)** extinguisher in a closed space; you could smother yourself. (p.67)
+- Extinguisher types: **BC** for grease, oil, gasoline and electrical fires; **ABC** also handles paper, wood and cloth. Don't use a **CO₂** extinguisher in a closed space; you could smother yourself. (p.67)
 - Dragging brakes can heat up and ignite grease in the hubs after you stop. (p.67)
 - Trucks hauling explosives carry **two** extinguishers. Check extinguishers **daily**. (p.66, p.68)
 - When fuelling, shut the engine off and keep the nozzle touching the filler pipe to ground it. (p.66)
@@ -266,7 +266,7 @@
 - **Gears:** run in the highest gear you can, at low r.p.m. Don't skip the clutch; it wears the gear teeth. (p.71)
 - **Hills:** back off the throttle at the top and pick a lower gear for the way down. (p.71)
 - **Traffic lights:** ease off early for a red; not having to stop fully saves fuel. (p.72)
-- **Tires:** every **10 pounds per square inch (psi)** of under-inflation wastes about **1%** of fuel. Rib tread is more efficient than lug tread. (p.73, p.75)
+- **Tires:** every **10 psi** of under-inflation wastes about **1%** of fuel. Rib tread is more efficient than lug tread. (p.73, p.75)
 - **Air leaks** make the compressor work harder and burn fuel. (p.73)
 - **Loads:** keep them low and tarped to cut wind drag. Aerodynamic add-ons save 15 to 20%. (p.74, p.75)
 - **Winter:** snow-covered roads raise fuel use by 15 to 20%. Fuel heaters stop diesel from gelling. Summer fuel saves a little but causes problems in the cold. (p.70, p.75)
@@ -369,8 +369,8 @@
 - Max **height 4.15 m**, max **width 2.6 m** (loose hay or straw 3.1 m). Mirrors may stick out 20 cm, and small items like clearance lights 10 cm. Mirrors must always reach past the load. (p.112)
 - Loads may stick out **1 m** past the front bumper. On a straight truck, a load can go at most **4 m** past the turn centre. Anything over **1.2 m** past the back needs a **red flag** by day or a **red light** at night. (p.103, p.104)
 - **Weight terms:** (p.113)
-  - **Gross vehicle weight (GVW):** truck plus load.
-  - **Gross vehicle weight rating (GVWR):** the manufacturer's maximum.
+  - **GVW:** truck plus load.
+  - **GVWR (gross vehicle weight rating):** the manufacturer's maximum.
   - **Licensed GVW:** the vehicle plus the most it's licensed to carry or tow (for most, at least 1.5 times the truck's empty weight).
 - Bridge weight-limit signs apply to **everyone**. (p.113)
 - **Oversize** loads (wider, longer or taller than allowed) need a **permit** before going on the road, whether loaded or empty. Permits are rarely given over **4.4 m** wide. Mark the corners with red flags by day, amber lights to the front and red to the rear at night. A pilot car rides **100 to 500 m** ahead or behind. (p.114, p.115)
@@ -421,22 +421,195 @@
 - **Solo drivers:** may split rest into two periods of at least 2 hours, totalling 10. (p.137)
 - **Team drivers:** two periods of at least 4 hours, totalling at least 8, with 10 hours off duty in total. (p.137)
 
-### Logs and electronic logging devices
-- **Electronic logging device (ELD):** required in most trucks since August 1, 2023. (p.138)
+### Logs and ELDs
+- **ELD (electronic logging device):** required in most trucks since August 1, 2023. (p.138)
 - **If it breaks:** tell your carrier; they have 14 days to fix it. (p.139)
-- **Record of duty status (RODS):** your log of on-duty, off-duty and driving time.
+- **RODS (record of duty status):** your log of on-duty, off-duty and driving time.
 - Your log totals must add up to **24 hours**. Carry today's log and the **previous 14 days**. Hand logs to your carrier within **20 days**. (p.140)
 - Go over your hours and an officer can put **you** (not the truck) out of service. (p.140)
 - **Local exemption:** if you stay within **160 km** of home and return each day for 10 hours off, you don't need logs. (p.142)
 
 ### Other places
-- **North of 60 (Yukon, Northwest Territories, Nunavut):** up to 15 hours driving and 18 on duty. (p.142)
-- **United States:** (p.143)
+- **North of 60 (Yukon, NWT, Nunavut):** up to 15 hours driving and 18 on duty. (p.142)
+- **U.S.:** (p.143)
   - 11 hours driving.
   - No driving past the 14th hour on duty.
   - 60-hour or 70-hour cycles.
 
 ---
+
+## Chapter 8: Air brakes
+
+Many Class 3 trucks (dump trucks, mixers, big tow trucks) have air brakes, and air brakes are on the knowledge test. If your truck has them, the road test includes an air brake check too.
+
+### Why trucks use air
+- **More force:** air brakes push much harder than hydraulic brakes, which heavy loads need. (p.145)
+- **Leak tolerant:** a small leak in a hydraulic system can mean brake failure; an air system has a compressor that keeps making more air. (p.145)
+- **How it works in one line:** squeeze air into a tank, then let it push on a diaphragm, which pushes a rod, which turns a lever that presses the brake shoes against the drum. (p.146, p.149)
+
+### The five basic parts (p.146)
+- **Compressor:** pumps the air. A **governor** switches it on and off.
+- **Reservoir:** the tank that stores the air.
+- **Foot valve:** the brake pedal. It sends air from the tank to the brakes.
+- **Air lines:** carry the air between parts.
+- **Foundation brakes:** the parts at the wheel: brake chamber, slack adjuster, linings and drum (or rotor).
+
+### Brake chambers and the S-cam brake
+- **Brake chamber:** a rubber diaphragm between two steel housings. Air inflates the diaphragm and pushes the **pushrod** out. (p.147, p.148)
+- **Type 30 chamber:** the most common size (30 square inches). At 100 psi it pushes with about **3,000 lb**. (p.148, p.149)
+- **You rarely need much:** normal stops use less than **20 psi**. (p.149)
+- **Long stroke chambers** have a longer pushrod travel. You can spot them by square air inlets or a trapezoid-shaped tag. (p.148)
+- **S-cam brake** (the most common foundation brake): (p.149)
+  - The pushrod pushes the **slack adjuster**, a lever arm.
+  - The slack adjuster turns a shaft with an S-shaped cam on the end.
+  - The S-cam spreads the brake shoes against the drum.
+- **The slack adjuster** is also how the brake is adjusted as the linings wear (chapter 9). (p.149)
+
+### Compressor and governor
+- **The compressor runs whenever the engine runs.** It's driven by gears or a belt. (p.150)
+- **It gets hot:** the air leaving it is over **204 °C** (400 °F). It's cooled by engine coolant or by air, and oiled like the engine. (p.150, p.151)
+- **The governor** stops the compressor at the top and restarts it when pressure drops: (p.152)
+  - **Cut-out** (stops pumping): about **125 psi** on most trucks (anywhere from 105 to 135).
+  - **Cut-in** (starts again): about 20 psi lower, and always **before pressure drops to 80 psi**.
+- **Build-up time:** from **50 to 90 psi within 3 minutes** at fast idle (1,000 to 1,200 r.p.m.). Slower than that means a problem. (p.152)
+
+### Reservoirs (tanks)
+- **Safety valve** (pop-off valve) on the first tank: lets air out at about **150 psi** so the tanks can't burst. If it ever pops, the governor or compressor needs a mechanic. (p.153)
+- **The wet tank:** the first tank (supply reservoir) collects water, oil and carbon from the compressor, which make a grey sludge. (p.153, p.156)
+- **Why drain:** sludge damages valves, and water can freeze in winter. **Drain the tanks daily.** (p.153)
+- **Safety:** stay out of the blast of air when draining; it can hurt eyes and ears. Let them drain completely. (p.153)
+
+### The foot valve
+- **Feels different from a car:** press **farther**, not harder, for more braking. (p.154)
+- **Holds what you choose:** keep your foot still and it holds that pressure, even topping up small leaks. (p.154)
+- **Limit:** you can't apply more pressure than is in the tanks. 80 psi in the tank = 80 psi max on the brakes. (p.154)
+
+### Dual air systems
+- **Two independent halves** worked by one pedal (the dual foot valve), in use since the mid-1970s. (p.155, p.156)
+  - **Primary:** usually the drive (rear) axle brakes.
+  - **Secondary:** usually the steering (front) axle brakes.
+- **Three tanks:** supply (wet), primary and secondary. **One-way check valves** stop primary and secondary air from leaking back if the supply side fails. (p.156)
+- **If one half fails:** you can still make a controlled stop with the other half, but it takes longer. (p.156, p.160)
+  - Primary fails: only the front brakes work.
+  - Secondary fails: only the rear brakes work.
+
+### Gauges and the low-air warning
+- **Pressure gauge:** every air-braked vehicle has at least one. Many have one gauge with two needles, for primary and secondary. (p.157)
+- **Low-air warning:** must come on **below 60 psi**. It can be a light, a buzzer, or a flag that drops into view on older trucks (a "wig-wag"). (p.157, p.158)
+- **When it comes on:** stop. Don't drive on until you've found the cause and the system is safe. About 60 psi is still enough to stop if you act right away. (p.158, p.160)
+
+### Valves that speed things up
+- **Quick release valve:** lets air out near the brake chambers instead of travelling all the way back to the pedal, so the brakes let go faster. (p.158, p.159)
+- **Relay valve:** usually on the rear axles. It takes air straight from the tank through a big line, so the rear brakes apply and release faster. It sends the same pressure your foot asks for. (p.159)
+
+### Spring parking brakes
+- **Parking on air alone is illegal:** a leak would let the truck roll away. Parking brakes must hold mechanically. (p.160)
+- **How they work:** a powerful coil spring (1,500 to 2,000 lb) in an extra chamber behind the service chamber. **Air holds the spring back.** Let the air out and the spring applies the brake. (p.161, p.162)
+- **Where:** on the rear axles only, not the steering axle. (p.161)
+- **The yellow button** on the dash is the parking brake control. Usually push in = release, pull out = apply. (p.163)
+- **If air runs low:** spring brakes may start to drag below about 60 psi and fully apply at **20 to 45 psi**. On some trucks they start applying at 90 psi or higher. (p.162)
+- **Compounding (avoid it):** if the spring brakes are on and you stomp the pedal, the spring and air forces add up (up to 5,000 lb) and can break brake parts. **Release the spring brakes before a heavy brake application**, for example during a pre-trip. A light application (under 30 to 40 psi) is fine. (p.164)
+- **Caging:** winding the spring back with a release bolt, for towing a truck that has lost all its air. Emergency only. **Block the wheels first.** That wheel then has no parking brake. (p.164, p.165)
+- **Never go near a damaged spring chamber:** the spring could break out and cause serious injury. (p.162)
+- **They only hold well if the brakes are adjusted.** (p.161)
+
+### Two-way check valve (blended air)
+- **Picks the higher pressure** of two inputs and passes it on. (p.166)
+- **Why it matters:** it feeds the parking brake control from whichever tank is fuller, so losing one tank doesn't slam on the spring brakes. You can still make a controlled stop. (p.166, p.167)
+
+### Tractor-trailer air systems
+Even if you only drive a Class 3 truck now, the test asks about trailers, and Code 20 drivers tow them.
+- **Two air lines** connect truck and trailer: (p.168)
+  - **Supply line** (also called the emergency line), usually **red**: fills the trailer's tanks.
+  - **Control line** (also called the service line), usually **blue**: carries the "brake now" signal.
+- **Glad hands:** the couplers on the lines. When not in use, hang them on dummy couplers so dirt can't get in. (p.168, p.169)
+- **Breakaway:** if the trailer comes loose, its brakes apply on their own. This is called **dynamiting**. It also happens when you disconnect the glad hands or close the trailer supply valve. They must stay on for at least **15 minutes**. (p.169, p.170)
+- **Crossed lines:** if supply and control are swapped, the trailer's spring brakes won't release and its service brakes won't work. (p.171)
+- **Always do a tug test** after coupling. (p.171)
+- **Trailer air supply valve:** a **red octagon** button on the dash. It sends air to the trailer. (p.173)
+- **Tractor protection system:** if the trailer breaks away, it shuts off air to the trailer so the tractor keeps enough to stop. The trailer supply valve must close by the time pressure drops to **20 to 45 psi**. A truck can be put out of service if it doesn't. Check it in every pre-trip. (p.172, p.176)
+- **Hand valve:** applies the trailer brakes only, for example while coupling. **Never** use it for parking or for normal or emergency stops. (p.173)
+- **Blue round button** (on some tractors): sets the tractor's parking brakes without the trailer's. (p.175)
+- **Control line breaks while driving:** nothing happens until you brake; then the tractor protection system shuts it off. (p.177)
+- **Bobtailing** (a tractor with no trailer): very little weight on the rear wheels, so they lock easily. A bobtail proportioning system cuts rear brake pressure by up to 75%. (p.174)
+
+### Other brake types and parts
+- **Wedge brakes and air disc brakes:** have built-in adjusters that you can't easily check. Leave adjustment and repairs to a mechanic. (p.178, p.179)
+- **Air-over-hydraulic brakes:** on mid-size trucks. Air does the pushing, hydraulic fluid does the braking. You usually need an air brake endorsement to drive one. (p.179, p.180)
+- **Air dryer:** between the compressor and the first tank, removes water and oil. **Still drain the tanks.** More than a few drops of water means the dryer or compressor needs service. (p.180, p.181)
+- **Alcohol evaporator or injector:** adds alcohol to the air as antifreeze. Fill it with methyl hydrate made for it, before the first freeze. (p.181, p.182)
+- **Automatic drain valves** ("spitter valves"): drain the tanks on their own, but still open the manual drains now and then to check. (p.182)
+- **Front wheel limiting:** cuts steering axle brake pressure to help avoid front wheel lockup. (p.182, p.183)
+  - Automatic: about 50% below 40 psi, full pressure in a hard stop (60 to 70 psi).
+  - Manual switch ("dry" or "slippery"): use "slippery" only when the road really calls for it.
+- **Pressure protection valves:** cut off air seats, horns, air suspension and other extras if their pressure drops to 60 to 90 psi, saving air for the brakes. (p.184)
+- **ABS on air brakes:** sensors at the wheels watch for lockup, and valves let air out of a locking brake up to five times a second. (p.184, p.185)
+  - Hold firm, steady pressure on the pedal; the system does the rest.
+  - The ABS light comes on at start-up. If it stays on, ABS isn't working but normal braking still is. Get it fixed.
+  - Trailer ABS has its own warning light on the left side of the trailer, visible in your mirror. (p.186)
+
+## Chapter 9: Air brake adjustment
+
+### Why it's critical
+- **Brakes rarely fail because of the air system.** They fail because they're out of adjustment and nobody checked. (p.189, p.191)
+- **The driver is responsible**, even if the company has mechanics. (p.189)
+- **The law:** check manual and automatic slack adjusters **daily** in your pre-trip, and before steep grades where signs say so. (p.189)
+- **Fine:** up to **$2,000** for defective brakes, including too much pushrod stroke. (p.189)
+- **Hot drums expand.** A brake that's barely in adjustment when cold can **bottom out** when hot on a long hill, and you lose your brakes. (p.191)
+- **Even brakes:** the left and right brakes on an axle should have about the same pushrod travel. (p.190)
+
+### Key terms
+- **Pushrod travel (stroke):** how far the pushrod comes out of the chamber when you brake. (p.190)
+- **Slack adjustment:** keeping that travel within limits. (p.190)
+- **Type 30 chamber:** max stroke **2½ inches** (65 mm). **Type 30LS** (long stroke): **3 inches**. (p.190)
+- A correctly adjusted brake stroke uses **less than half** the chamber's maximum. (p.190)
+
+### Before you check
+- Park safely, **block the wheels**. (p.191)
+- Engine off, so you can hear air leaks. (p.191)
+- Air at **90 to 100 psi** or more and **all parking brakes released**. Dash buttons can stay "open" at only 20 psi while the spring brakes are still partly on. (p.192, p.198)
+- **Bring:** a flashlight, chalk, a ruler, a pry tool, a wrench (usually 9/16 inch), sturdy clothes, a hard hat and eye protection. (p.193)
+
+### Two ways to measure (Type 30 chamber)
+**Applied stroke** (used by roadside inspectors; usually needs a helper) (p.192, p.196)
+1. Brakes off. Mark the pushrod where it leaves the chamber.
+2. Have someone make and hold a full application (90 to 100 psi).
+3. Measure from the chamber to your mark.
+- **Good:** 1 to 1½ inches.
+- **Manual slack adjuster:** adjust if more than **1¾ inches** (45 mm).
+- **Automatic slack adjuster:** needs repair if more than **2 inches** (50 mm).
+
+**Free stroke (pry method)** (p.192, p.193)
+1. Push the pushrod all the way in and mark it.
+2. Pry the slack adjuster to pull the pushrod out until the shoes touch.
+3. Measure from the chamber to your mark.
+- **Good:** ½ to ¾ inch.
+- **Adjust (or repair, if automatic)** if more than **¾ inch** (20 mm).
+
+**Red mark on the pushrod:** if it shows, the brake is dangerously out of adjustment. Don't wait for it. (p.193)
+
+### Adjusting a manual slack adjuster (p.194, p.195)
+- Push in the spring-loaded locking sleeve and turn the adjusting bolt.
+- **Right direction:** the S-cam turns the same way it would when braking.
+- **Wrong direction:** the slack adjuster pulls the pushrod out. Stop and turn the other way.
+- Turn until you feel solid resistance (shoes against the drum), then **back off about ⅓ turn**.
+- Make sure the locking sleeve snaps back over the bolt.
+- **Tandems:** one axle may adjust clockwise and the other counter-clockwise.
+- Re-measure when you're done.
+
+### Automatic slack adjusters (p.195, p.196, p.198)
+- On every new air-braked truck and trailer since **1996**.
+- They adjust themselves as you drive, but **still check them daily**.
+- **Too much stroke means something is wrong** (failed adjuster, bad install or a foundation brake problem). Get it repaired; adjusting it by hand only hides the problem.
+- **Hand adjustment is for emergencies only,** to get to a repair shop. Write it on your inspection report.
+- A mechanic should check them every 40,000 km or 3 months.
+- It's **illegal** to swap them for manual slack adjusters. Trucks with manual ones are put out of service far more often.
+
+### Myths (all wrong) (p.197, p.198)
+- "You can check adjustment from the cab by watching the gauge drop." Gauges aren't that precise.
+- "A 90° angle between slack adjuster and pushrod means good adjustment." It depends on pushrod length.
+- "Clockwise always tightens." It depends on how the slack adjuster is mounted.
+- "If the dash buttons are open, the spring brakes are off." The buttons can stay open at only 20 psi while the spring brakes are partly on. Check at 90 to 100 psi.
 
 ## Chapter 10: Pre-trip and trip inspections
 
@@ -485,6 +658,22 @@
 - Brake linings thinner than **1/4 inch (6.4 mm)** put the truck out of service. (p.206)
 - Emergency gear: flags or flares, a first aid kit, a fire extinguisher. (p.209)
 - Carry a rag to wipe lights and reflective tape. Trailers **2.05 m** or wider need reflective markings on the sides and rear. (p.209, p.235)
+
+### The air brake test (Class 3 truck with air brakes)
+This is part of the road test pre-trip. Do it in this order. (p.205, p.218, p.221)
+1. **Under the hood:** drain the supply (wet) tank.
+2. **In the cab, start up:** air must reach at least **100 psi**. The compressor must stop pumping (cut out) between **105 and 135 psi**.
+3. **Release the parking brakes,** then pump the brake pedal to lower the pressure:
+   - At about **80%** of max (100 psi if max is 125), pause: the compressor must start again, and always before 80 psi.
+   - Keep pumping: the low-air warning must come on **at or above 60 psi**.
+   - Pump below **50 psi**.
+4. **Rebuild:** pressure must go from **50 to 90 psi within 3 minutes** at fast idle.
+5. **Leak test:** engine off, full brake application (90 to 100 psi), hold for 1 minute. After the first drop, the loss may be at most **3 psi a minute** for a single truck (4 for a tractor-trailer, 6 with two trailers). (p.213, p.221)
+6. **Tug test:** in low gear, gently pull against the parking brakes. The truck shouldn't move.
+7. **Brake response:** release the brakes, roll ahead slowly and brake.
+8. **Check brake adjustment** while you're under the truck (chapter 9).
+
+Tractor-trailers add a step: the trailer air supply valve must close when pressure drops to **20 to 45 psi**, and the trailer brakes must apply. (p.208)
 
 ### On the road
 - **Brake check pullouts** before steep hills: commercial vehicles **must stop** when signs say so. (p.232, p.233)

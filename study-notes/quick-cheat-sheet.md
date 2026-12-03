@@ -2,10 +2,9 @@
 
 - **Who it's for:** experienced drivers who want the numbers and rules without the explanations.
 - **New to commercial driving?** Start with the [study guide](study-guide.md) instead.
-- **Source:** page numbers (p.) point to the Insurance Corporation of British Columbia (ICBC) guide *Driving Commercial Vehicles*.
+- **Source:** page numbers (p.) point to the ICBC (Insurance Corporation of British Columbia) guide *Driving Commercial Vehicles*.
 - **Unofficial:** this is a study aid, not produced or endorsed by ICBC. Rules change, so check the current guide.
-- **Chapters covered:** 1, 2, 3, 4, 5, 7, 10 and 11.
-- **Not covered yet:** air brakes (chapters 8 and 9). Read those in the guide.
+- **Chapters covered:** all Class 3 study chapters: 1, 2, 3, 4, 5, 7, 8, 9, 10 and 11.
 
 ---
 
@@ -21,7 +20,7 @@
 **Requirements**
 - **Minimum age:** 18 for Class 3 (19 for Class 1). (p.3)
 - **Licence first:** a full-privilege Class 5, or equivalent. (p.3)
-- **Experience:** 24 months of non-learner driving, or 18 months with an ICBC-approved graduated licensing program course. (p.6)
+- **Experience:** 24 months of non-learner driving, or 18 months with an ICBC-approved GLP (graduated licensing program) course. (p.6)
 - **Medical:** declare your conditions and get a Driver's Medical Examination Report done. (p.5)
 - **Language:** tests are in English only, with no help. (p.7)
 
@@ -59,20 +58,20 @@
 
 **Retarders (engine brakes)** (p.22)
 - **Four types:** engine, exhaust, hydraulic driveline, electric driveline.
-- Work best at high revolutions per minute (r.p.m.) and low road speed.
+- Work best at high r.p.m. and low road speed.
 - Can lock the drive wheels on slippery roads.
 - Obey "no engine brake" signs.
 
 **Slippery roads** (p.23)
-- **Ice, no anti-lock brakes:** extremely light brake pressure.
+- **Ice, no ABS:** extremely light brake pressure.
 - **Ease off** the pedal just before you stop, so the truck doesn't jerk back.
 - **Chains:** put them on at a chain-up area before the hill. Never let air out of the tires to fit them.
 
-**Anti-lock braking system (ABS) and automatic traction control (ATC)**
-- **ABS** keeps your steering control while braking. (p.25)
+**ABS and ATC**
+- **ABS (anti-lock braking system)** keeps your steering control while braking. (p.25)
 - **ABS doesn't stop you sooner.** On gravel it can take longer. (p.26)
 - **With ABS:** brake firmly and steadily. Don't pump. (p.26)
-- **ATC** limits wheel spin when you accelerate. (p.27)
+- **ATC (automatic traction control)** limits wheel spin when you accelerate. (p.27)
 
 **Other situations**
 - **Full jackknife:** truck and trailer at an angle of 90° or less. It can happen at low speed. (p.26)
@@ -123,14 +122,14 @@
 - **Emergency vehicle coming:** pull to the nearest edge, stop clear of intersections and wait. (p.46)
 - **Passing a stopped vehicle with flashing lights:** max **70 km/h** where the limit is 80 or more; max **40 km/h** where it's under 80. (p.46)
 - **Light colours:** red = emergency vehicles; blue = police only; police have both. (p.61)
-- **Amber lights:** need a Commercial Vehicle Safety and Enforcement (CVSE) permit. (p.61)
+- **Amber lights:** need a CVSE (Commercial Vehicle Safety and Enforcement) permit. (p.61)
 
 **Engine and gears** (p.47, p.48, p.49)
 - **Non-synchronized transmissions:** double-clutch.
 - **Engine range:** between peak torque and peak horsepower.
 - **Lugging:** running the engine below peak torque.
 - **Progressive shifting:** shift up early, using only the revs you need.
-- **Tachometer:** shows engine revolutions per minute.
+- **Tachometer:** shows engine r.p.m.
 - **Need throttle to move off loaded:** your gear is too high.
 - **Before a curve:** pick a gear that lets you pull through it.
 
@@ -166,7 +165,7 @@
 
 **Tires and wheels**
 - **Minimum tread:** (p.58, p.59)
-  - Front tires on vehicles 5,500 kg gross vehicle weight and up: **3 mm**.
+  - Front tires on vehicles 5,500 kg GVW and up: **3 mm**.
   - Rear and trailer tires: **1.6 mm**.
   - Winter tires: **3.5 mm**.
 - **Cut longer than 2.5 cm** that exposes the cords: defective. (p.59)
@@ -192,9 +191,9 @@
 - **Engine fire:** never open the hood. Aim from underneath or through the grille, with the wind at your back.
 - **Fuel or oil fire:** no water.
 - **Extinguisher classes:**
-  - **BC:** class B (flammable liquids like grease, oil and gasoline) and class C (electrical).
-  - **ABC:** adds class A (ordinary materials like paper, wood and cloth).
-- **Carbon dioxide (CO₂) extinguishers:** not in enclosed spaces.
+  - **BC:** grease, oil, gasoline and electrical fires.
+  - **ABC:** also paper, wood and cloth.
+- **CO₂ extinguishers:** not in enclosed spaces.
 - **Hauling explosives:** carry two extinguishers.
 - **Check extinguishers:** daily.
 - **Fuelling:** keep the nozzle touching the filler pipe.
@@ -207,9 +206,9 @@
 - **Cold start:** zero throttle. Ether only if the manual allows it. (p.70)
 - **Snow-covered roads:** add 15 to 20% fuel use. (p.70)
 - **Speed:** 105 km/h uses about **20%** more fuel than 90 km/h. (p.71)
-- **Gears:** run in the highest gear you can, at low revolutions per minute. (p.71)
+- **Gears:** run in the highest gear you can, at low r.p.m. (p.71)
 - **Air drag:** about half your fuel at highway speed. Aerodynamic add-ons save 15 to 20%. (p.74)
-- **Tire pressure:** every 10 pounds per square inch (psi) under-inflated wastes about **1%**. (p.73)
+- **Tire pressure:** every 10 psi under-inflated wastes about **1%**. (p.73)
 - **En-route checks:** at least every 3 hours. (p.73)
 - **Tires:** rib tread beats lug tread. Super singles roll more easily. (p.75)
 - **Weight and loads:** a lighter truck is more economical. Low, tarped loads cut drag. (p.74)
@@ -293,8 +292,8 @@
 - **Rear overhang:** max 4 m past the turn centre. (p.104)
 - **Over 1.2 m past the back:** red flag by day, red light at night. (p.104)
 - **Weight terms:** (p.113)
-  - **Gross vehicle weight (GVW):** vehicle plus load.
-  - **Gross vehicle weight rating (GVWR):** the manufacturer's maximum.
+  - **GVW (gross vehicle weight):** vehicle plus load.
+  - **GVWR (gross vehicle weight rating):** the manufacturer's maximum.
   - **Licensed GVW:** what the vehicle is licensed for, at least 1.5 times its empty (net) weight.
 - **Oversize permits:** needed loaded or empty. Rarely issued over **4.4 m** wide. (p.114)
 - **Oversize markings:** red flags 30 × 30 cm by day; amber lights to the front and red to the rear at night. (p.115)
@@ -311,7 +310,7 @@
 ## 7. Hours of service
 
 **Who it applies to** (p.133)
-- National Safety Code (NSC) rules apply to:
+- NSC (National Safety Code) rules apply to:
   - Commercial vehicles licensed over **5,000 kg**.
   - Vehicles under the Passenger Transportation Act.
   - Vehicles seating 10 or more passengers plus the driver.
@@ -341,21 +340,162 @@
 - **Personal use:** not on duty if unloaded, no trailer, max 75 km a day and the odometer is recorded.
 
 **Logs and devices** (p.138, p.139, p.140)
-- **Electronic logging devices (ELDs):** required since August 1, 2023.
+- **ELDs (electronic logging devices):** required since August 1, 2023.
 - **Device breaks:** tell your carrier. It must be fixed within 14 days.
-- **Record of duty status (RODS) totals:** must equal 24 hours.
+- **Log (RODS, record of duty status) totals:** must equal 24 hours.
 - **Carry:** today's log plus the last 14 days.
 - **Hand in to your carrier:** within **20 days**.
 - **Over your hours:** you're put out of service, not the vehicle.
 - **Exemption:** no logs needed within a **160 km** radius if you return home daily for 10 hours off. (p.142)
 
 **Other places** (p.142, p.143)
-- **North of 60 (Yukon, Northwest Territories, Nunavut):** 15 hours driving, 18 hours on duty.
-- **United States:**
+- **North of 60 (Yukon, NWT, Nunavut):** 15 hours driving, 18 hours on duty.
+- **U.S.:**
   - 11 hours driving.
   - No driving past the 14th hour on duty.
   - 60 hours in 7 days or 70 hours in 8 days.
   - 34-hour restart.
+
+## 8. Air brakes
+
+**Why air brakes**
+- Much more braking force than hydraulic brakes, for heavy loads. (p.145)
+- Tolerate small leaks; the compressor makes more air. (p.145)
+
+**Basic system: five parts** (p.146)
+- Compressor (with a governor).
+- Reservoir (tank).
+- Foot valve (brake pedal).
+- Air lines.
+- Foundation brakes: brake chambers, slack adjusters, linings and drums or rotors.
+
+**Brake chambers and foundation brakes** (p.148, p.149)
+- **Type 30 chamber** (most common, 30 sq. in. diaphragm): 100 psi gives **3,000 lb** of pushrod force.
+- **Normal stops** use less than **20 psi**.
+- **Long stroke chambers:** square inlet ports or a trapezoid-shaped tag.
+- **S-cam brake:** pushrod pushes the slack adjuster, which turns the S-cam and forces the linings against the drum.
+- **Slack adjuster:** a lever that also adjusts for lining and drum wear.
+
+**Compressor and governor** (p.150, p.152)
+- Runs whenever the engine runs.
+- Discharge air is over **204 °C** (400 °F).
+- **Governor cut-out:** about **125 psi** (range 105 to 135).
+- **Governor cut-in:** about 20 psi below cut-out, and always **before 80 psi**.
+- **Build-up time:** **50 to 90 psi within 3 minutes** at fast idle (1,000 to 1,200 r.p.m.).
+
+**Reservoirs** (p.153, p.156)
+- **Safety valve** (pop-off) on the first reservoir: about **150 psi**. If it pops, the governor or compressor needs repair.
+- **Supply reservoir** = the "wet tank": water, oil and carbon collect here.
+- **Drain reservoirs daily.** Stay out of the blast of air.
+- **One-way check valves** keep primary and secondary air from flowing back if the supply side fails.
+
+**Foot valve** (p.153, p.154)
+- Press farther (not harder) for more braking.
+- Holds a steady pressure, even topping up small leaks.
+- Max application = reservoir pressure.
+
+**Dual air systems** (p.155, p.156, p.160)
+- Two independent halves, one dual foot valve.
+- **Primary** usually = drive axle brakes. **Secondary** usually = steering axle brakes.
+- Three reservoirs: supply, primary, secondary.
+- One half fails: you can still make a controlled stop, but stopping distance is longer.
+
+**Gauges and warnings** (p.157, p.158)
+- At least one reservoir pressure gauge; often one gauge with two needles.
+- **Low-air warning:** must come on **below 60 psi** (light, buzzer or "wig-wag").
+- **Low-air warning comes on:** stop and find the cause. Don't drive on.
+
+**Valves that speed things up** (p.158, p.159)
+- **Quick release valve:** exhausts air near the chambers, so brakes release faster.
+- **Relay valve:** applies and releases rear brakes faster, using a big supply line from the reservoir.
+
+**Spring parking brakes** (p.160 to p.165)
+- Parking must be mechanical; air alone is illegal for parking.
+- Rear axles only, not steering axles.
+- Spring force: 1,500 to 2,000 lb.
+- Air holds them off. Lose air and the spring applies them.
+- **Yellow button** = parking brake control. Push in = release, pull out = apply.
+- **Low air:** may start dragging below about 60 psi; fully apply at **20 to 45 psi**.
+- **Compounding:** a heavy service application on top of applied spring brakes (up to 5,000 lb total). It damages brake parts. Release spring brakes first.
+- **Caging:** manually releasing a spring brake with a release bolt. Emergency only; block the wheels; no parking brake at that wheel.
+- **Effectiveness** depends on brake adjustment.
+
+**Two-way check valve** (p.166, p.174)
+- Picks the higher of two pressures ("blended air").
+- Spring brakes won't apply automatically if only one reservoir is lost.
+
+**Tractor-trailer air** (p.168 to p.177)
+- **Supply line** (emergency line), **red**: fills the trailer reservoirs.
+- **Control line** (service line), **blue**: carries the brake signal.
+- **Glad hands:** the couplers. Store unused ones on dummy couplers.
+- **Breakaway:** trailer brakes apply automatically ("dynamiting"); must stay applied at least 15 minutes.
+- **Crossed lines:** spring brakes won't release and trailer service brakes won't work.
+- **Trailer air supply valve:** **red octagon** button.
+- **Tractor protection system:** shuts off air to the trailer in a breakaway; must close by **20 to 45 psi**. Out of service if tractor pressure drops below 20 psi without it closing.
+- **Hand valve:** trailer brakes only. Not for parking, not for normal or emergency braking.
+- **Blue round button** (some tractors): tractor parking brakes only.
+- **Control line breaks:** nothing happens until you brake, then tractor protection kicks in.
+- **Bobtailing** (tractor without trailer): rear brakes lock easily. A bobtail proportioning system cuts drive axle pressure by up to 75%.
+
+**Other brake types and parts** (p.177 to p.186)
+- **Wedge brakes and air disc brakes:** drivers can't easily check adjustment; a mechanic adjusts them.
+- **Air-over-hydraulic:** air applies, hydraulic fluid does the braking. Usually needs an air brake endorsement.
+- **Air dryer:** between compressor and first reservoir. Still drain reservoirs; more than a few drops of water = service needed.
+- **Alcohol evaporator or injector:** antifreeze for the air system. Use only methyl hydrate made for it.
+- **Automatic drain valves** ("spitter valves"): still open the manual drains to check.
+- **Automatic front wheel limiting:** below 40 psi, steering axle gets about 50%; equal pressure at about 60 to 70 psi.
+- **Manual front wheel limiting:** use "slippery" only when conditions require it.
+- **Pressure protection valves:** cut off accessories (air seats, horn, suspension) at 60 to 90 psi.
+- **ABS warning lamp:** comes on at start-up. If it stays on, ABS is off but normal braking still works.
+- **Trailer ABS lamp:** on the left side of the trailer, visible in your mirror.
+
+## 9. Air brake adjustment
+
+**Why it matters** (p.189, p.190, p.191)
+- Brake failures are almost never the air system; they're poor adjustment and maintenance.
+- **The driver** is ultimately responsible for the brakes.
+- Check slack adjusters (manual and automatic) **daily** in the pre-trip.
+- Fine for defective brakes, including too much pushrod stroke: up to **$2,000**.
+- **Hot drums expand**, so a marginal brake can bottom out on a hill and fail.
+- Each brake on an axle should have similar pushrod travel.
+
+**Type 30 chamber** (p.190)
+- Max stroke **2½ in** (65 mm). Type 30LS (long stroke): **3 in**.
+
+**Before checking** (p.191, p.192, p.198)
+- Wheels blocked, engine off (to hear leaks).
+- Air at least 90 to 100 psi, all parking brakes released.
+
+**Limits, Type 30 chamber** (p.192, p.193, p.196)
+| Method | Good range | Adjust (manual slack) | Repair (automatic slack) |
+|---|---|---|---|
+| Applied stroke (90–100 psi application) | 1 to 1½ in | more than **1¾ in** (45 mm) | more than **2 in** (50 mm) |
+| Free stroke (pry method) | ½ to ¾ in | more than **¾ in** (20 mm) | more than **¾ in** (20 mm) |
+
+- **Red mark on the pushrod showing:** dangerously out of adjustment. Don't wait for it.
+- **Tools:** flashlight, chalk, ruler, pry tool, wrench (usually 9/16 in).
+
+**Adjusting a manual slack adjuster** (p.194, p.195)
+- Push in the locking sleeve and turn the adjusting bolt.
+- Right direction: the S-cam turns the way it would when braking.
+- Pushrod should not move in or out while adjusting.
+- Turn until the linings hit the drum, then **back off about ⅓ turn**.
+- Tandem axles may adjust in opposite directions.
+- Re-measure afterwards.
+
+**Automatic slack adjusters** (p.195, p.196, p.198)
+- On all new trucks and trailers since **1996**.
+- Still check them daily.
+- Over the limit = something's wrong: get it repaired, don't just adjust it.
+- Manual adjustment is for emergencies only, to reach a repair shop. Note it on the inspection report.
+- Mechanic check: every 40,000 km or 3 months.
+- Illegal to replace them with manual slack adjusters.
+
+**Myths that are wrong** (p.197, p.198)
+- Checking adjustment by the pressure drop on the gauge.
+- A 90° angle at the slack adjuster means good adjustment.
+- Clockwise always tightens.
+- Open dash valves mean the spring brakes are off. (They can stay open at 20 psi.)
 
 ## 10. Pre-trip and trip inspections
 
@@ -364,7 +504,7 @@
 - The driver and the carrier share responsibility.
 
 **Written reports required for** (p.200)
-- Two-axle trucks licensed over 14,600 kg gross vehicle weight.
+- Two-axle trucks licensed over 14,600 kg GVW.
 - Trucks towing a trailer licensed over 8,200 kg.
 - Buses seating more than 10, including the driver.
 
@@ -396,6 +536,17 @@
 - **Disc brake pads** under 3.2 mm (1/8 in). (p.206)
 - **Emergency kit:** flags or flares, first aid kit, fire extinguisher. (p.209)
 - **Reflective markings:** on the sides and rear of trailers 2.05 m or wider. (p.235)
+
+**Air brake test (Class 3 truck)** (p.218, p.221)
+- **Air at least 100 psi**, parking brakes released.
+- **Governor cut-out:** compressor stops between 105 and 135 psi.
+- **Pump down** the brake pedal to about 80% of max: compressor must cut in (before 80 psi).
+- **Keep pumping:** low-air warning must come on at or above **60 psi**.
+- **Pump below 50 psi,** then rebuild: **50 to 90 psi within 3 minutes** at fast idle.
+- **Leak test:** full application (90 to 100 psi), hold 1 minute. Loss after the first drop: max **3 psi/min** (single truck), 4 psi/min (tractor-trailer), 6 psi/min (two trailers).
+- **Tug test** against the parking brakes, then roll ahead and test the brakes.
+- **Drain the supply reservoir** first (road test). (p.205)
+- **Tractor-trailer extra:** trailer air supply valve must close at 20 to 45 psi. (p.208)
 
 **On the road** (p.232, p.233, p.234)
 - **Brake check pullouts:** commercial vehicles must stop where posted.

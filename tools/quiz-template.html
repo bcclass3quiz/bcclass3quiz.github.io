@@ -38,10 +38,10 @@ footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 0 30px}
 <footer>Unofficial practice quiz. Not produced or endorsed by ICBC. Always study the official guide.<br><span id="ver"></span></footer>
 <script>
 "use strict";
-const VERSION = "v1.0";
+const VERSION = "v1.1";
 const DATA = /*__DATA__*/null;
 // Built-in pictures (SVG), keyed by the IMG: name in the question file.
-const PICS = {};
+const PICS = DATA.pics || {};
 
 const $ = s => document.querySelector(s);
 const app = $("#app");
@@ -52,7 +52,8 @@ const store = { get(k, d) { try { const v = localStorage.getItem("c3q." + k); re
                 set(k, v) { try { localStorage.setItem("c3q." + k, JSON.stringify(v)); } catch (e) {} } };
 
 const chKeys = Object.keys(DATA.chapters);
-let settings = Object.assign({ chapters: chKeys.filter(c => c !== "8-9"), count: 25, oneVariant: true }, store.get("settings", {}));
+let settings = Object.assign({ chapters: chKeys.filter(c => c !== "8-9"), count: 25, oneVariant: true, fresh: true }, store.get("settings", {}));
+let seen = new Set(store.get("seen", []));   // topic groups already asked in earlier quizzes
 let run = null;
 
 function start() {
@@ -67,21 +68,35 @@ function start() {
    <div class="links" style="margin-top:10px"><button id="all">All</button><button id="none">None</button></div></div>
   <div class="card"><h2>How many questions</h2>
    <div class="seg">${[10, 25, 50, 100, 0].map(n => `<button data-n="${n}" class="${settings.count === n ? "on" : ""}">${n || "All"}</button>`).join("")}</div>
-   <label class="row" style="margin-top:10px"><input type="checkbox" id="onev" ${settings.oneVariant ? "checked" : ""}><span>Only one question per topic group<br><span class="mute">Avoids near-duplicate variants in one run</span></span></label></div>
+   <label class="row" style="margin-top:10px"><input type="checkbox" id="onev" ${settings.oneVariant ? "checked" : ""}><span>No near-duplicates in one quiz<br><span class="mute">Questions on the same fact never appear together</span></span></label>
+   <label class="row"><input type="checkbox" id="fresh" ${settings.fresh ? "checked" : ""}><span>New topics first<br><span class="mute">Topics you haven't had come up before repeats. Seen so far: <span id="seenn"></span></span></span></label>
+   <div class="links" style="margin-top:8px"><button id="reset">Start the cycle over</button></div></div>
   <button class="primary" id="go">Start</button>`;
+  const groupsIn = () => new Set(DATA.questions.filter(q => boxes().filter(b => b.checked).map(b => b.value).includes(q.ch)).map(q => q.group));
+  const showSeen = () => { const g = groupsIn(); $("#seenn").textContent = [...g].filter(x => seen.has(x)).length + " of " + g.size + " topics"; };
+  $("#reset").onclick = () => { seen = new Set(); store.set("seen", []); showSeen(); };
+  app.querySelectorAll('input[type=checkbox][value]').forEach(b => b.addEventListener("change", () => showSeen()));
   const boxes = () => [...app.querySelectorAll('input[type=checkbox][value]')];
-  $("#all").onclick = () => boxes().forEach(b => b.checked = true);
-  $("#none").onclick = () => boxes().forEach(b => b.checked = false);
+  $("#all").onclick = () => { boxes().forEach(b => b.checked = true); showSeen(); };
+  $("#none").onclick = () => { boxes().forEach(b => b.checked = false); showSeen(); };
+  showSeen();
   app.querySelectorAll(".seg button").forEach(b => b.onclick = () => {
     app.querySelectorAll(".seg button").forEach(x => x.classList.remove("on")); b.classList.add("on"); });
   $("#go").onclick = () => {
     settings.chapters = boxes().filter(b => b.checked).map(b => b.value);
     settings.count = +app.querySelector(".seg button.on").dataset.n;
     settings.oneVariant = $("#onev").checked;
+    settings.fresh = $("#fresh").checked;
     if (!settings.chapters.length) { alertBox("Pick at least one chapter."); return; }
     store.set("settings", settings);
     let pool = shuffle(DATA.questions.filter(q => settings.chapters.includes(q.ch)));
-    if (settings.oneVariant) { const seen = new Set(); pool = pool.filter(q => !seen.has(q.group) && seen.add(q.group)); }
+    if (settings.fresh) {
+      // unseen topics first; once every topic in the chosen chapters is seen, start a new cycle
+      const groups = new Set(pool.map(q => q.group));
+      if ([...groups].every(g => seen.has(g))) { groups.forEach(g => seen.delete(g)); store.set("seen", [...seen]); }
+      pool.sort((a, b) => seen.has(a.group) - seen.has(b.group));
+    }
+    if (settings.oneVariant) { const used = new Set(); pool = pool.filter(q => !used.has(q.group) && used.add(q.group)); }
     if (settings.count) pool = pool.slice(0, settings.count);
     begin(pool);
   };
@@ -93,6 +108,7 @@ function alertBox(msg) {
 }
 
 function begin(list) { run = { list, i: 0, right: 0, missed: [] }; ask(); }
+function markSeen(q) { seen.add(q.group); store.set("seen", [...seen]); }
 
 function ask() {
   const q = run.list[run.i], n = run.list.length;
@@ -112,6 +128,7 @@ function ask() {
 
 function answer(q, picked) {
   const ok = picked === q.ans;
+  markSeen(q);
   if (ok) run.right++; else run.missed.push({ q, picked });
   app.querySelectorAll(".opt").forEach(b => {
     b.disabled = true; const o = +b.dataset.o;

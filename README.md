@@ -4,7 +4,7 @@
 
 **https://jverhaegh-debug.github.io/bc-class3-knowledge-test/** (works on any phone, no account needed)
 
-**Study notes:** [Quick cheat sheet](https://jverhaegh-debug.github.io/bc-class3-knowledge-test/cheat-sheet.html) for experienced drivers · [Study guide](https://jverhaegh-debug.github.io/bc-class3-knowledge-test/study-guide.html) for newcomers (both print well)
+**Study notes:** [Quick cheat sheet](https://jverhaegh-debug.github.io/bc-class3-knowledge-test/cheat-sheet.html) for experienced drivers · [Study guide](https://jverhaegh-debug.github.io/bc-class3-knowledge-test/study-guide.html) for newcomers
 
 Free, open-source practice quiz for the **British Columbia Class 3 learner's knowledge test** (and the code 20 heavy trailer endorsement material that overlaps it).
 

@@ -1,21 +1,42 @@
 # Class 3 Knowledge Test: Study Guide for Newcomers
 
-This guide is for people who are new to commercial driving. It explains the rules in plain language and says why they matter, chapter by chapter. If you've driven trucks for years, the [quick cheat sheet](quick-cheat-sheet.md) will probably be enough.
+- **Who it's for:** people who are new to commercial driving.
+- **What it does:** explains the rules in plain language, chapter by chapter, and says why they matter.
+- **Driven trucks for years?** The [quick cheat sheet](quick-cheat-sheet.md) will probably be enough.
 
-Page numbers point to ICBC's *Driving Commercial Vehicles* guide, which is the official source. Use this to understand the guide, not to replace it. This is an unofficial study aid, not produced or endorsed by ICBC, and rules change, so check the current guide.
+- **Source:** page numbers (p.) point to the Insurance Corporation of British Columbia (ICBC) guide *Driving Commercial Vehicles*, which is the official source.
+- **Use it alongside the guide,** not instead of it.
+- **Unofficial:** this is a study aid, not produced or endorsed by ICBC. Rules change, so check the current guide.
 
-**How to use it:** read one chapter here, read the same chapter in the guide, then do that chapter in the practice quiz. The questions you miss show you what to read again.
+**How to use it**
+- Read one chapter here.
+- Read the same chapter in the guide.
+- Do that chapter in the practice quiz.
+- The questions you miss show you what to read again.
 
-The Class 3 study chapters are 1, 2, 3, 4, 5, 7, 8, 9, 10 and 11. Chapters 8 and 9 (air brakes) aren't covered here yet; read them in the guide.
+**What's covered**
+- **Class 3 study chapters:** 1, 2, 3, 4, 5, 7, 8, 9, 10 and 11.
+- **Not covered here yet:** chapters 8 and 9 (air brakes). Read those in the guide.
 
 ---
 
 ## Chapter 1: Getting your licence
 
 ### What a Class 3 licence lets you drive
-A Class 3 licence covers trucks with **more than two axles**, such as dump trucks and large tow trucks. It also covers tow cars towing a vehicle of any weight, mobile truck cranes, and everything a Class 5 allows. It does **not** cover buses carrying passengers (Class 2 or 4) or semi-trailers (Class 1). (p.3)
+**Covered** (p.3)
+- Trucks with **more than two axles**, such as dump trucks and large tow trucks.
+- Tow cars towing a vehicle of any weight.
+- Mobile truck cranes.
+- Everything a Class 5 allows.
 
-With a Class 3 you may tow a trailer up to **4,600 kg**. You can tow heavier only if neither the truck nor the trailer has air brakes. Towing heavier trailers is what the **heavy trailer endorsement (code 20)** is for. (p.3)
+**Not covered** (p.3)
+- Buses carrying passengers (Class 2 or 4).
+- Semi-trailers (Class 1).
+
+**Trailers** (p.3)
+- You may tow a trailer up to **4,600 kg**.
+- Heavier only if neither the truck nor the trailer has air brakes.
+- Towing heavier trailers is what the **heavy trailer endorsement (Code 20)** is for.
 
 ### Getting there
 - You must be at least **18** (Class 1 is 19). (p.3)
@@ -25,59 +46,82 @@ With a Class 3 you may tow a trailer up to **4,600 kg**. You can tow heavier onl
 - The whole process is in **English, spoken and written, without help**. (p.7)
 
 ### Learning and testing
-Pass the knowledge test and you get a **learner's licence**, valid for **one year**. While you practise, your supervisor must be at least **19**, hold a **Class 1, 2 or 3** licence, and sit beside you. (p.7, p.9)
+- **Pass the knowledge test:** you get a **learner's licence**, valid for **one year**. (p.7)
+- **Your supervisor while you practise:** (p.9)
+  - At least **19** years old.
+  - Holds a **Class 1, 2 or 3** licence.
+  - Sits beside you.
 
-The **road test** takes less than two hours. It starts with a **pre-trip inspection**. If the truck has air brakes, you also do an **air brake pre-trip**. (p.7, p.10)
+- **Road test:** takes less than two hours. (p.7)
+- **It starts with a pre-trip inspection.** (p.10)
+- **Truck has air brakes?** You also do an **air brake pre-trip**. (p.10)
 
 ### After you're licensed
-Every carrier you drive for must check your **driving record before hiring you and once a year** after that. Your record follows you. (p.6) If you later want to go back to a non-commercial licence, you apply for a new licence at a driver licensing office. (p.15)
+- **Your driving record:** every carrier you drive for must check it **before hiring you and once a year** after that. Your record follows you. (p.6)
+- **Going back to a non-commercial licence:** apply for a new licence at a driver licensing office. (p.15)
 
 ---
 
 ## Chapter 2: Braking and stopping
 
 ### How brakes work
-Braking turns the energy of a moving truck into **heat**. The drums or rotors soak up that heat and pass it into the air. (p.17) In the end, though, the only thing connecting you to the road is the **tires**. Without traction, nothing stops you. (p.17)
+- **Braking turns motion into heat.** The drums or rotors soak up that heat and pass it into the air. (p.17)
+- **Tires are your only link to the road.** Without traction, nothing stops you. (p.17)
 
 ### Why trucks need so much room to stop
-Your total stopping distance with air brakes has four parts (p.19):
+**Your total stopping distance with air brakes has four parts** (p.19):
 1. **Perception time:** seeing and recognizing the hazard.
 2. **Reaction time:** moving your foot to the brake, about **3/4 of a second**.
 3. **Brake lag:** air brakes need about **4/10 of a second** for air to reach the brakes. Hydraulic brakes don't have this.
 4. **Braking time:** the time the brakes take to stop you.
 
-Weight and speed make this worse fast (p.20):
+**Weight and speed make it worse fast** (p.20):
 - **Double the weight:** you need **2 times** the stopping power.
 - **Double the speed:** you need **4 times** the stopping power.
 - **Double both:** you need **8 times**.
 
-This is why speed matters so much in a heavy truck. The top two factors in commercial vehicle crashes are **driving without due care and attention** and **unsafe speed**. (p.20)
+- **Why speed matters:** it raises the stopping power you need faster than anything else.
+- **Top two crash factors** for commercial vehicles: **driving without due care and attention** and **unsafe speed**. (p.20)
 
 ### Brake heat and hills
-Brakes work best at about **120 °C** and shouldn't go over **250 °C**. When drums overheat they expand away from the linings and the brakes stop working well. This is called **brake fade**. (p.21)
+- **Best temperature:** about **120 °C**. Don't go over **250 °C**. (p.21)
+- **Brake fade:** overheated drums expand away from the linings, and the brakes stop working well. (p.21)
 
-Going downhill, gravity is pushing you, so stopping distances are longer. (p.21) The fix:
+- **Going downhill,** gravity pushes you, so stopping distances get longer. (p.21)
+
+**The fix:**
 - Pick a gear **lower than you'd use to climb the same hill**, and pick it **before** you start down. (p.24)
 - Let the engine hold you back so the brakes stay cool.
 
 ### Retarders (engine brakes)
-A retarder helps slow the truck without using the service brakes. The four main types are **engine, exhaust, hydraulic driveline and electric driveline**. (p.22)
-- They work best at **high engine r.p.m. and low road speed**.
+- **What it does:** slows the truck without using the service brakes. (p.22)
+- **Four main types:** engine, exhaust, hydraulic driveline and electric driveline. (p.22)
+- They work best at **high engine revolutions per minute (r.p.m.) and low road speed**.
 - On slippery roads they can **lock the drive wheels** and cause a skid or jackknife.
 - Many towns post signs banning engine brakes. **Obey them.**
 
 ### Slippery roads
-- On ice without ABS, use **extremely light** brake pressure. A slowly turning wheel stops better than a locked, sliding one. (p.23)
+- On ice without anti-lock brakes, use **extremely light** brake pressure. A slowly turning wheel stops better than a locked, sliding one. (p.23)
 - Ease off the pedal **just before** you stop so the truck doesn't jerk back. (p.23)
 - Put chains on at a **chain-up area before the hill**. Never let air out of the tires to fit chains. (p.23)
 
-### ABS and traction control
-**ABS** (anti-lock brakes) stops the wheels from locking so you can still **steer** while braking hard. It does **not** let you stop sooner, and on gravel it can take longer. In an emergency, press **firmly and steadily**; don't pump. (p.25, p.26)
+### Anti-lock brakes and traction control
+**Anti-lock braking system (ABS)** (p.25, p.26)
+- Stops the wheels from locking, so you can still **steer** while braking hard.
+- Does **not** let you stop sooner. On gravel it can take longer.
+- In an emergency, press **firmly and steadily**. Don't pump.
 
-**ATC** (automatic traction control) is the other half: it limits wheel spin when you **accelerate** on slippery roads. (p.27)
+**Automatic traction control (ATC)** (p.27)
+- Limits wheel spin when you **accelerate** on slippery roads.
 
 ### Jackknifes and other situations
-A **jackknife** is when the truck and trailer fold toward each other. A full jackknife is an angle of **90° or less**, and it can happen even at low speed. Hard braking or trailer-only braking on a slippery road can cause one. (p.25, p.26)
+**Jackknife** (p.25, p.26)
+- The truck and trailer fold toward each other.
+- A full jackknife is an angle of **90° or less**.
+- It can happen even at low speed.
+- Hard braking, or braking with the trailer brakes only, on a slippery road can cause one.
+
+**Other situations**
 
 - **Water on the road:** slow down first, then keep a light drag on the brakes while you drive through. Afterwards, dry them with light pressure for a short distance. (p.25)
 - **Runaway lanes** are for trucks whose brakes have failed on a hill. Use them only for that. (p.25)
@@ -92,25 +136,39 @@ A **jackknife** is when the truck and trailer fold toward each other. A full jac
 - On the highway, leave at least **60 m** (200 ft) between you and other big trucks. (p.31)
 - Driving faster than the traffic flow shrinks your space and wears you out. (p.30)
 - If you can't keep up, drive in the **right lane**. On a freeway with three or more lanes each way, use the right or centre lane. (p.31, p.45)
-- Going under **40 km/h**? Show a **slow moving vehicle sign** (the red-orange triangle). Use your four-way flashers when crawling up or down hills. (p.31)
+- **Going under 40 km/h?** Show a **slow moving vehicle sign** (the red-orange triangle). (p.31)
+- **Crawling up or down hills?** Use your four-way flashers. (p.31)
 - A tailgater is safest **in front of you**. Let them pass. If someone signals that they want to pass, slow down and give them room, but don't wave them by. (p.31, p.50)
 
-Your **danger zone** is the stretch of road you'll cover before you can stop. It grows with speed and bad roads. Shrink it by slowing down and **covering the brake** near hazards like intersections. (p.32)
+**Your danger zone** (p.32)
+- The stretch of road you'll cover before you can stop.
+- It grows with speed and bad roads.
+- Shrink it by slowing down and **covering the brake** near hazards like intersections.
 
 ### Turning a long vehicle
-When a long vehicle turns, the rear wheels don't follow the front wheels; they **cut inside** the turn. This is **off-tracking**. (p.34) The longer the distance between the front and rear wheels (the **wheelbase**), the more off-track. A truck towing a long trailer has more than a single truck. A longer drawbar or a fifth wheel set farther back also adds to it. Vehicle height doesn't. (p.34, p.35)
+**What off-tracking is** (p.34, p.35)
+- When a long vehicle turns, the rear wheels don't follow the front wheels; they **cut inside** the turn.
+- **More off-tracking with:**
+  - A longer **wheelbase** (the distance between the front and rear wheels).
+  - A long trailer behind the truck.
+  - A longer drawbar.
+  - A fifth wheel set farther back.
+- **Vehicle height** has no effect.
 
-What it means for your driving:
+**What it means for your driving:**
 - **Right turns:** swing wide enough that the trailer wheels don't climb the curb or hit poles, signs or cyclists on your right. (p.37)
 - **Curve to the right:** keep the front wheels near the **centre line**, so the rear wheels stay on the pavement. (p.36)
 - **Curve to the left:** keep the front wheels near the **right edge** of your lane, so the rear wheels stay out of the next lane. (p.37)
 - **Two left-turn lanes:** use the **right** one; it gives your trailer more room. (p.40)
 - **Traffic circles:** yield to vehicles already in the circle. If you arrive together, the vehicle on the **right** goes first. A large truck may ride over the centre median to get through. In a multi-lane roundabout you may need two lanes; check that the next lane is clear first. (p.40, p.41)
 
-Slow down **before** a curve, not in it. Braking in a curve can cause a skid, rollover or jackknife. **Inertia** wants to carry you straight off the curve, and **traction** (tire grip) is all that holds you. (p.36) Pick a gear that lets you keep gentle power on through the curve. (p.49)
+**Curves** (p.36, p.49)
+- Slow down **before** a curve, not in it. Braking in a curve can cause a skid, rollover or jackknife.
+- **Inertia** wants to carry you straight off the curve. **Traction** (tire grip) is all that holds you.
+- Pick a gear that lets you keep gentle power on through the curve.
 
 ### Backing up
-If you hit something while backing, it's almost always **your fault**. (p.41)
+- **Backing crash:** almost always **your fault**. (p.41)
 - With no guide: **get out and walk around** the vehicle first, and again every vehicle length. (p.42)
 - Sound the **horn at least once every vehicle length**. (p.42)
 - Back toward the **view side** (your side), where you can see, not the blind side. (p.42)
@@ -125,10 +183,13 @@ If you hit something while backing, it's almost always **your fault**. (p.41)
 ### Emergency and roadside vehicles
 - An emergency vehicle with lights and siren is coming: pull over to the **nearest edge**, stop clear of intersections and wait until it passes. (p.46)
 - Passing a stopped emergency vehicle or tow truck with its lights flashing: no faster than **70 km/h** where the limit is 80 or more, and no faster than **40 km/h** where it's under 80. Move over a lane if it's safe. (p.46)
-- Light colours: **red** = emergency vehicles, **blue** = police only (police have both). **Amber** lights need a CVSE permit; they're for tow trucks, construction and snow equipment, pilot cars and oversize loads. (p.61)
+- **Light colours:** (p.61)
+  - **Red:** emergency vehicles.
+  - **Blue:** police only (police have both).
+  - **Amber:** needs a Commercial Vehicle Safety and Enforcement (CVSE) permit. Used by tow trucks, construction and snow equipment, pilot cars and oversize loads.
 
 ### Engine and gears
-Heavy manual transmissions usually have no synchronizers, so you **double-clutch**: press the clutch twice for each shift. (p.47)
+- **No synchronizers:** heavy manual transmissions usually don't have them, so you **double-clutch** (press the clutch twice for each shift). (p.47)
 - **Torque** gets the truck moving; **horsepower** builds speed. Keep the engine between **peak torque and peak horsepower**. (p.47)
 - **Lugging** means running the engine below peak torque for any length of time. Avoid it. (p.47)
 - **Progressive shifting:** use only enough revs to get moving, then shift up early. (p.47)
@@ -162,13 +223,13 @@ Heavy manual transmissions usually have no synchronizers, so you **double-clutch
 - High beams only light about 100 m, and a loaded truck at 80 km/h can need more than that to stop. Drive at a speed that lets you stop within what you can see. (p.57)
 
 ### Tires and wheels
-Tires are defective with less tread than (p.58, p.59):
-- **Front tires** on vehicles 5,500 kg GVW and up: **3 mm** (1/8 in).
+**Tires are defective with less tread than** (p.58, p.59):
+- **Front tires** on vehicles 5,500 kg gross vehicle weight and up: **3 mm** (1/8 in).
 - **Rear and trailer tires:** **1.6 mm** (1/16 in).
 - **Winter tires:** **3.5 mm**.
 - A cut or snag longer than **2.5 cm** that shows the cords also makes a tire defective.
 
-More tire points:
+**More tire points:**
 - Check pressure when tires are **cool**, with a gauge. (p.57)
 - **Under-inflated** tires flex, heat up, wear the edges and can burst. **Over-inflated** tires wear the centre and grip less. (p.57, p.58)
 - Radial and bias-ply tires may be on the same vehicle but **never on the same axle**. (p.58)
@@ -187,7 +248,7 @@ More tire points:
 ### Fires
 - **Never open the hood** on an engine fire; it feeds the fire air. Aim the extinguisher from underneath or through the grille, with the wind at your back. (p.66)
 - **Never use water** on fuel or oil fires; it spreads them. (p.67)
-- Extinguisher types: **BC** for grease, oil, gasoline and electrical fires; **ABC** also handles paper, wood and cloth. Don't use **CO2** in a closed space; you could smother yourself. (p.67)
+- Extinguisher types: **BC** covers class B (flammable liquids like grease, oil and gasoline) and class C (electrical) fires; **ABC** adds class A (ordinary materials like paper, wood and cloth). Don't use a **carbon dioxide (CO₂)** extinguisher in a closed space; you could smother yourself. (p.67)
 - Dragging brakes can heat up and ignite grease in the hubs after you stop. (p.67)
 - Trucks hauling explosives carry **two** extinguishers. Check extinguishers **daily**. (p.66, p.68)
 - When fuelling, shut the engine off and keep the nozzle touching the filler pipe to ground it. (p.66)
@@ -196,14 +257,16 @@ More tire points:
 
 ## Chapter 4: Fuel-efficient driving
 
-Good habits can cut fuel use by up to **30%**. (p.69) The main ones:
+- **Good habits** can cut fuel use by up to **30%**. (p.69)
+
+**The main habits:**
 - **Don't idle.** Idling burns about 4 L an hour and can clog injectors. After a highway run, 3 to 5 minutes of cool-down is enough (7 to 10 below 0 °C). (p.50, p.70)
 - **Cold starts:** zero throttle. Use ether only if the manual allows it; it can damage the engine. (p.70)
 - **Speed costs fuel:** 105 km/h burns about **20%** more than 90 km/h. At highway speeds, about half your fuel goes to pushing air out of the way. (p.71, p.74)
 - **Gears:** run in the highest gear you can, at low r.p.m. Don't skip the clutch; it wears the gear teeth. (p.71)
 - **Hills:** back off the throttle at the top and pick a lower gear for the way down. (p.71)
 - **Traffic lights:** ease off early for a red; not having to stop fully saves fuel. (p.72)
-- **Tires:** every **10 psi** of under-inflation wastes about **1%** of fuel. Rib tread is more efficient than lug tread. (p.73, p.75)
+- **Tires:** every **10 pounds per square inch (psi)** of under-inflation wastes about **1%** of fuel. Rib tread is more efficient than lug tread. (p.73, p.75)
 - **Air leaks** make the compressor work harder and burn fuel. (p.73)
 - **Loads:** keep them low and tarped to cut wind drag. Aerodynamic add-ons save 15 to 20%. (p.74, p.75)
 - **Winter:** snow-covered roads raise fuel use by 15 to 20%. Fuel heaters stop diesel from gelling. Summer fuel saves a little but causes problems in the cold. (p.70, p.75)
@@ -213,10 +276,14 @@ Good habits can cut fuel use by up to **30%**. (p.69) The main ones:
 
 ## Chapter 5: Trucks, trailers and loads
 
-This is the biggest chapter on the test. If you only have time for one chapter, make it this one.
+- **The biggest chapter on the test.**
+- If you only have time for one chapter, make it this one.
 
 ### Backing with a trailer
-A trailer goes the **opposite way** to the way you turn the steering wheel. To move the trailer left, start by turning the wheel right, then turn back to follow the trailer. The rig moves in an **S-shaped** path. If the truck doesn't follow the trailer, the trailer keeps turning and **jackknifes**. (p.77, p.78)
+- **The trailer goes the opposite way** to the way you turn the steering wheel. (p.77)
+- **To move the trailer left:** turn the wheel right to start, then turn back to follow the trailer. (p.77)
+- **The rig moves in an S-shaped path.** (p.78)
+- **If the truck doesn't follow the trailer,** the trailer keeps turning and **jackknifes**. (p.78)
 
 ### Rollovers and sway
 - The higher the load, the higher the **centre of gravity**, and the easier the rig rolls. Keep cargo **low, centred and spread out**. (p.78)
@@ -225,17 +292,24 @@ A trailer goes the **opposite way** to the way you turn the steering wheel. To m
 - If a trailer starts to **whip or swerve**, slow down and stop when it's safe, and find the cause even if it settles down. Usual causes: a shifted load, a bad connection, dragging brakes or a flat tire. (p.79)
 
 ### Coupling a fifth wheel (semi-trailer)
-A **fifth wheel** is the round, horseshoe-shaped plate on a tractor; the trailer's **kingpin** locks into its **jaws**.
+- **Fifth wheel:** the round, horseshoe-shaped plate on a tractor.
+- **Kingpin:** the pin under the trailer that locks into the fifth wheel's **jaws**.
+
+**Steps:**
 1. Check the fifth wheel is **tilted down toward the back** with the **jaws open**. (p.80)
 2. Back up slowly and stop when the fifth wheel **just touches the trailer's front edge (apron)**. Check the trailer height; adjust with the landing gear if needed. (p.82)
 3. Back under until it locks. If the trailer has spring brakes, connect the air lines and electrical cable **after** the kingpin locks. (p.83)
 4. **Check the lock** with a flashlight: jaws closed around the kingpin, **no gap** between the fifth wheel and the trailer, release handle locked. Take the keys out before you go under. (p.83)
 5. **Tug test:** raise the landing gear just off the ground and gently pull against the trailer brakes. The trailer shouldn't move. (p.84)
 
-**Uncoupling:** lower the landing gear (on pads if the ground is soft), **disconnect the lines**, then pull the release handle and drive forward slowly. Stay clear of the tractor wheels; the tractor can roll a little when the jaws open. (p.85, p.86)
+**Uncoupling** (p.85, p.86)
+- Lower the landing gear (on pads if the ground is soft).
+- **Disconnect the lines.**
+- Pull the release handle and drive forward slowly.
+- Stay clear of the tractor wheels; the tractor can roll a little when the jaws open.
 
 ### Pintle hitches and other couplings
-A **pintle hook** is a heavy hook-and-ring hitch, common on dump trucks and equipment trailers.
+- **Pintle hook:** a heavy hook-and-ring hitch, common on dump trucks and equipment trailers.
 - Any coupling **other than a fifth wheel** must also have **safety chains or cables**, as strong as the coupling itself. (p.87)
 - The **drawbar** can be at most **5 m** long (pole trailers excepted). (p.87)
 - Couple by stopping just before the hook touches the ring, setting the ring **slightly higher** than the hook, backing until it's right over the hook, lowering it on and **closing the safety latch**. (p.88, p.89)
@@ -248,7 +322,10 @@ A **pintle hook** is a heavy hook-and-ring hitch, common on dump trucks and equi
 - **Typical splits:** dump trucks and mixers about 70% rear, 30% steering; a semi combination about 10% steering, 45% drive axles, 45% trailer axles. (p.94)
 
 ### Securing the load
-The rules apply to **every vehicle carrying cargo, whatever its weight**. (p.94) A securement system must hold against **0.8 g forward** (a hard stop) and **0.5 g backward and sideways**. (p.95)
+- **Who it applies to:** **every vehicle carrying cargo, whatever its weight**. (p.94)
+- **What it must hold against:** (p.95)
+  - **0.8 g forward** (a hard stop).
+  - **0.5 g backward and sideways**.
 
 **How many tiedowns** (p.96):
 
@@ -272,9 +349,15 @@ The rules apply to **every vehicle carrying cargo, whatever its weight**. (p.94)
 - Don't use anything worn past its limit.
 - Lock at least one roller on roller loads. Use **corner boards (dunnage)** on bagged loads. Chock anything that can roll.
 
-**Covering the load:** sand, gravel and other **aggregate** loads that could bounce, blow or drop off must be tarped. Sweep the box ledges and tailgate and close the tailgate tight before you leave. (p.101, p.102)
+**Covering the load** (p.101, p.102)
+- Sand, gravel and other **aggregate** that could bounce, blow or drop off must be tarped.
+- Sweep the box ledges and tailgate.
+- Close the tailgate tight before you leave.
 
-**Front-end structure:** the wall at the front of the deck that stops cargo sliding into the cab must be at least **122 cm** tall. A cab shield (headache rack) doesn't count. (p.102)
+**Front-end structure** (p.102)
+- The wall at the front of the deck that stops cargo sliding into the cab.
+- Must be at least **122 cm** tall.
+- A cab shield (headache rack) doesn't count.
 
 **Special loads:**
 - **Vehicles as cargo:** under 4,500 kg, two tiedowns front and back; over 4,500 kg, four tiedowns rated at least 2,268 kg each. (p.108)
@@ -285,19 +368,31 @@ The rules apply to **every vehicle carrying cargo, whatever its weight**. (p.94)
 ### Size and weight limits
 - Max **height 4.15 m**, max **width 2.6 m** (loose hay or straw 3.1 m). Mirrors may stick out 20 cm, and small items like clearance lights 10 cm. Mirrors must always reach past the load. (p.112)
 - Loads may stick out **1 m** past the front bumper. On a straight truck, a load can go at most **4 m** past the turn centre. Anything over **1.2 m** past the back needs a **red flag** by day or a **red light** at night. (p.103, p.104)
-- **GVW** = truck plus load. **GVWR** = the manufacturer's maximum. **Licensed GVW** = the vehicle plus the most it's licensed to carry or tow (for most, at least 1.5 times the truck's empty weight). (p.113)
+- **Weight terms:** (p.113)
+  - **Gross vehicle weight (GVW):** truck plus load.
+  - **Gross vehicle weight rating (GVWR):** the manufacturer's maximum.
+  - **Licensed GVW:** the vehicle plus the most it's licensed to carry or tow (for most, at least 1.5 times the truck's empty weight).
 - Bridge weight-limit signs apply to **everyone**. (p.113)
 - **Oversize** loads (wider, longer or taller than allowed) need a **permit** before going on the road, whether loaded or empty. Permits are rarely given over **4.4 m** wide. Mark the corners with red flags by day, amber lights to the front and red to the rear at night. A pilot car rides **100 to 500 m** ahead or behind. (p.114, p.115)
-- **Weigh scales:** if your licensed GVW is over **5,500 kg**, you must pull in when a sign or officer tells you to. Bring your registration, permits, log book and trip inspection report if asked. (p.115)
+- **Weigh scales:** (p.115)
+  - Licensed GVW over **5,500 kg**: you must pull in when a sign or officer tells you to.
+  - Bring your registration, permits, log book and trip inspection report if asked.
 
 ### Dangerous goods
-There are **nine classes**. You need training certified by your employer, with the certificate on you, and complete shipping papers in the cab. Report any spill or leak **immediately** to police or the Provincial Emergency Program. (p.110)
+- **Nine classes.**
+- **Training:** certified by your employer, with the certificate on you.
+- **Shipping papers:** complete, and in the cab.
+- **Spill or leak:** report it **immediately** to police or the Provincial Emergency Program.
 
 ---
 
 ## Chapter 7: Hours of service
 
-These rules exist because **tired drivers crash**. They apply to commercial vehicles licensed over **5,000 kg**, buses, taxis and limousines, and vehicles seating 10 or more passengers plus the driver. (p.133)
+- **Why they exist:** **tired drivers crash**.
+- **Who they apply to:** (p.133)
+  - Commercial vehicles licensed over **5,000 kg**.
+  - Buses, taxis and limousines.
+  - Vehicles seating 10 or more passengers plus the driver.
 
 ### Daily limits (p.134)
 - At least **10 hours off duty** every day: **8 in a row**, plus 2 more that can be split into blocks of 30 minutes or more.
@@ -305,37 +400,55 @@ These rules exist because **tired drivers crash**. They apply to commercial vehi
 - **No driving after 14 hours on duty.**
 
 ### Work shift (p.135)
-No driving once **16 hours** have passed since your last 8-hour break.
+- No driving once **16 hours** have passed since your last 8-hour break.
 
 ### Cycles
-Pick one (p.135, p.136):
+**Pick one** (p.135, p.136):
 - **Cycle 1:** max **70 hours on duty in 7 days**. Reset by taking **36 hours** off in a row.
 - **Cycle 2:** max **120 hours in 14 days**, with 24 hours off before you hit 70 hours. Reset by taking **72 hours** off.
 - Either way, everyone takes **24 hours off in a row every 14 days**. (p.134)
 
 ### What counts as on duty?
-Driving, plus **inspecting, fuelling, repairing, loading, unloading, and waiting** at a scale, at customs or after a crash. A ferry ride is off duty unless you're working. (p.134) Using the truck for personal errands isn't on duty if it's unloaded, has no trailer, you go no more than **75 km** a day and you record the odometer. (p.138)
+- **On duty:** driving, plus **inspecting, fuelling, repairing, loading, unloading, and waiting** at a scale, at customs or after a crash. (p.134)
+- **Ferry ride:** off duty, unless you're working. (p.134)
+- **Personal errands in the truck:** not on duty if all of these are true: (p.138)
+  - It's unloaded, with no trailer.
+  - You go no more than **75 km** a day.
+  - You record the odometer.
 
 ### Sleeper berths
-A sleeper berth is a real bed, not a reclining seat. (p.136) Solo drivers may split rest into two periods of at least 2 hours, totalling 10. Team drivers split into two periods of at least 4 hours, totalling at least 8, with 10 total off duty. (p.137)
+- **A sleeper berth is a real bed,** not a reclining seat. (p.136)
+- **Solo drivers:** may split rest into two periods of at least 2 hours, totalling 10. (p.137)
+- **Team drivers:** two periods of at least 4 hours, totalling at least 8, with 10 hours off duty in total. (p.137)
 
-### Logs (RODS) and ELDs
-- Most trucks need an **electronic logging device** (since August 1, 2023). If it breaks, tell your carrier; they have 14 days to fix it. (p.138, p.139)
+### Logs and electronic logging devices
+- **Electronic logging device (ELD):** required in most trucks since August 1, 2023. (p.138)
+- **If it breaks:** tell your carrier; they have 14 days to fix it. (p.139)
+- **Record of duty status (RODS):** your log of on-duty, off-duty and driving time.
 - Your log totals must add up to **24 hours**. Carry today's log and the **previous 14 days**. Hand logs to your carrier within **20 days**. (p.140)
 - Go over your hours and an officer can put **you** (not the truck) out of service. (p.140)
 - **Local exemption:** if you stay within **160 km** of home and return each day for 10 hours off, you don't need logs. (p.142)
 
 ### Other places
-North of 60 (Yukon, NWT, Nunavut): up to 15 hours driving and 18 on duty. In the U.S.: 11 hours driving, nothing past the 14th hour on duty, and 60 or 70 hour cycles. (p.142, p.143)
+- **North of 60 (Yukon, Northwest Territories, Nunavut):** up to 15 hours driving and 18 on duty. (p.142)
+- **United States:** (p.143)
+  - 11 hours driving.
+  - No driving past the 14th hour on duty.
+  - 60-hour or 70-hour cycles.
 
 ---
 
 ## Chapter 10: Pre-trip and trip inspections
 
 ### Why and when
-You're responsible for making sure the truck is safe **every time you drive it**. A good pre-trip prevents breakdowns and crashes. (p.199, p.200) Commercial vehicles must be inspected **before first use each day** and **after the last trip of the day**. (p.200)
+- **Your responsibility:** make sure the truck is safe **every time you drive it**. (p.199)
+- **Why:** a good pre-trip prevents breakdowns and crashes. (p.199)
+- **When:** **before first use each day** and **after the last trip of the day**. (p.200)
 
-You must fill in a **written trip inspection report** if you drive a two-axle truck licensed over **14,600 kg**, a truck towing a trailer licensed over **8,200 kg**, or a bus seating more than 10. (p.200)
+**A written trip inspection report is required if you drive** (p.200):
+- A two-axle truck licensed over **14,600 kg**.
+- A truck towing a trailer licensed over **8,200 kg**.
+- A bus seating more than 10.
 
 ### The written report (p.201)
 - Plate or unit numbers, date and your signature.
@@ -348,16 +461,27 @@ You must fill in a **written trip inspection report** if you drive a two-axle tr
 - Reports go to the carrier within **20 days**. Not carrying one can get you fined. (p.200)
 
 ### Checking the load on the road
-Recheck cargo within the first **80 km**, then at the earliest of a change in duty status, **3 hours** of driving, or **240 km**. (p.200)
+- **First check:** within the first **80 km**. (p.200)
+- **After that:** at the earliest of a change in duty status, **3 hours** of driving, or **240 km**. (p.200)
 
 ### Doing the pre-trip
-Before you start: park somewhere safe, set the brakes, **engine off, keys out, wheels blocked**. Look under the truck for leaks as you walk up; they're easier to spot from a distance. (p.203, p.205)
+**Before you start** (p.203, p.205)
+- Park somewhere safe and set the brakes.
+- **Engine off, keys out, wheels blocked.**
+- Look under the truck for leaks as you walk up; they're easier to spot from a distance.
 
-A good order: **under the hood, in the cab, lights, walk around** (counter-clockwise, so you face traffic), and finally **pull ahead slowly to test the brakes and steering**. (p.203)
+**A good order** (p.203)
+1. Under the hood.
+2. In the cab.
+3. Lights.
+4. Walk around, counter-clockwise, so you face traffic.
+5. Pull ahead slowly to test the brakes and steering.
 
-On the road test, **point at or touch each item and say what you're checking**, for example: "front clearance lights: working, lenses clean, not cracked, right colour". (p.204) Aim to finish a Class 3 pre-trip in under **30 minutes**. (p.214)
+**On the road test** (p.204, p.214)
+- **Point at or touch each item and say what you're checking.** For example: "front clearance lights: working, lenses clean, not cracked, right colour".
+- **Time:** aim to finish a Class 3 pre-trip in under **30 minutes**.
 
-Things worth knowing:
+**Things worth knowing:**
 - Brake linings thinner than **1/4 inch (6.4 mm)** put the truck out of service. (p.206)
 - Emergency gear: flags or flares, a first aid kit, a fire extinguisher. (p.209)
 - Carry a rag to wipe lights and reflective tape. Trailers **2.05 m** or wider need reflective markings on the sides and rear. (p.209, p.235)
@@ -372,7 +496,7 @@ Things worth knowing:
 ## Chapter 11: Signs, signals and road markings
 
 ### Reading signs
-You can read any sign by its **shape, colour and message**, even one you haven't seen. (p.237)
+- **Read any sign by its shape, colour and message,** even one you haven't seen. (p.237)
 - **Red octagon:** stop. Full stop, then go when safe.
 - **Inverted triangle:** yield.
 - **White rectangle:** regulatory sign (a law). Ignoring one is an offence. (p.238)
@@ -380,7 +504,9 @@ You can read any sign by its **shape, colour and message**, even one you haven't
 - **Orange:** construction zone. Obey flaggers and the posted speed. (p.243)
 - **Fluorescent yellow-green:** school zones and school crosswalks. (p.237)
 
-A **school zone** sign with only a speed tab is in force **8 a.m. to 5 p.m. on school days**. A **playground zone** is in force **every day, dawn to dusk**. (p.239) Posted maximum speeds are for **good conditions**; drive slower when it's worse. (p.238)
+- **School zone sign with only a speed tab:** in force **8 a.m. to 5 p.m. on school days**. (p.239)
+- **Playground zone:** in force **every day, dawn to dusk**. (p.239)
+- **Posted maximum speeds** are for **good conditions**. Drive slower when it's worse. (p.238)
 
 ### Traffic lights (p.245)
 | Light | What to do |
@@ -411,4 +537,5 @@ A **school zone** sign with only a speed tab is in force **8 a.m. to 5 p.m. on s
 - Never drive over **wet, fresh paint**, or on a **painted island**. (p.246, p.248)
 
 ### Railway crossings
-At a crossing with a gate, stay stopped until the gate is **fully up**. Trains always have the right-of-way. (p.244)
+- Stay stopped until the gate is **fully up**.
+- Trains always have the right-of-way.

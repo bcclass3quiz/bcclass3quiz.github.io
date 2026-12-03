@@ -81,5 +81,44 @@ def main():
     OUT.write_text(html, encoding="utf-8")
     print(f"Built {OUT.relative_to(ROOT)}: {len(qs)} questions, {OUT.stat().st_size/1024:.0f} KB")
 
+NOTES = ROOT / "study-notes"
+NOTE_PAGES = {"quick-cheat-sheet.md": "cheat-sheet.html", "study-guide.md": "study-guide.html"}
+NOTE_CSS = """
+:root{--ink:#1c2430;--mute:#5d6878;--line:#dde2e8;--acc:#0a5fb0;--bg:#fff;--alt:#f6f7f9}
+@media (prefers-color-scheme:dark){:root{--ink:#e7ebf0;--mute:#9aa5b3;--line:#2c3541;--acc:#6cb0f5;--bg:#12161c;--alt:#1b2129}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:16px 18px 40px}
+nav{font-size:.9rem;margin-bottom:8px}nav a{color:var(--acc);margin-right:14px}
+h1{font-size:1.5rem;line-height:1.25}h2{font-size:1.25rem;margin-top:2em;padding-top:.6em;border-top:2px solid var(--line)}
+h3{font-size:1.05rem;margin-top:1.4em}
+a{color:var(--acc)}hr{border:0;border-top:1px solid var(--line);margin:1.5em 0}
+table{border-collapse:collapse;width:100%;margin:.8em 0;font-size:.95rem}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{background:var(--alt)}
+li{margin:.25em 0}
+@media print{
+ :root{--ink:#000;--mute:#444;--line:#bbb;--acc:#000;--bg:#fff;--alt:#eee}
+ body{font-size:10.5pt;line-height:1.35}main{max-width:none;padding:0}nav{display:none}
+ h2{break-after:avoid;margin-top:1.2em}h3{break-after:avoid}li,tr{break-inside:avoid}
+ a{text-decoration:none}
+ @page{margin:14mm}
+}
+"""
+
+def build_notes():
+    import markdown
+    for src, dest in NOTE_PAGES.items():
+        md = (NOTES / src).read_text(encoding="utf-8")
+        title = md.splitlines()[0].lstrip("# ").strip()
+        body = markdown.markdown(md, extensions=["tables"])
+        body = body.replace('href="quick-cheat-sheet.md"', 'href="cheat-sheet.html"').replace('href="study-guide.md"', 'href="study-guide.html"')
+        html = (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
+                f'<meta name="viewport" content="width=device-width, initial-scale=1"><title>{title}</title>'
+                f'<style>{NOTE_CSS}</style></head><body><main>'
+                f'<nav><a href="index.html">Practice quiz</a><a href="cheat-sheet.html">Quick cheat sheet</a>'
+                f'<a href="study-guide.html">Study guide</a></nav>{body}</main></body></html>')
+        (OUT.parent / dest).write_text(html, encoding="utf-8")
+        print(f"Built docs/{dest}")
+
 if __name__ == "__main__":
     main()
+    build_notes()

@@ -29,7 +29,8 @@ input[type=checkbox]{width:20px;height:20px}
 .pic{display:flex;justify-content:center;margin:6px 0 12px}.pic svg{max-width:220px;height:auto}
 .miss{border-top:1px solid var(--line);padding:10px 0}
 .big{font-size:2.2rem;font-weight:700}
-.links{display:flex;gap:8px}.links button{flex:1}
+.links{display:flex;gap:8px}.links button,.links .btn{flex:1}
+.btn{display:block;text-align:center;text-decoration:none;color:var(--acc);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.95rem}
 footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 0 30px}
 </style>
 </head>
@@ -38,7 +39,7 @@ footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 0 30px}
 <footer>Unofficial practice quiz. Not produced or endorsed by ICBC. Always study the official guide.<br><span id="ver"></span></footer>
 <script>
 "use strict";
-const VERSION = "v1.1";
+const VERSION = "v1.2";
 const DATA = /*__DATA__*/null;
 // Built-in pictures (SVG), keyed by the IMG: name in the question file.
 const PICS = DATA.pics || {};
@@ -61,7 +62,8 @@ function start() {
   const counts = {}; qs.forEach(q => counts[q.ch] = (counts[q.ch] || 0) + 1);
   app.innerHTML = `
   <div class="card"><h1>BC Class 3 Knowledge Test Practice</h1>
-   <div class="mute">Multiple-choice practice written from ICBC's <i>Driving Commercial Vehicles</i> guide. Every answer shows the guide page to read.</div></div>
+   <div class="mute">Multiple-choice practice written from ICBC's <i>Driving Commercial Vehicles</i> guide. Every answer shows the guide page to read.</div>
+   <div class="links" style="margin-top:12px"><a class="btn" href="cheat-sheet.html">Quick cheat sheet</a><a class="btn" href="study-guide.html">Study guide</a></div></div>
   <div class="card"><h2>Chapters</h2>
    ${chKeys.map(c => `<label class="row"><input type="checkbox" value="${c}" ${settings.chapters.includes(c) ? "checked" : ""}>
      <span>${c === "8-9" ? "Ch 8–9" : "Ch " + c}: ${esc(DATA.chapters[c])}</span><span class="n mute">${counts[c] || 0}</span></label>`).join("")}

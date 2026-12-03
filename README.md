@@ -4,6 +4,8 @@
 
 **https://jverhaegh-debug.github.io/bc-class3-knowledge-test/** (works on any phone, no account needed)
 
+**Study notes:** [Quick cheat sheet](https://jverhaegh-debug.github.io/bc-class3-knowledge-test/cheat-sheet.html) for experienced drivers · [Study guide](https://jverhaegh-debug.github.io/bc-class3-knowledge-test/study-guide.html) for newcomers (both print well)
+
 Free, open-source practice quiz for the **British Columbia Class 3 learner's knowledge test** (and the code 20 heavy trailer endorsement material that overlaps it).
 
 - 421 multiple-choice questions covering the Class 3 study chapters of ICBC's *Driving Commercial Vehicles* guide: 1, 2, 3, 4, 5, 7, 10 and 11, plus a few air brake basics
@@ -25,6 +27,7 @@ Pick chapters, pick how many questions, and go. At the end you can review and re
 
 | Path | What it is |
 |---|---|
+| `study-notes/` | Quick cheat sheet and newcomer study guide (Markdown; built into pages in `docs/`) |
 | `questions/class3-questions.txt` | The question bank, plain text. This is the file to edit. |
 | `tools/quiz-template.html` | The quiz page (HTML, CSS, JavaScript) without data |
 | `tools/build.py` | Checks the question file and builds the quiz page |
@@ -51,7 +54,7 @@ WHY: Short explanation shown after answering.
 
 The pictures are original drawings of standard sign shapes and colours, made by `tools/make_pics.py`. Edit or add drawings there and run it, or drop your own SVG into `tools/pics/`.
 
-After editing, rebuild:
+After editing questions or study notes, rebuild:
 
 ```
 python3 tools/build.py
@@ -66,4 +69,4 @@ Found a wrong answer or an outdated rule? Open an issue with the question ID (sh
 ## Licence
 
 - Code: MIT (`LICENSE`)
-- Questions and study material: CC BY-SA 4.0 (`LICENSE-CONTENT`)
+- Questions and study notes: CC BY-SA 4.0 (`LICENSE-CONTENT`)

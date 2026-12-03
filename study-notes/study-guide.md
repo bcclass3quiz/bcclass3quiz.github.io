@@ -518,7 +518,7 @@ Many Class 3 trucks (dump trucks, mixers, big tow trucks) have air brakes, and a
 - **Why it matters:** it feeds the parking brake control from whichever tank is fuller, so losing one tank doesn't slam on the spring brakes. You can still make a controlled stop. (p.166, p.167)
 
 ### Tractor-trailer air systems
-Even if you only drive a Class 3 truck now, the test asks about trailers, and Code 20 drivers tow them.
+Even if your truck never tows a trailer with air brakes, the knowledge test asks about them.
 - **Two air lines** connect truck and trailer: (p.168)
   - **Supply line** (also called the emergency line), usually **red**: fills the trailer's tanks.
   - **Control line** (also called the service line), usually **blue**: carries the "brake now" signal.

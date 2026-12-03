@@ -8,7 +8,7 @@
 
 **More resources:** [official ICBC guide and forms, other practice tests, safety links](#other-study-resources)
 
-Free, open-source practice quiz for the **British Columbia Class 3 learner's knowledge test** (and the code 20 heavy trailer endorsement material that overlaps it).
+Free, open-source practice quiz for the **British Columbia Class 3 learner's knowledge test**: the quiz and study material you need to get your Class 3 learner's licence.
 
 - 487 multiple-choice questions covering all the Class 3 study chapters of ICBC's *Driving Commercial Vehicles* guide: 1, 2, 3, 4, 5, 7, 8, 9, 10 and 11, including air brakes
 - Every answer explains why, and gives the guide page to read

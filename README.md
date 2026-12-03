@@ -1,5 +1,9 @@
 # BC Class 3 Knowledge Test Practice
 
+## ▶ [Start the practice quiz](https://jverhaegh-debug.github.io/bc-class3-knowledge-test/)
+
+**https://jverhaegh-debug.github.io/bc-class3-knowledge-test/** (works on any phone, no account needed)
+
 Free, open-source practice quiz for the **British Columbia Class 3 learner's knowledge test** (and the code 20 heavy trailer endorsement material that overlaps it).
 
 - 421 multiple-choice questions covering the Class 3 study chapters of ICBC's *Driving Commercial Vehicles* guide: 1, 2, 3, 4, 5, 7, 10 and 11, plus a few air brake basics
@@ -12,7 +16,7 @@ Free, open-source practice quiz for the **British Columbia Class 3 learner's kno
 
 ## Use it
 
-- **Online:** open the GitHub Pages site for this repository.
+- **Online:** [jverhaegh-debug.github.io/bc-class3-knowledge-test](https://jverhaegh-debug.github.io/bc-class3-knowledge-test/)
 - **Offline:** download `docs/index.html` and open it in Safari, Chrome or Firefox. (Email and file-preview apps may show the page without running it; open it in the browser instead.)
 
 Pick chapters, pick how many questions, and go. At the end you can review and retry the ones you missed. With "New topics first" on, each quiz draws topics you haven't seen yet; once you've seen them all, the cycle starts over (the page remembers this in your browser).

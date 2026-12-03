@@ -1,0 +1,3738 @@
+CLASS 3 KNOWLEDGE TEST - MASTER QUESTION FILE
+Unofficial practice questions written from ICBC's 'Driving Commercial Vehicles' guide.
+Not produced or endorsed by ICBC. Page numbers refer to that guide.
+======================================================================
+
+406 multiple-choice questions.
+
+HOW EACH ENTRY IS LAID OUT
+ [ID] Chapter | Guide page | Where the question came from
+ Q: the question
+ A)-D) four choices, exactly one correct
+ ANSWER: the correct letter
+ WHY: short explanation, shown after answering
+
+ID SCHEME
+ C05-012 chapter 5, question 12
+ C05-012b a variant (permutation) of C05-012, testing the same fact
+ from another angle. The quiz can draw one of each group.
+
+WHERE QUESTIONS CAME FROM
+ 'guide review Qn' = based on the review questions at the end of that
+ chapter of the guide
+ 'variant of ...' = a permutation of another question
+ 'own' = written from the chapter text
+ 'own (gap check)' = written from the chapter text to fill topic gaps
+
+Every answer was checked against the guide's own wording; the page
+number is where that wording appears.
+
+PRIORITY
+ Covers the Class 3 study chapters: 1, 2, 3, 4, 5, 7, 10 and 11.
+ Air brakes (chapters 8-9) get light coverage: a few basics only.
+ Chapters 6 (buses) and 12 (industrial) are skipped.
+
+HOW TO REVIEW
+ Mark any question to change, cut or add by its ID, e.g.
+ 'C03-015b: too picky, cut it' or 'add more on load securement'.
+
+CONTENTS
+ Chapter 1: Getting your licence (14 questions)
+ Chapter 2: Braking and stopping (29 questions)
+ Chapter 3: Basic driving skills (107 questions)
+ Chapter 4: Fuel-efficient driving (23 questions)
+ Chapter 5: Trucks and trailers: coupling, towing, loads (117 questions)
+ Chapter 7: Hours of service (33 questions)
+ Chapter 10: Pre-trip and trip inspections (43 questions)
+ Chapter 11: Signs, signals and road markings (36 questions)
+ Chapter 8-9: Air brakes (light coverage) (4 questions)
+
+======================================================================
+CHAPTER 1: GETTING YOUR LICENCE
+======================================================================
+
+[C01-001] Chapter 1 | Guide p.3 | own (Class 3)
+Q: Which of these vehicles needs a Class 3 licence?
+A) A two-axle pickup truck
+B) A bus carrying passengers
+C) A motorcycle
+D) A truck with more than two axles, such as a dump truck
+ANSWER: D
+WHY: Class 3 covers trucks with more than two axles, such as dump trucks and large tow trucks, but not a bus carrying passengers.
+
+[C01-001b] Chapter 1 | Guide p.3 | variant of C01-001
+Q: With a Class 3 licence, how heavy may a towed trailer be?
+A) Up to 10,000 kg with any brakes
+B) Up to 2,000 kg
+C) Up to 4,600 kg, or more only if neither the truck nor the trailer has air brakes
+D) Any weight
+ANSWER: C
+WHY: Class 3 trailers may not exceed 4,600 kg, unless the truck and trailer don't have air brakes.
+
+[C01-001c] Chapter 1 | Guide p.3 | variant of C01-001
+Q: Which of these may a Class 3 driver also operate?
+A) A semi-trailer truck
+B) A tow car towing a vehicle of any weight, or a mobile truck crane
+C) A school bus with passengers
+D) A motorcycle
+ANSWER: B
+WHY: Class 3 includes tow cars towing any weight, mobile truck cranes, and anything in Class 5. Semi-trailers need Class 1; buses need Class 2 or 4.
+
+[C01-002] Chapter 1 | Guide p.3 | own
+Q: What is the minimum age for a Class 3 licence?
+A) 16
+B) 18
+C) 21
+D) 19
+ANSWER: B
+WHY: The licence class table lists 18 for Class 3. Class 1 is 19.
+
+[C01-003] Chapter 1 | Guide p.3 | own
+Q: Before you can apply for a heavy trailer endorsement, you must hold:
+A) a Class 5 learner's licence
+B) a Class 3 licence
+C) a full-privilege Class 5 or equivalent licence
+D) a novice (N) Class 5 licence
+ANSWER: C
+WHY: A full-privilege Class 5 (or equivalent) is required before you can apply for a commercial licence, a heavy trailer endorsement or a house trailer endorsement.
+
+[C01-004] Chapter 1 | Guide p.9 | own
+Q: While practising on a learner's licence, your supervisor must be at least:
+A) 19 years old with a Class 1, 2 or 3 licence
+B) 25 years old with a Class 1 licence
+C) 21 years old with any licence
+D) 18 years old with a Class 5 licence
+ANSWER: A
+WHY: The supervisor must be at least 19, hold a Class 1, 2 or 3 licence, and sit beside you (or immediately behind and to the right if there is no seat beside you).
+
+[C01-005] Chapter 1 | Guide p.7 | own
+Q: How long is the learner's licence valid?
+A) 3 months
+B) 6 months
+C) 2 years
+D) 1 year
+ANSWER: D
+WHY: The learner's licence is valid for one year and lets you practise with a supervisor.
+
+[C01-006] Chapter 1 | Guide p.7 | own
+Q: In what language is the licensing process for a heavy trailer endorsement done?
+A) English or French
+B) Any language, with an interpreter
+C) Any language for the knowledge test, English for the road test
+D) English only, spoken and written, without assistance
+ANSWER: D
+WHY: The process is conducted entirely in English; you must communicate in spoken and written English without help.
+
+[C01-007] Chapter 1 | Guide p.5 | own
+Q: When you apply for a commercial licence, what medical step is part of the process?
+A) None; medicals are only for Class 1
+B) A medical conditions declaration and a Driver's Medical Examination Report
+C) A blood test at ICBC
+D) A hearing test only
+ANSWER: B
+WHY: You declare medical conditions and are given a Driver's Medical Examination Report to have completed.
+
+[C01-008] Chapter 1 | Guide p.10 | own (gap check)
+Q: How long does a Class 3 or heavy trailer endorsement road test take?
+A) About four hours
+B) Less than two hours
+C) About 30 minutes
+D) A full day
+ANSWER: B
+WHY: A Class 1 road test takes about two hours. Class 2, 3, 4 and heavy trailer endorsement road tests take less than two hours.
+
+[C01-009] Chapter 1 | Guide p.7 | own (gap check)
+Q: What does the Class 3 road test include?
+A) Only a drive in traffic
+B) A written test and a drive
+C) A pre-trip inspection test, plus an air brake pre-trip inspection test if the vehicle has air brakes
+D) An air brake pre-trip inspection test, whether or not the vehicle has air brakes
+ANSWER: C
+WHY: The road test includes a pre-trip inspection test, and an air brake pre-trip inspection test only if your vehicle has air brakes.
+
+[C01-010] Chapter 1 | Guide p.6 | own (gap check)
+Q: How often must a carrier you work for check your driving record?
+A) Only when you apply for a commercial licence
+B) Every five years
+C) Never; ICBC does it
+D) Before hiring you and once a year after hiring you
+ANSWER: D
+WHY: Every carrier you work for must check your driving record before hiring you and once a year after that.
+
+[C01-011] Chapter 1 | Guide p.15 | own (gap check)
+Q: You want to downgrade from a commercial licence to a non-commercial licence, such as Class 5. What must you do?
+A) Visit a driver licensing office and apply for a new licence
+B) Nothing; it happens automatically after five years
+C) Stop sending in your medical reports
+D) Take a new road test
+ANSWER: A
+WHY: To downgrade to a non-commercial class, visit a driver licensing office to apply for a new licence. Failing to send in a medical report does not downgrade your licence.
+
+[C01-012] Chapter 1 | Guide p.6 | own (gap check)
+Q: To apply for a commercial licence, how much non-learner driving experience do you need (without an ICBC-approved GLP course)?
+A) 6 months
+B) 12 months
+C) 24 months
+D) 5 years
+ANSWER: C
+WHY: At least 24 months of non-learner experience, or 18 months if you took an ICBC-approved GLP course in the Class 7 learner stage.
+
+======================================================================
+CHAPTER 2: BRAKING AND STOPPING
+======================================================================
+
+[C02-001] Chapter 2 | Guide p.20 | guide review Q3
+Q: If the weight of a vehicle is doubled, how many times must its stopping power increase?
+A) 3 times
+B) 8 times
+C) 4 times
+D) 2 times
+ANSWER: D
+WHY: Double the weight needs double the stopping power. Double the speed needs 4 times. Double both needs 8 times.
+
+[C02-001b] Chapter 2 | Guide p.20 | variant of C02-001
+Q: If you double your speed, how many times must your stopping power increase?
+A) 2 times
+B) 8 times
+C) 4 times
+D) 3 times
+ANSWER: C
+WHY: Stopping power goes up with the square of speed: double the speed needs 4 times the stopping power.
+
+[C02-001c] Chapter 2 | Guide p.20 | variant of C02-001
+Q: You double both the weight and the speed of a vehicle. How many times must its stopping power increase?
+A) 8 times
+B) 6 times
+C) 4 times
+D) 2 times
+ANSWER: A
+WHY: Weight ×2 and speed ×4 combine: 2 × 4 = 8 times the stopping power.
+
+[C02-002] Chapter 2 | Guide p.17 | guide review Q2
+Q: How is the heat produced by braking got rid of?
+A) Through the brake fluid
+B) Through the brake drums or rotors into the air
+C) Through the engine cooling system
+D) Through the tires into the road
+ANSWER: B
+WHY: Braking turns motion into heat; the drums (or rotors) absorb it and pass it to the surrounding air.
+
+[C02-003] Chapter 2 | Guide p.21 | guide review Q4
+Q: What is brake fade?
+A) Loss of braking power when the brakes overheat
+B) The delay before the brakes apply
+C) Brake pads wearing thin over time
+D) The brakes locking up on ice
+ANSWER: A
+WHY: Overheated drums expand away from the linings, so the brakes lose effectiveness. Avoid it by using a lower gear on downgrades instead of riding the brakes.
+
+[C02-004] Chapter 2 | Guide p.25 | guide review Q5
+Q: Which of these can cause a combination vehicle to jackknife?
+A) Using a lower gear on a downgrade
+B) Keeping a five-second following distance
+C) Braking too hard, or braking with the trailer brakes only, on a slippery road
+D) Braking gently and early
+ANSWER: C
+WHY: Poor braking, too much brake force, retarder misuse, or trailer-only braking on slippery roads can all cause a jackknife.
+
+[C02-005] Chapter 2 | Guide p.25 | guide review Q6
+Q: What does an anti-lock braking system (ABS) do?
+A) It stops the wheels from spinning when you accelerate
+B) It replaces the need for a parking brake
+C) It keeps the wheels from locking so you can keep steering control
+D) It always shortens your stopping distance
+ANSWER: C
+WHY: ABS prevents wheel lock-up so you keep steering control. It does not always stop you faster, and on gravel it can take longer.
+
+[C02-005b] Chapter 2 | Guide p.25 | variant of C02-005
+Q: How should you brake in an emergency in a vehicle with ABS?
+A) Pump the brake pedal rapidly
+B) Apply firm, continuous pressure and don't pump
+C) Shift to neutral and brake lightly
+D) Apply the trailer brakes only
+ANSWER: B
+WHY: With ABS, use firm, steady pressure and let the system work. Pumping defeats it.
+
+[C02-006] Chapter 2 | Guide p.27 | guide review Q6 (ATC part)
+Q: What does automatic traction control (ATC) do?
+A) Prevents the wheels from locking when braking
+B) Automatically adjusts the brakes
+C) Reduces wheel spin when accelerating on slippery surfaces
+D) Holds the vehicle on a hill
+ANSWER: C
+WHY: ATC works with ABS to limit wheel spin under power. ABS is about braking; ATC is about accelerating.
+
+[C02-007] Chapter 2 | Guide p.24 | own
+Q: On a long downgrade, which gear should you use?
+A) The same gear you used to climb the hill
+B) Neutral, to save fuel
+C) The highest gear possible
+D) A lower gear than you would use to climb the same hill
+ANSWER: D
+WHY: Choose a gear lower than the one you'd climb with, before you start down, so the engine holds you back and the brakes stay cool.
+
+[C02-008] Chapter 2 | Guide p.25 | own
+Q: You can't avoid driving through a large pool of water on the road. What should you do?
+A) Shift to neutral and coast through
+B) Pump the brakes hard while in the water
+C) Slow down before it and keep a slight drag on the brakes while driving through
+D) Speed up so you're through it quickly
+ANSWER: C
+WHY: Reduce speed first. A slight drag on the brakes keeps water out of the drums and shoes.
+
+[C02-012] Chapter 2 | Guide p.17 | guide review Q1
+Q: What's the final factor that decides whether a vehicle will move or stop?
+A) The size of the engine
+B) The contact between the vehicle and the road through the tires
+C) The brake linings
+D) The transmission
+ANSWER: B
+WHY: The vehicle won't go or stop without traction. The final factor is the contact between the vehicle and the road through the tires.
+
+[C02-013] Chapter 2 | Guide p.19 | own (gap check)
+Q: Total stopping distance in a vehicle with air brakes is made up of:
+A) Perception time, reaction time, brake lag time and braking time
+B) Reaction time and braking time only
+C) Braking time only
+D) Perception time and brake lag time only
+ANSWER: A
+WHY: Perception time + reaction time + brake lag time + braking time = total stopping time.
+
+[C02-013b] Chapter 2 | Guide p.19 | variant of C02-013
+Q: About how long is an average driver's reaction time?
+A) 1/10 of a second
+B) 2 seconds
+C) 3/4 of a second
+D) 4/10 of a second
+ANSWER: C
+WHY: About 3/4 of a second to perceive the hazard, and another 3/4 of a second to react.
+
+[C02-014] Chapter 2 | Guide p.21 | own (gap check)
+Q: At about what temperature do most brake components work best?
+A) 50 °C
+B) 250 °C
+C) 500 °C
+D) 120 °C
+ANSWER: D
+WHY: Most brake components work best around 120 °C and should not go over 250 °C.
+
+[C02-015] Chapter 2 | Guide p.20 | own (gap check)
+Q: What are the top two factors for commercial drivers in police-reported casualty crashes?
+A) Fatigue and mechanical failure
+B) Driving without due care and attention, and unsafe speed
+C) Weather and road conditions
+D) Impairment and cellphone use
+ANSWER: B
+WHY: Driving without due care and attention and unsafe speed are the top two factors.
+
+[C02-016] Chapter 2 | Guide p.22 | own (gap check)
+Q: What are the four main types of retarders?
+A) Engine, exhaust, hydraulic driveline and electric driveline
+B) Air, spring, parking and service
+C) Disc, drum, wedge and cam
+D) Engine, transmission, axle and wheel
+ANSWER: A
+WHY: The four main types are engine, exhaust, hydraulic driveline and electric driveline retarders.
+
+[C02-016b] Chapter 2 | Guide p.22 | variant of C02-016
+Q: A town has posted signs restricting the use of engine brakes. What do you do?
+A) Use them anyway if your muffler is in good shape
+B) Use them only at night
+C) Obey the signs
+D) Use them only on downgrades
+ANSWER: C
+WHY: Many municipalities post signs restricting engine retarders or engine brakes. Obey these signs.
+
+[C02-016c] Chapter 2 | Guide p.22 | variant of C02-016
+Q: An engine retarder works best at:
+A) Low engine r.p.m. and high vehicle speed
+B) Higher engine r.p.m. and lower vehicle speed
+C) Idle
+D) Any r.p.m., as long as you are in top gear
+ANSWER: B
+WHY: A retarder is more efficient at a higher engine r.p.m. and a lower vehicle speed, so pick your gear before you start down the hill.
+
+[C02-016d] Chapter 2 | Guide p.22 | variant of C02-016
+Q: Why be cautious using an engine retarder on slippery roads?
+A) It uses too much fuel
+B) It can overheat the main brakes
+C) It makes too much noise
+D) It can lock the drive wheels, causing loss of control or a jackknife
+ANSWER: D
+WHY: Some retarders can lock up the drive wheels on slippery surfaces, stall the engine and cause loss of control or a jackknife.
+
+[C02-017] Chapter 2 | Guide p.23 | own (gap check)
+Q: How do you stop on an icy road in a vehicle without ABS?
+A) Brake hard and hold it
+B) Use extremely light pressure on the brake to keep the wheels from locking
+C) Pump the brakes as fast as you can
+D) Use only the trailer brakes
+ANSWER: B
+WHY: Use extremely light pressure. A slowly turning wheel on ice works better than a locked, skidding wheel.
+
+[C02-018] Chapter 2 | Guide p.23 | own (gap check)
+Q: How do you keep the vehicle from jerking back as it comes to a stop?
+A) Ease off the brake pedal just before the vehicle comes to a full stop
+B) Press harder just before stopping
+C) Shift to neutral
+D) Apply the parking brake while still moving
+ANSWER: A
+WHY: Reduce pressure on the brake pedal just before the full stop to prevent the vehicle from jerking back.
+
+[C02-019] Chapter 2 | Guide p.25 | own (gap check)
+Q: After driving through water, how do you dry out your brakes?
+A) Drive fast to blow them dry
+B) Pump the brakes hard several times
+C) Apply slight pressure on the brake pedal for a short distance
+D) Wait 30 minutes before driving on
+ANSWER: C
+WHY: Test the brakes with slight pressure and keep it on for a short distance to dry them.
+
+[C02-020] Chapter 2 | Guide p.25 | own (gap check)
+Q: What are runaway lanes for?
+A) Parking to check your brakes
+B) Passing slow trucks on a hill
+C) Chaining up
+D) Helping slow and stop a vehicle whose brakes fail going downhill
+ANSWER: D
+WHY: Runaway lanes help slow and stop vehicles whose brakes fail on a downgrade. Use them only for that.
+
+[C02-021] Chapter 2 | Guide p.25 | own (gap check)
+Q: When do the brakes, tires and suspension of a combination vehicle work best?
+A) When it is empty
+B) When it is legally loaded and the load is properly distributed among the axles
+C) When it is overloaded slightly
+D) When most of the load is on the trailer's rear axle
+ANSWER: B
+WHY: They work best when legally loaded with the load properly distributed. Empty, without ABS, the wheels may bounce and lock up.
+
+[C02-022] Chapter 2 | Guide p.26 | own (gap check)
+Q: Which statement about ABS is TRUE?
+A) It lets you stop sooner on every surface
+B) It lets you drive faster safely
+C) On some surfaces, such as gravel, stopping distance with ABS may be longer
+D) It replaces the need for good following distance
+ANSWER: C
+WHY: ABS doesn't let you drive faster or stop sooner. On gravel, braking distance may be longer. It helps you keep steering control.
+
+[C02-023] Chapter 2 | Guide p.26 | own (gap check)
+Q: A full jackknife is when the truck and trailer form an angle of:
+A) 90 degrees or less to each other
+B) 180 degrees
+C) 120 degrees or more
+D) 45 degrees or more
+ANSWER: A
+WHY: A full jackknife is when the tractor and trailer form an angle of 90 degrees or less. It can happen even at very low speeds.
+
+[C02-024] Chapter 2 | Guide p.23 | own (gap check)
+Q: Where should you put on tire chains?
+A) Halfway up the hill, when you start to spin
+B) Anywhere on the shoulder
+C) After letting some air out of the tires
+D) At a designated chain-up area, before the steep hill
+ANSWER: D
+WHY: Use a designated chain-up area. It's very hard to mount chains on a hill, and you should never deflate tires to install chains.
+
+[C02-025] Chapter 2 | Guide p.21 | own (gap check)
+Q: Compared with a level road, how does a downgrade affect your stopping distance?
+A) It shortens it
+B) It lengthens it, because of gravity
+C) It has no effect
+D) It only matters when the road is wet
+ANSWER: B
+WHY: Going downhill you need a longer stopping distance because of gravity. Going uphill you stop in a shorter distance.
+
+======================================================================
+CHAPTER 3: BASIC DRIVING SKILLS
+======================================================================
+
+[C03-001] Chapter 3 | Guide p.30 | guide review Q1
+Q: What following distance should you keep when driving a bus, truck or other heavy vehicle?
+A) At least 8 seconds
+B) At least 2 seconds
+C) At least 5 seconds
+D) At least 3 seconds
+ANSWER: C
+WHY: Keep at least five seconds in ideal conditions; increase it when conditions are less than ideal. Cars, vans and taxis use at least two seconds.
+
+[C03-001b] Chapter 3 | Guide p.29 | variant of C03-001
+Q: Which of these is a reason to INCREASE your following distance?
+A) Light traffic
+B) Poor weather, road or lighting conditions
+C) Driving an empty trailer on dry pavement
+D) A dry, straight highway
+ANSWER: B
+WHY: The following distance rules are for ideal conditions. Road, vehicle, driver, traffic, lighting and weather conditions can all call for more space.
+
+[C03-002] Chapter 3 | Guide p.31 | guide review Q2
+Q: When must you drive in the right lane?
+A) Only when towing a trailer
+B) Only on two-lane roads
+C) Only at night
+D) When you can't keep up with the traffic flow
+ANSWER: D
+WHY: If you can't keep up with traffic, travel in the right lane, and use the right lane on hills where a passing lane is provided.
+
+[C03-003] Chapter 3 | Guide p.31 | own
+Q: On a highway, how much space should you leave between your vehicle and other large commercial vehicles?
+A) At least 40 m
+B) At least 60 m (200 ft)
+C) At least 20 m
+D) At least 100 m
+ANSWER: B
+WHY: Leave at least 60 m (200 ft) between you and other large commercial vehicles on a highway.
+
+[C03-004] Chapter 3 | Guide p.31 | own
+Q: A vehicle or combination travelling under 40 km/h should display:
+A) a red triangle slow moving vehicle sign
+B) four-way flashers only
+C) an orange flag on the left mirror
+D) a Wide Load sign
+ANSWER: A
+WHY: Vehicles under 40 km/h should show a slow moving vehicle sign. Don't put it on anything stationary or going faster than 40 km/h.
+
+[C03-005] Chapter 3 | Guide p.32 | guide review Q3
+Q: What is a vehicle's "danger zone"?
+A) The blind spot behind the trailer
+B) The area beside the cab
+C) The stretch of road the vehicle travels through before it can stop
+D) A posted construction zone
+ANSWER: C
+WHY: Inside the danger zone it is physically impossible to stop in time. It gets longer with speed and with poor road conditions.
+
+[C03-005b] Chapter 3 | Guide p.32 | variant of C03-005
+Q: How can you shorten your danger zone?
+A) Slow down and cover the brake when you see a possible hazard
+B) Drive closer to the centre line
+C) Shift into a higher gear
+D) Use high beams
+ANSWER: A
+WHY: Lower speed shortens the danger zone. Covering the brake pedal near hazards like intersections saves reaction time.
+
+[C03-006] Chapter 3 | Guide p.34 | guide review Q4
+Q: What is "off-tracking"?
+A) The trailer swaying from side to side
+B) Drifting out of your lane on a straight road
+C) The rear wheels following a shorter path than the front wheels in a turn
+D) Wheels that are out of alignment
+ANSWER: C
+WHY: In a curve the rear wheels follow a different, tighter path than the front wheels. That difference is off track.
+
+[C03-006b] Chapter 3 | Guide p.34 | variant of C03-006
+Q: Which has the MOST off-tracking?
+A) A pickup with a short wheelbase
+B) A single-unit truck
+C) A truck towing a long trailer
+D) A car
+ANSWER: C
+WHY: The longer the distance between front and rear wheels, the more off track. Combinations usually have more than single units.
+
+[C03-007] Chapter 3 | Guide p.37 | guide review Q6/Q7
+Q: When turning right with a combination vehicle, what can happen if you turn too sharply?
+A) The trailer will swing wide into oncoming traffic
+B) The trailer wheels can ride up on the curb or hit poles, signs or cyclists on your right
+C) Nothing, trailers follow the truck exactly
+D) The hitch will uncouple
+ANSWER: B
+WHY: Off-tracking pulls the trailer wheels inside your path. Too small a turning arc puts them over the curb or into anyone on your right.
+
+[C03-008] Chapter 3 | Guide p.40 | own
+Q: There are two left-turn lanes. Which one should you use with a combination vehicle?
+A) The left one, closest to the median
+B) The right one
+C) Either; it makes no difference
+D) Neither; go around the block
+ANSWER: B
+WHY: The right-hand turn lane better accommodates your off-tracking.
+
+[C03-009] Chapter 3 | Guide p.37 | guide review Q9
+Q: You're approaching a narrow bridge with a curved approach. What matters most?
+A) Speeding up to get across quickly
+B) Staying in the centre of the road
+C) Sounding your horn before entering
+D) Knowing your off-track and adjusting your speed and approach
+ANSWER: D
+WHY: Use what you know about your vehicle's off-track to set your speed and line so you enter the bridge safely.
+
+[C03-010] Chapter 3 | Guide p.42 | guide review Q10
+Q: If you must back up and no guide is available, what should you do?
+A) Turn on your four-way flashers and go
+B) Back up quickly to limit the time in traffic
+C) Get out and walk around the vehicle first, and repeat every vehicle length
+D) Back up slowly using only your mirrors
+ANSWER: C
+WHY: Without a guide, walk completely around the vehicle before backing, and repeat this every vehicle length.
+
+[C03-010b] Chapter 3 | Guide p.42 | variant of C03-010
+Q: How often should you sound your horn while backing?
+A) Only if pedestrians are present
+B) Once before you start
+C) Never; it startles people
+D) At least once every vehicle length
+ANSWER: D
+WHY: Sound the horn at least once every vehicle length to warn others you're moving.
+
+[C03-010c] Chapter 3 | Guide p.42 | variant of C03-010
+Q: Which is the safer way to use a loading dock?
+A) Back in from across the road
+B) Either; both are equal
+C) Back in out of traffic, then drive forward onto the road
+D) Drive in forward and back out into traffic
+ANSWER: C
+WHY: It's easier and safer to back out of traffic than into it.
+
+[C03-010d] Chapter 3 | Guide p.41 | variant of C03-010
+Q: Who is usually responsible for a crash that happens while you are backing up?
+A) You, the driver backing up, with few exceptions
+B) It's always shared 50/50
+C) The other driver
+D) Your guide
+ANSWER: A
+WHY: With a few exceptions you'll be responsible for any crash while backing.
+
+[C03-011] Chapter 3 | Guide p.49 | guide review Q13
+Q: Where is air turbulence from your vehicle most dangerous to smaller road users?
+A) Turbulence only affects other trucks
+B) In front of the truck, beside the cab, by the back of the trailer and right behind it
+C) Only behind the trailer
+D) Only beside the cab
+ANSWER: B
+WHY: Turbulence can pull cyclists and small vehicles toward you or push them off the road. Slow down until they're clear.
+
+[C03-012] Chapter 3 | Guide p.50 | guide review Q14
+Q: Another driver signals that they want to pass you. What should you do?
+A) Move into the left lane
+B) Wave them past
+C) Speed up so they don't have to
+D) Reduce your speed and give them room
+ANSWER: D
+WHY: Help them pass safely by slowing and giving room. Don't wave them by; you may encourage an unsafe pass.
+
+[C03-013] Chapter 3 | Guide p.53 | guide review Q15
+Q: Which of these vehicles must stop at ALL uncontrolled main railway crossings?
+A) Trucks towing heavy trailers
+B) Every commercial vehicle
+C) Vehicles hauling explosive, poisonous or flammable cargo
+D) Vehicles over 4,600 kg
+ANSWER: C
+WHY: School buses carrying children, buses carrying passengers, and vehicles hauling explosive, poisonous, flammable, combustible or corrosive cargo or LPG must stop. A loaded equipment trailer isn't on the list.
+
+[C03-013b] Chapter 3 | Guide p.53 | variant of C03-013
+Q: When you stop for a railway crossing, how far from the crossing should you stop?
+A) 5 to 15 m
+B) 20 to 30 m
+C) As close as possible
+D) 1 to 3 m
+ANSWER: A
+WHY: Stop 5 to 15 m from the crossing, look and listen, and don't shift gears while crossing.
+
+[C03-013c] Chapter 3 | Guide p.53 | variant of C03-013
+Q: While driving across a railway track, you should:
+A) shift to neutral and coast
+B) not shift gears
+C) shift to a lower gear halfway across
+D) stop on the tracks to check for trains
+ANSWER: B
+WHY: Don't shift gears while crossing; a missed shift could leave you stuck on the tracks.
+
+[C03-014] Chapter 3 | Guide p.57 | guide review Q16
+Q: What happens to a tire that is underinflated?
+A) It improves traction in the wet
+B) It runs cooler and lasts longer
+C) It wears mostly in the centre of the tread
+D) It flexes more, builds heat, and can burst
+ANSWER: D
+WHY: More flexing means more heat. Underinflation wears the outer edges; overinflation wears the centre.
+
+[C03-014b] Chapter 3 | Guide p.57 | variant of C03-014
+Q: When should you check and adjust tire pressure?
+A) When the tires are cool, using a gauge
+B) By kicking the tire
+C) Right after a long highway run
+D) Only when a tire looks low
+ANSWER: A
+WHY: Check and adjust pressure when the tires are cool, with a tire pressure gauge.
+
+[C03-015] Chapter 3 | Guide p.58 | guide review Q17
+Q: A tire on your TRAILER is defective if it has less than how much tread?
+A) 1.6 mm (1/16 in)
+B) 3.5 mm (3/16 in)
+C) 0.8 mm (1/32 in)
+D) 3 mm (1/8 in)
+ANSWER: A
+WHY: Trailer tires need at least 1.6 mm. Front tires on a vehicle of 5,500 kg GVW or more need 3 mm; winter tires need 3.5 mm.
+
+[C03-015b] Chapter 3 | Guide p.58 | variant of C03-015
+Q: A tire is also defective if it has a cut or snag longer than \_\_\_ that is deep enough to expose the ply cords.
+A) 2.5 cm (1 in)
+B) 10 cm
+C) 1 cm
+D) 5 cm
+ANSWER: A
+WHY: Tread damage longer than 2.5 cm that exposes the cords makes the tire defective.
+
+[C03-015c] Chapter 3 | Guide p.58 | variant of C03-015
+Q: Radial and bias-ply tires may be:
+A) mixed only on trailers
+B) mixed on the same axle
+C) never used on the same vehicle
+D) mixed on the same vehicle, but not on the same axle
+ANSWER: D
+WHY: They may be on the same vehicle but not on the same axle (and mixing isn't recommended).
+
+[C03-015d] Chapter 3 | Guide p.58 | own
+Q: After changing a wheel, what should you do?
+A) Nothing more if the nuts were tight
+B) Loosen the nuts slightly to let them seat
+C) Stop after a short while and recheck the wheel nuts with a torque wrench
+D) Drive at least 500 km before checking
+ANSWER: C
+WHY: Recheck wheel nuts after a short drive, always with a torque wrench. Wheel separations are a real danger.
+
+[C03-016] Chapter 3 | Guide p.60 | guide review Q18
+Q: Your vehicle breaks down on the highway. Where should you place your warning devices?
+A) About 30 m ahead and 30 m behind
+B) Right beside the vehicle
+C) 100 m behind only
+D) 10 m behind only
+ANSWER: A
+WHY: Move as far off the road as possible and place devices about 30 m ahead and behind. More, farther out, is good practice.
+
+[C03-016b] Chapter 3 | Guide p.60 | variant of C03-016
+Q: In daylight, what is the minimum warning equipment for a disabled commercial vehicle that must carry it?
+A) Four-way flashers only
+B) Two red flags at least 30 cm by 30 cm, or two approved daylight devices
+C) A single flare
+D) One orange cone
+ANSWER: B
+WHY: In daylight: two red flags at least 30 × 30 cm, or two approved daylight devices.
+
+[C03-017] Chapter 3 | Guide p.66 | guide review Q19
+Q: Your vehicle catches fire under the hood. What should you do?
+A) Open the hood and spray the flames
+B) Pour water on the engine
+C) Aim the extinguisher from underneath the vehicle or through the radiator; don't open the hood
+D) Drive to the nearest gas station
+ANSWER: C
+WHY: Opening the hood feeds the fire air. Fight it from underneath or through the radiator, with the wind at your back.
+
+[C03-017b] Chapter 3 | Guide p.66 | variant of C03-017
+Q: If your fire extinguisher is required or carried, how often should you check it?
+A) Daily
+B) Only after you use it
+C) Yearly
+D) Monthly
+ANSWER: A
+WHY: If your vehicle carries firefighting equipment, check it daily, and know how to use it.
+
+[C03-018] Chapter 3 | Guide p.50 | own
+Q: When parking a truck and trailer on a downhill slope with a manual transmission, which gear should you leave it in?
+A) The highest gear
+B) Neutral
+C) Reverse
+D) The lowest forward gear
+ANSWER: C
+WHY: Facing uphill use the lowest forward gear; facing downhill use reverse; automatic in park. Set all parking brakes too.
+
+[C03-019] Chapter 3 | Guide p.31 | own
+Q: What's a good practice when driving slowly up or down a hill?
+A) Use your four-way flashers
+B) Drive on the shoulder
+C) Turn off your headlights
+D) Sound the horn regularly
+ANSWER: A
+WHY: Four-way flashers warn others you're slow (some companies require it).
+
+[C03-020] Chapter 3 | Guide p.33 | own (gap check)
+Q: In a turn, how does the front wheel on the inside of the curve move compared with the outside wheel?
+A) It turns more sharply, on a shorter turning radius
+B) It turns less sharply
+C) Both turn exactly the same
+D) It travels a longer path
+ANSWER: A
+WHY: The inside wheel pivots more sharply and has a shorter turning radius than the outside wheel.
+
+[C03-020b] Chapter 3 | Guide p.33 | variant of C03-020
+Q: Which two factors decide how sharply your vehicle turns?
+A) Speed and weight
+B) Tire pressure and load
+C) Turning radius and off track
+D) Engine power and gear
+ANSWER: C
+WHY: Turning radius and off track are the two factors that determine the sharpness of the turn.
+
+[C03-021] Chapter 3 | Guide p.35 | own (gap check)
+Q: Which of these INCREASES the amount of off track?
+A) A shorter wheelbase
+B) A longer drawbar, or a fifth wheel mounted farther back
+C) A lower vehicle
+D) Wider tires
+ANSWER: B
+WHY: The longer the wheelbase and the drawbar, or the farther back the fifth wheel, the greater the off track. Vehicle height doesn't affect it.
+
+[C03-021b] Chapter 3 | Guide p.34 | variant of C03-021
+Q: What is the wheelbase of a vehicle?
+A) The width between the left and right wheels
+B) The distance from the bumper to the rear axle
+C) The distance between the front wheels and the rear wheels
+D) The tire size
+ANSWER: C
+WHY: Wheelbase is the distance between the front and rear wheels. Longer wheelbases have more off tracking.
+
+[C03-022] Chapter 3 | Guide p.36 | own (gap check)
+Q: You take a curve too fast. What does inertia try to do?
+A) Pull the vehicle into the curve
+B) Keep the vehicle moving in a straight line, off the curve
+C) Slow the vehicle down
+D) Lift the front wheels
+ANSWER: B
+WHY: Inertia is the tendency of a moving object to keep moving in a straight line. In a curve it pushes you away from the curve's path.
+
+[C03-022b] Chapter 3 | Guide p.36 | variant of C03-022
+Q: What is traction?
+A) The engine's ability to move the vehicle
+B) The tendency to keep moving in a straight line
+C) The grip between the tires and the road
+D) The weight on the drive axle
+ANSWER: C
+WHY: Traction is the grip created between the tires and the road. It decides how much control you have.
+
+[C03-023] Chapter 3 | Guide p.36 | own (gap check)
+Q: In a curve to the RIGHT, where should you keep your front wheels?
+A) Close to the right edge of the road
+B) In the middle of the lane
+C) Close to the centre line
+D) On the shoulder
+ANSWER: C
+WHY: Keep the front wheels close to the centre line so the rear wheels don't drop off the pavement or onto the shoulder.
+
+[C03-023b] Chapter 3 | Guide p.37 | variant of C03-023
+Q: In a curve to the LEFT, where should you keep your front wheels?
+A) Close to the centre line
+B) Close to the right edge of the lane
+C) Over the centre line
+D) In the left lane
+ANSWER: B
+WHY: Keep the front wheels close to the right edge of the lane, so the driver's side rear wheels stay out of the next lane.
+
+[C03-024] Chapter 3 | Guide p.36 | own (gap check)
+Q: How should you enter a curve?
+A) At a speed that needs no braking in the curve, applying gradual power through it
+B) Fast, then brake in the curve
+C) In neutral
+D) At the posted limit, whatever the suggested curve speed
+ANSWER: A
+WHY: Slow down before the curve. Braking in a curve can cause a skid, rollover or jackknife. Obey suggested curve speed signs.
+
+[C03-024b] Chapter 3 | Guide p.49 | variant of C03-024
+Q: Before entering a curve, which gear should you select?
+A) The highest gear
+B) Neutral, to coast through
+C) A gear that lets you use engine power all through the curve
+D) The gear you'll use after the curve
+ANSWER: C
+WHY: Slow to a safe speed and downshift to a gear that lets you use engine power all through the curve. This keeps the vehicle stable.
+
+[C03-025] Chapter 3 | Guide p.40 | own (gap check)
+Q: You're driving a large truck through a traffic circle. Is it okay to drive onto the median?
+A) No, never
+B) Only if a police officer waves you through
+C) Yes, encroaching onto the median is okay to get through
+D) Only at night
+ANSWER: C
+WHY: Traffic circles are built for residential streets. A large truck or bus may encroach onto the median to get through.
+
+[C03-025b] Chapter 3 | Guide p.40 | variant of C03-025
+Q: You and another vehicle arrive at a traffic circle at the same time. Who goes first?
+A) The larger vehicle
+B) The vehicle on the right
+C) The vehicle on the left
+D) Whoever is faster
+ANSWER: B
+WHY: Yield to vehicles already in the circle. If you arrive at the same time, yield to the vehicle on your right.
+
+[C03-026] Chapter 3 | Guide p.41 | own (gap check)
+Q: In a multi-lane roundabout, what may a large commercial vehicle need to do because of off track?
+A) Drive the wrong way around
+B) Take up more than one lane, after checking the lane beside it is clear
+C) Stop in the roundabout
+D) Reverse out
+ANSWER: B
+WHY: Due to off track, you may need more than one lane. Make sure no vehicles are in the lane beside you.
+
+[C03-027] Chapter 3 | Guide p.43 | own (gap check)
+Q: When backing with a guide, where should the guide stand?
+A) Directly behind the vehicle, out of your sight
+B) In the cab with you
+C) Where they have a clear, continuous view of the backing path and you can see them the whole time
+D) At the front of the vehicle
+ANSWER: C
+WHY: The guide needs a clear, continuous view of the backing path, and you must be able to see the guide throughout.
+
+[C03-027b] Chapter 3 | Guide p.42 | variant of C03-027
+Q: When backing into a space, which side should you back toward?
+A) The blind side
+B) The view side, whenever possible
+C) It doesn't matter
+D) Always the right side
+ANSWER: B
+WHY: Don't back into the blind side when you can back into the view side. Plan your approach so you can see the area first.
+
+[C03-028] Chapter 3 | Guide p.44 | own (gap check)
+Q: Where are the blind spots on a large vehicle?
+A) Only directly behind
+B) Only on the driver's side
+C) Directly in front, alongside (especially the passenger side) and directly behind
+D) There are none if the mirrors are adjusted
+ANSWER: C
+WHY: There's a blind area right in front (longer hood, longer blind spot), alongside the vehicle, especially on the passenger side, and directly behind.
+
+[C03-029] Chapter 3 | Guide p.45 | own (gap check)
+Q: How do convex (spot) mirrors make objects look?
+A) Larger and closer than they are
+B) Smaller and farther away than they are
+C) Exactly as they are
+D) Upside down
+ANSWER: B
+WHY: Convex or spot mirrors make things look smaller and farther away than they actually are.
+
+[C03-030] Chapter 3 | Guide p.45 | own (gap check)
+Q: What is a "stale" green light?
+A) A light that's burned out
+B) A green light that has been green for some time and could change before you reach it
+C) A flashing green light
+D) A green arrow
+ANSWER: B
+WHY: A light that's been the same colour for some time is stale. Expect it to change and be ready to stop.
+
+[C03-031] Chapter 3 | Guide p.45 | own (gap check)
+Q: On a freeway with three or more lanes each way, which lane should a truck use?
+A) The left lane
+B) Any lane
+C) The far right or centre lane
+D) The shoulder
+ANSWER: C
+WHY: Drive in the far right or centre lane and leave the left lane for higher-speed traffic and passing.
+
+[C03-032] Chapter 3 | Guide p.46 | own (gap check)
+Q: An emergency vehicle with flashing lights and siren approaches. What must you do?
+A) Speed up to get out of its way
+B) Stop where you are, even in an intersection
+C) Pull to the nearest edge or curb, stop clear of any intersection and stay stopped until it passes
+D) Keep driving at the same speed
+ANSWER: C
+WHY: Move as close as possible to the nearest edge or curb, stop clear of any intersection, and stay stopped until it has passed. Watch for more than one.
+
+[C03-033] Chapter 3 | Guide p.46 | own (gap check)
+Q: You're passing a stopped tow truck with flashing lights where the speed limit is 90 km/h. What's your maximum speed?
+A) 90 km/h
+B) 70 km/h
+C) 50 km/h
+D) 40 km/h
+ANSWER: B
+WHY: No faster than 70 km/h where the limit is 80 km/h or more, and no faster than 40 km/h where it's under 80 km/h. Change lanes away if safe.
+
+[C03-033b] Chapter 3 | Guide p.46 | variant of C03-033
+Q: You're passing a stopped vehicle with flashing lights where the speed limit is 60 km/h. What's your maximum speed?
+A) 60 km/h
+B) 50 km/h
+C) 40 km/h
+D) 30 km/h
+ANSWER: C
+WHY: Where the limit is under 80 km/h, slow to no more than 40 km/h.
+
+[C03-034] Chapter 3 | Guide p.47 | own (gap check)
+Q: What is double-clutching?
+A) Using two clutches at once
+B) Depressing the clutch pedal twice when moving from one gear to another
+C) Shifting two gears at a time
+D) Riding the clutch on hills
+ANSWER: B
+WHY: Most heavy manual transmissions have no synchromesh, so you depress the clutch twice for each gear change.
+
+[C03-035] Chapter 3 | Guide p.47 | own (gap check)
+Q: In which range should you operate the engine?
+A) Below peak torque
+B) Above peak horsepower
+C) Between peak torque and peak horsepower
+D) At idle as much as possible
+ANSWER: C
+WHY: The normal operating r.p.m. range is between peak torque and peak horsepower. Peak torque comes at a lower engine speed than peak horsepower.
+
+[C03-035b] Chapter 3 | Guide p.47 | variant of C03-035
+Q: What's the difference between torque and horsepower?
+A) Torque is the ability to move the vehicle; horsepower is used to develop speed
+B) Torque is for speed; horsepower is for moving the vehicle
+C) They are the same thing
+D) Torque is only for braking
+ANSWER: A
+WHY: Torque is the engine's ability to move the vehicle. Horsepower is used to develop speed.
+
+[C03-036] Chapter 3 | Guide p.47 | own (gap check)
+Q: What is lugging?
+A) Running the engine above peak horsepower
+B) Operating the engine below peak torque for any length of time
+C) Skipping gears
+D) Idling too long
+ANSWER: B
+WHY: Lugging is when the engine is operated below peak torque for any length of time.
+
+[C03-037] Chapter 3 | Guide p.47 | own (gap check)
+Q: What is progressive shifting?
+A) Shifting at the same r.p.m. in every gear
+B) Using only enough torque to get the vehicle moving, then shifting to the next higher gear
+C) Skipping every second gear
+D) Revving to peak horsepower before every shift
+ANSWER: B
+WHY: Use only enough torque to get moving, then shift up. The shift r.p.m. rises as you go into higher gears.
+
+[C03-037b] Chapter 3 | Guide p.48 | variant of C03-037
+Q: Which gauge helps you decide when to shift?
+A) Speedometer
+B) Oil pressure gauge
+C) Tachometer
+D) Fuel gauge
+ANSWER: C
+WHY: A tachometer shows engine speed (r.p.m.) and helps you decide when to shift.
+
+[C03-037c] Chapter 3 | Guide p.48 | own (gap check)
+Q: With a diesel engine, you need throttle to move off with a loaded vehicle. What does that tell you?
+A) The engine needs a tune-up
+B) You should be using a lower gear
+C) You should be using a higher gear
+D) The parking brake is on
+ANSWER: B
+WHY: If you need the throttle to move off loaded with a diesel, you should be in a lower gear.
+
+[C03-038] Chapter 3 | Guide p.50 | own (gap check)
+Q: On a highway with a speed limit over 50 km/h, how close may you pass a cyclist?
+A) No closer than 0.5 m
+B) No closer than 1 m
+C) No closer than 1.5 m
+D) No closer than 3 m
+ANSWER: C
+WHY: Pass vulnerable road users no closer than 1 m where the limit is 50 km/h or less, and 1.5 m where it's above 50 km/h.
+
+[C03-038b] Chapter 3 | Guide p.50 | variant of C03-038
+Q: To give a cyclist room, may you cross a single or double yellow centre line?
+A) Never
+B) Yes, if it's safe, after signalling
+C) Only a single line
+D) Only in a school zone
+ANSWER: B
+WHY: If safe, you may cross a single or double yellow line to give a vulnerable road user as much space as possible. Signal first.
+
+[C03-039] Chapter 3 | Guide p.51 | own (gap check)
+Q: You park a truck and trailer combination facing uphill, with or without a curb. Which way do you turn the front wheels?
+A) Left, toward the centre of the road
+B) Right, toward the edge of the road
+C) Straight
+D) It doesn't matter if the brakes are set
+ANSWER: A
+WHY: A tractor-trailer parked uphill, with or without a curb, always has its wheels turned left toward the centre of the road.
+
+[C03-039b] Chapter 3 | Guide p.51 | variant of C03-039
+Q: You park ANY vehicle facing downhill. Which way do you turn the front wheels?
+A) Left, toward the centre of the road
+B) Right, toward the edge of the road
+C) Straight
+D) Depends on the curb
+ANSWER: B
+WHY: On a downgrade, always turn the wheels to the right toward the edge of the roadway.
+
+[C03-039c] Chapter 3 | Guide p.51 | variant of C03-039
+Q: You park a single-unit truck facing uphill where there's NO curb. Which way do you turn the front wheels?
+A) Left, toward the centre of the road
+B) Right, toward the edge of the road
+C) Straight
+D) Either way
+ANSWER: B
+WHY: Single unit uphill with no curb: wheels to the right, toward the edge. Uphill with a curb: wheels to the left.
+
+[C03-039d] Chapter 3 | Guide p.51 | variant of C03-039
+Q: Your parked vehicle has a two-speed axle. Which range should the axle be in?
+A) High range
+B) Neutral
+C) Low range
+D) It doesn't matter
+ANSWER: C
+WHY: When parking, a two-speed axle must be in low range.
+
+[C03-040] Chapter 3 | Guide p.53 | own (gap check)
+Q: You drive out of an alley onto a highway. What must you do?
+A) Slow down and merge
+B) Stop before crossing the sidewalk, and yield to pedestrians and vehicles on the highway
+C) Sound your horn and go
+D) Stop only if there's a stop sign
+ANSWER: B
+WHY: Stop before you cross the sidewalk area, then yield to pedestrians and to vehicles on the highway.
+
+[C03-040b] Chapter 3 | Guide p.53 | variant of C03-040
+Q: Unless posted otherwise, what's the maximum speed in a lane or alley?
+A) 10 km/h
+B) 20 km/h
+C) 30 km/h
+D) 50 km/h
+ANSWER: B
+WHY: The maximum speed in a lane or alley is 20 km/h unless otherwise posted.
+
+[C03-041] Chapter 3 | Guide p.54 | own (gap check)
+Q: How close to the nearest rail of a railway crossing may you park?
+A) No closer than 5 m
+B) No closer than 15 m
+C) No closer than 30 m
+D) There's no rule
+ANSWER: B
+WHY: Don't park any vehicle within 15 m of the nearest rail of a railway crossing.
+
+[C03-041b] Chapter 3 | Guide p.54 | variant of C03-041
+Q: Before crossing a railway line, how clear should the track be?
+A) Clear enough to give you at least 10 seconds to cross
+B) Clear enough for 3 seconds
+C) Only clear directly at the crossing
+D) No train in sight at all for 5 km
+ANSWER: A
+WHY: Check that the track is clear far enough to give you at least 10 seconds to cross, more for multiple tracks or a long vehicle.
+
+[C03-042] Chapter 3 | Guide p.55 | own (gap check)
+Q: Why are humpback railway crossings dangerous?
+A) They make trains slow down
+B) Low-bed trailers or low-hanging equipment can hang up or catch on the rails
+C) They are always uncontrolled
+D) They are only found in cities
+ANSWER: B
+WHY: Humps at crossings can catch low-bed trailers and low-hanging items like dolly wheels and tool boxes.
+
+[C03-043] Chapter 3 | Guide p.56 | own (gap check)
+Q: A large animal is in front of you and you can't stop in time. What should you do?
+A) Swerve hard into the ditch
+B) Brake firmly, steer to hit it at an angle, and let up on the brake just before impact
+C) Speed up
+D) Lock up the brakes and hold them
+ANSWER: B
+WHY: Letting up just before impact makes the front rise, which reduces the chance of the animal coming through the windshield.
+
+[C03-043b] Chapter 3 | Guide p.56 | variant of C03-043
+Q: When are you most likely to see wildlife on the road?
+A) At noon
+B) At dusk or dawn
+C) In summer only
+D) In heavy traffic
+ANSWER: B
+WHY: Be alert especially at dusk and dawn, and take extra care in spring and fall. If you see one animal, there may be more.
+
+[C03-044] Chapter 3 | Guide p.57 | own (gap check)
+Q: How far ahead of an oncoming or followed vehicle must you switch to low beams?
+A) 50 m
+B) 100 m
+C) At least 150 m
+D) 300 m
+ANSWER: C
+WHY: Switch from high to low beam at least 150 m from any vehicle you're approaching or following.
+
+[C03-044b] Chapter 3 | Guide p.57 | variant of C03-044
+Q: An oncoming driver doesn't dim their high beams. What should you do?
+A) Flash your high beams at them
+B) Slow down and look toward the right edge of the road
+C) Turn on your high beams too
+D) Look straight into their lights
+ANSWER: B
+WHY: Don't flash your lights. Slow down and focus on the right edge of the road to watch for pedestrians and obstacles.
+
+[C03-044c] Chapter 3 | Guide p.57 | variant of C03-044
+Q: At night, what speed should you drive?
+A) Always the posted limit
+B) A speed that lets you stop within the distance you can see
+C) 10 km/h over the limit to stay awake
+D) Same as daytime
+ANSWER: B
+WHY: Most high beams only light about 100 m, and a loaded truck at 80 km/h can take more than 100 m to stop. Don't overdrive your lights.
+
+[C03-045] Chapter 3 | Guide p.58 | own (gap check)
+Q: What does overinflating a tire do?
+A) Wears the outer edges and improves traction
+B) Wears the centre of the tread and puts less tread on the road, so less traction
+C) Has no effect
+D) Makes it squeeze water out better
+ANSWER: B
+WHY: Overinflation wears the centre of the tread and reduces road contact. Underinflation wears the outer edges and raises the risk of hydroplaning.
+
+[C03-046] Chapter 3 | Guide p.58 | own (gap check)
+Q: What can happen if you keep driving on a flat tire?
+A) Nothing, if you drive slowly
+B) More damage, including a tire fire
+C) Better fuel economy
+D) The tire reinflates
+ANSWER: B
+WHY: Driving on a flat can cause a tire fire, which can spread to the truck or trailer.
+
+[C03-047] Chapter 3 | Guide p.59 | own (gap check)
+Q: On a vehicle with a GVW of 5,500 kg or more, a FRONT tire is defective with less than how much tread?
+A) 1.6 mm (1/16 in)
+B) 3 mm (1/8 in)
+C) 3.5 mm (3/16 in)
+D) 5 mm
+ANSWER: B
+WHY: Less than 3 mm on a front tire or 1.6 mm on a rear tire (GVW 5,500 kg or more). Winter tires need at least 3.5 mm.
+
+[C03-047b] Chapter 3 | Guide p.59 | variant of C03-047
+Q: A winter tire is defective if it has less than how much tread?
+A) 1.6 mm
+B) 3 mm
+C) 3.5 mm (3/16 in)
+D) 6 mm
+ANSWER: C
+WHY: A winter tire needs at least 3.5 mm (3/16 in) of tread.
+
+[C03-048] Chapter 3 | Guide p.60 | own (gap check)
+Q: You see oil or grease leaking from a hub. What should you check?
+A) The engine oil level
+B) The brake drum area, for oil or grease on the brake pad
+C) The tire pressure
+D) Nothing; it's normal
+ANSWER: B
+WHY: Oil or grease from the hub can reach the brakes. Check the drum area for oil or grease on the pad.
+
+[C03-048b] Chapter 3 | Guide p.60 | variant of C03-048
+Q: What may rust streaks on a wheel rim indicate?
+A) Normal weathering
+B) A loose lug nut or a cracked rim
+C) Low tire pressure
+D) Worn brakes
+ANSWER: B
+WHY: Rust streaks can mean a loose lug nut or cracks in the rim. Wheel separations are usually from loose fasteners, broken wheels or bearing failure.
+
+[C03-048c] Chapter 3 | Guide p.60 | variant of C03-048
+Q: Checking disk wheels before a trip, which of these means you must NOT drive?
+A) Paint flakes around the nuts
+B) A little dirt on the rim
+C) Loose or missing lug nuts, stripped studs or cracks in the rim
+D) A slightly worn valve cap
+ANSWER: C
+WHY: Loose or missing lug nuts, stripped studs or rim cracks mean don't drive. Paint flakes around nuts mean investigate.
+
+[C03-049] Chapter 3 | Guide p.60 | own (gap check)
+Q: How many separate braking systems must every motor vehicle have?
+A) One
+B) At least two, one of them mechanical
+C) Three
+D) Two, both hydraulic
+ANSWER: B
+WHY: Every motor vehicle needs at least two separate braking systems, and one must be mechanical (for example spring brakes).
+
+[C03-050] Chapter 3 | Guide p.61 | own (gap check)
+Q: Which flashing lights does a police vehicle have?
+A) Amber only
+B) Red only
+C) Both red and blue
+D) Blue and amber
+ANSWER: C
+WHY: Red flashing lights are for emergency vehicles, blue only for police. A police vehicle has both red and blue.
+
+[C03-050b] Chapter 3 | Guide p.61 | variant of C03-050
+Q: What do you need before mounting amber flashing lights on a vehicle?
+A) Nothing
+B) A permit from Commercial Vehicle Safety and Enforcement
+C) A letter from your employer
+D) A Class 1 licence
+ANSWER: B
+WHY: You need a CVSE permit. Amber lights are for construction, towing, snow-removal and sanding equipment, pilot cars and permitted oversize loads.
+
+[C03-051] Chapter 3 | Guide p.61 | own (gap check)
+Q: Which commercial vehicles must carry approved warning devices?
+A) Only buses
+B) Commercial vehicles wider than 2.3 m (or with a load wider than 2.3 m), and vehicles seating more than 10
+C) All pickups
+D) Only vehicles hauling dangerous goods
+ANSWER: B
+WHY: Vehicles seating more than 10, and commercial vehicles with an overall or load width over 2.3 m, must carry approved warning devices.
+
+[C03-052] Chapter 3 | Guide p.62 | own (gap check)
+Q: You feel dizzy or drowsy while driving and suspect carbon monoxide. What do you do?
+A) Open a window and keep going
+B) Turn up the heat
+C) Pull over, stop, get out and get plenty of fresh air
+D) Drink coffee
+ANSWER: C
+WHY: Carbon monoxide is odourless and colourless. Pull over, stop, get out and get fresh air, and check your exhaust system.
+
+[C03-053] Chapter 3 | Guide p.62 | own (gap check)
+Q: Which drivers may be exempt from wearing a seatbelt?
+A) Anyone in a vehicle over 5,500 kg
+B) Drivers who get in and out often for work, while driving at 40 km/h or less
+C) Drivers on gravel roads
+D) No one, ever
+ANSWER: B
+WHY: Drivers who get in and out frequently (such as inner-city delivery) may be exempt at 40 km/h or less. Wearing one always makes sense.
+
+[C03-053b] Chapter 3 | Guide p.62 | variant of C03-053
+Q: Correct use of a lap and shoulder belt reduces the likelihood of death in a crash by about:
+A) 10 per cent
+B) 25 per cent
+C) 50 per cent
+D) 90 per cent
+ANSWER: C
+WHY: It's estimated to reduce the likelihood of death by 50 per cent.
+
+[C03-054] Chapter 3 | Guide p.63 | own (gap check)
+Q: How should a head restraint be adjusted?
+A) Top at neck level
+B) Top at least as high as the top of your head, and less than 10 cm from the back of your head
+C) As low as possible
+D) It doesn't matter
+ANSWER: B
+WHY: This helps prevent neck injuries (whiplash) in a rear-end crash.
+
+[C03-054b] Chapter 3 | Guide p.63 | variant of C03-054
+Q: How much space should you leave between your breastbone and the steering wheel airbag?
+A) At least 5 cm
+B) At least 25 cm (10 in)
+C) At least 50 cm
+D) None; sit close for control
+ANSWER: B
+WHY: Allow at least 25 cm to minimize injury if the airbag deploys. You must still wear your seatbelt.
+
+[C03-055] Chapter 3 | Guide p.63 | own (gap check)
+Q: When may a commercial driver in B.C. use a hand-held cellphone while driving?
+A) At red lights
+B) Under 30 km/h
+C) Only to call 9-1-1 to report an emergency
+D) To read dispatch texts
+ANSWER: C
+WHY: Hand-held devices are prohibited while driving. The exception is calling 9-1-1 to report an emergency.
+
+[C03-056] Chapter 3 | Guide p.65 | own (gap check)
+Q: Police can impound the vehicle you're driving for excessive speeding. How fast is excessive?
+A) 10 km/h over the limit
+B) 20 km/h over the limit
+C) 40 km/h or more over the posted limit
+D) 60 km/h over the limit
+ANSWER: C
+WHY: Impoundment applies for 40 km/h or more over the limit, unlicensed or prohibited driving, and street racing. First impound is seven days.
+
+[C03-057] Chapter 3 | Guide p.66 | own (gap check)
+Q: While refuelling, what should you do with the fuel nozzle?
+A) Hold it slightly away from the filler pipe
+B) Keep it in contact with the filler pipe at all times, to ground the connection
+C) Lock it on and walk away
+D) Leave the engine running
+ANSWER: B
+WHY: Keep the nozzle touching the filler pipe to ground it, and shut off the engine when refuelling.
+
+[C03-058] Chapter 3 | Guide p.67 | own (gap check)
+Q: Why must all brakes be fully released while the vehicle is moving?
+A) To save fuel only
+B) Dragging brakes make heat that can ignite grease in the hubs
+C) To keep the tires cool
+D) It makes steering easier
+ANSWER: B
+WHY: Dragging brakes generate heat that can ignite hub grease when the vehicle stops. Check hubs and drums for overheating.
+
+[C03-058b] Chapter 3 | Guide p.67 | variant of C03-058
+Q: What should you NOT use on a gasoline or oil fire?
+A) Sand
+B) Dirt
+C) Water
+D) A BC dry chemical extinguisher
+ANSWER: C
+WHY: Water spreads gasoline and oil fires. Use the right extinguisher, sand or dirt. Fight the fire with the wind at your back.
+
+[C03-059] Chapter 3 | Guide p.67 | own (gap check)
+Q: A dry chemical extinguisher marked ABC can put out:
+A) Only electrical fires
+B) Grease, oil, gasoline and electrical fires, plus paper and cloth fires
+C) Only paper and wood
+D) Only metal fires
+ANSWER: B
+WHY: BC handles grease, oil, gasoline and electrical fires. ABC also handles Class A fires such as paper and cloth.
+
+[C03-059b] Chapter 3 | Guide p.67 | variant of C03-059
+Q: Where should you never use a CO2 fire extinguisher?
+A) Outdoors
+B) On an electrical fire
+C) In an enclosed space
+D) On a truck
+ANSWER: C
+WHY: CO2 extinguishers are very effective, but in a confined space you could smother yourself.
+
+[C03-060] Chapter 3 | Guide p.68 | own (gap check)
+Q: How many fire extinguishers must a vehicle transporting explosives carry?
+A) None
+B) One
+C) Two
+D) Four
+ANSWER: C
+WHY: Vehicles transporting explosives must carry two fire extinguishers.
+
+[C03-061] Chapter 3 | Guide p.53 | own (gap check)
+Q: Which is a safe practice at intersections?
+A) Pass slower vehicles as you approach
+B) Use your size to take the right-of-way
+C) Don't change lanes, pass or overtake as you approach or go through an intersection
+D) Assume the cross traffic will stop
+ANSWER: C
+WHY: Don't change lanes or pass approaching or in an intersection. Give the right-of-way; don't take it.
+
+[C03-062] Chapter 3 | Guide p.56 | own (gap check)
+Q: Starting out on ice, sleet or snow, what should you do first?
+A) Drive at the posted speed
+B) At a slow speed, test the steering and brakes to get the feel of the road
+C) Brake hard to test traction
+D) Turn off ABS
+ANSWER: B
+WHY: Get the feel of the road when you start: test steering and brakes for control at a slow speed.
+
+[C03-063] Chapter 3 | Guide p.30 | own (gap check)
+Q: What's a main risk of driving faster than the traffic flow?
+A) You save fuel
+B) You can't keep a safe following distance and won't be able to stop quickly and safely
+C) Other drivers follow too closely
+D) Nothing, if you are within the limit
+ANSWER: B
+WHY: Driving faster than the flow means less following distance, more lane changes and decisions, and more fatigue.
+
+[C03-064] Chapter 3 | Guide p.31 | own (gap check)
+Q: A tailgater is following you. What's the best thing to do?
+A) Brake suddenly to warn them
+B) Speed up
+C) Allow them to pass when it's safe
+D) Move to the left lane
+ANSWER: C
+WHY: Tailgaters are easiest to deal with in front of you. Let them pass, and make gradual stops.
+
+[C03-065] Chapter 3 | Guide p.29 | own (gap check)
+Q: About how much of Canada's greenhouse gas emissions come from road transportation?
+A) Under 5 per cent
+B) About 10 per cent
+C) More than 27 per cent
+D) Over 75 per cent
+ANSWER: C
+WHY: More than 27 per cent, and heavy-duty vehicles account for 19 per cent of that total.
+
+======================================================================
+CHAPTER 4: FUEL-EFFICIENT DRIVING
+======================================================================
+
+[C04-001] Chapter 4 | Guide p.69 | guide review Q1
+Q: By driving fuel-efficiently, how much can you cut your fuel use?
+A) Up to 10%
+B) Up to 60%
+C) Up to 30%
+D) Up to 5%
+ANSWER: C
+WHY: Fuel-efficient driving habits can save up to 30% on fuel.
+
+[C04-002] Chapter 4 | Guide p.70 | guide review Q3
+Q: How long should a diesel engine idle to warm up in normal temperatures?
+A) 30 minutes
+B) 15 to 20 minutes
+C) No time at all
+D) 3 to 5 minutes
+ANSWER: D
+WHY: 3 to 5 minutes, or 7 to 10 minutes below 0 °C. Longer idling wastes fuel.
+
+[C04-002b] Chapter 4 | Guide p.70 | variant of C04-002
+Q: Below 0 °C, how long should you let the engine warm up?
+A) 3 to 5 minutes
+B) 20 minutes
+C) Until the cab is warm
+D) 7 to 10 minutes
+ANSWER: D
+WHY: Cold weather calls for 7 to 10 minutes. Then drive gently until the engine reaches operating temperature.
+
+[C04-003] Chapter 3 | Guide p.50 | guide review Q4
+Q: You'll be stopped for a while. What's better for fuel use and the engine?
+A) Idle in a higher gear
+B) Rev the engine every few minutes
+C) Turn the engine off instead of idling
+D) Leave the engine idling the whole time
+ANSWER: C
+WHY: Idling wastes fuel (up to about 4 L per hour), increases emissions and can clog injectors. After a highway run, 3 to 5 minutes of cool-down idling is enough.
+
+[C04-004] Chapter 4 | Guide p.73 | own
+Q: Every 10 psi a tire is underinflated wastes about how much fuel?
+A) 1%
+B) 20%
+C) 10%
+D) 5%
+ANSWER: A
+WHY: Each 10 psi of underinflation wastes about 1% of fuel, and wears the tire faster.
+
+[C04-005] Chapter 4 | Guide p.74 | guide review Q7
+Q: At highway speeds, roughly how much of your fuel goes into pushing through the air?
+A) About 25%
+B) About 10%
+C) About 50%
+D) About 90%
+ANSWER: C
+WHY: About half the fuel at 90 to 100 km/h overcomes air resistance, which is why aerodynamic features save 15 to 20%.
+
+[C04-006] Chapter 4 | Guide p.71 | own
+Q: Compared with driving at 90 km/h, driving at 105 km/h uses about:
+A) 50% more fuel
+B) 5% more fuel
+C) the same fuel
+D) 20% more fuel
+ANSWER: D
+WHY: Higher speed costs fuel fast: about 20% more at 105 km/h than at 90.
+
+[C04-007] Chapter 4 | Guide p.70 | own (gap check)
+Q: How should you start a cold heavy-duty diesel engine?
+A) Pump the throttle several times
+B) Hold the throttle at half
+C) Use zero throttle; keep your foot off the accelerator
+D) Use lots of ether every time
+ANSWER: C
+WHY: Use zero throttle and don't pump it. Use ether only sparingly, if the manual allows it, because it can damage the engine.
+
+[C04-008] Chapter 4 | Guide p.70 | own (gap check)
+Q: Driving on snow-covered roads can increase fuel use by about:
+A) 2 per cent
+B) 5 per cent
+C) 15 to 20 per cent
+D) 50 per cent
+ANSWER: C
+WHY: Snow-covered roads can increase fuel consumption by 15 to 20 per cent.
+
+[C04-009] Chapter 4 | Guide p.70 | own (gap check)
+Q: Why be careful using summer fuel?
+A) It's illegal in B.C.
+B) It improves economy slightly but can cause engine problems in cold weather
+C) It wastes fuel in summer
+D) It's only for gasoline engines
+ANSWER: B
+WHY: Summer fuel can improve economy by up to 3 per cent but can cause engine problems in cold weather. Use the right fuel for the season.
+
+[C04-010] Chapter 4 | Guide p.70 | own (gap check)
+Q: Which route is usually the most fuel-efficient?
+A) A mountainous highway
+B) Busy city streets
+C) A flat multi-lane highway
+D) Suburban roads
+ANSWER: C
+WHY: A flat multi-lane highway beats a two-lane, mountainous or suburban route. Avoid heavy commuter traffic and hills where you can.
+
+[C04-011] Chapter 4 | Guide p.71 | own (gap check)
+Q: For fuel economy, which gear range should the engine run in?
+A) The lowest gear possible
+B) The highest gear range, keeping a low r.p.m.
+C) Neutral as much as possible
+D) Always at maximum governed r.p.m.
+ANSWER: B
+WHY: Run in the highest gear range to keep r.p.m. low, and shift before maximum governed r.p.m.
+
+[C04-011b] Chapter 4 | Guide p.71 | variant of C04-011
+Q: Why should you always use the clutch when shifting?
+A) It's only needed in winter
+B) Skipping it can wear down the teeth on the transmission gears
+C) It saves the brakes
+D) It's required by law
+ANSWER: B
+WHY: Failing to use the clutch can wear down the gear teeth. Smooth shifting can improve operating costs by 30 per cent.
+
+[C04-012] Chapter 4 | Guide p.71 | own (gap check)
+Q: You're going over the top of a hill. What's the fuel-smart move?
+A) Floor it to gain speed for the downhill
+B) Back off the throttle and select a lower gear for the descent
+C) Shift to neutral and coast
+D) Shift to a higher gear
+ANSWER: B
+WHY: Back off the throttle at the top and pick a lower gear to go down.
+
+[C04-013] Chapter 4 | Guide p.72 | own (gap check)
+Q: You see a red light ahead that's been red for a while. What's most fuel-efficient?
+A) Speed up to make it
+B) Slow down gradually; if it turns green before you arrive, you avoid a full stop
+C) Keep your speed and brake hard at the line
+D) Change lanes
+ANSWER: B
+WHY: Let off the throttle early. Not coming to a full stop saves fuel.
+
+[C04-014] Chapter 4 | Guide p.73 | own (gap check)
+Q: How often should you do en route inspections, including tires and cargo, per chapter 4?
+A) At least every three hours
+B) Once a week
+C) Only at the end of the day
+D) Every 30 minutes
+ANSWER: A
+WHY: Monitor gauges and do en route inspections, including tires and cargo, at least every three hours.
+
+[C04-015] Chapter 4 | Guide p.73 | own (gap check)
+Q: How do air leaks affect fuel efficiency?
+A) They don't
+B) They make the air compressor run longer, which uses more fuel
+C) They cool the engine and save fuel
+D) They only affect the trailer
+ANSWER: B
+WHY: Air leaks reduce air brake effectiveness and make the compressor run longer, lowering fuel efficiency.
+
+[C04-016] Chapter 4 | Guide p.73 | own (gap check)
+Q: Low-viscosity lubricants such as synthetic motor oil can improve fuel economy by up to:
+A) 1 per cent
+B) 4 per cent
+C) 15 per cent
+D) 30 per cent
+ANSWER: B
+WHY: Low-viscosity lubricants can improve fuel economy by up to 4 per cent.
+
+[C04-017] Chapter 4 | Guide p.74 | own (gap check)
+Q: Two trucks can carry the same payload. Which saves more fuel?
+A) The heavier one
+B) The lighter one
+C) The one with more horsepower
+D) The highway truck, for city work
+ANSWER: B
+WHY: The lighter truck gives better fuel economy. A highway truck used for city work costs more than a truck geared for the city.
+
+[C04-018] Chapter 4 | Guide p.75 | own (gap check)
+Q: Which tire tread design is more fuel-efficient on drive and steering axles?
+A) Lug tread
+B) Rib tread
+C) Winter tread
+D) Retreads
+ANSWER: B
+WHY: Rib tread is more fuel-efficient than lug tread. Super-single tires on drive axles have low rolling resistance and are lighter.
+
+[C04-019] Chapter 4 | Guide p.75 | own (gap check)
+Q: How can you load a flatbed to save fuel?
+A) Stack it as high as possible
+B) Keep the load low and cover it with a tarp
+C) Load it all at the rear
+D) Leave it uncovered so air passes through
+ANSWER: B
+WHY: Keeping the load low and tarped improves aerodynamics and reduces fuel use.
+
+[C04-020] Chapter 4 | Guide p.75 | own (gap check)
+Q: What do fuel heaters do?
+A) Warm the cab
+B) Prevent fuel gelling in cold weather
+C) Increase horsepower
+D) Replace block heaters
+ANSWER: B
+WHY: Fuel heaters prevent gelling. Oil pan and block heaters help cold starts.
+
+[C04-021] Chapter 4 | Guide p.75 | own (gap check)
+Q: What increases aerodynamic drag on a tractor-trailer?
+A) Side skirts
+B) A trailer gap reducer
+C) Wheels that aren't properly aligned and tracking parallel
+D) A sloped hood
+ANSWER: C
+WHY: Misaligned wheels add drag. Aerodynamic features like skirts and gap reducers can improve economy 15 to 20 per cent.
+
+======================================================================
+CHAPTER 5: TRUCKS AND TRAILERS: COUPLING, TOWING, LOADS
+======================================================================
+
+[C05-001] Chapter 5 | Guide p.78 | guide review Q1
+Q: When you back up a combination vehicle, what can cause a jackknife?
+A) Not steering the truck to follow the trailer's path once the trailer starts to turn
+B) Using a guide
+C) Backing in a straight line
+D) Turning the steering wheel opposite to where you want the trailer to go at the start
+ANSWER: A
+WHY: Start by turning opposite to where you want the trailer to go, then turn back so the truck follows the trailer. If the truck doesn't follow the trailer's path, you risk a jackknife.
+
+[C05-001b] Chapter 5 | Guide p.77 | variant of C05-001
+Q: You want your trailer to go to the LEFT while backing. Which way do you first turn the steering wheel?
+A) Straight, then left
+B) Left
+C) Right (the opposite direction)
+D) It doesn't matter
+ANSWER: C
+WHY: At the start, turn the wheel opposite to where you want the trailer to go.
+
+[C05-001c] Chapter 5 | Guide p.78 | variant of C05-001
+Q: Backing a tractor-trailer into a normal right-angle turn, what path does the combination follow?
+A) A straight line
+B) An S-shaped curve
+C) A circle
+D) A zigzag
+ANSWER: B
+WHY: Start by turning opposite to where you want the trailer to go, then follow the trailer. The tractor-trailer follows an S-shaped path.
+
+[C05-002] Chapter 5 | Guide p.79 | guide review Q2
+Q: Your trailer starts to whip or swerve. What should you do?
+A) Slow down and stop as soon as it's safe, then find the cause
+B) Speed up to straighten it out
+C) Brake hard right away
+D) Keep going if it settles down
+ANSWER: A
+WHY: Slow down and stop when safe. Even if it settles, stop and check: it may be a serious mechanical problem.
+
+[C05-002b] Chapter 5 | Guide p.79 | variant of C05-002
+Q: Which of these can cause a trailer to whip or swerve?
+A) Fresh tires
+B) Driving below the speed limit in good conditions
+C) A shifting load or improper trailer connection
+D) A five-second following distance
+ANSWER: C
+WHY: Causes include speeding for conditions, sudden steering, improper connections, shifting loads, dragging brakes and a flat tire.
+
+[C05-003] Chapter 5 | Guide p.87 | guide review Q3 / Q10
+Q: You're towing with a pintle hitch. What else must connect the truck and trailer?
+A) Safety chains or cables as strong as the coupling device
+B) A rope backup
+C) Nothing; the pintle hook is enough
+D) A second pintle hook
+ANSWER: A
+WHY: Any coupling other than a fifth wheel needs chains or metal cables, equal in strength to the coupling device.
+
+[C05-003b] Chapter 5 | Guide p.87 | variant of C05-003
+Q: For which connection are safety chains or cables required?
+A) A fifth wheel connection
+B) A pintle hitch connection
+C) Both
+D) Neither
+ANSWER: B
+WHY: Chains or cables are required with any coupling device other than a fifth wheel, such as a pintle hitch.
+
+[C05-003c] Chapter 5 | Guide p.87 | variant of C05-003
+Q: How strong must your safety chains or cables be?
+A) Strong enough to hold the trailer tongue weight
+B) There is no rule
+C) Equal to the strength of the coupling device
+D) Half the strength of the hitch
+ANSWER: C
+WHY: Auxiliary chains or cables must equal the strength of the coupling device.
+
+[C05-004] Chapter 5 | Guide p.87 | guide review Q4
+Q: Except for a pole trailer, what is the maximum length of a drawbar or coupling between vehicles?
+A) 2 m
+B) 8 m
+C) 3 m
+D) 5 m
+ANSWER: D
+WHY: The drawbar or other connection may not be more than five metres unless you're towing a pole trailer.
+
+[C05-005] Chapter 5 | Guide p.87 | own
+Q: After hooking the pintle eye onto the hook, what secures the connection?
+A) A bungee strap
+B) The tongue weight alone
+C) The safety catch, along with safety chains and/or cables
+D) The electrical cable
+ANSWER: C
+WHY: Use the safety catch to secure the pintle connection, plus chains and/or cables.
+
+[C05-006] Chapter 5 | Guide p.80 | guide review Q8 (adapted)
+Q: Why should you block the wheels of a parked trailer?
+A) To take weight off the hitch
+B) It's only needed on gravel
+C) To keep the tires warm
+D) So it can't roll away
+ANSWER: D
+WHY: Block the wheels of a parked trailer so it can't roll. Trailer air pressure bleeds down over time, and without spring brakes the trailer brakes release.
+
+[C05-008] Chapter 5 | Guide p.94 | own
+Q: What's the most likely result of loading too much weight over one axle?
+A) Better traction everywhere
+B) Lower fuel use
+C) Nothing, as long as the total weight is legal
+D) Overloaded tires and axle, harder steering or braking, possible collision
+ANSWER: D
+WHY: Poor weight distribution wears tires, makes the vehicle hard to stop and can cause collisions. Spread a concentrated heavy load over as many axles as possible.
+
+[C05-008b] Chapter 5 | Guide p.93 | guide review Q13
+Q: On a single-unit truck, where should most of the load's weight be placed?
+A) On the tailgate
+B) Partly over or just ahead of the rear axle
+C) Directly behind the cab
+D) Behind the rear axle
+ANSWER: B
+WHY: Place the load partly over or just ahead of the rear axles. Never load on the tailgate.
+
+[C05-008c] Chapter 5 | Guide p.93 | guide review Q14
+Q: On a semi-trailer, where is the central weight distribution point?
+A) Over the trailer axles
+B) About the middle of the trailer
+C) Over the fifth wheel
+D) At the very back
+ANSWER: B
+WHY: The average semi-trailer's central weight distribution point is about the middle of the trailer.
+
+[C05-008d] Chapter 5 | Guide p.78 | own
+Q: How does a load that is piled high affect a vehicle?
+A) It raises the centre of gravity, so the rig is more likely to roll over
+B) It has no effect if it's tied down
+C) It lowers the centre of gravity
+D) It improves braking
+ANSWER: A
+WHY: The higher the load, the higher the centre of gravity and the greater the rollover risk. Keep cargo low and centred.
+
+[C05-009] Chapter 5 | Guide p.95 | guide review Q15
+Q: What are the main ways to secure cargo?
+A) Tarps and rope only
+B) Blocking and bracing (including the vehicle structure), and tiedowns
+C) Weight alone; heavy loads don't move
+D) Only chains
+ANSWER: B
+WHY: A securement system can use the vehicle structure, blocking and bracing, and securing devices such as tiedowns.
+
+[C05-009b] Chapter 5 | Guide p.95 | own
+Q: A securement system must withstand a forward deceleration force of:
+A) 0.2g
+B) 0.8g
+C) 1.5g
+D) 0.5g
+ANSWER: B
+WHY: 0.8g forward, 0.5g rearward, 0.5g either side, and a downward force of at least 20% of the cargo weight.
+
+[C05-009c] Chapter 5 | Guide p.95 | variant of C05-009
+Q: A cargo securement system must withstand which forces to the REAR and to each SIDE?
+A) 0.8 g rearward and 0.8 g sideways
+B) 0.5 g rearward and 0.5 g sideways
+C) 0.2 g each way
+D) 1.0 g each way
+ANSWER: B
+WHY: 0.8 g forward, 0.5 g rearward, 0.5 g either side, and a downward force of at least 20 per cent of the cargo weight.
+
+[C05-010] Chapter 5 | Guide p.100 | guide review Q16
+Q: What is dunnage?
+A) Spacing blocks, boards and mats that separate cargo from itself and its restraints
+B) Loose debris on the deck
+C) A tarp for aggregate loads
+D) A type of load binder
+ANSWER: A
+WHY: Dunnage (for example corner boards) separates cargo and protects it from tiedowns. Timber used must not split or crush.
+
+[C05-010b] Chapter 5 | Guide p.100 | variant of C05-010
+Q: How strong must timber dunnage, chocks or cradles be?
+A) Any scrap wood will do
+B) Strong enough not to be split or crushed by the cargo or the tiedowns
+C) At least 2x4
+D) Hardwood only
+ANSWER: B
+WHY: Timber used as dunnage, chocks or cradles must not be split or crushed by the cargo or tiedowns.
+
+[C05-011] Chapter 5 | Guide p.96 | guide review Q17
+Q: As a rough guide, how many tiedowns should you use?
+A) One for every 1,000 kg
+B) Four on any load
+C) One per article, regardless of length
+D) Two for the first 3.04 m of load, plus one for every 3.04 m after that
+ANSWER: D
+WHY: Two tiedowns for the first 3.04 m (10 ft) and one more for each additional 3.04 m.
+
+[C05-011b] Chapter 5 | Guide p.96 | variant of C05-011
+Q: A single article is 1.21 m long, weighs 600 kg, and nothing stops it moving forward. How many tiedowns are needed at minimum?
+A) 3
+B) 2
+C) 1
+D) 4
+ANSWER: B
+WHY: 1.52 m or shorter and over 500 kg needs 2 tiedowns. Only if it's 500 kg or lighter is one enough.
+
+[C05-011c] Chapter 5 | Guide p.96 | own
+Q: Cargo is butted against the front bulkhead, so it can't move forward. What's the minimum number of tiedowns?
+A) the same as unblocked cargo
+B) one tiedown for every 3.04 m of length
+C) no tiedowns needed
+D) two tiedowns for every 1 m
+ANSWER: B
+WHY: When cargo is prevented from moving forward, the minimum is one tiedown for every 3.04 m of length. The tiedowns still need enough working load limit.
+
+[C05-011d] Chapter 5 | Guide p.96 | variant of C05-011
+Q: An article is 3.65 m long, weighs 600 kg, and nothing stops it moving forward. How many tiedowns?
+A) One
+B) Two
+C) Three
+D) Four
+ANSWER: C
+WHY: Longer than 3.04 m: two tiedowns plus one for each additional 3.04 m or part of it, so three, equally spaced.
+
+[C05-011e] Chapter 5 | Guide p.96 | variant of C05-011
+Q: An article is 1.5 m long and weighs 400 kg, with nothing to stop it moving forward. Minimum tiedowns?
+A) One
+B) Two
+C) Three
+D) None
+ANSWER: A
+WHY: 1.52 m or shorter and 500 kg or lighter needs one tiedown. Over 500 kg at that length needs two.
+
+[C05-012] Chapter 5 | Guide p.97 | guide review Q18 / Q20
+Q: The total (aggregate) working load limit of your tiedowns must be at least:
+A) 25% of the cargo weight
+B) 50% of the cargo weight
+C) 100% of the cargo weight
+D) 200% of the cargo weight
+ANSWER: B
+WHY: Add up the working load limits; the total must be at least half the cargo weight, and you still need the minimum number of tiedowns.
+
+[C05-012b] Chapter 5 | Guide p.97 | variant of C05-012
+Q: You're securing a 4,000 kg load. What's the minimum total working load limit of all your tiedowns combined?
+A) 2,000 kg
+B) 4,000 kg
+C) 8,000 kg
+D) 1,000 kg
+ANSWER: A
+WHY: 50% of 4,000 kg = 2,000 kg aggregate working load limit.
+
+[C05-012c] Chapter 5 | Guide p.98 | variant of C05-012
+Q: A tiedown, clevis hook or binder has no clear marking or tag. How should you rate it?
+A) As the highest grade for its size
+B) As the lowest grade for its size
+C) It's fine for any load
+D) Rate it by its colour
+ANSWER: B
+WHY: Assume unmarked components are the lowest grade for their size. The Standard prohibits unmarked tiedowns in some uses.
+
+[C05-012d] Chapter 5 | Guide p.97 | variant of C05-012
+Q: A 600 kg article 3.65 m long needs three tiedowns. Your only tiedowns have a working load limit of 50 kg each. How many do you need?
+A) Three
+B) Four
+C) Six
+D) Twelve
+ANSWER: C
+WHY: The aggregate must be at least 300 kg (50% of 600). At 50 kg each, that takes six. The number can never go below the minimum count.
+
+[C05-012e] Chapter 5 | Guide p.97 | variant of C05-012
+Q: As of January 1, 2010, what does the Standard say about unmarked tiedowns?
+A) They're rated at the highest grade
+B) Their use is prohibited
+C) They're fine for light loads
+D) They count as half
+ANSWER: B
+WHY: The Standard prohibits unmarked tiedowns as of January 1, 2010. The working load limit is marked by the manufacturer.
+
+[C05-013] Chapter 5 | Guide p.101 | guide review Q19
+Q: When must you cover a load with a tarp?
+A) Never for gravel
+B) Whenever it rains
+C) When the load is aggregate material likely to bounce, blow or drop from the vehicle
+D) Only for loads over 10,000 kg
+ANSWER: C
+WHY: Aggregate (like crushed stone) likely to escape must be covered. Also clean debris off ledges and the tailgate before you leave.
+
+[C05-013b] Chapter 5 | Guide p.101 | variant of C05-013
+Q: What is an aggregate load?
+A) A single heavy machine
+B) A collection of small articles, such as sand, gravel or wood chips
+C) A liquid load
+D) Livestock
+ANSWER: B
+WHY: Aggregate means many small pieces. If sideboards or tiedowns can't contain it, cover it.
+
+[C05-014] Chapter 5 | Guide p.98 | guide review Q22
+Q: What is a load binder used for?
+A) Tightening chain, webbing or strapping so the load won't shift
+B) Measuring load weight
+C) Lifting the load
+D) Locking the trailer doors
+ANSWER: A
+WHY: Load binders tighten (bind) the chain or straps that secure the load.
+
+[C05-014b] Chapter 5 | Guide p.98 | variant of C05-014
+Q: How must a load binder handle be secured?
+A) It doesn't need to be
+B) Locked in place with rope, wire, chain or a locking mechanism (the free end of the chain is adequate)
+C) With tape
+D) Left open for quick release
+ANSWER: B
+WHY: Lock every binder handle so it can't unlock. Using the free end of the chain is adequate.
+
+[C05-014c] Chapter 5 | Guide p.98 | own (gap check)
+Q: A friction mat isn't marked with a working load limit. What resistance does it count for?
+A) None
+B) 50 per cent of the weight of the cargo resting on it
+C) 100 per cent of the cargo weight
+D) 20 per cent
+ANSWER: B
+WHY: An unmarked friction mat is assumed to resist horizontal movement equal to 50 per cent of the weight of the cargo on it.
+
+[C05-014d] Chapter 5 | Guide p.98 | own (gap check)
+Q: A winch secures a wire rope. What kind of winch should it be?
+A) Any winch
+B) One designed for use with wire cable
+C) A webbing winch, always
+D) A hand winch only
+ANSWER: B
+WHY: Use a winch designed for wire cable. If a webbing winch is used, anchor the wire rope securely to the drum.
+
+[C05-014e] Chapter 5 | Guide p.98 | own (gap check)
+Q: Are quick connectors suitable for heavy-duty chain work?
+A) Yes
+B) No, quick connectors are not suitable for any heavy-duty operation
+C) Only in winter
+D) Only with grade 30 chain
+ANSWER: B
+WHY: Quick connectors aren't suitable for heavy-duty work. Connector links must match the chain grade; a chain is only as good as its weakest link.
+
+[C05-015] Chapter 5 | Guide p.95 | guide review Q23
+Q: Why protect tiedowns where they touch the load?
+A) To keep the load clean
+B) Rubbing or sharp edges can cut or weaken them
+C) To make them easier to remove
+D) It's only for appearance
+ANSWER: B
+WHY: Protect tiedown assemblies from abrasion; use edge protectors where a tiedown could be cut or scraped.
+
+[C05-015b] Chapter 5 | Guide p.98 | own
+Q: Which tiedown must you NOT use?
+A) One that's taut and marked
+B) One worn beyond the manufacturer's wear limit, or otherwise unsafe
+C) One inboard of the rub rails
+D) One with edge protection
+ANSWER: B
+WHY: Don't use any tiedown assembly worn beyond its embossed wear limit or that is unsafe.
+
+[C05-015c] Chapter 5 | Guide p.95 | variant of C05-015
+Q: Can one long chain be used as two tiedowns?
+A) Never
+B) Yes, if each tiedown has its own independent tensioning device
+C) Only on logs
+D) Only if it's grade 70
+ANSWER: B
+WHY: One chain can count as two tiedowns if each has an independent tensioner, so one failing doesn't make the other fail.
+
+[C05-015d] Chapter 5 | Guide p.95 | variant of C05-015
+Q: Where should tiedowns be located if possible?
+A) Over the rub rails
+B) Inboard of the rub rails
+C) Around the tires
+D) Through the stake pockets only
+ANSWER: B
+WHY: Tiedowns should be inboard of rub rails where possible. Rub rails must not be used as anchor points.
+
+[C05-016] Chapter 5 | Guide p.109 | guide review Q25
+Q: Which types of load have a high centre of gravity and can increase rollover risk if they move or sway?
+A) Lumber and pipe
+B) Gravel and sand
+C) Livestock and hanging meat
+D) Steel coils and bricks
+ANSWER: C
+WHY: Livestock can lean and shift; hanging meat can sway. Both raise rollover risk, so slow down on curves.
+
+[C05-017] Chapter 5 | Guide p.112 | guide review Q26
+Q: What is the maximum height of a commercial vehicle without an oversize permit?
+A) 4.4 m
+B) 4.15 m
+C) 3.8 m
+D) 4.0 m
+ANSWER: B
+WHY: 4.15 m. Know your height so you can avoid low overhead structures.
+
+[C05-018] Chapter 5 | Guide p.112 | guide review Q31
+Q: What is the maximum legal width of a vehicle and its load without a permit?
+A) 4.4 m
+B) 2.3 m
+C) 3.1 m
+D) 2.6 m
+ANSWER: D
+WHY: 2.6 m unless you have an oversize permit (loose hay or straw may be 3.1 m).
+
+[C05-018b] Chapter 5 | Guide p.112 | variant of C05-018
+Q: How far may side mirrors stick out before they count in the vehicle's overall width?
+A) 50 cm
+B) 10 cm
+C) 30 cm
+D) 20 cm
+ANSWER: D
+WHY: Mirrors may extend 20 cm. Items like load-securing devices and ladders may extend up to 10 cm.
+
+[C05-019] Chapter 5 | Guide p.104 | guide review Q32
+Q: A load sticks out more than 1.2 m past the rear of your vehicle in daylight. What must you attach?
+A) A red flag or cloth on the end of the load
+B) An amber light
+C) A Wide Load sign
+D) Nothing
+ANSWER: A
+WHY: More than 1.2 m: a red flag or cloth in daylight, a red light at night.
+
+[C05-019b] Chapter 5 | Guide p.103 | own
+Q: How far may a load extend beyond the front of the vehicle?
+A) 2 m
+B) Any distance with a red flag
+C) 1 m beyond the front wheels (or front bumper, if equipped)
+D) 3 m
+ANSWER: C
+WHY: Loads can't extend more than one metre past the front wheels or front bumper without a permit.
+
+[C05-019c] Chapter 5 | Guide p.104 | variant of C05-019
+Q: On a straight truck, how far may a load extend to the rear?
+A) No more than 1.2 m past the bumper
+B) No more than 4 m beyond the turn centre
+C) No more than 2 m past the rear axle
+D) There's no limit with a flag
+ANSWER: B
+WHY: Loads on a straight truck can't extend more than 4 m beyond the turn centre. Over 1.2 m past the rear needs a red flag by day or red light at night.
+
+[C05-019d] Chapter 5 | Guide p.104 | variant of C05-019
+Q: A load sticks out more than 1.2 m past the rear at night. What must be on its tip?
+A) A red flag
+B) A red light
+C) An amber light
+D) Reflective tape
+ANSWER: B
+WHY: Red flag or cloth by day, red light at night.
+
+[C05-020] Chapter 5 | Guide p.113 | guide review Q27
+Q: What does GVW mean?
+A) The manufacturer's maximum rating
+B) The weight on the steering axle
+C) The combined weight of the vehicle and its load
+D) The weight of the empty truck
+ANSWER: C
+WHY: GVW is the vehicle plus its load. GVWR is the maker's rating. Licensed GVW is what the vehicle is licensed to carry or tow.
+
+[C05-020b] Chapter 5 | Guide p.113 | variant of C05-020
+Q: What is the "licensed GVW"?
+A) The empty weight of the trailer
+B) The weight measured at the last weigh scale
+C) The weight printed on the door sticker
+D) The combined weight of the vehicle and the maximum load it's licensed to carry or tow
+ANSWER: D
+WHY: Licensed GVW is what you're licensed for. The minimum licensed GVW of most commercial vehicles is 1.5 times the vehicle's net weight.
+
+[C05-020c] Chapter 5 | Guide p.113 | variant of C05-020
+Q: What is GVWR?
+A) The weight of the empty vehicle
+B) The manufacturer's rating of the vehicle's weight and the maximum load it should carry
+C) The weight shown on the scale today
+D) The licensed weight
+ANSWER: B
+WHY: GVW is the actual vehicle plus load. GVWR is the manufacturer's rating. Licensed GVW is what it's licensed to carry or tow.
+
+[C05-020d] Chapter 5 | Guide p.113 | variant of C05-020
+Q: The minimum licensed GVW of most commercial vehicles is:
+A) Equal to the net weight
+B) 1.5 times the net weight of the vehicle
+C) Twice the net weight
+D) 5,500 kg
+ANSWER: B
+WHY: The minimum licensed GVW of most commercial vehicles is 1.5 times the vehicle's net weight.
+
+[C05-021] Chapter 5 | Guide p.113 | guide review Q29
+Q: Do load limit signs at bridges apply to you?
+A) Only to empty vehicles
+B) Yes, they apply to all vehicles
+C) Only at night
+D) Only to vehicles over 20,000 kg
+ANSWER: B
+WHY: Watch for the sign posting the maximum allowable weight whenever you approach a bridge; it applies to everyone.
+
+[C05-022] Chapter 5 | Guide p.113 | guide review Q33/Q34
+Q: Your load can't be made smaller, and it's wider than the legal limit. What do you need before driving on the highway?
+A) A pilot car only
+B) Four-way flashers
+C) An oversize permit
+D) Nothing if you drive slowly
+ANSWER: C
+WHY: You must have a permit before an oversize vehicle goes on the road. Permits for loaded vehicles are only given when the load can't be reduced.
+
+[C05-022b] Chapter 5 | Guide p.115 | guide review Q30
+Q: May you display a Wide Load sign when you're NOT carrying a wide load?
+A) Only on gravel roads
+B) No; signs are for when you actually transport an oversize load
+C) Only in winter
+D) Yes, it's a good warning
+ANSWER: B
+WHY: Display the appropriate signs whenever you transport an oversize load, and only then.
+
+[C05-022c] Chapter 5 | Guide p.114 | variant of C05-022
+Q: Above what width are oversize permits normally NOT issued?
+A) 2.6 m
+B) 3.1 m
+C) 4.4 m
+D) 6 m
+ANSWER: C
+WHY: Permits are not normally given for loads or vehicles wider than 4.4 m.
+
+[C05-022d] Chapter 5 | Guide p.114 | variant of C05-022
+Q: How must the extremities of an oversize load be marked for night travel?
+A) Red flags only
+B) Lights: amber to the front, red to the rear
+C) White lights all round
+D) Reflective tape only
+ANSWER: B
+WHY: By day, red flags at least 30 cm by 30 cm. At night, lights: amber to the front, red to the rear.
+
+[C05-022e] Chapter 5 | Guide p.114 | variant of C05-022
+Q: When is a vehicle overloaded?
+A) Only when it exceeds the GVWR
+B) When it exceeds the regulation GVW, its licensed GVW, or the maximum weight on any axle or axle group
+C) Only when a scale says so
+D) When the springs sag
+ANSWER: B
+WHY: Any one of those three makes it overloaded. Overload permits are issued only when the load can't be reduced or the vehicle isn't licensed to its allowable weight.
+
+[C05-022f] Chapter 5 | Guide p.114 | variant of C05-022
+Q: Does an oversize permit requirement apply to an EMPTY oversize vehicle?
+A) No, only when loaded
+B) Yes, a vehicle wider, longer or higher than allowed needs a permit whether loaded or not
+C) Only at night
+D) Only on municipal roads
+ANSWER: B
+WHY: The oversize permit is needed loaded or not. You may also need a city or municipal permit on local roads.
+
+[C05-023] Chapter 5 | Guide p.115 | guide review Q35
+Q: When must you report to a weigh scale?
+A) Every time you pass one, in any vehicle
+B) Only once a year
+C) If your licensed GVW is over 5,500 kg and a sign, police officer or authorized person directs you
+D) Only with an oversize permit
+ANSWER: C
+WHY: Over 5,500 kg licensed GVW, you must report whenever directed. Bring in registration, permits, log book and trip inspection report if asked.
+
+[C05-023b] Chapter 5 | Guide p.115 | variant of C05-023
+Q: At a scale, an inspector asks you to bring your papers into the office. What do you bring?
+A) Just your licence
+B) Registration and permit papers, your log book and your trip inspection report
+C) Your insurance only
+D) Nothing; they print it
+ANSWER: B
+WHY: Bring all registration and permit papers for your vehicles, plus your log book and trip inspection report.
+
+[C05-023c] Chapter 5 | Guide p.116 | variant of C05-023
+Q: Where can you meet a portable weigh scale?
+A) Only at the border
+B) On any public road, set up at the roadside or after a vehicle with flashing lights pulls you over
+C) Only at fixed scale yards
+D) Only on Highway 1
+ANSWER: B
+WHY: Portable scale inspectors travel all over B.C. and may set up on any public road.
+
+[C05-024] Chapter 5 | Guide p.78 | own
+Q: Why should you drive slowly around curves and turn gradually when towing?
+A) It's a company rule only
+B) To keep the hitch greased
+C) To save fuel
+D) A sudden movement or a fast turn can roll the trailer, and the truck may follow
+ANSWER: D
+WHY: Rollovers happen when you turn too quickly. A loaded vehicle is more likely to roll than an empty one.
+
+[C05-024b] Chapter 5 | Guide p.78 | variant of C05-024
+Q: Which is more likely to roll over?
+A) An empty vehicle
+B) A loaded vehicle
+C) Both are equally likely
+D) Neither, if the tires are new
+ANSWER: B
+WHY: A loaded vehicle is more likely to roll over. Trailer rollover, with the tractor following, is a major cause of death among truck drivers.
+
+[C05-024c] Chapter 5 | Guide p.78 | variant of C05-024
+Q: To help prevent rollovers, how should cargo be placed?
+A) Stacked high on one side
+B) Spread out, centred and kept as close to the deck as possible
+C) All at the very back
+D) Piled as high as the headache rack
+ANSWER: B
+WHY: Keep cargo near the centre of the rig, spread out and low. A higher load raises the centre of gravity and the rollover risk.
+
+[C05-025] Chapter 5 | Guide p.78 | own (gap check)
+Q: When towing two trailers, which unit is most likely to roll over?
+A) The tractor
+B) The first trailer
+C) The last trailer
+D) The converter dolly
+ANSWER: C
+WHY: With doubles there's more chance of jackknife or rollover, and the last trailer is the most likely to roll over.
+
+[C05-025b] Chapter 5 | Guide p.79 | variant of C05-025
+Q: Two trailers have different weights. How should you couple them?
+A) Lighter trailer next to the tractor
+B) Heavier trailer next to the tractor, lighter trailer behind
+C) It doesn't matter
+D) Heaviest at the back for traction
+ANSWER: B
+WHY: Couple the more heavily loaded trailer to the tractor with the lighter trailer behind.
+
+[C05-025c] Chapter 5 | Guide p.79 | variant of C05-025
+Q: Why must you never unlock the pintle hook while the dolly is still under the rear trailer?
+A) The trailer brakes will release
+B) The dolly tow bar may fly up, possibly causing injury
+C) The air lines will be crossed
+D) It voids the trip inspection
+ANSWER: B
+WHY: The dolly tow bar may fly up, causing injury and making it very hard to re-couple.
+
+[C05-026] Chapter 5 | Guide p.79 | own (gap check)
+Q: Your trailer whipped, then stopped once you slowed down. What now?
+A) Carry on at the lower speed
+B) Still stop and check the vehicle and load
+C) Speed up to straighten it out
+D) Only check it at the end of the day
+ANSWER: B
+WHY: Even if the swerving stops, stop and check. Whipping may have shifted cargo or loosened a trailer connection.
+
+[C05-027] Chapter 5 | Guide p.80 | own (gap check)
+Q: A parked trailer has air brakes but NO spring brakes. What happens as its air tank bleeds down?
+A) The brakes stay applied
+B) The trailer brakes release
+C) The landing gear lowers
+D) Nothing
+ANSWER: B
+WHY: Without spring brakes, the trailer brakes release as air pressure drops. With spring brakes, they stay applied. Block the wheels either way.
+
+[C05-028] Chapter 5 | Guide p.80 | own (gap check)
+Q: Before backing under a trailer to couple with a fifth wheel, how should the fifth wheel be?
+A) Tilted up toward the front, jaws closed
+B) Tilted downward toward the rear of the tractor, with the jaws open
+C) Level, jaws locked
+D) Removed
+ANSWER: B
+WHY: Check the fifth wheel is tilted down toward the rear and the coupler jaws are open. If it slides, check it's locked to the frame.
+
+[C05-028b] Chapter 5 | Guide p.82 | variant of C05-028
+Q: Backing toward the trailer to couple, when do you first stop?
+A) When the kingpin locks
+B) When the fifth wheel just touches the trailer apron
+C) A metre before the trailer
+D) When the landing gear lifts
+ANSWER: B
+WHY: Stop when the fifth wheel just touches the apron, then set the brakes and check height and alignment before backing the rest of the way.
+
+[C05-028c] Chapter 5 | Guide p.82 | variant of C05-028
+Q: The trailer apron touches the fifth wheel well ahead of or behind the pivot points. What does that tell you?
+A) The coupling is perfect
+B) The trailer height needs adjusting
+C) The kingpin is bent
+D) The air lines are crossed
+ANSWER: B
+WHY: The apron should touch directly above the pivot points. If not, adjust height with the landing gear or air suspension.
+
+[C05-028d] Chapter 5 | Guide p.83 | variant of C05-028
+Q: How do you check that the fifth wheel jaws have locked onto the kingpin?
+A) Listen for the click only
+B) Go under the trailer with a flashlight: jaws closed around the kingpin, no gap between fifth wheel and apron, release handle locked
+C) Look in the mirror
+D) Drive away fast and see if it holds
+ANSWER: B
+WHY: Look for jaws closed on the kingpin, no space or daylight between fifth wheel and apron, and the release handle in locked position. Remove the ignition keys first.
+
+[C05-028e] Chapter 5 | Guide p.84 | variant of C05-028
+Q: How do you tug test a fifth wheel coupling?
+A) Raise the landing gear all the way and drive off
+B) Raise the landing gear slightly off the ground, release the tractor brakes and gently tug against the trailer brakes
+C) Pull with the trailer brakes released
+D) Rock the trailer side to side
+ANSWER: B
+WHY: With the landing gear just off the ground and the trailer brakes applied, gently tug forward. The trailer should not move.
+
+[C05-028f] Chapter 5 | Guide p.83 | guide review Q5
+Q: The trailer HAS spring brakes. When do you connect the air lines and electrical cable?
+A) Before backing under the trailer
+B) After the kingpin is locked into the fifth wheel
+C) After the tug test
+D) Only after pulling away
+ANSWER: B
+WHY: Connect lines after coupling the kingpin. If the trailer has NO spring brakes, connect and charge the lines first and apply the trailer brakes before backing under.
+
+[C05-029] Chapter 5 | Guide p.85 | guide review Q7
+Q: Uncoupling a fifth wheel trailer, when do you disconnect the air lines and electrical cable?
+A) Before pulling the release handle and moving the tractor away
+B) After the tractor is fully clear of the trailer
+C) Never; they release on their own
+D) After driving a short distance
+ANSWER: A
+WHY: Lower the landing gear, disconnect and secure the lines, then pull the release handle and move the tractor forward slowly.
+
+[C05-029b] Chapter 5 | Guide p.85 | variant of C05-029
+Q: Before uncoupling, why do you back the tractor gently against the trailer and set the parking brake?
+A) To charge the air system
+B) To ease pressure of the fifth wheel jaws on the kingpin
+C) To test the trailer brakes
+D) To raise the trailer
+ANSWER: B
+WHY: Backing gently against the trailer relieves the pressure on the locking jaws so they release easily.
+
+[C05-029c] Chapter 5 | Guide p.86 | variant of C05-029
+Q: You're leaving a trailer on soft gravel or hot asphalt. What should you do?
+A) Nothing
+B) Put blocks or pads under the landing gear
+C) Leave the tractor attached
+D) Raise one landing gear leg
+ANSWER: B
+WHY: Pads spread the weight so the landing gear doesn't sink. Both landing gear supports must touch the ground.
+
+[C05-029d] Chapter 5 | Guide p.86 | variant of C05-029
+Q: Why keep clear of the tractor wheels when uncoupling?
+A) They may be hot
+B) The tractor may roll slightly when the fifth wheel jaws open
+C) The air lines are there
+D) The tires may burst
+ANSWER: B
+WHY: The tractor wheels may roll slightly when the jaws are opened.
+
+[C05-030] Chapter 5 | Guide p.87 | guide review Q9
+Q: What is a converter dolly?
+A) A jack for changing tires
+B) A unit with an axle, a fifth wheel and a hitch, used when towing more than one trailer
+C) A ramp for loading
+D) A type of pintle hook
+ANSWER: B
+WHY: A converter dolly has an axle, a fifth wheel and a hitch. Make sure the brake lines through the dolly to the trailer are connected.
+
+[C05-030b] Chapter 5 | Guide p.87 | own (gap check)
+Q: Where must coupling devices be fastened?
+A) To the bumper
+B) To a structurally adequate part of the frame of each vehicle
+C) To the rub rail
+D) Anywhere strong-looking
+ANSWER: B
+WHY: Coupling devices must hold the loaded vehicles together and be fastened to a structurally adequate part of each frame.
+
+[C05-031] Chapter 5 | Guide p.88 | own (gap check)
+Q: Backing up to couple a pintle hitch trailer, where do you first stop?
+A) With the hook under the eye
+B) Just before the pintle hook touches the pintle eye
+C) When the hook bumps the eye
+D) Two metres away
+ANSWER: B
+WHY: Stop just before the hook touches the eye, then check height and alignment. A block of wood beside a tire, visible in the mirror, helps you judge.
+
+[C05-031b] Chapter 5 | Guide p.89 | variant of C05-031
+Q: When lining up a pintle hitch, how high should the pintle eye be compared with the hook?
+A) Well below the hook
+B) Just slightly higher than the hook
+C) Exactly level
+D) At least 30 cm higher
+ANSWER: B
+WHY: Adjust the drawbar so the eye is slightly higher than the hook, back up until it's directly over, then lower it on and close the safety latch.
+
+[C05-031c] Chapter 5 | Guide p.90 | variant of C05-031
+Q: You charge the trailer brake system but the trailer brakes don't release. What's a likely cause?
+A) The pintle latch is open
+B) The air lines may be crossed
+C) The trailer is too light
+D) The engine is idling too low
+ANSWER: B
+WHY: If the trailer brakes don't release when you charge the system, the air lines may be crossed.
+
+[C05-031d] Chapter 5 | Guide p.90 | variant of C05-031
+Q: After coupling, how do you check the trailer service brakes as you pull away?
+A) Brake hard at highway speed
+B) At slow speed, apply the trailer hand valve
+C) Use only the parking brake
+D) You don't need to check
+ANSWER: B
+WHY: At slow speed, apply the trailer hand valve to check trailer service brakes and that the connection is secure.
+
+[C05-031e] Chapter 5 | Guide p.91 | own (gap check)
+Q: Where should disconnected air lines and other lines be stored?
+A) Hanging loose
+B) On dead-end (dummy) connectors
+C) On the fifth wheel
+D) In the cab
+ANSWER: B
+WHY: Dummy connectors keep dirt out and stop lines chafing or bouncing off the vehicle.
+
+[C05-032] Chapter 5 | Guide p.92 | own (gap check)
+Q: What's wrong with placing a very concentrated heavy load right against the cab?
+A) Nothing
+B) It can bend the frame, overload the front tires and make steering hard
+C) It lightens the front tires
+D) It improves braking
+ANSWER: B
+WHY: Load against the cab may bend the frame, overload the front tires (risking a blowout) and make the load top heavy.
+
+[C05-032b] Chapter 5 | Guide p.92 | variant of C05-032
+Q: A very heavy load is placed on one side of the vehicle. What can happen?
+A) Better cornering
+B) Overloaded springs and tires on that side, and the under-loaded side's wheels may lock and skid
+C) Nothing if tied down
+D) Better fuel economy
+ANSWER: B
+WHY: One-sided loading overloads that side and can cause the other side's wheels to lock and skid on wet roads, and flat spots on tires.
+
+[C05-032c] Chapter 5 | Guide p.93 | variant of C05-032
+Q: Where should you never place items?
+A) On the floor
+B) On the tailgate
+C) Ahead of the rear axle
+D) Against blocking
+ANSWER: B
+WHY: Never load items on the tailgate. It strains the equipment and can cause serious collisions.
+
+[C05-033] Chapter 5 | Guide p.94 | own (gap check)
+Q: Dump trucks and cement mixers are designed to carry about what share of their cargo weight on the rear axles?
+A) 50 per cent
+B) 70 per cent
+C) 90 per cent
+D) 100 per cent
+ANSWER: B
+WHY: About 70 per cent rear and 30 per cent steering. Five-ton freight trucks are about 90 per cent rear and 10 per cent steering.
+
+[C05-033b] Chapter 5 | Guide p.94 | variant of C05-033
+Q: A loaded semi-trailer combination should carry its cargo weight roughly as:
+A) 10% steering axle, 45% drive axles, 45% trailer axles
+B) 50% steering, 50% trailer
+C) 30% steering, 70% trailer
+D) All on the trailer axles
+ANSWER: A
+WHY: About 45 per cent on the trailer axle unit, 45 per cent on the drive axle unit and 10 per cent on the steering axle.
+
+[C05-033c] Chapter 5 | Guide p.94 | variant of C05-033
+Q: A loaded tridem drive truck must have a steering axle weight of at least what share of the tridem axle weight?
+A) 10 per cent
+B) 25 per cent
+C) 50 per cent
+D) 75 per cent
+ANSWER: B
+WHY: At least 25 per cent of the tridem axle weight, or 40 per cent with twin steering axles.
+
+[C05-034] Chapter 5 | Guide p.94 | own (gap check)
+Q: Which vehicles do the cargo securement rules (Division 35 and the North American Standard) apply to?
+A) Only vehicles over 5,500 kg
+B) Only Class 1 vehicles
+C) All vehicles carrying cargo on highways, regardless of GVW
+D) Only trailers
+ANSWER: C
+WHY: Division 35 and the Standard apply to all vehicles carrying cargo on highways, whatever the GVW.
+
+[C05-035] Chapter 5 | Guide p.101 | own (gap check)
+Q: A load is supported on rollers. What must you do?
+A) Nothing, rollers are self-locking
+B) Lock at least one roller, and use adequate tiedowns
+C) Lock all rollers and skip tiedowns
+D) Grease the rollers
+ANSWER: B
+WHY: Lock at least one roller to prevent shifting, and the load still needs adequate tiedowns.
+
+[C05-035b] Chapter 5 | Guide p.101 | variant of C05-035
+Q: How must bagged products, like cement on pallets, be secured?
+A) Interlocking the bags is enough
+B) Wedging the pallets is enough
+C) With tiedowns and dunnage (corner boards)
+D) Shrink wrap only
+ANSWER: C
+WHY: Interlocking bags and wedging pallets isn't enough. Use tiedowns and corner boards.
+
+[C05-035c] Chapter 5 | Guide p.101 | variant of C05-035
+Q: Cargo could roll. How must it be restrained?
+A) With a tarp
+B) With chocks, wedges, a cradle or another device that prevents rolling
+C) It can't be carried
+D) Only with webbing
+ANSWER: B
+WHY: Any cargo that may roll must be restrained by chocks, wedges, a cradle or another securing device.
+
+[C05-036] Chapter 5 | Guide p.102 | own (gap check)
+Q: Before leaving with a dump load, what should you do about the box ledges and tailgate?
+A) Nothing
+B) Remove debris from the ledges and close the tailgate tightly against the box
+C) Leave the tailgate slightly open to drain
+D) Only check them at the dump site
+ANSWER: B
+WHY: Clear debris off the ledges outside the box and tailgate, and close the tailgate tight so the load can't escape.
+
+[C05-036b] Chapter 5 | Guide p.102 | own (gap check)
+Q: Is a cab shield (headache rack) a front-end structure under the cargo securement Standard?
+A) Yes, always
+B) No, a cab shield isn't considered a front-end structure or part of the securement system
+C) Only on flatbeds
+D) Only if it's steel
+ANSWER: B
+WHY: A cab shield is not a front-end structure under Standard 10. A front-end structure is a vertical barrier across the front of the deck that stops cargo moving forward.
+
+[C05-036c] Chapter 5 | Guide p.102 | variant of C05-036b
+Q: How tall must a front-end structure be, at minimum, to protect the driver?
+A) 60 cm above the deck
+B) 122 cm above the deck, or the height at which it stops the cargo moving forward
+C) 2 m above the deck
+D) Level with the cab roof
+ANSWER: B
+WHY: No shorter than 122 cm above the deck, or the height at which it prevents the cargo from moving forward.
+
+[C05-037] Chapter 5 | Guide p.104 | own (gap check)
+Q: What must vehicles transporting logs or poles be equipped with?
+A) A tarp
+B) Bunks, bolsters, stakes or other means of cradling the logs
+C) A front-end structure only
+D) Webbing only
+ANSWER: B
+WHY: Log and pole haulers need bunks, bolsters, stakes or other cradling devices. Stakes must form an angle of 90 degrees or less with the bunk.
+
+[C05-037b] Chapter 5 | Guide p.105 | variant of C05-037
+Q: A log truck is coming onto a highway from a private road. What must the driver do first?
+A) Nothing
+B) Inspect the vehicle, the logs and the securing devices, and adjust or add securement if needed
+C) Call the scale
+D) Lower the stakes
+ANSWER: B
+WHY: Before entering the highway from a private road, inspect the vehicle, logs and securing devices for compliance.
+
+[C05-038] Chapter 5 | Guide p.105 | own (gap check)
+Q: Side-by-side bundles of lumber or drywall must be:
+A) Stacked at different heights
+B) In direct contact with each other, or kept from shifting toward each other by dunnage or blocking
+C) At least 30 cm apart
+D) Tarped only
+ANSWER: B
+WHY: Side-by-side bundles must touch, or be prevented from moving toward each other.
+
+[C05-039] Chapter 5 | Guide p.108 | own (gap check)
+Q: A heavy vehicle over 4,500 kg is carried as cargo. What's the minimum securement?
+A) Two tiedowns
+B) Four tiedowns, each with a working load limit of at least 2,268 kg
+C) One chain front and back
+D) Wheel chocks only
+ANSWER: B
+WHY: Four tiedowns of at least 2,268 kg each, more if needed to reach 50% of cargo weight. Lower and secure accessories like shovels.
+
+[C05-039b] Chapter 5 | Guide p.108 | variant of C05-039
+Q: A vehicle with a GVW under 4,500 kg is carried as cargo. How must it be secured?
+A) At the front and rear with a minimum of two tiedowns (a winch may be the front one)
+B) With four grade 70 chains
+C) Chocks only
+D) One strap over the roof
+ANSWER: A
+WHY: Light vehicles need a minimum of two tiedowns, front and rear. A winch may be used as the front tiedown.
+
+[C05-040] Chapter 5 | Guide p.109 | own (gap check)
+Q: How do you secure a large boulder on a flatbed?
+A) Roundest side down, one chain
+B) Flattest or largest side on the deck, on hardwood blocking or in a crib, with at least two chains
+C) On its point, with webbing
+D) Loose, against the headache rack
+ANSWER: B
+WHY: Flattest or largest side down, at least two pieces of hardwood blocking or a crib, and at least two chains. Unstable shapes need more.
+
+[C05-041] Chapter 5 | Guide p.109 | guide review Q24
+Q: What's the main danger when hauling livestock?
+A) Odour
+B) Animals leaning in curves can shift the centre of gravity and cause a rollover
+C) The weight is too light
+D) The tarp blows off
+ANSWER: B
+WHY: Animals move and lean. Use false bulkheads on partial loads to keep them bunched, and slow down for curves.
+
+[C05-042] Chapter 5 | Guide p.109 | own (gap check)
+Q: Why are unbaffled liquid tank loads dangerous?
+A) They're always too heavy
+B) The liquid surges forward, back and side to side, and the high centre of gravity raises rollover risk
+C) They leak
+D) They can't be weighed
+ANSWER: B
+WHY: Tank loads have a high centre of gravity and unbaffled ones surge. Slow down for curves and be careful starting and stopping.
+
+[C05-043] Chapter 5 | Guide p.110 | own (gap check)
+Q: How many classes of dangerous goods are there?
+A) Five
+B) Seven
+C) Nine
+D) Twelve
+ANSWER: C
+WHY: Nine: explosives, gases, flammable liquids, flammable solids, oxidizers/peroxides, toxic and infectious, radioactive, corrosive, and miscellaneous.
+
+[C05-043b] Chapter 5 | Guide p.110 | variant of C05-043
+Q: When hauling dangerous goods, what must you carry?
+A) Only your licence
+B) Complete shipping documents in the cab, and your training certificate
+C) A copy of the guide
+D) Nothing extra
+ANSWER: B
+WHY: Shipping documents must be complete, correct and readily available in the cab. Your employer must certify your training; carry the certificate.
+
+[C05-043c] Chapter 5 | Guide p.110 | variant of C05-043
+Q: There's a spill or leak from your dangerous goods load. Who do you report it to?
+A) Your dispatcher only, at the end of the shift
+B) The nearest police agency or the Provincial Emergency Program, immediately
+C) ICBC
+D) No one if it's small
+ANSWER: B
+WHY: Report spills, leaks, fires, explosions or damaged containers immediately to police or the Provincial Emergency Program.
+
+[C05-044] Chapter 5 | Guide p.112 | own (gap check)
+Q: Which items may extend up to 10 cm beyond the side of a vehicle without counting in its overall width?
+A) Cargo
+B) Items like clearance lights, ladders, glad hands, load securing devices and DG placards
+C) Side mirrors up to 50 cm
+D) Anything bolted on
+ANSWER: B
+WHY: Anti-spray devices, load securing devices, ladders, DG placards, glad hands, connectors and clearance lights may stick out up to 10 cm.
+
+[C05-044b] Chapter 5 | Guide p.112 | variant of C05-044
+Q: A vehicle hauling loose hay or straw can be loaded to what overall width?
+A) 2.6 m
+B) 3.1 m
+C) 3.5 m
+D) 4.4 m
+ANSWER: B
+WHY: Loose hay, straw or fodder can be loaded to 3.1 m overall width.
+
+[C05-044c] Chapter 5 | Guide p.112 | variant of C05-044
+Q: Your load is oversize. Where must your side mirrors be?
+A) Folded in
+B) Always extending beyond the load, so you can see behind
+C) Removed
+D) Even with the load
+ANSWER: B
+WHY: Side mirrors must always extend beyond your load, even when it's oversize.
+
+[C05-045] Chapter 5 | Guide p.115 | own (gap check)
+Q: How far from the oversize vehicle must a pilot car travel?
+A) 10 to 50 m
+B) 100 to 500 m, in front or behind
+C) 1 to 2 km
+D) Right beside it
+ANSWER: B
+WHY: A pilot car must travel between 100 and 500 m behind or in front of the oversize vehicle.
+
+[C05-046] Chapter 5 | Guide p.111 | own (gap check)
+Q: Do Ministry of Transportation signs limiting dimensions or weight apply if you hold a permit?
+A) No, a permit overrides them
+B) Yes, obey them regardless of your licence or permit
+C) Only in summer
+D) Only to Class 1
+ANSWER: B
+WHY: Obey all signs limiting dimensions or weight regardless of the licence or permit you carry. Temporary weight restrictions may be posted at times of year.
+
+======================================================================
+CHAPTER 7: HOURS OF SERVICE
+======================================================================
+
+[C07-001] Chapter 7 | Guide p.133 | guide review Q1
+Q: Why do hours-of-service rules exist?
+A) To reduce fatigue so drivers stay alert and safe
+B) To protect cargo
+C) To reduce road wear
+D) To limit fuel use
+ANSWER: A
+WHY: The rules limit driving and on-duty time to prevent fatigued driving.
+
+[C07-002] Chapter 7 | Guide p.134 | guide review Q4
+Q: Under B.C. hours-of-service rules, what is the maximum driving time in a day?
+A) 13 hours
+B) 11 hours
+C) 10 hours
+D) 16 hours
+ANSWER: A
+WHY: 13 hours driving, 14 hours on duty, and no driving after 16 hours have passed in a work shift.
+
+[C07-003] Chapter 7 | Guide p.134 | guide review Q5
+Q: How much off-duty time must a driver take each day?
+A) 12 hours
+B) 10 hours
+C) 6 hours
+D) 8 hours
+ANSWER: B
+WHY: At least 10 hours off duty per day. Two of those hours can be outside the 8-hour block, in periods of 30 minutes or more.
+
+[C07-004] Chapter 7 | Guide p.135 | guide review Q6
+Q: Under Cycle 1, how many on-duty hours are allowed in 7 days?
+A) 70
+B) 120
+C) 60
+D) 80
+ANSWER: A
+WHY: Cycle 1 is 70 hours in 7 days. Cycle 2 is 120 hours in 14 days.
+
+[C07-005] Chapter 7 | Guide p.136 | guide review Q7
+Q: What is the off-duty period that resets Cycle 1?
+A) 48 hours
+B) 36 hours
+C) 24 hours
+D) 72 hours
+ANSWER: B
+WHY: 36 consecutive hours off resets Cycle 1; Cycle 2 takes 72 hours.
+
+[C07-006] Chapter 7 | Guide p.136 | guide review Q2
+Q: Can you count rest in a reclining passenger seat as sleeper berth time?
+A) Only for team drivers
+B) Yes
+C) Only on trips over 500 km
+D) No
+ANSWER: D
+WHY: A reclining seat or a back seat is not a sleeper berth.
+
+[C07-007] Chapter 7 | Guide p.140 | guide review Q12
+Q: A driver exceeds the hours-of-service limits. What happens?
+A) The driver is placed out of service; another driver can take the vehicle
+B) The vehicle is impounded
+C) Nothing until the cycle ends
+D) Only a warning is given
+ANSWER: A
+WHY: A peace officer can order you out of service. Only you are out of service, not the vehicle.
+
+[C07-008] Chapter 7 | Guide p.140 | guide review Q11
+Q: Within how many days must records of duty status be submitted to the carrier?
+A) 7
+B) 14
+C) 20
+D) 30
+ANSWER: C
+WHY: Submit within 20 days. Carry today's record plus the previous 14 days.
+
+[C07-009] Chapter 7 | Guide p.133 | own (gap check)
+Q: Which vehicles are included in the National Safety Code program?
+A) Only tractor-trailers
+B) Commercial vehicles licensed over 5,000 kg GVW, Passenger Transportation Act vehicles, and vehicles seating 10 or more plus the driver
+C) All vehicles over 11,794 kg
+D) Only vehicles crossing provincial borders
+ANSWER: B
+WHY: NSC covers commercial vehicles over 5,000 kg licensed GVW, taxis, buses and limousines, and vehicles seating 10+ passengers plus the driver.
+
+[C07-010] Chapter 7 | Guide p.134 | own (gap check)
+Q: Which of these counts as ON-duty time?
+A) Time in the sleeper berth
+B) Waiting at a weigh scale or customs for the vehicle or load to be checked
+C) Time on a ferry when you're not working
+D) Driving the truck for personal use within the exemption
+ANSWER: B
+WHY: Waiting at customs, a scale or for a peace officer is on duty. So are inspecting, loading, fuelling, repairs and waiting along the route after a crash.
+
+[C07-010b] Chapter 7 | Guide p.134 | variant of C07-010
+Q: Is time spent on a ferry on-duty time?
+A) Always
+B) No, unless you're working (for example, a bus driver selling tickets)
+C) Only on overnight ferries
+D) Only for team drivers
+ANSWER: B
+WHY: On-duty time doesn't include time spent on a ferry unless you're working.
+
+[C07-010c] Chapter 7 | Guide p.134 | variant of C07-010
+Q: You ride as a passenger to where you'll start driving. When is that on-duty time?
+A) Never
+B) When the carrier asked you to make the trip AND you didn't have 8 consecutive hours off duty just before you began driving
+C) Always
+D) Only if it's over 2 hours
+ANSWER: B
+WHY: Both conditions must apply.
+
+[C07-011] Chapter 7 | Guide p.134 | own (gap check)
+Q: In a day, after how many hours on duty may you no longer drive?
+A) 12
+B) 13
+C) 14
+D) 16
+ANSWER: C
+WHY: Daily limits: at least 10 hours off, no more than 13 hours driving, no driving after 14 hours on duty.
+
+[C07-011b] Chapter 7 | Guide p.134 | variant of C07-011
+Q: The 10 daily off-duty hours include 8 consecutive hours. How may the other off-duty time be taken?
+A) In blocks of 30 minutes or more, including at least 2 hours not part of the 8-hour block
+B) In blocks of 5 minutes
+C) All at once only
+D) It must be taken in the sleeper berth
+ANSWER: A
+WHY: Off-duty time beyond the 8 consecutive hours may be taken in blocks of 30 minutes or more, and at least 2 hours must be outside the 8-hour block.
+
+[C07-011c] Chapter 7 | Guide p.134 | variant of C07-011
+Q: Regardless of cycle, how often must every driver take 24 consecutive hours off duty?
+A) Every 7 days
+B) Every 14 days
+C) Every 30 days
+D) Only to reset a cycle
+ANSWER: B
+WHY: All drivers must take 24 consecutive hours off duty every 14 days.
+
+[C07-012] Chapter 7 | Guide p.135 | own (gap check)
+Q: What is a work shift, and what's its limit?
+A) Any 24-hour period; no driving after 13 hours
+B) The elapsed time between two off-duty periods of at least 8 consecutive hours; no driving after 16 hours elapsed
+C) The time from first to last delivery; 12 hours
+D) A carrier-chosen period; 14 hours
+ANSWER: B
+WHY: No driving after 16 hours of elapsed time until you take at least 8 consecutive hours off. Each 8-hour-plus off period resets the shift.
+
+[C07-013] Chapter 7 | Guide p.136 | guide review Q6
+Q: What's the on-duty limit in Cycle 2?
+A) 70 hours in 7 days
+B) 120 hours in 14 days, with 24 consecutive hours off before reaching 70 hours on duty
+C) 80 hours in 8 days
+D) 120 hours in 7 days
+ANSWER: B
+WHY: Cycle 2: no driving after 120 hours in 14 days, and 24 consecutive hours off duty before accumulating 70 hours.
+
+[C07-013b] Chapter 7 | Guide p.136 | guide review Q9
+Q: How many consecutive hours off duty reset Cycle 2?
+A) 24
+B) 36
+C) 48
+D) 72
+ANSWER: D
+WHY: 36 consecutive hours off resets Cycle 1; 72 consecutive hours off resets Cycle 2.
+
+[C07-014] Chapter 7 | Guide p.136 | own (gap check)
+Q: You may defer up to how many hours of your daily off-duty time to the next day?
+A) 1 hour
+B) 2 hours
+C) 4 hours
+D) None
+ANSWER: B
+WHY: Up to 2 hours, if they're not part of the 8 consecutive hours, are added to the next day's 8-hour rest, and you mark 'Day 1' and 'Day 2' on your RODS.
+
+[C07-015] Chapter 7 | Guide p.137 | own (gap check)
+Q: A SINGLE driver using a sleeper berth splits off-duty time into two periods. What are the rules?
+A) Neither period under 2 hours, and at least 10 hours total off duty
+B) Neither period under 4 hours, at least 8 hours together
+C) Two 5-hour periods exactly
+D) Splitting isn't allowed
+ANSWER: A
+WHY: Single drivers: neither period less than 2 hours, total off-duty at least 10 hours.
+
+[C07-015b] Chapter 7 | Guide p.137 | variant of C07-015
+Q: TEAM drivers using a sleeper berth may split off-duty time into two periods if:
+A) Neither is less than 2 hours
+B) Neither is less than 4 hours, the two total at least 8 hours, and total off-duty is at least 10 hours
+C) Both are exactly 5 hours
+D) Team drivers can't split
+ANSWER: B
+WHY: Team drivers: each period at least 4 hours, the two at least 8 together, and 10 hours total off duty.
+
+[C07-016] Chapter 7 | Guide p.138 | own (gap check)
+Q: Driving a commercial vehicle for personal use isn't on-duty time if, among other conditions, you drive no more than:
+A) 25 km a day
+B) 75 km a day
+C) 160 km a day
+D) 250 km a day
+ANSWER: B
+WHY: Unloaded, no trailer, not on carrier business, max 75 km a day, odometer readings recorded in your RODS, and not under an out-of-service declaration.
+
+[C07-017] Chapter 7 | Guide p.138 | own (gap check)
+Q: As of August 1, 2023, what must most carriers equip their commercial vehicles with?
+A) A paper log book only
+B) An electronic logging device (ELD)
+C) A dash camera
+D) A speed limiter
+ANSWER: B
+WHY: ELDs are required as of August 1, 2023, unless exempted (for example, local driving hours). It must be mounted in a fixed position visible to the driver.
+
+[C07-017b] Chapter 7 | Guide p.139 | variant of C07-017
+Q: Your ELD malfunctions. What happens?
+A) You must stop driving until it's fixed
+B) Notify the carrier when parked; the carrier must repair or replace it within 14 days, and you may use another form of RODS meanwhile
+C) You keep no records until it's fixed
+D) Call the police
+ANSWER: B
+WHY: Notify the carrier as soon as the vehicle is parked. Repair or replace within 14 days (or at the end of a longer trip). Use an alternate RODS meanwhile.
+
+[C07-017c] Chapter 7 | Guide p.139 | variant of C07-017
+Q: When must you certify the accuracy of your RODS?
+A) At the end of the week
+B) Immediately after recording the last entry for the day
+C) When the carrier asks
+D) Within 20 days
+ANSWER: B
+WHY: Certify immediately after the last entry for a day. A driver must not use more than one ELD at the same time.
+
+[C07-018] Chapter 7 | Guide p.140 | own (gap check)
+Q: On your RODS, the totals for each duty status must add up to:
+A) 12 hours
+B) 14 hours
+C) 24 hours
+D) Your driving time
+ANSWER: C
+WHY: Total hours in on duty, off duty, driving and sleeper berth must equal 24.
+
+[C07-018b] Chapter 7 | Guide p.140 | variant of C07-018
+Q: Which RODS must you keep in your possession?
+A) Only today's
+B) Today's (updated to your last duty-status change) and the previous 14 days, plus supporting records
+C) The last 30 days
+D) None; the carrier keeps them
+ANSWER: B
+WHY: Keep RODS for the present day and previous 14 days (24 days on oilwell service hours) and supporting records from the trip.
+
+[C07-018c] Chapter 7 | Guide p.140 | variant of C07-018
+Q: A peace officer orders you out of service for exceeding your cycle hours. Who is out of service?
+A) The vehicle
+B) Only you, not the vehicle
+C) You and the vehicle
+D) The carrier
+ANSWER: B
+WHY: Only the driver is out of service, not the vehicle.
+
+[C07-019] Chapter 7 | Guide p.141 | own (gap check)
+Q: A peace officer asks to see your RODS. What supporting records might you also need to show?
+A) Your tax return
+B) Bills of lading, shipping documents, fuel receipts and accommodation receipts
+C) Your licence history
+D) None
+ANSWER: B
+WHY: You must present your RODS and supporting records when asked.
+
+[C07-020] Chapter 7 | Guide p.142 | own (gap check)
+Q: You're exempt from RODS and an ELD if, among other conditions, you stay within what radius of your home terminal?
+A) 50 km
+B) 100 km
+C) 160 km
+D) 250 km
+ANSWER: C
+WHY: Within 160 km, taking 10 hours off a day, returning to the home terminal daily for at least 10 consecutive hours off, with no deferral. The carrier keeps time records for at least 6 months.
+
+[C07-021] Chapter 7 | Guide p.142 | own (gap check)
+Q: North of the 60th parallel (Yukon, NWT, Nunavut), what are the daily limits?
+A) 13 hours driving, 14 on duty
+B) 15 hours driving, no driving after 18 hours on duty
+C) 11 hours driving, 14 on duty
+D) No limits
+ANSWER: B
+WHY: Up to 15 hours driving, no driving after 18 hours on duty, then 8 consecutive hours off. Cycle 1 there is 80 hours in 7 days.
+
+[C07-022] Chapter 7 | Guide p.143 | own (gap check)
+Q: Driving in the U.S., how many hours may you drive after 10 hours off duty?
+A) 10
+B) 11
+C) 13
+D) 15
+ANSWER: B
+WHY: U.S.: 11 hours driving after 10 off; no driving beyond the 14th hour after coming on duty; 60 h/7 days or 70 h/8 days; restart after 34 hours off.
+
+[C07-022b] Chapter 7 | Guide p.143 | variant of C07-022
+Q: A B.C. driver may NOT operate a commercial vehicle in the U.S. if they:
+A) Wear glasses
+B) Have a history of epilepsy, insulin-controlled diabetes, or don't meet U.S. hearing standards
+C) Are over 65
+D) Have a Class 3 licence
+ANSWER: B
+WHY: Those three conditions bar a B.C. driver from operating a commercial vehicle in the U.S. You'll also be in your employer's drug and alcohol testing program.
+
+======================================================================
+CHAPTER 10: PRE-TRIP AND TRIP INSPECTIONS
+======================================================================
+
+[C10-001] Chapter 10 | Guide p.201 | guide review Q1
+Q: Why must drivers complete a trip inspection report?
+A) To track mileage for pay
+B) To record any defects that may affect safe operation, or state that none were found
+C) Only for insurance
+D) For fuel tax records
+ANSWER: B
+WHY: The report lists defects that may affect safe operation (or says none were found), is signed, dated, and completed before the first trip of the day.
+
+[C10-002] Chapter 10 | Guide p.201 | guide review Q2
+Q: Two drivers share a vehicle. When must BOTH sign the trip inspection report?
+A) Only on trips over one day
+B) Never
+C) Only when they disagree about the defects to report
+D) Always
+ANSWER: C
+WHY: One signature is enough if they agree. If they disagree, all drivers sign and describe the disagreement.
+
+[C10-003] Chapter 10 | Guide p.232 | guide review Q3
+Q: When must you do a pre-hill inspection?
+A) Before every hill
+B) Only in winter
+C) Only with air brakes
+D) Where signs before a steep or long downgrade direct you to stop and check your brakes
+ANSWER: D
+WHY: At posted pullouts before steep or long downgrades, stop and inspect the brakes and load security. You can be fined for not stopping.
+
+[C10-004] Chapter 10 | Guide p.200 | guide review Q4
+Q: After loading, within what distance must you re-check your cargo securement?
+A) 20 km
+B) 80 km
+C) 240 km
+D) 160 km
+ANSWER: B
+WHY: Within 80 km of loading, then at the earliest of a duty status change, 3 hours of driving or 240 km.
+
+[C10-004b] Chapter 10 | Guide p.200 | variant of C10-004
+Q: After the first check, how often must you re-inspect cargo securement during a trip?
+A) Once a day
+B) At the earliest of a change in duty status, 3 hours of driving, or 240 km
+C) Every 100 km
+D) Only at weigh scales
+ANSWER: B
+WHY: The earliest of those three triggers.
+
+[C10-005] Chapter 10 | Guide p.199 | guide review Q5
+Q: Regardless of company maintenance policy, who is responsible for making sure the brakes work before the vehicle is driven?
+A) The vehicle owner only
+B) The mechanic
+C) The dispatcher
+D) The driver
+ANSWER: D
+WHY: It's the driver's responsibility to ensure the safety features work. Drivers and carriers share responsibility for inspections being done.
+
+[C10-006] Chapter 10 | Guide p.200 | guide review Q6
+Q: What's an advantage of a regular pre-trip inspection?
+A) It replaces scheduled maintenance
+B) It can prevent costly delays on the road and reduce crashes caused by mechanical failure
+C) It's only needed for the road test
+D) It speeds up the trip
+ANSWER: B
+WHY: Taking time for pre-trip inspections prevents en route delays and mechanical-failure crashes.
+
+[C10-007] Chapter 10 | Guide p.233 | guide review Q7
+Q: A sign requires trucks to stop and check brakes. Must you stop?
+A) Only at night
+B) Yes; commercial vehicles must stop where posted
+C) Only if your brakes feel weak
+D) Only if you're loaded
+ANSWER: B
+WHY: Commercial vehicles must stop at posted pullouts. Only heavy non-commercial vehicles like motorhomes are exempt (they may still use them).
+
+[C10-008] Chapter 10 | Guide p.200 | guide review Q8
+Q: When must commercial vehicles under the National Safety Code be inspected?
+A) Before first use each day (pre-trip) and after the final trip of the day (post-trip)
+B) Once a month
+C) Only before long trips
+D) Once a week
+ANSWER: A
+WHY: Pre-trip before use each day, post-trip at the end of the day's final trip, plus en route checks.
+
+[C10-009] Chapter 10 | Guide p.200 | own
+Q: Which of these vehicles must complete daily written inspection reports?
+A) A passenger car
+B) A two-axle truck licensed at 10,000 kg
+C) A truck towing a trailer with a licensed GVW over 8,200 kg
+D) Any pickup towing a trailer
+ANSWER: C
+WHY: Includes two-axle trucks over 14,600 kg licensed GVW and trucks towing trailers licensed over 8,200 kg.
+
+[C10-010] Chapter 10 | Guide p.201 | own
+Q: You hook up a different trailer during the day. What about its trip inspection report?
+A) Get and carry that trailer's report for the day; if none exists, complete one
+B) Your truck's report covers it
+C) No report needed for the rest of the day
+D) Only the dispatcher needs it
+ANSWER: A
+WHY: You must obtain and carry that trailer's report for the day, or complete one.
+
+[C10-011] Chapter 10 | Guide p.233 | own
+Q: When doing an en route walk-around, which direction should you walk?
+A) Counterclockwise, so you face oncoming traffic
+B) Only around the trailer
+C) It doesn't matter
+D) Clockwise
+ANSWER: A
+WHY: Walk counterclockwise so you're facing oncoming traffic.
+
+[C10-012] Chapter 10 | Guide p.204 | own (road test)
+Q: Before you start the pre-trip inspection, what three things should you do?
+A) Set the parking brakes, shut off the engine, block the wheels
+B) Release the brakes, start the engine, honk
+C) Unhook the trailer, check the oil, fill the tank
+D) Start the engine, turn on lights, open the hood
+ANSWER: A
+WHY: Set the parking brakes, shut off the engine and block the wheels before you begin.
+
+[C10-013] Chapter 10 | Guide p.199 | own (gap check)
+Q: You're taking a road test for a commercial licence or heavy trailer endorsement. What's part of it?
+A) Only the drive
+B) A pre-trip inspection (plus an air brake pre-trip if the vehicle has air brakes)
+C) A written test only
+D) A mechanic's inspection
+ANSWER: B
+WHY: You conduct a pre-trip inspection as part of the road test. With air brakes, you also inspect the air brake system.
+
+[C10-014] Chapter 10 | Guide p.200 | own (gap check)
+Q: Under the NSC, when must commercial vehicles be inspected each day?
+A) Only before the first trip
+B) Before they're used (pre-trip) and at the end of the final trip of the day (post-trip)
+C) Once a week
+D) Only after a crash
+ANSWER: B
+WHY: Pre-trip before use each day and post-trip at the end of the final trip. Driver and carrier share responsibility.
+
+[C10-014b] Chapter 10 | Guide p.200 | variant of C10-014
+Q: What can happen if you fail to carry a trip inspection report, or operate an unsafe vehicle?
+A) Nothing
+B) You may be fined, and an unsafe vehicle may be placed out of service
+C) Only a warning
+D) Your licence is cancelled
+ANSWER: B
+WHY: You may be fined for not carrying a trip inspection report. An unsafe vehicle can also be placed out of service.
+
+[C10-014c] Chapter 10 | Guide p.200 | variant of C10-014
+Q: When don't you have to inspect your cargo en route?
+A) When you're running late
+B) When it's sealed and you've been ordered not to inspect it, or it's inaccessible
+C) When it's under a tarp
+D) Never; you always must
+ANSWER: B
+WHY: Sealed cargo you've been ordered not to open, or inaccessible cargo, is exempt. Record cargo securement inspections on your daily logs.
+
+[C10-015] Chapter 10 | Guide p.201 | own (gap check)
+Q: What must every written trip inspection report include?
+A) Only the date
+B) Plate or unit numbers, defects found (or a statement of none), the date, and the signature of the person reporting
+C) The driver's hours
+D) The fuel used
+ANSWER: B
+WHY: Plate or unit numbers, defects that may affect safe operation (or "no defect"), date, signature, done before the first trip of the day.
+
+[C10-015b] Chapter 10 | Guide p.201 | variant of C10-015
+Q: A trip lasts several days. When must new inspection reports be done?
+A) Only on day one
+B) No later than the first rest stop of each following day
+C) Every 240 km
+D) At the end of the trip
+ANSWER: B
+WHY: On multi-day trips, complete a new report no later than the first rest stop each subsequent day.
+
+[C10-015c] Chapter 10 | Guide p.201 | variant of C10-015
+Q: For each defect recorded, what must the report state?
+A) Who caused it
+B) That the defect has been corrected, or that no correction is necessary
+C) The repair cost
+D) Nothing more
+ANSWER: B
+WHY: Each defect is marked corrected, or as not needing correction for safe operation.
+
+[C10-015d] Chapter 10 | Guide p.201 | variant of C10-015
+Q: Within how long must trip inspection reports be given to the carrier?
+A) 24 hours
+B) 7 days
+C) 14 days
+D) 20 days
+ANSWER: D
+WHY: All trip inspection reports must be given to the carrier within 20 days.
+
+[C10-016] Chapter 10 | Guide p.202 | own (gap check)
+Q: A defect doesn't affect safe operation. What may you do?
+A) Ignore it
+B) Let the repair wait, but record it and note it doesn't need immediate repair
+C) Fix it before moving, always
+D) Report it only verbally
+ANSWER: B
+WHY: Repairs may wait, but the defect must be recorded and marked as not needing immediate repair.
+
+[C10-016b] Chapter 10 | Guide p.202 | own (gap check)
+Q: Your vehicle has low ground clearance or air suspension and you can't safely reach some parts. What then?
+A) Skip them permanently
+B) Have a mechanic check them as part of regular preventive maintenance
+C) Crawl under with the engine running
+D) Lift the truck with a jack
+ANSWER: B
+WHY: Components you can't safely inspect should be checked by a mechanic as part of preventive maintenance.
+
+[C10-017] Chapter 10 | Guide p.201 | own (gap check)
+Q: Which tools does the guide suggest bringing for a pre-trip inspection?
+A) Just your eyes
+B) Flashlight, tire pressure gauge, chalk and ruler, a pry tool, a wrench and a watch
+C) A creeper and an impact gun
+D) A laptop
+ANSWER: B
+WHY: Flashlight, tire gauge, chalk/marker and ruler for pushrod stroke, a pry tool, wrench and a timer. Wear sturdy clothing, a hard hat and eye protection.
+
+[C10-018] Chapter 10 | Guide p.203 | own (gap check)
+Q: What's the final step of the pre-trip inspection?
+A) Check the documents
+B) Pull ahead slowly to check brake and steering response
+C) Drain the reservoirs
+D) Sign the report
+ANSWER: B
+WHY: Inspections go under the hood, circle check, in cab, and finally pulling ahead slowly to check brakes and steering.
+
+[C10-018b] Chapter 10 | Guide p.203 | variant of C10-018
+Q: Does the pre-trip have to be done in a set order?
+A) Yes, exactly as printed
+B) No, but do it in the same order every time so you don't miss items
+C) Only on the road test
+D) Start with the lights, always
+ANSWER: B
+WHY: Any order is allowed, but a consistent habit avoids missed items.
+
+[C10-019] Chapter 10 | Guide p.214 | own (gap check)
+Q: You should be able to complete a Class 3 single-unit truck pre-trip inspection in under:
+A) 15 minutes
+B) 30 minutes
+C) 45 minutes
+D) 60 minutes
+ANSWER: B
+WHY: Class 3: under 30 minutes. Class 1: under 45 minutes. With air brakes and manual slack adjusters, you also demonstrate a brake adjustment.
+
+[C10-019b] Chapter 10 | Guide p.204 | variant of C10-019
+Q: For a heavy trailer endorsement (code 20) road test, which pre-trip do you follow?
+A) The Class 3 pre-trip only
+B) The Class 1 pre-trip, deleting the air brake steps
+C) The Class 5 pre-trip
+D) There's no pre-trip
+ANSWER: B
+WHY: Code 20 follows the Class 1 pre-trip without the air brake inspection steps.
+
+[C10-019c] Chapter 10 | Guide p.204 | variant of C10-019
+Q: During the pre-trip on your road test, what should you do as you check each item?
+A) Stay silent
+B) Point to or touch it and tell the examiner what you're looking for
+C) Write it down only
+D) Photograph it
+ANSWER: B
+WHY: Point or touch and say what you're checking, e.g. "front clearance lights work, lenses clean, not cracked, correct colour". Assume the vehicle hasn't been driven that day.
+
+[C10-020] Chapter 10 | Guide p.205 | own (gap check)
+Q: Why look under the vehicle as you walk up to it?
+A) To find your keys
+B) Leaks and body damage are often easier to spot on approach than right beside it
+C) To check tire pressure
+D) It's not necessary
+ANSWER: B
+WHY: Look for leaks as you approach. Also remove the ignition keys so nobody moves the vehicle while you're underneath.
+
+[C10-020b] Chapter 10 | Guide p.205 | variant of C10-020
+Q: Rust streaks around wheel nuts may indicate:
+A) Normal wear
+B) Loose wheel nuts
+C) A brake leak
+D) Low tire pressure
+ANSWER: B
+WHY: Rust streaks may mean loose wheel nuts. On spoke wheels, shiny areas at clamps may mean rim slippage.
+
+[C10-020c] Chapter 10 | Guide p.205 | variant of C10-020
+Q: How often should air reservoirs be drained?
+A) Weekly
+B) Daily
+C) Monthly
+D) Only when water is visible
+ANSWER: B
+WHY: All reservoirs should be drained daily. On the road test you only need to drain the supply reservoir.
+
+[C10-021] Chapter 10 | Guide p.206 | own (gap check)
+Q: A peace officer may put the vehicle out of service if drum brake linings are thinner than:
+A) 1/8 inch (3.2 mm)
+B) 1/4 inch (6.4 mm)
+C) 1/2 inch (12.7 mm)
+D) 1 inch
+ANSWER: B
+WHY: Drum linings under 1/4 inch (6.4 mm), or air disc pads under 1/8 inch (3.2 mm).
+
+[C10-022] Chapter 10 | Guide p.208 | own (gap check)
+Q: In the air brake test, the low-air warning must activate at or above:
+A) 40 p.s.i. (276 kPa)
+B) 60 p.s.i. (414 kPa)
+C) 80 p.s.i. (552 kPa)
+D) 100 p.s.i. (690 kPa)
+ANSWER: B
+WHY: Low-air warning at or above 60 p.s.i.; governor cut-in before pressure falls below 80 p.s.i.; compressor cut-out between 105 and 135 p.s.i.
+
+[C10-022b] Chapter 10 | Guide p.208 | variant of C10-022
+Q: At a fast idle, air pressure must build from 50 to 90 p.s.i. within:
+A) 1 minute
+B) 3 minutes
+C) 5 minutes
+D) 10 minutes
+ANSWER: B
+WHY: 50 to 90 p.s.i. (345 to 620 kPa) within three minutes at 1,000 to 1,200 r.p.m.
+
+[C10-023] Chapter 10 | Guide p.209 | own (gap check)
+Q: What does the guide list as typical emergency equipment on a commercial vehicle?
+A) A spare battery and jumper cables
+B) Flags or flares, a first aid kit and a fire extinguisher
+C) A shovel and sand
+D) A tow strap
+ANSWER: B
+WHY: Flags or flares, a first aid kit and a fire extinguisher. Check the extinguisher's date is valid.
+
+[C10-023b] Chapter 10 | Guide p.209 | variant of C10-023
+Q: Why carry a rag on the lights circle check?
+A) To check oil
+B) To wipe the lenses and clean reflective tape so it's visible
+C) For your hands only
+D) To mark tires
+ANSWER: B
+WHY: Wipe lenses as you check the lights and clean reflective tape so other road users can see it.
+
+[C10-024] Chapter 10 | Guide p.233 | own (gap check)
+Q: At a pre-hill brake check, must you check pushrod travel if you have automatic slack adjusters?
+A) No
+B) Yes, even with automatic slack adjusters
+C) Only in winter
+D) Only on trailers
+ANSWER: B
+WHY: Check compressor pressure, no audible leaks, lines secure, drums and hubs not overheated, and pushrod travel, even with automatic adjusters.
+
+[C10-024b] Chapter 10 | Guide p.233 | variant of C10-024
+Q: Your vehicle has hydraulic brakes. Before going down a hill, what do you check?
+A) Air pressure
+B) Adequate pedal reserve, drums not overheated, no hydraulic fluid leaks
+C) Pushrod travel
+D) Nothing
+ANSWER: B
+WHY: Hydraulic brakes: pedal reserve, drum temperature, and no fluid leaks.
+
+[C10-024c] Chapter 10 | Guide p.233 | variant of C10-024
+Q: How can you keep track of your brakes while driving (in-service checks)?
+A) Only at stops
+B) Check the air gauges often, watch for the low-air warning, and feel the brake response
+C) Listen to the radio
+D) Count the brake applications
+ANSWER: B
+WHY: Check air gauges frequently, check the low-air warning, and feel brake response when you apply them.
+
+[C10-025] Chapter 10 | Guide p.234 | own (gap check)
+Q: On an en route check, a hub is smoking or too hot to touch. What should you do?
+A) Keep driving to cool it
+B) Don't continue driving
+C) Pour water on it and go
+D) Ignore it if the tire is fine
+ANSWER: B
+WHY: Don't keep driving with smoke from an oil-filled hub or a hub too hot to touch.
+
+[C10-025b] Chapter 10 | Guide p.234 | variant of C10-025
+Q: Can the post-trip inspection report be added to that day's pre-trip report?
+A) No, it must be a separate book
+B) Yes, for the same vehicle
+C) Only if no defects
+D) Only on weekends
+ANSWER: B
+WHY: Inspect at the end of the final trip and note any defects. The post-trip report may be added to that day's pre-trip report for the same vehicle.
+
+[C10-026] Chapter 10 | Guide p.235 | own (gap check)
+Q: Commercial trailers of what overall width or more must have reflective markings to the rear and sides?
+A) 1.5 m
+B) 2.05 m
+C) 2.6 m
+D) 3.1 m
+ANSWER: B
+WHY: Trailers 2.05 m wide or more need rear and side reflective markings.
+
+======================================================================
+CHAPTER 11: SIGNS, SIGNALS AND ROAD MARKINGS
+======================================================================
+
+[C11-001] Chapter 11 | Guide p.245 | guide review Q2
+Q: What does a flashing green light mean in B.C.?
+A) Stop, then go
+B) The light is about to turn red
+C) Pedestrian-controlled light; go only if the intersection is clear
+D) Advance left turn
+ANSWER: C
+WHY: Flashing green is a pedestrian-controlled light. Go only if the intersection is clear.
+
+[C11-002] Chapter 11 | Guide p.245 | guide review Q2
+Q: What must you do at a flashing red light?
+A) Go if the intersection is clear
+B) Slow down and proceed with caution
+C) Stop, then continue only when it's safe
+D) Yield only to pedestrians
+ANSWER: C
+WHY: Treat it like a stop sign.
+
+[C11-003] Chapter 11 | Guide p.245 | guide review Q2
+Q: What does a flashing yellow light mean?
+A) Slow down and proceed with caution
+B) The light is about to turn green
+C) Stop
+D) Left turns only
+ANSWER: A
+WHY: Slow down and proceed with caution.
+
+[C11-004] Chapter 11 | Guide p.245 | guide review Q2
+Q: The light turns steady yellow as you approach. What should you do?
+A) Ignore it
+B) Slow down and stop before the intersection unless you can't stop safely in time
+C) Stop immediately, even in the intersection
+D) Speed up to clear the intersection
+ANSWER: B
+WHY: Stop unless you can't safely stop in time.
+
+[C11-005] Chapter 11 | Guide p.245 | guide review Q3
+Q: You see a flashing green arrow with a steady red light. What does it mean?
+A) Stop and wait
+B) Left turn allowed; through traffic must stop for the red light
+C) Everyone may go
+D) Right turn only
+ANSWER: B
+WHY: The arrow allows the turn; through traffic stops.
+
+[C11-006] Chapter 11 | Guide p.237 | guide review Q1
+Q: What colour are school zone signs?
+A) Fluorescent yellow-green
+B) White
+C) Orange
+D) Yellow
+ANSWER: A
+WHY: School zone signs are fluorescent yellow-green.
+
+[C11-007] Chapter 11 | Guide p.240 | guide review Q5
+Q: What is the difference between a lane-use sign and a turn-control sign?
+A) None
+B) Lane-use signs show what each lane may do and are above or beside the lane before the intersection; turn-control signs are directly above the intersection
+C) Lane-use signs are only for trucks
+D) Turn-control signs are only at night
+ANSWER: B
+WHY: Lane-use signs are mounted before the intersection; turn-control signs hang directly above it. Both must be obeyed.
+
+[C11-008] Chapter 11 | Guide p.246 | guide review Q7
+Q: According to the guide, may you pass where the centre is marked with a single yellow line?
+A) Only at night
+B) Never
+C) Only on the right
+D) Yes, with extra caution
+ANSWER: D
+WHY: A single yellow line allows passing with extra caution. A double solid line means no passing.
+
+[C11-008b] Chapter 11 | Guide p.246 | variant of C11-008
+Q: There's a broken line and a solid line. When may you pass?
+A) Any time
+B) Never
+C) When the solid line is on your side
+D) When it's safe and the broken line is on your side
+ANSWER: D
+WHY: Pass only when safe and the broken line is on your side.
+
+[C11-009] Chapter 11 | Guide p.247 | guide review Q8/Q9
+Q: What colour are lines that separate lanes moving in the SAME direction?
+A) Orange
+B) Blue
+C) Yellow
+D) White
+ANSWER: D
+WHY: White separates same-direction lanes; yellow divides opposite-direction traffic.
+
+[C11-010] Chapter 11 | Guide p.247 | own
+Q: What does a solid white line between lanes mean?
+A) Passing zone
+B) Do not change lanes
+C) Lane changes allowed when safe
+D) Bus lane
+ANSWER: B
+WHY: Solid white: don't change lanes. Broken white: you may change lanes when safe.
+
+[C11-011] Chapter 11 | Guide p.237 | own (gap check)
+Q: What are the three ways to read a sign?
+A) Size, height and location
+B) Shape, colour and the message printed on it
+C) Colour, distance and speed
+D) Material, shape and size
+ANSWER: B
+WHY: Shape, colour and message. Knowing these helps you work out signs you haven't seen before.
+
+[C11-012] Chapter 11 | Guide p.238 | own (gap check)
+Q: Is it an offence to disregard a regulatory sign?
+A) No, they're advice
+B) Yes, under the B.C. Motor Vehicle Act
+C) Only for commercial vehicles
+D) Only at night
+ANSWER: B
+WHY: Regulatory signs tell you about laws. Disregarding them is an offence under the Motor Vehicle Act.
+
+[C11-012b] Chapter 11 | Guide p.238 | variant of C11-012
+Q: What does a posted maximum speed limit sign mean?
+A) The speed to drive in all conditions
+B) The maximum legal speed when the road is bare and dry and visibility is good
+C) The minimum speed
+D) The truck speed only
+ANSWER: B
+WHY: The maximum is for bare, dry roads with good visibility. Slow down when conditions are worse.
+
+[C11-012c] Chapter 11 | Guide p.238 | variant of C11-012
+Q: A regulatory sign says slow traffic delaying 5 vehicles must use the pullout. You're the slow truck with 5 vehicles behind you. What do you do?
+A) Keep going
+B) Use the pullout
+C) Speed up
+D) Stop on the road
+ANSWER: B
+WHY: Slow vehicles delaying the stated number of vehicles must use the pullout.
+
+[C11-013] Chapter 11 | Guide p.239 | own (gap check)
+Q: You're in a lane with a lane-use sign showing "turn left only". Can you change lanes in the intersection?
+A) Yes, if it's clear
+B) No, you must follow the arrow and may not move into or out of a designated lane in the intersection
+C) Only for trucks
+D) Only on a green light
+ANSWER: B
+WHY: In a designated lane, follow the arrows. You can't move into or out of it while in the intersection.
+
+[C11-013b] Chapter 11 | Guide p.239 | own (gap check)
+Q: A playground zone 30 km/h limit is in effect:
+A) 8 a.m. to 5 p.m. on school days
+B) Every day from dawn to dusk
+C) Only when children are visible
+D) 24 hours a day
+ANSWER: B
+WHY: Playground zones: every day, dawn to dusk. A school zone with only a speed tab: 8 a.m. to 5 p.m. on school days.
+
+[C11-013c] Chapter 11 | Guide p.239 | variant of C11-013b
+Q: A pedestrian-activated crosswalk light is flashing. What should you do?
+A) Speed up to clear it
+B) Prepare to stop
+C) Sound your horn
+D) Ignore it if no one's visible
+ANSWER: B
+WHY: Prepare to stop if the light is flashing. At a school crosswalk, follow a crossing guard's directions.
+
+[C11-014] Chapter 11 | Guide p.240 | own (gap check)
+Q: How are reserved lanes marked on the road surface?
+A) A yellow X
+B) A white diamond
+C) A red stripe
+D) A green arrow
+ANSWER: B
+WHY: A white diamond marks reserved lanes, such as bus or HOV lanes. Signs over or beside the lane say who may use it.
+
+[C11-015] Chapter 11 | Guide p.241 | own (gap check)
+Q: What colour and shape are most warning signs?
+A) Red octagon
+B) Yellow diamond
+C) White rectangle
+D) Orange triangle
+ANSWER: B
+WHY: Most warning signs are yellow and diamond-shaped. They warn of possible hazards ahead.
+
+[C11-016] Chapter 11 | Guide p.242 | own (gap check)
+Q: Where are object markers mounted?
+A) On overhead gantries
+B) On obstructions
+C) On construction vehicles
+D) On railway gates
+ANSWER: B
+WHY: Object markers are mounted on obstructions. Pay special attention to them.
+
+[C11-016b] Chapter 11 | Guide p.242 | variant of C11-016
+Q: What does a recommended exit speed sign mean?
+A) The minimum speed on the ramp
+B) A suggested speed for the ramp; drive slower in poor conditions
+C) A legal maximum for cars only
+D) The speed for trucks only
+ANSWER: B
+WHY: It's a recommended speed. In poor conditions, drive slower.
+
+[C11-017] Chapter 11 | Guide p.243 | own (gap check)
+Q: In a construction zone, what does the guide tell you to do?
+A) Pass equipment quickly
+B) Obey traffic-control persons, travel within the posted speed, stay well back from equipment, and pass only when safe
+C) Follow the equipment closely
+D) Use the shoulder
+ANSWER: B
+WHY: Pay attention to construction signs and obey them and the traffic-control persons.
+
+[C11-018] Chapter 11 | Guide p.244 | own (gap check)
+Q: At a railway crossing with a gate, when may you proceed after a train passes?
+A) When the lights stop flashing
+B) Only when the gate is fully raised
+C) When the gate starts rising
+D) After counting to 10
+ANSWER: B
+WHY: Stay stopped until the gate is fully raised. You must always yield to trains.
+
+[C11-019] Chapter 11 | Guide p.244 | own (gap check)
+Q: The lane control signals over ALL lanes are flashing yellow. What should you do?
+A) Stop
+B) Slow down and proceed with caution
+C) Change lanes immediately
+D) Speed up
+ANSWER: B
+WHY: A flashing yellow X over a lane means move out of that lane into one with a green arrow. If all lanes are flashing yellow, slow down and proceed with caution.
+
+[C11-019b] Chapter 11 | Guide p.244 | variant of C11-019
+Q: A red X is lit over your lane. What does it mean?
+A) Drive in this lane
+B) Do not drive in this lane
+C) Lane ending in 1 km
+D) Toll lane
+ANSWER: B
+WHY: Red X: do not drive in this lane. Green arrow: drive in this lane.
+
+[C11-020] Chapter 11 | Guide p.245 | own (gap check)
+Q: At a steady red light, after a full stop, what may you do unless a sign forbids it?
+A) Nothing until green
+B) Turn right, or turn left onto a one-way street
+C) Go straight if clear
+D) Turn left onto any street
+ANSWER: B
+WHY: After a full stop on a steady red, you may turn right or left onto a one-way street, unless a sign forbids it.
+
+[C11-020b] Chapter 11 | Guide p.245 | variant of C11-020
+Q: A steady yellow arrow (advance left turn) comes on. What does it mean?
+A) Turn quickly before red
+B) The signal is about to change; slow down and stop before the intersection unless you can't safely stop in time
+C) Left turns are now allowed
+D) Pedestrians only
+ANSWER: B
+WHY: The advance left turn signal is about to change. Stop unless you can't safely stop in time.
+
+[C11-020c] Chapter 11 | Guide p.245 | variant of C11-020
+Q: A steady white rectangular light at an intersection means:
+A) All traffic may go
+B) Only buses may go on this signal (transit priority)
+C) Pedestrians may cross
+D) The light is broken
+ANSWER: B
+WHY: A transit priority signal: only buses may go.
+
+[C11-020d] Chapter 11 | Guide p.245 | variant of C11-020
+Q: A flashing green arrow shows with a steady GREEN light. What may you do?
+A) Turn only
+B) Turn in the direction of the arrow, or go straight
+C) Stop
+D) Go straight only
+ANSWER: B
+WHY: With a steady green, you may turn in the arrow's direction or proceed. With a steady red, only the turn is allowed.
+
+[C11-021] Chapter 11 | Guide p.246 | own (gap check)
+Q: Is it legal to drive over freshly painted, wet pavement markings?
+A) Yes
+B) No, it's illegal
+C) Only at low speed
+D) Only if marked by cones
+ANSWER: B
+WHY: It's illegal to drive over freshly painted, wet pavement markings.
+
+[C11-021b] Chapter 11 | Guide p.246 | own (gap check)
+Q: What does a double broken yellow line mean?
+A) No passing
+B) A reversible lane; the lane control signal shows whether you may use it
+C) A bicycle lane
+D) A two-way left-turn lane
+ANSWER: B
+WHY: Double broken yellow lines mark a reversible lane, controlled by lane control signals.
+
+[C11-021c] Chapter 11 | Guide p.246 | variant of C11-021b
+Q: What is a two-way left-turn lane?
+A) A lane for passing
+B) A centre lane that drivers from both directions share for left turns
+C) A lane where U-turns are required
+D) A bus lane
+ANSWER: B
+WHY: Drivers travelling in opposite directions share it for left turns.
+
+[C11-021d] Chapter 11 | Guide p.246 | own (gap check)
+Q: What does a double solid yellow line mean?
+A) Passing allowed with caution
+B) No passing allowed
+C) Reversible lane
+D) Bike lane
+ANSWER: B
+WHY: Double solid yellow: no passing. Yellow lines divide traffic moving in opposite directions.
+
+[C11-022] Chapter 11 | Guide p.248 | own (gap check)
+Q: What must you do at a painted island?
+A) Drive over it to turn
+B) Keep to the right and don't drive on or over it
+C) Park on it
+D) Use it as a passing lane
+ANSWER: B
+WHY: Keep right and don't drive on or over a painted island.
+
+[C11-022b] Chapter 11 | Guide p.248 | variant of C11-022
+Q: In a bicycle lane, which way must cyclists travel?
+A) Either way
+B) The same direction as the traffic beside them
+C) Against traffic
+D) Only on weekdays
+ANSWER: B
+WHY: Bike lanes are for cyclists only, travelling in the same direction as the traffic beside them.
+
+======================================================================
+CHAPTER 8-9: AIR BRAKES (LIGHT COVERAGE)
+======================================================================
+
+[C02-011] Chapter 2 | Guide p.19 | guide review ch2 Q9 (air brakes)
+Q: About how long is brake lag in an air brake system?
+A) 2 seconds
+B) 4/10 of a second
+C) 1/10 of a second
+D) 1 second
+ANSWER: B
+WHY: Air takes about 4/10 of a second to reach the brakes, adding to your stopping distance.
+
+[C08-001] Chapter 8 | Guide p.158 | own
+Q: At what pressure must the low-air warning come on?
+A) Below 60 psi (414 kPa)
+B) Below 90 psi
+C) Below 120 psi
+D) Below 30 psi
+ANSWER: A
+WHY: If it comes on, pull over and stop; don't go on until the system is safe.
+
+[C08-002] Chapter 8 | Guide p.168 | own
+Q: On air brake glad hands, which colour usually marks the control (service) line?
+A) Red
+B) Yellow
+C) Blue
+D) Green
+ANSWER: C
+WHY: Blue is the control line; red is the supply (emergency) line.
+
+[C09-001] Chapter 9 | Guide p.189 | own
+Q: Operating a vehicle with defective brakes, including excess pushrod stroke, can bring a fine of up to:
+A) $200
+B) $2,000
+C) $500
+D) $10,000
+ANSWER: B
+WHY: Up to $2,000. You must check slack adjusters, manual and automatic, daily.

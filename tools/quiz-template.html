@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BC Class 3 Knowledge Test Practice</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--mute:#5d6878;--line:#dde2e8;--acc:#0a5fb0;--ok:#1d7a3e;--okbg:#e6f4ea;--bad:#b3261e;--badbg:#fbe9e7}
+@media (prefers-color-scheme:dark){:root{--bg:#12161c;--card:#1b2129;--ink:#e7ebf0;--mute:#9aa5b3;--line:#2c3541;--acc:#6cb0f5;--ok:#6fd08f;--okbg:#18301f;--bad:#f28b82;--badbg:#3a1e1c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:680px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:14px}
+h1{font-size:1.35rem;margin:0 0 6px}h2{font-size:1.1rem;margin:0 0 10px}
+.mute{color:var(--mute);font-size:.9rem}
+button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:12px 14px}
+.primary{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600;width:100%}
+@media (prefers-color-scheme:dark){.primary{color:#0b1520}}
+.opt{display:block;width:100%;text-align:left;margin:8px 0}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}.opt.bad{background:var(--badbg);border-color:var(--bad)}
+.opt:disabled{cursor:default;color:var(--ink)}
+label.row{display:flex;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+label.row:last-child{border-bottom:0}label.row span.n{margin-left:auto}
+input[type=checkbox]{width:20px;height:20px}
+.seg{display:flex;gap:6px;flex-wrap:wrap}.seg button{flex:1;min-width:60px}.seg button.on{border-color:var(--acc);color:var(--acc);font-weight:600}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:6px 0 14px}.bar div{height:100%;background:var(--acc)}
+.why{border-left:4px solid var(--acc);padding:8px 12px;margin-top:12px}
+.verdict{font-weight:700}.verdict.ok{color:var(--ok)}.verdict.bad{color:var(--bad)}
+.pic{display:flex;justify-content:center;margin:6px 0 12px}.pic svg{max-width:220px;height:auto}
+.miss{border-top:1px solid var(--line);padding:10px 0}
+.big{font-size:2.2rem;font-weight:700}
+.links{display:flex;gap:8px}.links button{flex:1}
+footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 0 30px}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<footer>Unofficial practice quiz. Not produced or endorsed by ICBC. Always study the official guide.<br><span id="ver"></span></footer>
+<script>
+"use strict";
+const VERSION = "v1.0";
+const DATA = /*__DATA__*/null;
+// Built-in pictures (SVG), keyed by the IMG: name in the question file.
+const PICS = {};
+
+const $ = s => document.querySelector(s);
+const app = $("#app");
+$("#ver").textContent = VERSION + " · " + DATA.questions.length + " questions";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const store = { get(k, d) { try { const v = localStorage.getItem("c3q." + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+                set(k, v) { try { localStorage.setItem("c3q." + k, JSON.stringify(v)); } catch (e) {} } };
+
+const chKeys = Object.keys(DATA.chapters);
+let settings = Object.assign({ chapters: chKeys.filter(c => c !== "8-9"), count: 25, oneVariant: true }, store.get("settings", {}));
+let run = null;
+
+function start() {
+  const qs = DATA.questions;
+  const counts = {}; qs.forEach(q => counts[q.ch] = (counts[q.ch] || 0) + 1);
+  app.innerHTML = `
+  <div class="card"><h1>BC Class 3 Knowledge Test Practice</h1>
+   <div class="mute">Multiple-choice practice written from ICBC's <i>Driving Commercial Vehicles</i> guide. Every answer shows the guide page to read.</div></div>
+  <div class="card"><h2>Chapters</h2>
+   ${chKeys.map(c => `<label class="row"><input type="checkbox" value="${c}" ${settings.chapters.includes(c) ? "checked" : ""}>
+     <span>${c === "8-9" ? "Ch 8–9" : "Ch " + c}: ${esc(DATA.chapters[c])}</span><span class="n mute">${counts[c] || 0}</span></label>`).join("")}
+   <div class="links" style="margin-top:10px"><button id="all">All</button><button id="none">None</button></div></div>
+  <div class="card"><h2>How many questions</h2>
+   <div class="seg">${[10, 25, 50, 100, 0].map(n => `<button data-n="${n}" class="${settings.count === n ? "on" : ""}">${n || "All"}</button>`).join("")}</div>
+   <label class="row" style="margin-top:10px"><input type="checkbox" id="onev" ${settings.oneVariant ? "checked" : ""}><span>Only one question per topic group<br><span class="mute">Avoids near-duplicate variants in one run</span></span></label></div>
+  <button class="primary" id="go">Start</button>`;
+  const boxes = () => [...app.querySelectorAll('input[type=checkbox][value]')];
+  $("#all").onclick = () => boxes().forEach(b => b.checked = true);
+  $("#none").onclick = () => boxes().forEach(b => b.checked = false);
+  app.querySelectorAll(".seg button").forEach(b => b.onclick = () => {
+    app.querySelectorAll(".seg button").forEach(x => x.classList.remove("on")); b.classList.add("on"); });
+  $("#go").onclick = () => {
+    settings.chapters = boxes().filter(b => b.checked).map(b => b.value);
+    settings.count = +app.querySelector(".seg button.on").dataset.n;
+    settings.oneVariant = $("#onev").checked;
+    if (!settings.chapters.length) { alertBox("Pick at least one chapter."); return; }
+    store.set("settings", settings);
+    let pool = shuffle(DATA.questions.filter(q => settings.chapters.includes(q.ch)));
+    if (settings.oneVariant) { const seen = new Set(); pool = pool.filter(q => !seen.has(q.group) && seen.add(q.group)); }
+    if (settings.count) pool = pool.slice(0, settings.count);
+    begin(pool);
+  };
+}
+
+function alertBox(msg) {
+  let el = $("#msg"); if (!el) { el = document.createElement("div"); el.id = "msg"; el.className = "card"; app.prepend(el); }
+  el.innerHTML = `<b>${esc(msg)}</b>`; window.scrollTo(0, 0);
+}
+
+function begin(list) { run = { list, i: 0, right: 0, missed: [] }; ask(); }
+
+function ask() {
+  const q = run.list[run.i], n = run.list.length;
+  const order = shuffle([0, 1, 2, 3]);
+  app.innerHTML = `
+  <div class="mute">Question ${run.i + 1} of ${n} · ${run.right} right</div>
+  <div class="bar"><div style="width:${run.i / n * 100}%"></div></div>
+  <div class="card"><div class="mute">Chapter ${q.ch} · ${esc(DATA.chapters[q.ch])}</div>
+   ${q.img && PICS[q.img] ? `<div class="pic">${PICS[q.img]}</div>` : ""}
+   <h2>${esc(q.q)}</h2>
+   ${order.map((o, k) => `<button class="opt" data-o="${o}">${"ABCD"[k]})&nbsp; ${esc(q.opts[o])}</button>`).join("")}
+   <div id="fb"></div></div>
+  <div class="links"><button id="quit">Quit</button></div>`;
+  $("#quit").onclick = finish;
+  app.querySelectorAll(".opt").forEach(b => b.onclick = () => answer(q, +b.dataset.o));
+}
+
+function answer(q, picked) {
+  const ok = picked === q.ans;
+  if (ok) run.right++; else run.missed.push({ q, picked });
+  app.querySelectorAll(".opt").forEach(b => {
+    b.disabled = true; const o = +b.dataset.o;
+    if (o === q.ans) b.classList.add("ok"); else if (o === picked) b.classList.add("bad"); });
+  const last = run.i === run.list.length - 1;
+  $("#fb").innerHTML = `<div class="why"><span class="verdict ${ok ? "ok" : "bad"}">${ok ? "Correct." : "Not quite."}</span> ${esc(q.why)}
+    <div class="mute" style="margin-top:6px">Guide page ${q.page} · ${esc(q.id)}</div></div>
+    <button class="primary" id="next" style="margin-top:12px">${last ? "See results" : "Next"}</button>`;
+  $("#next").onclick = () => { if (last) finish(); else { run.i++; ask(); window.scrollTo(0, 0); } };
+  $("#next").scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+function finish() {
+  const done = run.right + run.missed.length;
+  const pct = done ? Math.round(run.right / done * 100) : 0;
+  app.innerHTML = `
+  <div class="card" style="text-align:center"><div class="big">${pct}%</div>
+   <div>${run.right} of ${done} right</div></div>
+  ${run.missed.length ? `<div class="card"><h2>Review what you missed</h2>
+   ${run.missed.map(m => `<div class="miss"><b>${esc(m.q.q)}</b><br>
+     <span class="verdict bad">You said:</span> ${esc(m.q.opts[m.picked])}<br>
+     <span class="verdict ok">Answer:</span> ${esc(m.q.opts[m.q.ans])}<br>
+     <span class="mute">${esc(m.q.why)} (Guide p.${m.q.page})</span></div>`).join("")}</div>` : ""}
+  <div class="links">${run.missed.length ? `<button id="retry">Retry missed</button>` : ""}<button id="home">New quiz</button></div>`;
+  if ($("#retry")) $("#retry").onclick = () => begin(shuffle(run.missed.map(m => m.q)));
+  $("#home").onclick = start;
+  window.scrollTo(0, 0);
+}
+
+start();
+</script>
+</body>
+</html>

@@ -18,7 +18,7 @@ CHAPTERS = {
     "1": "Getting your licence", "2": "Braking and stopping",
     "3": "Basic driving skills", "4": "Fuel-efficient driving",
     "5": "Trucks and trailers", "7": "Hours of service",
-    "8-9": "Air brakes (basics)", "10": "Pre-trip inspections",
+    "8-9": "Air brakes", "10": "Pre-trip inspections",
     "11": "Signs, signals and markings",
 }
 HEAD = re.compile(r"^\[(C(\d\d)-(\d+)([a-z]*))\]\s*Chapter ([\d-]+)\s*\|\s*Guide p\.(\d+)\s*\|\s*(.*)$")

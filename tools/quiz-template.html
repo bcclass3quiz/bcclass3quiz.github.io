@@ -39,7 +39,7 @@ footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 0 30px}
 <footer>Unofficial practice quiz. Not produced or endorsed by ICBC. Always study the official guide.<br><span id="ver"></span></footer>
 <script>
 "use strict";
-const VERSION = "v1.2";
+const VERSION = "v1.3";
 const DATA = /*__DATA__*/null;
 // Built-in pictures (SVG), keyed by the IMG: name in the question file.
 const PICS = DATA.pics || {};
@@ -53,7 +53,8 @@ const store = { get(k, d) { try { const v = localStorage.getItem("c3q." + k); re
                 set(k, v) { try { localStorage.setItem("c3q." + k, JSON.stringify(v)); } catch (e) {} } };
 
 const chKeys = Object.keys(DATA.chapters);
-let settings = Object.assign({ chapters: chKeys.filter(c => c !== "8-9"), count: 25, oneVariant: true, fresh: true }, store.get("settings", {}));
+let settings = Object.assign({ chapters: chKeys.slice(), count: 25, oneVariant: true, fresh: true }, store.get("settings", {}));
+if (!store.get("abOn", false)) { if (!settings.chapters.includes("8-9")) settings.chapters.push("8-9"); store.set("abOn", true); }
 let seen = new Set(store.get("seen", []));   // topic groups already asked in earlier quizzes
 let run = null;
 

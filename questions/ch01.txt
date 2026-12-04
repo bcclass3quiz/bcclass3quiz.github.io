@@ -10,7 +10,7 @@ D) A two-axle tow truck pulling a small car
 ANSWER: A
 WHY: Class 3 covers trucks with more than two axles, such as dump trucks and large tow trucks. Two-axle tow trucks, motorhomes (even with more than two axles) and construction vehicles like graders are Class 5.
 LEVEL: standard
-[C01-001b] Chapter 1 | Guide p.3 | variant of C01-001
+[C01-013] Chapter 1 | Guide p.3 | own (was C01-001b)
 Q: With a Class 3 licence, how heavy may a towed trailer be?
 A) Up to 10,000 kg if the truck has air brakes
 B) Up to 4,600 kg, whatever brakes the units have
@@ -19,7 +19,7 @@ D) Up to 4,600 kg; more only if neither unit has air brakes
 ANSWER: D
 WHY: Class 3 trailers may not exceed 4,600 kg, unless neither the truck nor the trailer has air brakes.
 LEVEL: hard
-[C01-001c] Chapter 1 | Guide p.3 | variant of C01-001
+[C01-014] Chapter 1 | Guide p.3 | own (was C01-001c)
 Q: Which of these may a Class 3 driver also operate?
 A) A taxi carrying paying passengers
 B) A semi-trailer truck carrying a light load
@@ -127,3 +127,30 @@ D) 18 months
 ANSWER: B
 WHY: At least 24 months of non-learner experience, or 18 months if you took an ICBC-approved GLP course in the Class 7 learner stage.
 LEVEL: hard
+[C01-015] Chapter 1 | Guide p.6 | own (gap check)
+Q: For a commercial licence, an acceptable driving record shows fewer than four penalty-point offences in the previous two years, and:
+A) No motor-vehicle-related Criminal Code convictions in the previous three years
+B) No speeding tickets in the previous year
+C) No at-fault crashes in the previous five years
+D) No more than one Criminal Code conviction in the previous three years
+ANSWER: A
+WHY: Fewer than four offences carrying penalty points in the previous 2 years, and zero motor-vehicle-related Criminal Code convictions in the previous 3 years.
+LEVEL: hard
+[C01-016] Chapter 1 | Guide p.12 | own (gap check)
+Q: What vehicle do you need for a heavy trailer endorsement (code 20) road test?
+A) A truck and trailer without air brakes; loaded trailer at least 4,600 kg
+B) Any truck and trailer combination; the trailer may be empty or partly loaded
+C) A truck and trailer with air brakes, with the loaded trailer at least 4,600 kg
+D) A loaded truck and trailer with a combined weight of at least 28,000 kg
+ANSWER: A
+WHY: Code 20 test: a loaded truck and trailer combination without air brakes, and the trailer with its load must weigh at least 4,600 kg. 28,000 kg is the Class 1 test vehicle.
+LEVEL: standard
+[C01-017] Chapter 1 | Guide p.11 | own (gap check)
+Q: You take your Class 3 road test in a truck with an automatic transmission. What happens?
+A) Nothing; the licence covers both types
+B) Your Class 3 licence is restricted to automatic transmissions
+C) You must retake the test in a manual within a year
+D) You must add an air brake endorsement
+ANSWER: B
+WHY: A Class 1, 2 or 3 road test in an automatic restricts that licence to automatic transmissions only.
+LEVEL: standard

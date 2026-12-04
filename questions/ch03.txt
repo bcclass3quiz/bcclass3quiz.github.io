@@ -55,7 +55,7 @@ D) The space a following vehicle needs to stop
 ANSWER: A
 WHY: Inside the danger zone it's physically impossible to stop in time. It gets longer with speed and with poor road conditions.
 LEVEL: standard
-[C03-005b] Chapter 3 | Guide p.32 | variant of C03-005
+[C03-065] Chapter 3 | Guide p.32 | own (was C03-005b)
 Q: How can you shorten your danger zone?
 A) Shift up a gear so the engine isn't working as hard
 B) Slow down and cover the brake near possible hazards
@@ -73,7 +73,7 @@ D) The front wheels turning at different angles in a turn
 ANSWER: A
 WHY: In a turn the rear wheels follow a different, tighter path than the front wheels. That difference is off track.
 LEVEL: standard
-[C03-006b] Chapter 3 | Guide p.34 | variant of C03-006
+[C03-066] Chapter 3 | Guide p.34 | own (was C03-006b)
 Q: Which of these usually has the MOST off-tracking?
 A) A truck towing a long trailer
 B) A single-unit truck with a long box
@@ -118,7 +118,7 @@ D) Walk around the vehicle first, and again every vehicle length
 ANSWER: D
 WHY: Without a guide, walk completely around the vehicle before backing, and repeat this every vehicle length.
 LEVEL: basic
-[C03-010b] Chapter 3 | Guide p.42 | variant of C03-010
+[C03-067] Chapter 3 | Guide p.42 | own (was C03-010b)
 Q: How often should you sound your horn while backing?
 A) Only when you see someone behind
 B) At least once every vehicle length
@@ -127,7 +127,7 @@ D) Once, just before you start
 ANSWER: B
 WHY: Sound the horn at least once every vehicle length to warn others that you're moving.
 LEVEL: hard
-[C03-010c] Chapter 3 | Guide p.42 | variant of C03-010
+[C03-068] Chapter 3 | Guide p.42 | own (was C03-010c)
 Q: Which is the safer way to use a loading dock?
 A) Drive in forward, then turn around in the yard
 B) Either way; the risk is the same
@@ -136,7 +136,7 @@ D) Back in off the road, then drive out forward
 ANSWER: D
 WHY: It's easier and safer to back out of traffic than into it.
 LEVEL: basic
-[C03-010d] Chapter 3 | Guide p.41 | variant of C03-010
+[C03-069] Chapter 3 | Guide p.41 | own (was C03-010d)
 Q: Who is usually responsible for a crash that happens while you are backing up?
 A) You, with few exceptions
 B) Both drivers, shared equally
@@ -172,7 +172,7 @@ D) Any truck or truck combination with more than two axles
 ANSWER: B
 WHY: School buses carrying children, buses carrying passengers, and vehicles hauling explosive, poisonous, flammable, combustible or corrosive cargo or LPG must stop. A loaded equipment trailer isn't on the list.
 LEVEL: standard
-[C03-013b] Chapter 3 | Guide p.54 | variant of C03-013
+[C03-070] Chapter 3 | Guide p.54 | own (was C03-013b)
 Q: When you stop for a railway crossing, how far from the crossing should you stop?
 A) 2 to 5 m
 B) 15 to 30 m
@@ -181,7 +181,7 @@ D) 5 to 15 m
 ANSWER: D
 WHY: Stop 5 to 15 m from the crossing, look and listen, and don't shift gears while crossing.
 LEVEL: hard
-[C03-013c] Chapter 3 | Guide p.54 | variant of C03-013
+[C03-071] Chapter 3 | Guide p.54 | own (was C03-013c)
 Q: While driving across a railway track, you should:
 A) shift to neutral and coast across
 B) shift down for more power as you cross
@@ -199,7 +199,7 @@ D) It wears mostly in the centre of the tread
 ANSWER: B
 WHY: More flexing means more heat. Underinflation wears the outer edges; overinflation wears the centre.
 LEVEL: basic
-[C03-014b] Chapter 3 | Guide p.58 | variant of C03-014
+[C03-072] Chapter 3 | Guide p.58 | own (was C03-014b)
 Q: When should you check and adjust tire pressure?
 A) When the tires are warm, using a gauge
 B) After a run, letting air out if it reads high
@@ -217,7 +217,7 @@ D) 3.5 mm (3/16 in)
 ANSWER: C
 WHY: Trailer tires need at least 1.6 mm. Front tires on a vehicle of 5,500 kg GVW or more need 3 mm; winter tires need 3.5 mm.
 LEVEL: hard
-[C03-015b] Chapter 3 | Guide p.59 | variant of C03-015
+[C03-073] Chapter 3 | Guide p.59 | own (was C03-015b)
 Q: A tire is also defective if it has a cut or snag longer than ___ that is deep enough to expose the ply cords.
 A) 1 cm (3/8 in)
 B) 10 cm (4 in)
@@ -226,7 +226,7 @@ D) 5 cm (2 in)
 ANSWER: C
 WHY: Tread damage longer than 2.5 cm that exposes the cords makes the tire defective.
 LEVEL: hard
-[C03-015c] Chapter 3 | Guide p.59 | variant of C03-015
+[C03-074] Chapter 3 | Guide p.59 | own (was C03-015c)
 Q: Radial and bias-ply tires may be:
 A) never used on the same vehicle
 B) on the same vehicle, but not on the same axle
@@ -235,7 +235,7 @@ D) on the same axle, if they're the same size
 ANSWER: B
 WHY: They may be on the same vehicle but not on the same axle (and mixing isn't recommended).
 LEVEL: hard
-[C03-015d] Chapter 3 | Guide p.59 | own
+[C03-075] Chapter 3 | Guide p.59 | own (was C03-015d)
 Q: After changing a wheel, what should you do?
 A) Recheck the nuts with a torque wrench after a short drive
 B) Retorque the nuts only if you later see rust streaks
@@ -253,7 +253,7 @@ D) About 30 m ahead and 30 m behind
 ANSWER: D
 WHY: Move as far off the road as possible and place devices about 30 m ahead and behind. More, farther out, is good practice.
 LEVEL: standard
-[C03-016b] Chapter 3 | Guide p.61 | variant of C03-016
+[C03-076] Chapter 3 | Guide p.61 | own (was C03-016b)
 Q: In daylight, what is the minimum warning equipment for a disabled commercial vehicle that must carry it?
 A) One red flag at least 30 x 30 cm, placed 30 m behind the vehicle
 B) Four-way flashers, plus one red flag at least 30 x 30 cm
@@ -271,7 +271,7 @@ D) Open the hood fully; aim at the base of the flames
 ANSWER: A
 WHY: Opening the hood feeds the fire air. Fight it from underneath or through the radiator, with the wind at your back. Don't use water on fuel or oil fires.
 LEVEL: hard
-[C03-017b] Chapter 3 | Guide p.67 | variant of C03-017
+[C03-077] Chapter 3 | Guide p.67 | own (was C03-017b)
 Q: If your vehicle carries a fire extinguisher, how often should you check it?
 A) Monthly
 B) Yearly
@@ -307,7 +307,7 @@ D) More sharply, on a longer turning radius
 ANSWER: C
 WHY: The inside wheel pivots more sharply and has a shorter turning radius than the outside wheel.
 LEVEL: standard
-[C03-020b] Chapter 3 | Guide p.33 | variant of C03-020
+[C03-078] Chapter 3 | Guide p.33 | own (was C03-020b)
 Q: Which two factors decide how sharply your vehicle turns?
 A) Wheelbase and tire size
 B) Steering angle and road speed
@@ -325,7 +325,7 @@ D) A shorter wheelbase on the power unit
 ANSWER: B
 WHY: The longer the wheelbase and the drawbar, or the farther back the fifth wheel, the greater the off-track. Vehicle height doesn't affect it.
 LEVEL: standard
-[C03-021b] Chapter 3 | Guide p.34 | variant of C03-021
+[C03-079] Chapter 3 | Guide p.34 | own (was C03-021b)
 Q: What is the wheelbase of a vehicle?
 A) The distance from the front bumper to the rear axle
 B) The distance from the rear axle to the back of the body
@@ -343,7 +343,7 @@ D) Pull the vehicle toward the inside of the curve
 ANSWER: C
 WHY: Inertia is the tendency of a moving object to keep moving in a straight line. In a curve it pushes you away from the curve's path.
 LEVEL: basic
-[C03-022b] Chapter 3 | Guide p.36 | variant of C03-022
+[C03-080] Chapter 3 | Guide p.36 | own (was C03-022b)
 Q: What is traction?
 A) The tendency to keep moving in a straight line
 B) The weight carried on the drive axles
@@ -397,7 +397,7 @@ D) Only if no other traffic is in the circle
 ANSWER: C
 WHY: Traffic circles are built for residential streets. A large truck or bus may encroach onto the median to get through.
 LEVEL: standard
-[C03-025b] Chapter 3 | Guide p.40 | variant of C03-025
+[C03-081] Chapter 3 | Guide p.40 | own (was C03-025b)
 Q: You and another vehicle arrive at a traffic circle at the same time. Who goes first?
 A) The larger vehicle
 B) The vehicle on your right
@@ -424,7 +424,7 @@ D) In the cab, watching the mirror on their side
 ANSWER: A
 WHY: The guide needs a clear, continuous view of the backing path, and you must be able to see the guide the whole time.
 LEVEL: standard
-[C03-027b] Chapter 3 | Guide p.42 | variant of C03-027
+[C03-082] Chapter 3 | Guide p.42 | own (was C03-027b)
 Q: When backing into a space, which side should you back toward?
 A) The right side, using the passenger mirror
 B) Whichever side is closer to the space
@@ -514,7 +514,7 @@ D) Between peak torque and peak horsepower
 ANSWER: D
 WHY: The normal operating r.p.m. range is between peak torque and peak horsepower. Peak torque comes at a lower engine speed than peak horsepower.
 LEVEL: standard
-[C03-035b] Chapter 3 | Guide p.47 | variant of C03-035
+[C03-083] Chapter 3 | Guide p.47 | own (was C03-035b)
 Q: What's the difference between torque and horsepower?
 A) Horsepower moves the vehicle; torque builds speed
 B) Torque is engine speed; horsepower is pulling power
@@ -541,7 +541,7 @@ D) Skipping gears to reach top road speed faster
 ANSWER: B
 WHY: Use only enough torque to get moving, then shift up. The shift r.p.m. rises as you go into higher gears.
 LEVEL: standard
-[C03-037b] Chapter 3 | Guide p.48 | variant of C03-037
+[C03-084] Chapter 3 | Guide p.48 | own (was C03-037b)
 Q: Which gauge helps you decide when to shift?
 A) Tachometer
 B) Air pressure gauge
@@ -550,7 +550,7 @@ D) Oil pressure gauge
 ANSWER: A
 WHY: A tachometer shows engine speed (r.p.m.) and helps you decide when to shift.
 LEVEL: basic
-[C03-037c] Chapter 3 | Guide p.48 | own (gap check)
+[C03-085] Chapter 3 | Guide p.48 | own (gap check) (was C03-037c)
 Q: With a diesel engine, you need throttle to move off with a loaded vehicle. What does that tell you?
 A) The engine needs more warm-up time
 B) Nothing; that's normal for a loaded diesel
@@ -568,7 +568,7 @@ D) No closer than 1.5 m
 ANSWER: D
 WHY: Pass vulnerable road users no closer than 1 m where the limit is 50 km/h or less, and 1.5 m where it's above 50 km/h.
 LEVEL: hard
-[C03-038b] Chapter 3 | Guide p.50 | variant of C03-038
+[C03-086] Chapter 3 | Guide p.50 | own (was C03-038b)
 Q: To give a cyclist room, may you cross a single or double yellow centre line?
 A) No, not across a double line
 B) Across a single line, but not a double
@@ -604,7 +604,7 @@ D) Straight ahead, with the brakes set
 ANSWER: C
 WHY: Single unit uphill with no curb: wheels to the right, toward the edge. Uphill with a curb: wheels to the left.
 LEVEL: hard
-[C03-039d] Chapter 3 | Guide p.51 | variant of C03-039
+[C03-087] Chapter 3 | Guide p.51 | own (was C03-039d)
 Q: Your parked vehicle has a two-speed axle. Which range should the axle be in?
 A) Low range
 B) The range you were driving in
@@ -622,7 +622,7 @@ D) Stop only if there's a stop sign at the exit
 ANSWER: B
 WHY: Stop before you cross the sidewalk area, then yield to pedestrians and to vehicles on the highway.
 LEVEL: standard
-[C03-040b] Chapter 3 | Guide p.53 | variant of C03-040
+[C03-088] Chapter 3 | Guide p.53 | own (was C03-040b)
 Q: Unless posted otherwise, what's the maximum speed in a lane or alley?
 A) 30 km/h
 B) 10 km/h
@@ -633,7 +633,7 @@ WHY: The maximum speed in a lane or alley is 20 km/h unless otherwise posted.
 LEVEL: hard
 [C03-041] Chapter 3 | Guide p.54 | own (gap check)
 Q: How close to the nearest rail of a railway crossing may you park?
-LINK: C03-013
+LINK: C03-070
 A) No closer than 5 m
 B) No closer than 30 m
 C) No closer than 15 m
@@ -641,7 +641,7 @@ D) No closer than 50 m
 ANSWER: C
 WHY: Don't park any vehicle within 15 m of the nearest rail of a railway crossing.
 LEVEL: hard
-[C03-041b] Chapter 3 | Guide p.54 | variant of C03-041
+[C03-089] Chapter 3 | Guide p.54 | own (was C03-041b)
 Q: Before crossing a railway line, the track should be clear far enough to give you at least:
 A) 5 seconds to cross
 B) 10 seconds to cross
@@ -668,7 +668,7 @@ D) Swerve hard to avoid it, even off the road
 ANSWER: B
 WHY: Brake firmly and steer to hit it at an angle. Letting up on the brake just before impact makes the front rise, which reduces the chance of the animal coming through the windshield.
 LEVEL: standard
-[C03-043b] Chapter 3 | Guide p.56 | variant of C03-043
+[C03-090] Chapter 3 | Guide p.56 | own (was C03-043b)
 Q: When are you most likely to see wildlife on the road?
 A) In the middle of the night
 B) Around midday
@@ -686,7 +686,7 @@ D) At least 150 m
 ANSWER: D
 WHY: Switch from high to low beam at least 150 m from any vehicle you're approaching or following.
 LEVEL: hard
-[C03-044b] Chapter 3 | Guide p.57 | variant of C03-044
+[C03-091] Chapter 3 | Guide p.57 | own (was C03-044b)
 Q: An oncoming driver doesn't dim their high beams. What should you do?
 A) Switch on your high beams until they dim theirs
 B) Look straight at their lights to judge the distance
@@ -695,7 +695,7 @@ D) Flash your high beams once to remind them
 ANSWER: C
 WHY: Don't flash your lights. Slow down and focus on the right edge of the road to watch for pedestrians and obstacles.
 LEVEL: standard
-[C03-044c] Chapter 3 | Guide p.57 | variant of C03-044
+[C03-092] Chapter 3 | Guide p.57 | own (was C03-044c)
 Q: At night, what speed should you drive?
 A) The same speed you'd drive in daylight
 B) A speed that lets you stop within the distance you can see
@@ -731,7 +731,7 @@ D) 3 mm (1/8 in)
 ANSWER: D
 WHY: Less than 3 mm on a front tire or 1.6 mm on a rear tire (GVW 5,500 kg or more). Winter tires need at least 3.5 mm.
 LEVEL: hard
-[C03-047b] Chapter 3 | Guide p.59 | variant of C03-047
+[C03-093] Chapter 3 | Guide p.59 | own (was C03-047b)
 Q: A winter tire is defective if it has less than how much tread?
 A) 3 mm (1/8 in)
 B) 6 mm (1/4 in)
@@ -749,7 +749,7 @@ D) The brake drum area, for oil on the linings
 ANSWER: D
 WHY: Oil or grease from the hub can reach the brakes. Check the drum area for oil or grease on the pad or lining.
 LEVEL: standard
-[C03-048b] Chapter 3 | Guide p.60 | variant of C03-048
+[C03-094] Chapter 3 | Guide p.60 | own (was C03-048b)
 Q: What may rust streaks on a wheel rim indicate?
 A) Brakes that are running too hot
 B) A leaking wheel seal
@@ -758,7 +758,7 @@ D) A loose wheel nut or a cracked rim
 ANSWER: D
 WHY: Rust streaks can mean a loose lug nut or cracks in the rim. Wheel separations are usually from loose fasteners, broken wheels or bearing failure.
 LEVEL: standard
-[C03-048c] Chapter 3 | Guide p.60 | variant of C03-048
+[C03-095] Chapter 3 | Guide p.60 | own (was C03-048c)
 Q: Checking disk wheels before a trip, which of these means you must NOT drive?
 A) Light surface rust on the outer face of the rim
 B) Loose or missing nuts, stripped studs, or rim cracks
@@ -785,7 +785,7 @@ D) Red and blue
 ANSWER: D
 WHY: Red flashing lights are for emergency vehicles; blue only for police. A police vehicle has both red and blue.
 LEVEL: basic
-[C03-050b] Chapter 3 | Guide p.61 | variant of C03-050
+[C03-096] Chapter 3 | Guide p.61 | own (was C03-050b)
 Q: What do you need before mounting amber flashing lights on a vehicle?
 A) Written approval from your employer or carrier
 B) A permit from ICBC, added to your vehicle registration
@@ -821,7 +821,7 @@ D) Those who often get in and out for work, at 60 km/h or less
 ANSWER: A
 WHY: Drivers who get in and out frequently (such as inner-city delivery, bus and emergency vehicle drivers) may be exempt at 40 km/h or less. Wearing one always makes sense.
 LEVEL: hard
-[C03-053b] Chapter 3 | Guide p.62 | variant of C03-053
+[C03-097] Chapter 3 | Guide p.62 | own (was C03-053b)
 Q: Correct use of a lap and shoulder belt reduces the likelihood of death in a crash by about:
 A) 50 per cent
 B) 25 per cent
@@ -839,7 +839,7 @@ D) Top level with your neck, less than 10 cm behind it
 ANSWER: A
 WHY: Top at least as high as the top of your head, and less than 10 cm from the back of your head. This helps prevent whiplash in a rear-end crash.
 LEVEL: hard
-[C03-054b] Chapter 3 | Guide p.63 | variant of C03-054
+[C03-098] Chapter 3 | Guide p.63 | own (was C03-054b)
 Q: How much space should you leave between your breastbone and the steering wheel airbag?
 A) At least 40 cm (16 in)
 B) At least 25 cm (10 in)
@@ -884,7 +884,7 @@ D) Dragging brakes slowly drain the air reservoirs
 ANSWER: C
 WHY: Dragging brakes generate heat that can ignite hub grease when the vehicle stops. Check hubs and drums for overheating.
 LEVEL: standard
-[C03-058b] Chapter 3 | Guide p.67 | variant of C03-058
+[C03-099] Chapter 3 | Guide p.67 | own (was C03-058b)
 Q: What should you NOT use on a gasoline or oil fire?
 A) Dirt
 B) Sand
@@ -902,7 +902,7 @@ D) Electrical and metal fires only
 ANSWER: B
 WHY: A BC extinguisher handles grease, oil, gasoline and electrical fires. An ABC extinguisher also handles Class A fires such as paper and cloth.
 LEVEL: standard
-[C03-059b] Chapter 3 | Guide p.67 | variant of C03-059
+[C03-100] Chapter 3 | Guide p.67 | own (was C03-059b)
 Q: Where should you never use a CO2 fire extinguisher?
 A) On a burning tire
 B) In an enclosed space
@@ -956,3 +956,30 @@ D) Let them pass when it's safe
 ANSWER: D
 WHY: Tailgaters are easiest to deal with in front of you. Let them pass, and make gradual stops.
 LEVEL: basic
+[C03-101] Chapter 3 | Guide p.30 | guide review Q1
+Q: What following distance should drivers of taxis, vans and other light vehicles keep?
+A) At least 2 seconds
+B) At least 5 seconds
+C) At least 1 second per 10 km/h
+D) At least 3 seconds
+ANSWER: A
+WHY: Passenger cars and light trucks (taxis, limousines, ambulances, vans) use the two-second rule. Buses, trucks and heavy vehicles use at least five seconds.
+LEVEL: standard
+[C03-102] Chapter 3 | Guide p.38 | own (gap check)
+Q: Approaching an intersection for a sharp right turn, how far from the curb should you position the vehicle?
+A) As close to the curb as possible
+B) About 1 to 2 m from the curb
+C) In the left lane, to swing wide
+D) About 3 to 4 m from the curb
+ANSWER: B
+WHY: Position the vehicle 1 to 2 m from the curb on the approach, so you don't run the rear wheels over the curb and no one can squeeze in on your right.
+LEVEL: standard
+[C03-103] Chapter 3 | Guide p.68 | guide review Q19
+Q: According to the guide, which of these must carry a fire extinguisher?
+A) Every truck over 4,600 kg licensed GVW
+B) Every vehicle towing a trailer of any size
+C) All school buses and public passenger vehicles
+D) Every truck or bus that has air brakes
+ANSWER: C
+WHY: One extinguisher is required on all school buses, all public passenger vehicles, and limited passenger vehicles seating more than 10. Vehicles carrying explosives need two.
+LEVEL: standard

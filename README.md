@@ -110,7 +110,7 @@ See the [project wiki](wiki/Home.md) for how the build, the question files and t
 
 ## Contributing
 
-Found a wrong answer or an outdated rule? Open an issue with the question ID (shown under each explanation, e.g. `C03-006b`) and the guide page. Pull requests are welcome; please write questions in your own words, never copy text from the guide or other practice tests.
+Found a wrong answer or an outdated rule? Open an issue with the question ID (shown under each explanation, e.g. `C03-033b`) and the guide page. Pull requests are welcome; please write questions in your own words, never copy text from the guide or other practice tests.
 
 ## Licence
 

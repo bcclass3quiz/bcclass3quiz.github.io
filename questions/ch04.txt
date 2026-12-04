@@ -109,7 +109,7 @@ D) Close to maximum governed r.p.m.
 ANSWER: C
 WHY: Run in the highest gear range to keep the r.p.m. low, and shift before maximum governed r.p.m.
 LEVEL: standard
-[C04-011b] Chapter 4 | Guide p.71 | variant of C04-011
+[C04-022] Chapter 4 | Guide p.71 | own (was C04-011b)
 Q: Why should you always use the clutch when shifting?
 A) Skipping it overheats the clutch brake
 B) Skipping it makes the engine lug and waste fuel

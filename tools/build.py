@@ -2,7 +2,7 @@
 """Build docs/index.html from the question file and the quiz template.
 
 Usage: python3 tools/build.py
-Reads  questions/ch*.txt (one file per chapter), tools/quiz-template.html and tools/pics/*.svg
+Reads  questions/ch*.txt (one file per chapter), tools/quiz-template.html, tools/renamed.json and tools/pics/*.svg
 Writes docs/index.html (a single self-contained file, works offline).
 """
 import json, re, sys
@@ -14,6 +14,8 @@ TPL = ROOT / "tools" / "quiz-template.html"
 OUT = ROOT / "docs" / "index.html"
 MOCK = ROOT / "tools" / "mock-test.json"
 PICS = ROOT / "tools" / "pics"
+# old ID -> new ID for renamed questions; the quiz copies saved history across
+RENAMED = json.loads((ROOT / "tools" / "renamed.json").read_text(encoding="utf-8"))["renamed"]
 
 CHAPTERS = {
     "1": "Getting your licence", "2": "Braking and stopping",
@@ -80,6 +82,10 @@ def parse(files):
     pics = {p.stem for p in PICS.glob("*.svg")}
     errors += [f"{q['id']}: no picture named {q['img']}" for q in qs if q.get("img") and q["img"] not in pics]
     errors += [f"duplicate id {i}" for i in set(ids) if ids.count(i) > 1]
+    # Renamed IDs: an old ID must never come back, and every new ID must exist.
+    for old, new in RENAMED.items():
+        if old in byid: errors.append(f"{old} is listed as renamed in tools/renamed.json but still exists; never reuse an old ID")
+        if new not in byid: errors.append(f"tools/renamed.json: {old} was renamed to {new}, but {new} doesn't exist")
     return qs, errors
 
 def main():
@@ -105,7 +111,7 @@ def main():
         print("Problems in tools/mock-test.json:", *merrs, sep="\n  "); sys.exit(1)
     used = {q["img"] for q in qs if q.get("img")}
     pics = {p.stem: p.read_text(encoding="utf-8").strip() for p in sorted(PICS.glob("*.svg")) if p.stem in used}
-    data = {"chapters": CHAPTERS, "questions": qs, "pics": pics, "mock": mock}
+    data = {"chapters": CHAPTERS, "questions": qs, "pics": pics, "mock": mock, "renamed": RENAMED}
     html = TPL.read_text(encoding="utf-8").replace(
         "/*__DATA__*/null", json.dumps(data, ensure_ascii=False, separators=(",", ":")))
     OUT.parent.mkdir(exist_ok=True)

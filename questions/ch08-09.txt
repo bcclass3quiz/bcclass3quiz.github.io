@@ -94,7 +94,6 @@ WHY: Most systems cut out at about 125 psi (862 kPa). Maximum pressure can range
 LEVEL: hard
 [C08-011] Chapter 8 | Guide p.152 | own
 Q: By safety standard, the governor must make the compressor start pumping again (cut-in) before pressure drops below:
-LINK: C10-022
 A) 80 psi
 B) 100 psi
 C) 105 psi
@@ -104,7 +103,6 @@ WHY: Cut-in is usually about 20 psi below cut-out, but in all cases it must happ
 LEVEL: hard
 [C08-012] Chapter 8 | Guide p.152 | own
 Q: How fast must the compressor build reservoir pressure at fast idle (1,000 to 1,200 r.p.m.)?
-LINK: C10-022
 A) From 0 to 125 psi within 2 minutes
 B) From 50 to 90 psi within 5 minutes
 C) From 60 to 100 psi within 3 minutes
@@ -294,9 +292,9 @@ WHY: Always release the spring brakes before a heavy brake application. A light 
 LEVEL: standard
 [C08-032] Chapter 8 | Guide p.164 | own
 Q: When is caging (manually releasing) a spring parking brake appropriate?
-A) Before parking on a steep hill overnight
-B) During the brake adjustment check on a pre-trip
-C) As a normal way to release the parking brakes
+A) Before parking on a steep hill overnight, to hold the vehicle better
+B) During the brake adjustment check on a pre-trip inspection
+C) As a normal way to release the parking brakes before driving
 D) By a mechanic making a repair, or to tow a vehicle that has lost all its air
 ANSWER: D
 WHY: Caging is for mechanics making a repair, or to release the brakes when all air is lost and the vehicle must be towed. Block the wheels first; once caged, that wheel has no parking brake.
@@ -445,6 +443,15 @@ D) "Slippery road" all winter
 ANSWER: B
 WHY: Keep it in the normal (dry road) position. Use "slippery road" (reduced front braking) only when weather and road conditions make it essential for safety.
 LEVEL: standard
+[C08-049] Chapter 8 | Guide p.183 | guide review Q18
+Q: With an automatic front wheel limiting system, you make a full emergency brake application (60 to 70 psi). What pressure goes to the steering axle brakes?
+A) About 50 per cent of the drive axle pressure
+B) None, to keep you able to steer
+C) The same pressure as the drive axle brakes
+D) About 25 per cent of the drive axle pressure
+ANSWER: C
+WHY: Below 40 psi the steering axle gets about half the drive axle pressure. As pressure rises, the share rises too, and at emergency pressures (60 to 70 psi) both axles get equal pressure.
+LEVEL: hard
 [C09-001] Chapter 9 | Guide p.189 | guide review Q3
 Q: Operating a vehicle with defective brakes, including excess pushrod stroke, can bring a fine of up to:
 A) $2,000
@@ -597,4 +604,13 @@ C) Yes, on trailers, but not on trucks or tractors
 D) Yes, as long as you check and adjust them daily
 ANSWER: A
 WHY: It's illegal under CVSE rules. Vehicles with manual slack adjusters are put out of service far more often.
+LEVEL: standard
+[C09-018] Chapter 9 | Guide p.193 | guide review Q5
+Q: What should you carry to check and adjust slack adjusters?
+A) A flashlight, chalk and a ruler, a pry tool, and a wrench
+B) A tire gauge, a torque wrench and a creeper
+C) A pressure gauge to fit on the brake chamber, and gloves
+D) Nothing; the dash gauges tell you
+ANSWER: A
+WHY: A flashlight, chalk (or another marker) and a ruler for the pushrod, a tool to pry on the pushrod for free stroke, and a wrench to adjust manual slack adjusters. Wear sturdy clothing, a hard hat and eye protection.
 LEVEL: standard

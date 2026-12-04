@@ -37,7 +37,7 @@ D) 160 km
 ANSWER: A
 WHY: Within 80 km of loading, then at the earliest of a duty status change, 3 hours of driving or 240 km.
 LEVEL: hard
-[C10-004b] Chapter 10 | Guide p.200 | variant of C10-004
+[C10-030] Chapter 10 | Guide p.200 | own (was C10-004b)
 Q: After the first check, how often must you re-inspect cargo securement during a trip?
 A) At the latest of a duty status change, 3 hours or 240 km
 B) At the earliest of a duty status change, 5 hours or 400 km
@@ -131,7 +131,6 @@ WHY: You conduct a pre-trip inspection as part of the road test. With air brakes
 LEVEL: standard
 [C10-014] Chapter 10 | Guide p.200 | own (gap check)
 Q: Under the NSC, who is responsible for making sure trip inspections are done?
-LINK: C10-008
 A) The driver alone, as the operator
 B) The carrier alone, as the vehicle owner
 C) The carrier's licensed mechanic
@@ -139,7 +138,7 @@ D) The driver and the carrier share it
 ANSWER: D
 WHY: Drivers and carriers share responsibility for inspections. Pre-trip before use each day and post-trip at the end of the final trip.
 LEVEL: standard
-[C10-014b] Chapter 10 | Guide p.200 | variant of C10-014
+[C10-031] Chapter 10 | Guide p.200 | own (was C10-014b)
 Q: What can happen if you fail to carry a trip inspection report, or operate an unsafe vehicle?
 A) A warning the first time, then a fine after that
 B) Your licence is suspended on the spot
@@ -148,7 +147,7 @@ D) The carrier is fined, but not the driver
 ANSWER: C
 WHY: You may be fined for not carrying a trip inspection report. An unsafe vehicle can also be placed out of service.
 LEVEL: standard
-[C10-014c] Chapter 10 | Guide p.200 | variant of C10-014
+[C10-032] Chapter 10 | Guide p.200 | own (was C10-014c)
 Q: When don't you have to inspect your cargo en route?
 A) When it's sealed and you've been told not to open it
 B) When it's covered with a tarp you'd have to remove
@@ -166,7 +165,7 @@ D) Driver's hours, defects found, date, signature
 ANSWER: C
 WHY: Plate or unit numbers, defects that may affect safe operation (or "no defect"), the date, and the signature of the person reporting. Done before the first trip of the day.
 LEVEL: standard
-[C10-015b] Chapter 10 | Guide p.201 | variant of C10-015
+[C10-033] Chapter 10 | Guide p.201 | own (was C10-015b)
 Q: A trip lasts several days. When must new inspection reports be done?
 A) Every 240 km, or after 3 hours of driving
 B) Before the first trip of the first day only
@@ -175,7 +174,7 @@ D) At the end of the trip, covering every day
 ANSWER: C
 WHY: On multi-day trips, complete a new report no later than the first rest stop each following day.
 LEVEL: hard
-[C10-015c] Chapter 10 | Guide p.201 | variant of C10-015
+[C10-034] Chapter 10 | Guide p.201 | own (was C10-015c)
 Q: For each defect recorded, what must the report state?
 A) That it's fixed, or that no correction is needed
 B) The estimated cost and time to repair
@@ -184,7 +183,7 @@ D) Who caused the defect, and when it happened
 ANSWER: A
 WHY: Each defect is marked as corrected, or as not needing correction for safe operation.
 LEVEL: standard
-[C10-015d] Chapter 10 | Guide p.201 | variant of C10-015
+[C10-035] Chapter 10 | Guide p.201 | own (was C10-015d)
 Q: Within how long must trip inspection reports be given to the carrier?
 A) 14 days
 B) 24 hours
@@ -202,7 +201,7 @@ D) Fix it before moving the vehicle, always
 ANSWER: B
 WHY: Repairs may wait, but the defect must be recorded and marked as not needing immediate repair.
 LEVEL: standard
-[C10-016b] Chapter 10 | Guide p.202 | own (gap check)
+[C10-036] Chapter 10 | Guide p.202 | own (gap check) (was C10-016b)
 Q: Your vehicle has low ground clearance or air suspension and you can't safely reach some parts. What then?
 A) You raise the vehicle with a jack to check them
 B) A mechanic checks them during preventive maintenance
@@ -229,7 +228,7 @@ D) Pull ahead slowly to check the brakes and steering
 ANSWER: D
 WHY: Inspections go under the hood, circle check, in cab, and finally pulling ahead slowly to check brakes and steering.
 LEVEL: standard
-[C10-018b] Chapter 10 | Guide p.203 | variant of C10-018
+[C10-037] Chapter 10 | Guide p.203 | own (was C10-018b)
 Q: Does the pre-trip have to be done in a set order?
 A) Yes, starting with the lights each time
 B) No, and changing the order helps you stay alert
@@ -247,7 +246,7 @@ D) 60 minutes
 ANSWER: C
 WHY: Class 3: under 30 minutes. Class 1: under 45 minutes. With air brakes and manual slack adjusters, you also demonstrate a brake adjustment.
 LEVEL: hard
-[C10-019b] Chapter 10 | Guide p.204 | variant of C10-019
+[C10-038] Chapter 10 | Guide p.204 | own (was C10-019b)
 Q: For a heavy trailer endorsement (code 20) road test, which pre-trip do you follow?
 A) The Class 3 pre-trip, plus a trailer walk-around
 B) The Class 1 pre-trip, including the air brake steps
@@ -256,7 +255,7 @@ D) The Class 1 pre-trip, without the air brake steps
 ANSWER: D
 WHY: Code 20 follows the Class 1 pre-trip without the air brake inspection steps.
 LEVEL: standard
-[C10-019c] Chapter 10 | Guide p.204 | variant of C10-019
+[C10-039] Chapter 10 | Guide p.204 | own (was C10-019c)
 Q: During the pre-trip on your road test, what should you do as you check each item?
 A) Point to or touch it and say what you're checking
 B) Check it silently; the examiner watches what you do
@@ -274,7 +273,7 @@ D) To make sure the wheels are blocked
 ANSWER: A
 WHY: Look for leaks and body damage as you approach. Also remove the ignition keys so nobody moves the vehicle while you're underneath.
 LEVEL: basic
-[C10-020b] Chapter 10 | Guide p.205 | variant of C10-020
+[C10-040] Chapter 10 | Guide p.205 | own (was C10-020b)
 Q: Rust streaks around wheel nuts may indicate:
 A) Over-torqued wheel nuts
 B) Loose wheel nuts
@@ -283,8 +282,9 @@ D) A leaking wheel seal
 ANSWER: B
 WHY: Rust streaks may mean loose wheel nuts. On spoke wheels, shiny areas at clamps may mean rim slippage.
 LEVEL: standard
-[C10-020c] Chapter 10 | Guide p.205 | variant of C10-020
+[C10-041] Chapter 10 | Guide p.153 | own (was C10-020c)
 Q: How often should air reservoirs be drained?
+LINK: C08-015
 A) Weekly
 B) Daily
 C) Only when water is visible
@@ -310,8 +310,9 @@ D) 45 psi (310 kPa)
 ANSWER: C
 WHY: Low-air warning at or above 60 psi; governor cut-in before pressure falls below 80 psi; compressor cut-out between 105 and 135 psi.
 LEVEL: hard
-[C10-022b] Chapter 10 | Guide p.208 | variant of C10-022
+[C10-042] Chapter 10 | Guide p.208 | own (was C10-022b)
 Q: At a fast idle, air pressure must build from 50 to 90 psi within:
+LINK: C08-012
 A) 1 minute
 B) 5 minutes
 C) 2 minutes
@@ -328,7 +329,7 @@ D) A fire extinguisher, a flashlight and a jack
 ANSWER: A
 WHY: Flags or flares, a first aid kit and a fire extinguisher. Check the extinguisher's date is valid.
 LEVEL: basic
-[C10-023b] Chapter 10 | Guide p.209 | variant of C10-023
+[C10-043] Chapter 10 | Guide p.209 | own (was C10-023b)
 Q: Why carry a rag on the lights circle check?
 A) To mark any tires that look low
 B) To wipe the lenses and clean the reflective tape
@@ -346,7 +347,7 @@ D) No, unless the low-air warning has come on
 ANSWER: C
 WHY: Check compressor pressure, no audible leaks, lines secure, drums and hubs not overheated, and pushrod travel, even with automatic adjusters.
 LEVEL: hard
-[C10-024b] Chapter 10 | Guide p.233 | variant of C10-024
+[C10-044] Chapter 10 | Guide p.233 | own (was C10-024b)
 Q: Your vehicle has hydraulic brakes. Before going down a hill, what do you check?
 A) Pushrod travel and the low-air warning
 B) Pushrod travel and drum temperature
@@ -355,7 +356,7 @@ D) Nothing; pre-hill checks are for air brakes only
 ANSWER: C
 WHY: Hydraulic brakes: adequate pedal reserve, drums not overheated, and no hydraulic fluid leaks.
 LEVEL: standard
-[C10-024c] Chapter 10 | Guide p.233 | variant of C10-024
+[C10-045] Chapter 10 | Guide p.233 | own (was C10-024c)
 Q: How can you keep track of your brakes while driving (in-service checks)?
 A) Watch the air gauges and warning, and feel the brakes
 B) Listen for the governor cutting in and out at each stop
@@ -373,7 +374,7 @@ D) Cool it with water, then carry on
 ANSWER: A
 WHY: Don't keep driving with smoke from an oil-filled hub or a hub too hot to touch.
 LEVEL: basic
-[C10-025b] Chapter 10 | Guide p.234 | variant of C10-025
+[C10-046] Chapter 10 | Guide p.234 | own (was C10-025b)
 Q: Can the post-trip inspection report be added to that day's pre-trip report?
 A) No, it must be a separate report
 B) Yes, for the same vehicle
@@ -411,7 +412,7 @@ WHY: For the road test you're only required to drain the supply reservoir. Then 
 LEVEL: standard
 [C10-029] Chapter 10 | Guide p.218 | own
 Q: In the air brake test, you pump the pressure down to about 80% of maximum and pause. What are you checking?
-LINK: C10-022
+LINK: C08-011
 A) That the safety valve releases excess air
 B) That the governor cuts the compressor in
 C) That the spring brakes apply

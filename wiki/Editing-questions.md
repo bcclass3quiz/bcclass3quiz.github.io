@@ -37,7 +37,11 @@ The labels are the author's judgment, not measured difficulty. Variants (`b`, `c
 
 ## Variants
 
-`C05-012b`, `C05-012c` test the same fact another way. They share a group with `C05-012`, and the quiz draws at most one of the group.
+`C05-012b`, `C05-012c` test the same fact another way. They share a group with `C05-012`, and the quiz draws at most one of the group. If a variant tests a different fact, give it its own number instead.
+
+## Changing an ID
+
+The quiz saves each person's history and flags under the question ID. If you change an ID, add `"old": "new"` to `tools/renamed.json` so the quiz copies their history across. Never reuse an old ID; the build stops if you do.
 
 ## Adding or fixing a question
 

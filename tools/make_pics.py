@@ -179,7 +179,7 @@ pics["sign-school-zone"] = svg(170, 190,
     f'<polygon points="85,6 164,62 164,184 6,184 6,62" fill="{FYG}" stroke="#111" stroke-width="5"/>'
     '<g fill="#111"><circle cx="65" cy="80" r="10"/><path d="M57,92 h16 l6,40 h-8 l-4,30 h-8 l-4,-30 h-8 z"/>'
     '<circle cx="105" cy="92" r="9"/><path d="M98,103 h14 l5,34 h-7 l-3,25 h-7 l-3,-25 h-7 z"/></g>')
-pics["sign-exit-speed"] = svg(180, 230,
+pics["sign-sharp-curve-speed"] = svg(180, 230,
     f'<g transform="rotate(45 90 90)"><rect x="30" y="30" width="120" height="120" rx="10" fill="{YEL}" stroke="#111" stroke-width="5"/></g>'
     '<path d="M80,145 v-50 c0,-20 25,-25 40,-40" stroke="#111" stroke-width="11" fill="none"/><path d="M110,46 l24,-4 l-6,24 z" fill="#111"/>'
     f'<rect x="30" y="178" width="120" height="48" rx="5" fill="{YEL}" stroke="#111" stroke-width="4"/>'

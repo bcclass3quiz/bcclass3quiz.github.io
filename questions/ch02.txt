@@ -49,8 +49,8 @@ LEVEL: basic
 [C02-004] Chapter 2 | Guide p.25 | guide review Q5
 Q: Which of these can cause a combination vehicle to jackknife?
 A) Braking too hard, or with only the trailer brakes, on a slippery road
-B) Using a lower gear than usual on a downgrade
-C) Driving through deep water without braking
+B) Using a lower gear than usual on a long, steep downgrade
+C) Driving slowly through deep water without braking
 D) Riding the brakes on a long downgrade
 ANSWER: A
 WHY: Poor braking, too much brake force, misuse of retarders, or braking with only the trailer brakes on slippery roads can lock wheels and cause a jackknife. Riding the brakes causes brake fade; water causes wet, weak brakes.
@@ -64,7 +64,7 @@ D) Keeps the wheels from locking so you can still steer
 ANSWER: D
 WHY: ABS prevents wheel lock-up so you keep steering control. It doesn't always stop you faster; on gravel it can take longer. Limiting wheel spin under power is traction control (ATC).
 LEVEL: basic
-[C02-005b] Chapter 2 | Guide p.26 | variant of C02-005
+[C02-026] Chapter 2 | Guide p.26 | own (was C02-005b)
 Q: How should you brake in an emergency in a vehicle with ABS?
 A) Firm, continuous pressure; don't pump the pedal
 B) Pump the pedal so the wheels don't lock
@@ -118,7 +118,7 @@ D) Perception, brake lag, braking and coasting time
 ANSWER: C
 WHY: Perception time + reaction time + brake lag time + braking time = total stopping time. Brake lag is what air brakes add compared with a car.
 LEVEL: standard
-[C02-013b] Chapter 2 | Guide p.19 | variant of C02-013
+[C02-027] Chapter 2 | Guide p.19 | own (was C02-013b)
 Q: About how long is an average driver's reaction time?
 A) 4/10 of a second
 B) 1/10 of a second
@@ -154,7 +154,7 @@ D) Engine, exhaust, hydraulic driveline and electric driveline
 ANSWER: D
 WHY: The four main types are engine, exhaust, hydraulic driveline and electric driveline retarders.
 LEVEL: standard
-[C02-016b] Chapter 2 | Guide p.22 | variant of C02-016
+[C02-028] Chapter 2 | Guide p.22 | own (was C02-016b)
 Q: A town has posted signs restricting the use of engine brakes. What do you do?
 A) Use it if your muffler is in good shape
 B) Use it on steep downgrades in town
@@ -163,7 +163,7 @@ D) Use it during daytime hours
 ANSWER: C
 WHY: Many municipalities post signs restricting engine retarders or engine brakes. Obey these signs.
 LEVEL: basic
-[C02-016c] Chapter 2 | Guide p.22 | variant of C02-016
+[C02-029] Chapter 2 | Guide p.22 | own (was C02-016c)
 Q: An engine retarder works best at:
 A) Higher engine r.p.m. and lower vehicle speed
 B) Lower engine r.p.m. and lower vehicle speed
@@ -172,7 +172,7 @@ D) Higher engine r.p.m. and higher vehicle speed
 ANSWER: A
 WHY: A retarder is more efficient at a higher engine r.p.m. and a lower vehicle speed, so pick your gear before you start down the hill.
 LEVEL: hard
-[C02-016d] Chapter 2 | Guide p.22 | variant of C02-016
+[C02-030] Chapter 2 | Guide p.22 | own (was C02-016d)
 Q: Why be cautious using an engine retarder on slippery roads?
 A) It can overheat the service brakes
 B) It stops working when the road is wet
@@ -271,3 +271,21 @@ D) 3/4 of a second
 ANSWER: C
 WHY: Air takes about 4/10 of a second to reach the brakes, adding to your stopping distance. 3/4 of a second is a driver's reaction time.
 LEVEL: hard
+[C02-031] Chapter 2 | Guide p.25 | own (gap check)
+Q: In Canada, ABS is mandatory on which vehicles?
+A) All commercial vehicles built since 1990, including all trailers
+B) Trucks and buses over 4,560 kg built since April 2000, and air-braked trailers
+C) Only tractor-trailers over 28,000 kg built since 2005
+D) Trucks and buses over 5,500 kg built since 2010, but not any trailers
+ANSWER: B
+WHY: ABS is mandatory on trucks and buses over 4,560 kg manufactured since April 1, 2000, and on all commercial trailers equipped with air brakes.
+LEVEL: hard
+[C02-032] Chapter 2 | Guide p.24 | own (gap check)
+Q: On a long downgrade, your speed creeps above the safe speed you chose. What do you do?
+A) Pump the brakes lightly all the way down
+B) Shift up a gear so the engine isn't over-revving
+C) Brake hard enough to drop 10 to 15 km/h, then downshift
+D) Hold light, steady brake pressure until the bottom
+ANSWER: C
+WHY: Brake firmly to reduce speed by 10 to 15 km/h while the brakes are cold, then downshift to a lower main gear. Repeat if speed builds again. Keep the vehicle in gear.
+LEVEL: standard

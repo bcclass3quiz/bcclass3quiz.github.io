@@ -12,5 +12,6 @@
 | `tools/pics/` | The pictures used by questions (signs, signals, road lines) |
 | `docs/` | The built quiz (`index.html`), cheat sheet and study guide, served by GitHub Pages. Never edit by hand. |
 | `wiki/` | These pages |
+| `.github/ISSUE_TEMPLATE/` | Issue forms: *Problem with a question* and *Bug, suggestion or question* |
 
 After editing questions or study notes, rebuild with `python3 tools/build.py`.

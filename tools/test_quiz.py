@@ -462,6 +462,44 @@ def feedback_from_study_pages(b):
         assert "#feedback" not in c.page.url, "hash should be removed"
     c.close()
 
+@test
+def report_link_before_answering(b):
+    c = Ctx(b)
+    c.page.click("#study")
+    assert c.page.is_visible("#qrep"), "report link missing before answering"
+    c.page.click("#qrep"); assert c.page.query_selector("#rh") is not None
+    href = unquote(c.page.get_attribute("#rmail", "href"))
+    assert "<- answer in the quiz" in href and "Topic:" in href
+    c.page.click("#rclose"); assert c.js("phase") == "ask" and c.js("run.i") == 0, "reporting changed the quiz"
+    c.answer(True)
+    assert c.page.query_selector("#qrep") is None and c.page.query_selector("#report") is not None, "after answering, only the full Report button"
+    c.close()
+
+@test
+def report_link_in_mock_hides_answer(b):
+    c = Ctx(b)
+    c.seed(stats=all_right_stats(c, 1.0))
+    c.page.click("#mock")
+    q = c.js("({ id: run.list[0].id, topic: run.list[0].topic })")
+    c.page.click("#qrep")
+    assert q["topic"] not in c.page.inner_text("#rep"), "topic shown in the mock test report"
+    c.page.fill("#rwhat", "unclear")
+    href = unquote(c.page.get_attribute("#rmail", "href"))
+    assert q["id"] in href and "Sent during a mock test" in href
+    assert "<- answer in the quiz" not in href and "Topic:" not in href and "Guide page:" not in href, "mock report reveals the answer"
+    c.page.click("#rclose"); c.answer(False)
+    assert c.page.is_visible("#qrep"), "report link should stay after answering in the mock test"
+    c.page.click("#rclose") if c.page.query_selector("#rep") else None
+    c.close()
+
+@test
+def start_session_button(b):
+    c = Ctx(b)
+    txt = c.page.inner_text("#study")
+    assert txt.startswith("Start session") and "25 questions · all chapters" in txt, txt
+    assert c.page.query_selector("#study").bounding_box()["height"] >= 80
+    c.close()
+
 # ---------------------------------------------------------------- layout
 @test
 def no_sideways_scrolling(b):

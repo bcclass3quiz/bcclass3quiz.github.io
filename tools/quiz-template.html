@@ -78,7 +78,9 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--acc);flex:none}
 .studyrow{display:flex;gap:10px;margin-bottom:12px}.studyrow .study{margin:0;flex:1}
 .gear{flex:none;width:60px;border-radius:14px;background:var(--line2);border:1px solid var(--line);color:var(--mute);display:flex;align-items:center;justify-content:center;padding:0}
 @media (hover:hover){.gear:hover{color:var(--ink)}}
-.study{display:flex;align-items:center;gap:12px;text-align:left;border-radius:14px;padding:14px 16px;margin-bottom:12px}.study b{display:block;font-size:1.05rem}.study span span{display:block;font-size:.85rem;font-weight:500;opacity:.9;margin-top:2px}
+.replink-w{text-align:center;margin:6px 0 2px}
+.replink{background:none;border:0;min-height:36px;padding:4px 10px;color:var(--bad);font-size:.82rem;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.study{display:flex;align-items:center;gap:12px;text-align:left;border-radius:16px;padding:20px 18px;min-height:84px;box-shadow:0 6px 18px color-mix(in srgb,var(--acc) 35%,transparent);margin-bottom:12px}.study b{display:block;font-size:1.3rem;letter-spacing:.01em}.study span span{display:block;font-size:.85rem;font-weight:500;opacity:.9;margin-top:2px}
 .qtile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 10px}.qtile b{display:block;font-size:1.3rem}.qtile small{font-size:.8rem;color:var(--mute);font-weight:500}.qtile span{font-size:.82rem;color:var(--mute)}.qtile .bar{margin-top:6px;height:5px}
 .lockcard{display:flex;align-items:center;gap:12px;background:var(--bg);border:2px dashed var(--field);color:var(--mute)}.lockcard div div:first-child{color:var(--ink)}
 .mockcard{border:2px solid var(--ink);display:flex;align-items:center;gap:12px}
@@ -132,7 +134,7 @@ footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 16px 24p
 </div></nav>
 <script>
 "use strict";
-const VERSION = "v1.1.4";
+const VERSION = "v1.1.5";
 const DATA = /*__DATA__*/null;
 // Built-in pictures (SVG), keyed by the IMG: name in the question file.
 const PICS = DATA.pics || {};
@@ -191,13 +193,13 @@ async function copyReport(text, btn) {
   }
 }
 const PROBLEMS = ["The answer looks wrong", "The question is unclear or vague", "Two answers could be right", "Wrong guide page", "A picture is wrong or missing", "Something else"];
-function openReport(q) {
+function openReport(q, mock) {   // mock: during a mock test, so the topic and answer stay hidden
   if ($("#rep")) return;
   const el = document.createElement("div"); el.id = "rep";
   el.innerHTML = `<div class="repcard" role="dialog" aria-modal="true" aria-labelledby="rh">
    <div class="handle" aria-hidden="true"></div>
    <div class="rephead"><h2 id="rh">Report a problem</h2><button class="icon" id="rclose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-   <div class="qhead" style="margin-top:8px"><span class="chip">Chapter ${q.ch === "8-9" ? "8–9" : q.ch}</span><span class="chname">${esc(q.topic)}</span><span class="tid">${esc(q.id)}</span></div>
+   <div class="qhead" style="margin-top:8px"><span class="chip">Chapter ${q.ch === "8-9" ? "8–9" : q.ch}</span><span class="chname">${esc(mock ? DATA.chapters[q.ch] : q.topic)}</span><span class="tid">${esc(q.id)}</span></div>
    <div class="qline">${esc(q.q)}</div>
    <label for="rtype">What kind of problem?</label>
    <select id="rtype">${PROBLEMS.map(p => `<option>${esc(p)}</option>`).join("")}</select>
@@ -210,8 +212,8 @@ function openReport(q) {
    <div class="links" style="margin-top:12px"><button class="btn plain" id="rcopy">Copy the text</button></div></div>`;
   document.body.appendChild(el);
   const text = () => {
-    const opts = q.opts.map((o, i) => `${"ABCD"[i]}) ${o}${i === q.ans ? "  <- answer in the quiz" : ""}`).join("\n");
-    return `Question ID: ${q.id}\nGuide page: ${q.page}\nTopic: ${q.topic}\nProblem: ${$("#rtype").value}\n\nWhat's wrong:\n${$("#rwhat").value.trim() || "(not filled in)"}\n\nSuggested fix:\n${$("#rfix").value.trim() || "(none)"}\n\nThe question as shown:\n${q.q}\n${opts}\n\nQuiz ${VERSION}`;
+    const opts = q.opts.map((o, i) => `${"ABCD"[i]}) ${o}${i === q.ans && !mock ? "  <- answer in the quiz" : ""}`).join("\n");
+    return `Question ID: ${q.id}${mock ? "\nSent during a mock test" : `\nGuide page: ${q.page}\nTopic: ${q.topic}`}\nProblem: ${$("#rtype").value}\n\nWhat's wrong:\n${$("#rwhat").value.trim() || "(not filled in)"}\n\nSuggested fix:\n${$("#rfix").value.trim() || "(none)"}\n\nThe question as shown:\n${q.q}\n${opts}\n\nQuiz ${VERSION}`;
   };
   const title = () => "Question " + q.id + ": " + $("#rtype").value;
   const upd = () => {
@@ -439,8 +441,8 @@ function home() {
     <button id="resume">Resume</button></div>
     <div style="text-align:right;margin:-8px 0 12px"><button id="discard" class="rb" style="border:0;background:none;color:var(--mute);min-height:36px">Discard ${saved.mock ? "test" : "quiz"}</button></div>` : ""}
   ${pathCard(r)}
-  <div class="studyrow"><button class="primary study" id="study"><span style="flex:1"><b>Study session</b><span id="slabel">${sessionLabel()}</span></span>
-   <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+  <div class="studyrow"><button class="primary study" id="study"><span style="flex:1"><b>Start session</b><span id="slabel">${sessionLabel()}</span></span>
+   <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
    <button class="gear" id="gear" aria-label="Study session settings" title="Settings"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></div>
   <div class="quick">
    <div class="qtile"><b>${t}<small> / ${GOAL}</small></b><span>Today</span><div class="bar"><div style="width:${Math.min(100, t / GOAL * 100)}%;background:var(--${t >= GOAL ? "ok" : "acc"})"></div></div></div>
@@ -470,7 +472,7 @@ function mockTab() {
    <div class="mute">35 questions from all chapters, mixed the way the real test is. No answers are shown until the end, and you need 28 right (80%) to pass, as on the real test.</div>
    ${mocks.length ? `<div class="mute" style="margin-top:10px">Taken ${mocks.length} · best ${Math.max(...mocks.map(h => h.r))} of ${mocks[0].d} · passed ${mocks.filter(h => h.r >= Math.ceil(PASS / 100 * h.d)).length}</div>` : ""}
    ${r.ready ? `<button class="primary" id="mock" style="margin-top:14px">Start a mock test</button>` : ""}</div>
-  ${r.ready ? pathCard(r) : lockedMockCard(r) + pathCard(r) + `<button class="primary" id="study">Study session · ${sessionLabel()}</button>`}`;
+  ${r.ready ? pathCard(r) : lockedMockCard(r) + pathCard(r) + `<button class="primary" id="study">Start session · ${sessionLabel()}</button>`}`;
   if ($("#mock")) $("#mock").onclick = startMock;
   if ($("#study")) $("#study").onclick = () => begin(studySession());
 }
@@ -540,6 +542,7 @@ function ask() {
    ${q.img && PICS[q.img] ? `<div class="pic">${PICS[q.img]}</div>` : ""}
    <h2 class="qtext">${esc(q.q)}</h2></div>
   ${order.map((o, k) => `<button class="opt" data-o="${o}"><span class="k">${"ABCD"[k]}</span><span class="tx">${esc(q.opts[o])}</span></button>`).join("")}
+  <div class="replink-w" id="qrepw"><button class="replink" id="qrep">Report a problem with this question</button></div>
   <div id="fb"></div>
   <div class="links" style="margin-top:12px">${run.list.length - run.i > 1 ? `<button id="skip">Skip for now</button>` : ""}</div>
   ${finePointer ? `<div class="mute keys">Keys: A–D answer · Enter next · F flag · S skip</div>` : ""}`;
@@ -553,6 +556,7 @@ function ask() {
   $("#flag").onclick = toggleFlag;
   if ($("#skip")) $("#skip").onclick = skip;
   app.querySelectorAll(".opt").forEach(b => b.onclick = () => answer(q, +b.dataset.o));
+  $("#qrep").onclick = () => openReport(q, run.mock);
 }
 
 function toggleFlag() {
@@ -590,6 +594,7 @@ function answer(q, picked) {
     if (o === q.ans) { b.classList.add("ok"); b.insertAdjacentHTML("beforeend", `<span class="tag">${ok ? "Your answer ✓" : "Correct"}</span>`); }
     else if (o === picked) { b.classList.add("bad"); b.insertAdjacentHTML("beforeend", `<span class="tag">Your answer</span>`); } });
   if ($("#skip")) $("#skip").remove();
+  $("#qrepw").remove();
   $("#fb").innerHTML = `<div class="why"><span class="verdict ${ok ? "ok" : "bad"}">${ok ? "Correct." : "Not quite."}</span> ${esc(q.why)}
     <div class="mute" style="margin-top:6px">Guide page ${q.page}</div>
     <div class="fbact"><a class="btn" href="${guideUrl(q.tid)}" target="_blank" rel="noopener">Read in the study guide ↗</a><button class="btn plain" id="report" style="flex:none">Report</button></div></div>

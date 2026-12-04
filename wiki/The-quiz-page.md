@@ -1,0 +1,40 @@
+# The quiz page
+
+The whole quiz is one file, `tools/quiz-template.html`: the layout (CSS), the quiz code (JavaScript) and a placeholder where the build inserts the questions. There is no framework and no server. It makes no network requests.
+
+## How a quiz is chosen
+
+When you press Start, the page:
+
+1. Takes the questions from the chapters you ticked and shuffles them.
+2. If "New topics first" is on, puts topics you haven't seen yet at the front. When you've seen every topic in the chosen chapters, the cycle starts over.
+3. If "No near-duplicates" is on, keeps one question per group.
+4. Cuts the list to the number you picked.
+
+## What it saves in your browser
+
+Everything is in the browser's local storage, under keys starting `c3q.`. Nothing is sent anywhere, and nothing is shared between devices.
+
+| Key | What |
+|---|---|
+| `settings` | Your chapter ticks, question count and the two options |
+| `seen` | Topic groups you have already been asked |
+| `stats` | For each question, times right, times wrong, and whether the last try was right (used for weak spots) |
+| `flags` | Questions you flagged |
+| `hist` | Your last 20 quiz scores |
+| `run` | The quiz in progress, so you can resume |
+
+"Clear my data" on the home page erases `stats`, `flags`, `hist`, `seen` and `run`.
+
+## Features
+
+- **Weak spots:** questions whose last answer was wrong. They drop off once you answer them correctly.
+- **Flag and skip:** a skipped question moves to the end of the quiz and doesn't count until you answer it.
+- **Resume:** the quiz saves after every answer. Quit counts as finishing and clears the saved place.
+- **Keyboard:** A–D or 1–4 to answer, Enter or Space for Next, F to flag, S to skip.
+
+## Where to change things
+
+The code is in the `<script>` at the bottom of the template. The main functions are `start()` (home page), `ask()` (a question), `answer()`, `next()` and `finish()` (results). The version label (`VERSION`) is near the top; change it when you release a new version.
+
+After any change, rebuild (`python3 tools/build.py`) and try the page in a browser at desktop and phone width.

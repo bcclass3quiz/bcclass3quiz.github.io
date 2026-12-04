@@ -103,6 +103,10 @@ python3 tools/build.py
 
 The build stops and lists problems (missing answer, wrong number of choices, duplicate ID) instead of producing a broken quiz.
 
+## How it works
+
+See the [project wiki](wiki/Home.md) for how the build, the question files and the quiz page fit together.
+
 ## Contributing
 
 Found a wrong answer or an outdated rule? Open an issue with the question ID (shown under each explanation, e.g. `C03-006b`) and the guide page. Pull requests are welcome; please write questions in your own words, never copy text from the guide or other practice tests.

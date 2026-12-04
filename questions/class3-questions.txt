@@ -2662,349 +2662,349 @@ CHAPTER 10: PRE-TRIP AND TRIP INSPECTIONS
 ======================================================================
 [C10-001] Chapter 10 | Guide p.201 | guide review Q1
 Q: Why must drivers complete a trip inspection report?
-A) To track mileage for pay
-B) To record any defects that may affect safe operation, or state that none were found
-C) Only for insurance
-D) For fuel tax records
-ANSWER: B
-WHY: The report lists defects that may affect safe operation (or says none were found), is signed, dated, and completed before the first trip of the day.
+A) To record only the defects that were repaired that day
+B) To show the carrier how long each daily inspection took
+C) To prove the vehicle passed its annual CVIP inspection
+D) To record defects affecting safe operation, or that there are none
+ANSWER: D
+WHY: The report lists defects that may affect safe operation (or says none were found), is signed and dated, and is completed before the first trip of the day.
 [C10-002] Chapter 10 | Guide p.201 | guide review Q2
 Q: Two drivers share a vehicle. When must BOTH sign the trip inspection report?
-A) Only on trips over one day
-B) Never
-C) Only when they disagree about the defects to report
-D) Always
-ANSWER: C
+A) Only when a defect has been found
+B) Only on trips that last more than one day
+C) Whenever both drove the vehicle that day
+D) When they disagree about the defects to report
+ANSWER: D
 WHY: One signature is enough if they agree. If they disagree, all drivers sign and describe the disagreement.
 [C10-003] Chapter 10 | Guide p.232 | guide review Q3
 Q: When must you do a pre-hill inspection?
-A) Before every hill
-B) Only in winter
-C) Only with air brakes
-D) Where signs before a steep or long downgrade direct you to stop and check your brakes
-ANSWER: D
+A) Where signs before a steep or long downgrade tell you to
+B) Only in winter, or whenever the road is slippery
+C) Only when your vehicle is loaded over 10,000 kg GVW
+D) Before every downgrade steeper than 6 per cent
+ANSWER: A
 WHY: At posted pullouts before steep or long downgrades, stop and inspect the brakes and load security. You can be fined for not stopping.
 [C10-004] Chapter 10 | Guide p.200 | guide review Q4
 Q: After loading, within what distance must you re-check your cargo securement?
-A) 20 km
-B) 80 km
+A) 80 km
+B) 25 km
 C) 240 km
 D) 160 km
-ANSWER: B
+ANSWER: A
 WHY: Within 80 km of loading, then at the earliest of a duty status change, 3 hours of driving or 240 km.
 [C10-004b] Chapter 10 | Guide p.200 | variant of C10-004
 Q: After the first check, how often must you re-inspect cargo securement during a trip?
-A) Once a day
-B) At the earliest of a change in duty status, 3 hours of driving, or 240 km
-C) Every 100 km
-D) Only at weigh scales
-ANSWER: B
-WHY: The earliest of those three triggers.
+A) At the latest of a duty status change, 3 hours or 240 km
+B) At the earliest of a duty status change, 5 hours or 400 km
+C) At the earliest of a duty status change, 3 hours or 240 km
+D) Every 80 km, and at every rest stop
+ANSWER: C
+WHY: Whichever of those three comes first: a change in duty status, 3 hours of driving, or 240 km.
 [C10-005] Chapter 10 | Guide p.199 | guide review Q5
-Q: Regardless of company maintenance policy, who is responsible for making sure the brakes work before the vehicle is driven?
-A) The vehicle owner only
-B) The mechanic
-C) The dispatcher
+Q: Whatever the company's maintenance policy, who is responsible for making sure the brakes work before the vehicle is driven?
+A) The dispatcher
+B) The company mechanic
+C) The vehicle owner
 D) The driver
 ANSWER: D
 WHY: It's the driver's responsibility to ensure the safety features work. Drivers and carriers share responsibility for inspections being done.
 [C10-006] Chapter 10 | Guide p.200 | guide review Q6
 Q: What's an advantage of a regular pre-trip inspection?
-A) It replaces scheduled maintenance
-B) It can prevent costly delays on the road and reduce crashes caused by mechanical failure
-C) It's only needed for the road test
-D) It speeds up the trip
-ANSWER: B
-WHY: Taking time for pre-trip inspections prevents en route delays and mechanical-failure crashes.
+A) It prevents delays and crashes from mechanical failure
+B) It replaces the need for scheduled maintenance
+C) It extends the time between CVIP inspections
+D) It lets you skip en route inspections that day
+ANSWER: A
+WHY: Taking time for pre-trip inspections prevents costly en route delays and crashes caused by mechanical failure.
 [C10-007] Chapter 10 | Guide p.233 | guide review Q7
 Q: A sign requires trucks to stop and check brakes. Must you stop?
 LINK: C10-003
-A) Only at night
+A) No, if you checked them at the start of the day
 B) Yes; commercial vehicles must stop where posted
-C) Only if your brakes feel weak
-D) Only if you're loaded
+C) Only if you're loaded or towing
+D) Only if your brakes feel weak or hot
 ANSWER: B
 WHY: Commercial vehicles must stop at posted pullouts. Only heavy non-commercial vehicles like motorhomes are exempt (they may still use them).
 [C10-008] Chapter 10 | Guide p.200 | guide review Q8
 Q: When must commercial vehicles under the National Safety Code be inspected?
-A) Before first use each day (pre-trip) and after the final trip of the day (post-trip)
-B) Once a month
-C) Only before long trips
-D) Once a week
-ANSWER: A
+A) Before first use each day only
+B) After the final trip of the day, and every 240 km
+C) Before each trip, and once a week by a licensed mechanic
+D) Before first use each day, and after the final trip of the day
+ANSWER: D
 WHY: Pre-trip before use each day, post-trip at the end of the day's final trip, plus en route checks.
 [C10-009] Chapter 10 | Guide p.200 | own
 Q: Which of these vehicles must complete daily written inspection reports?
-A) A passenger car
-B) A two-axle truck licensed at 10,000 kg
-C) A truck towing a trailer with a licensed GVW over 8,200 kg
-D) Any pickup towing a trailer
-ANSWER: C
+A) A two-axle truck licensed at 12,000 kg
+B) A truck towing a trailer licensed at 4,600 kg
+C) A two-axle truck licensed at 10,000 kg
+D) A truck towing a trailer licensed over 8,200 kg
+ANSWER: D
 WHY: Includes two-axle trucks over 14,600 kg licensed GVW and trucks towing trailers licensed over 8,200 kg.
 [C10-010] Chapter 10 | Guide p.201 | own
 Q: You hook up a different trailer during the day. What about its trip inspection report?
-A) Get and carry that trailer's report for the day; if none exists, complete one
-B) Your truck's report covers it
-C) No report needed for the rest of the day
-D) Only the dispatcher needs it
-ANSWER: A
-WHY: You must obtain and carry that trailer's report for the day, or complete one.
+A) Your truck's report from the morning covers it
+B) Carry that trailer's report for the day, or fill one out
+C) Note the trailer number on your truck's report
+D) No report is needed for it until the next day
+ANSWER: B
+WHY: You must obtain and carry that trailer's report for the day. If there isn't one, complete one.
 [C10-011] Chapter 10 | Guide p.233 | own
-Q: When doing an en route walk-around, which direction should you walk?
-A) Counterclockwise, so you face oncoming traffic
-B) Only around the trailer
-C) It doesn't matter
-D) Clockwise
-ANSWER: A
-WHY: Walk counterclockwise so you're facing oncoming traffic.
+Q: When doing a walk-around, which direction should you walk?
+A) Clockwise, so you start on the driver's side
+B) Either way, as long as you check every item
+C) Clockwise, so you face oncoming traffic
+D) Counter-clockwise, so you face oncoming traffic
+ANSWER: D
+WHY: Walk counter-clockwise so you're facing oncoming traffic. Be careful whenever your back is to traffic.
 [C10-012] Chapter 10 | Guide p.204 | own (road test)
 Q: Before you start the pre-trip inspection, what three things should you do?
-A) Set the parking brakes, shut off the engine, block the wheels
-B) Release the brakes, start the engine, honk
-C) Unhook the trailer, check the oil, fill the tank
-D) Start the engine, turn on lights, open the hood
-ANSWER: A
+A) Set the parking brakes, start the engine, block the wheels
+B) Release the parking brakes, shut off the engine, block the wheels
+C) Set the parking brakes, shut off the engine, open the hood
+D) Set the parking brakes, shut off the engine, block the wheels
+ANSWER: D
 WHY: Set the parking brakes, shut off the engine and block the wheels before you begin.
 [C10-013] Chapter 10 | Guide p.199 | own (gap check)
 Q: You're taking a road test for a commercial licence or heavy trailer endorsement. What's part of it?
 LINK: C01-009
-A) Only the drive
-B) A pre-trip inspection (plus an air brake pre-trip if the vehicle has air brakes)
-C) A written test only
-D) A mechanic's inspection
+A) A pre-trip and an air brake pre-trip, in every case
+B) A pre-trip, plus an air brake pre-trip if it has air brakes
+C) A drive only; the pre-trip is a separate test
+D) A pre-trip of the engine compartment only
 ANSWER: B
 WHY: You conduct a pre-trip inspection as part of the road test. With air brakes, you also inspect the air brake system.
 [C10-014] Chapter 10 | Guide p.200 | own (gap check)
-Q: Under the NSC, when must commercial vehicles be inspected each day?
+Q: Under the NSC, who is responsible for making sure trip inspections are done?
 LINK: C10-008
-A) Only before the first trip
-B) Before they're used (pre-trip) and at the end of the final trip of the day (post-trip)
-C) Once a week
-D) Only after a crash
-ANSWER: B
-WHY: Pre-trip before use each day and post-trip at the end of the final trip. Driver and carrier share responsibility.
+A) The driver alone, as the operator
+B) The carrier alone, as the vehicle owner
+C) The carrier's licensed mechanic
+D) The driver and the carrier share it
+ANSWER: D
+WHY: Drivers and carriers share responsibility for inspections. Pre-trip before use each day and post-trip at the end of the final trip.
 [C10-014b] Chapter 10 | Guide p.200 | variant of C10-014
 Q: What can happen if you fail to carry a trip inspection report, or operate an unsafe vehicle?
-A) Nothing
-B) You may be fined, and an unsafe vehicle may be placed out of service
-C) Only a warning
-D) Your licence is cancelled
-ANSWER: B
+A) A warning the first time, then a fine after that
+B) Your licence is suspended on the spot
+C) A fine, and an unsafe vehicle can be put out of service
+D) The carrier is fined, but not the driver
+ANSWER: C
 WHY: You may be fined for not carrying a trip inspection report. An unsafe vehicle can also be placed out of service.
 [C10-014c] Chapter 10 | Guide p.200 | variant of C10-014
 Q: When don't you have to inspect your cargo en route?
-A) When you're running late
-B) When it's sealed and you've been ordered not to inspect it, or it's inaccessible
-C) When it's under a tarp
-D) Never; you always must
-ANSWER: B
-WHY: Sealed cargo you've been ordered not to open, or inaccessible cargo, is exempt. Record cargo securement inspections on your daily logs.
+A) When it's sealed and you've been told not to open it
+B) When it's covered with a tarp you'd have to remove
+C) When you're within 80 km of where it was loaded
+D) When the shipper loaded and secured it
+ANSWER: A
+WHY: Sealed cargo you've been ordered not to inspect, or inaccessible cargo, is exempt. Record cargo securement inspections on your daily logs.
 [C10-015] Chapter 10 | Guide p.201 | own (gap check)
 Q: What must every written trip inspection report include?
-A) Only the date
-B) Plate or unit numbers, defects found (or a statement of none), the date, and the signature of the person reporting
-C) The driver's hours
-D) The fuel used
-ANSWER: B
-WHY: Plate or unit numbers, defects that may affect safe operation (or "no defect"), date, signature, done before the first trip of the day.
+A) Plate or unit numbers, odometer reading, date, signature
+B) Defects found, repair costs, date, carrier's signature
+C) Plate or unit numbers, defects (or none), date, signature
+D) Driver's hours, defects found, date, signature
+ANSWER: C
+WHY: Plate or unit numbers, defects that may affect safe operation (or "no defect"), the date, and the signature of the person reporting. Done before the first trip of the day.
 [C10-015b] Chapter 10 | Guide p.201 | variant of C10-015
 Q: A trip lasts several days. When must new inspection reports be done?
-A) Only on day one
-B) No later than the first rest stop of each following day
-C) Every 240 km
-D) At the end of the trip
-ANSWER: B
-WHY: On multi-day trips, complete a new report no later than the first rest stop each subsequent day.
+A) Every 240 km, or after 3 hours of driving
+B) Before the first trip of the first day only
+C) By the first rest stop of each following day
+D) At the end of the trip, covering every day
+ANSWER: C
+WHY: On multi-day trips, complete a new report no later than the first rest stop each following day.
 [C10-015c] Chapter 10 | Guide p.201 | variant of C10-015
 Q: For each defect recorded, what must the report state?
-A) Who caused it
-B) That the defect has been corrected, or that no correction is necessary
-C) The repair cost
-D) Nothing more
-ANSWER: B
-WHY: Each defect is marked corrected, or as not needing correction for safe operation.
+A) That it's fixed, or that no correction is needed
+B) The estimated cost and time to repair
+C) The name of the mechanic who will repair it
+D) Who caused the defect, and when it happened
+ANSWER: A
+WHY: Each defect is marked as corrected, or as not needing correction for safe operation.
 [C10-015d] Chapter 10 | Guide p.201 | variant of C10-015
 Q: Within how long must trip inspection reports be given to the carrier?
-A) 24 hours
-B) 7 days
-C) 14 days
-D) 20 days
-ANSWER: D
+A) 14 days
+B) 24 hours
+C) 20 days
+D) 7 days
+ANSWER: C
 WHY: All trip inspection reports must be given to the carrier within 20 days.
 [C10-016] Chapter 10 | Guide p.202 | own (gap check)
 Q: A defect doesn't affect safe operation. What may you do?
-A) Ignore it
-B) Let the repair wait, but record it and note it doesn't need immediate repair
-C) Fix it before moving, always
-D) Report it only verbally
+A) Tell the carrier by phone only
+B) Let the repair wait, but record it
+C) Let the repair wait, without recording it
+D) Fix it before moving the vehicle, always
 ANSWER: B
 WHY: Repairs may wait, but the defect must be recorded and marked as not needing immediate repair.
 [C10-016b] Chapter 10 | Guide p.202 | own (gap check)
 Q: Your vehicle has low ground clearance or air suspension and you can't safely reach some parts. What then?
-A) Skip them permanently
-B) Have a mechanic check them as part of regular preventive maintenance
-C) Crawl under with the engine running
-D) Lift the truck with a jack
+A) You raise the vehicle with a jack to check them
+B) A mechanic checks them during preventive maintenance
+C) You skip them and note it on every report
+D) You check them with the engine running and air up
 ANSWER: B
 WHY: Components you can't safely inspect should be checked by a mechanic as part of preventive maintenance.
 [C10-017] Chapter 10 | Guide p.201 | own (gap check)
 Q: Which tools does the guide suggest bringing for a pre-trip inspection?
-A) Just your eyes
-B) Flashlight, tire pressure gauge, chalk and ruler, a pry tool, a wrench and a watch
-C) A creeper and an impact gun
-D) A laptop
-ANSWER: B
-WHY: Flashlight, tire gauge, chalk/marker and ruler for pushrod stroke, a pry tool, wrench and a timer. Wear sturdy clothing, a hard hat and eye protection.
+A) Flashlight, tire gauge, chalk and ruler, pry tool, wrench, watch
+B) Tire gauge, tire billy, hammer, jack, watch
+C) Flashlight, tire gauge, torque wrench, creeper, multimeter
+D) Flashlight, wrench and watch only
+ANSWER: A
+WHY: Flashlight, tire gauge, chalk/marker and ruler for pushrod stroke, a pry tool, a wrench and a timer. Wear sturdy clothing, a hard hat and eye protection.
 [C10-018] Chapter 10 | Guide p.203 | own (gap check)
 Q: What's the final step of the pre-trip inspection?
-A) Check the documents
-B) Pull ahead slowly to check brake and steering response
-C) Drain the reservoirs
-D) Sign the report
-ANSWER: B
+A) Check the lights with the four-way flashers on
+B) Check the documents and sign the report
+C) Drain the air reservoirs
+D) Pull ahead slowly to check the brakes and steering
+ANSWER: D
 WHY: Inspections go under the hood, circle check, in cab, and finally pulling ahead slowly to check brakes and steering.
 [C10-018b] Chapter 10 | Guide p.203 | variant of C10-018
 Q: Does the pre-trip have to be done in a set order?
-A) Yes, exactly as printed
-B) No, but do it in the same order every time so you don't miss items
-C) Only on the road test
-D) Start with the lights, always
-ANSWER: B
+A) Yes, starting with the lights each time
+B) No, and changing the order helps you stay alert
+C) Yes, the exact order printed in the guide
+D) No, but use the same order each time
+ANSWER: D
 WHY: Any order is allowed, but a consistent habit avoids missed items.
 [C10-019] Chapter 10 | Guide p.214 | own (gap check)
 Q: You should be able to complete a Class 3 single-unit truck pre-trip inspection in under:
-A) 15 minutes
-B) 30 minutes
-C) 45 minutes
+A) 45 minutes
+B) 15 minutes
+C) 30 minutes
 D) 60 minutes
-ANSWER: B
+ANSWER: C
 WHY: Class 3: under 30 minutes. Class 1: under 45 minutes. With air brakes and manual slack adjusters, you also demonstrate a brake adjustment.
 [C10-019b] Chapter 10 | Guide p.204 | variant of C10-019
 Q: For a heavy trailer endorsement (code 20) road test, which pre-trip do you follow?
-A) The Class 3 pre-trip only
-B) The Class 1 pre-trip, deleting the air brake steps
-C) The Class 5 pre-trip
-D) There's no pre-trip
-ANSWER: B
+A) The Class 3 pre-trip, plus a trailer walk-around
+B) The Class 1 pre-trip, including the air brake steps
+C) The Class 3 pre-trip, without the air brake steps
+D) The Class 1 pre-trip, without the air brake steps
+ANSWER: D
 WHY: Code 20 follows the Class 1 pre-trip without the air brake inspection steps.
 [C10-019c] Chapter 10 | Guide p.204 | variant of C10-019
 Q: During the pre-trip on your road test, what should you do as you check each item?
-A) Stay silent
-B) Point to or touch it and tell the examiner what you're looking for
-C) Write it down only
-D) Photograph it
-ANSWER: B
+A) Point to or touch it and say what you're checking
+B) Check it silently; the examiner watches what you do
+C) Name each item; you don't need to say why
+D) Write each item on the report as you go
+ANSWER: A
 WHY: Point or touch and say what you're checking, e.g. "front clearance lights work, lenses clean, not cracked, correct colour". Assume the vehicle hasn't been driven that day.
 [C10-020] Chapter 10 | Guide p.205 | own (gap check)
 Q: Why look under the vehicle as you walk up to it?
-A) To find your keys
-B) Leaks and body damage are often easier to spot on approach than right beside it
-C) To check tire pressure
-D) It's not necessary
-ANSWER: B
-WHY: Look for leaks as you approach. Also remove the ignition keys so nobody moves the vehicle while you're underneath.
+A) Leaks are often easier to spot from a distance
+B) To check that the trailer is level
+C) To check the tires for proper inflation
+D) To make sure the wheels are blocked
+ANSWER: A
+WHY: Look for leaks and body damage as you approach. Also remove the ignition keys so nobody moves the vehicle while you're underneath.
 [C10-020b] Chapter 10 | Guide p.205 | variant of C10-020
 Q: Rust streaks around wheel nuts may indicate:
-A) Normal wear
+A) Over-torqued wheel nuts
 B) Loose wheel nuts
-C) A brake leak
-D) Low tire pressure
+C) Normal weathering
+D) A leaking wheel seal
 ANSWER: B
 WHY: Rust streaks may mean loose wheel nuts. On spoke wheels, shiny areas at clamps may mean rim slippage.
 [C10-020c] Chapter 10 | Guide p.205 | variant of C10-020
 Q: How often should air reservoirs be drained?
 A) Weekly
 B) Daily
-C) Monthly
-D) Only when water is visible
+C) Only when water is visible
+D) Monthly
 ANSWER: B
 WHY: All reservoirs should be drained daily. On the road test you only need to drain the supply reservoir.
 [C10-021] Chapter 10 | Guide p.206 | own (gap check)
 Q: A peace officer may put the vehicle out of service if drum brake linings are thinner than:
-A) 1/8 inch (3.2 mm)
-B) 1/4 inch (6.4 mm)
+A) 3/8 inch (9.5 mm)
+B) 1/8 inch (3.2 mm)
 C) 1/2 inch (12.7 mm)
-D) 1 inch
-ANSWER: B
+D) 1/4 inch (6.4 mm)
+ANSWER: D
 WHY: Drum linings under 1/4 inch (6.4 mm), or air disc pads under 1/8 inch (3.2 mm).
 [C10-022] Chapter 10 | Guide p.208 | own (gap check)
 Q: In the air brake test, the low-air warning must activate at or above:
-A) 40 p.s.i. (276 kPa)
-B) 60 p.s.i. (414 kPa)
-C) 80 p.s.i. (552 kPa)
-D) 100 p.s.i. (690 kPa)
-ANSWER: B
-WHY: Low-air warning at or above 60 p.s.i.; governor cut-in before pressure falls below 80 p.s.i.; compressor cut-out between 105 and 135 p.s.i.
+A) 90 psi (620 kPa)
+B) 80 psi (552 kPa)
+C) 60 psi (414 kPa)
+D) 45 psi (310 kPa)
+ANSWER: C
+WHY: Low-air warning at or above 60 psi; governor cut-in before pressure falls below 80 psi; compressor cut-out between 105 and 135 psi.
 [C10-022b] Chapter 10 | Guide p.208 | variant of C10-022
-Q: At a fast idle, air pressure must build from 50 to 90 p.s.i. within:
+Q: At a fast idle, air pressure must build from 50 to 90 psi within:
 A) 1 minute
-B) 3 minutes
-C) 5 minutes
-D) 10 minutes
-ANSWER: B
-WHY: 50 to 90 p.s.i. (345 to 620 kPa) within three minutes at 1,000 to 1,200 r.p.m.
+B) 5 minutes
+C) 2 minutes
+D) 3 minutes
+ANSWER: D
+WHY: 50 to 90 psi (345 to 620 kPa) within three minutes at 1,000 to 1,200 r.p.m.
 [C10-023] Chapter 10 | Guide p.209 | own (gap check)
 Q: What does the guide list as typical emergency equipment on a commercial vehicle?
-A) A spare battery and jumper cables
-B) Flags or flares, a first aid kit and a fire extinguisher
-C) A shovel and sand
-D) A tow strap
-ANSWER: B
+A) Flags or flares, a first aid kit and a fire extinguisher
+B) Flags or flares, a shovel and a tow strap
+C) A first aid kit, a spare tire and jumper cables
+D) A fire extinguisher, a flashlight and a jack
+ANSWER: A
 WHY: Flags or flares, a first aid kit and a fire extinguisher. Check the extinguisher's date is valid.
 [C10-023b] Chapter 10 | Guide p.209 | variant of C10-023
 Q: Why carry a rag on the lights circle check?
-A) To check oil
-B) To wipe the lenses and clean reflective tape so it's visible
-C) For your hands only
-D) To mark tires
+A) To mark any tires that look low
+B) To wipe the lenses and clean the reflective tape
+C) To wipe your hands after checking the hubs
+D) To check the oil level on the dipstick
 ANSWER: B
 WHY: Wipe lenses as you check the lights and clean reflective tape so other road users can see it.
 [C10-024] Chapter 10 | Guide p.233 | own (gap check)
 Q: At a pre-hill brake check, must you check pushrod travel if you have automatic slack adjusters?
-A) No
-B) Yes, even with automatic slack adjusters
-C) Only in winter
-D) Only on trailers
-ANSWER: B
+A) Only if the drums are hot
+B) No, automatics only need a daily check
+C) Yes, even with automatic slack adjusters
+D) Only if the low-air warning has come on
+ANSWER: C
 WHY: Check compressor pressure, no audible leaks, lines secure, drums and hubs not overheated, and pushrod travel, even with automatic adjusters.
 [C10-024b] Chapter 10 | Guide p.233 | variant of C10-024
 Q: Your vehicle has hydraulic brakes. Before going down a hill, what do you check?
-A) Air pressure
-B) Adequate pedal reserve, drums not overheated, no hydraulic fluid leaks
-C) Pushrod travel
-D) Nothing
-ANSWER: B
-WHY: Hydraulic brakes: pedal reserve, drum temperature, and no fluid leaks.
+A) Pedal reserve and brake fluid level only
+B) Pushrod travel and drum temperature
+C) Pedal reserve, drums not overheated, no fluid leaks
+D) Nothing; pre-hill checks are for air brakes only
+ANSWER: C
+WHY: Hydraulic brakes: adequate pedal reserve, drums not overheated, and no hydraulic fluid leaks.
 [C10-024c] Chapter 10 | Guide p.233 | variant of C10-024
 Q: How can you keep track of your brakes while driving (in-service checks)?
-A) Only at stops
-B) Check the air gauges often, watch for the low-air warning, and feel the brake response
-C) Listen to the radio
-D) Count the brake applications
-ANSWER: B
-WHY: Check air gauges frequently, check the low-air warning, and feel brake response when you apply them.
+A) Watch the air gauges and low-air warning, and feel the brakes
+B) Listen for the governor cutting in and out
+C) Stop every hour and check the pushrod travel
+D) Count how many brake applications you make per hour
+ANSWER: A
+WHY: Check air gauges frequently, check the low-air warning, and feel the brake response when you apply them.
 [C10-025] Chapter 10 | Guide p.234 | own (gap check)
 Q: On an en route check, a hub is smoking or too hot to touch. What should you do?
-A) Keep driving to cool it
-B) Don't continue driving
-C) Pour water on it and go
-D) Ignore it if the tire is fine
-ANSWER: B
+A) Don't continue driving
+B) Carry on if the tire looks fine
+C) Drive on slowly to let it cool
+D) Cool it with water, then carry on
+ANSWER: A
 WHY: Don't keep driving with smoke from an oil-filled hub or a hub too hot to touch.
 [C10-025b] Chapter 10 | Guide p.234 | variant of C10-025
 Q: Can the post-trip inspection report be added to that day's pre-trip report?
-A) No, it must be a separate book
+A) No, it must be a separate report
 B) Yes, for the same vehicle
-C) Only if no defects
-D) Only on weekends
+C) Only if the same driver did both
+D) Only if no defects were found
 ANSWER: B
 WHY: Inspect at the end of the final trip and note any defects. The post-trip report may be added to that day's pre-trip report for the same vehicle.
 [C10-026] Chapter 10 | Guide p.235 | own (gap check)
 Q: Commercial trailers of what overall width or more must have reflective markings to the rear and sides?
-A) 1.5 m
+A) 2.3 m
 B) 2.05 m
-C) 2.6 m
-D) 3.1 m
+C) 1.8 m
+D) 2.6 m
 ANSWER: B
 WHY: Trailers 2.05 m wide or more need rear and side reflective markings.
 
@@ -3393,11 +3393,11 @@ ANSWER: C
 WHY: Blue is the control (service) line; red is the supply (emergency) line.
 [C09-001] Chapter 9 | Guide p.189 | own
 Q: Operating a vehicle with defective brakes, including excess pushrod stroke, can bring a fine of up to:
-A) $200
-B) $2,000
+A) $2,000
+B) $1,000
 C) $500
-D) $10,000
-ANSWER: B
+D) $5,000
+ANSWER: A
 WHY: Up to $2,000. You must check slack adjusters, manual and automatic, daily.
 [C08-003] Chapter 8 | Guide p.145 | own
 Q: Why do heavy commercial vehicles use air brakes instead of hydraulic brakes?
@@ -3779,154 +3779,154 @@ ANSWER: B
 WHY: Keep it in the normal (dry road) position. Use "slippery road" (reduced front braking) only when weather and road conditions make it essential for safety.
 [C09-002] Chapter 9 | Guide p.189 | own
 Q: Who is ultimately responsible for making sure the brakes are properly adjusted before the vehicle moves?
-A) The company mechanic
+A) Whoever last adjusted them
 B) The carrier's safety officer
 C) The driver
-D) The last person who drove it
+D) The company's maintenance crew
 ANSWER: C
 WHY: Even if your company has a maintenance crew, the driver is ultimately responsible for the brakes.
 [C09-003] Chapter 9 | Guide p.189 | own
 Q: Most air brake failures and runaways are caused by:
-A) Air system failures
-B) Brakes out of adjustment and poor maintenance or daily checks
-C) Compressor failures
-D) Frozen air lines
-ANSWER: B
+A) Brakes out of adjustment and poor maintenance
+B) Air leaks that slowly drain the reservoirs
+C) Compressor failures or a faulty governor
+D) Water freezing solid in the air lines
+ANSWER: A
 WHY: Crashes are almost never caused by the air system itself; missing maintenance and not checking brakes daily are far more common.
 [C09-004] Chapter 9 | Guide p.189 | own
 Q: How often must you check manual and automatic slack adjusters?
-A) Daily, during the pre-trip inspection
-B) Weekly
-C) Every 40,000 km
-D) Only at the annual inspection
-ANSWER: A
-WHY: Federal and provincial laws require a daily check, and also before steep grades posted with brake check signs.
+A) Weekly, and before steep grades
+B) Daily, during the pre-trip inspection
+C) At each scheduled service
+D) Daily for manual; weekly for automatic
+ANSWER: B
+WHY: Federal and provincial laws require a daily check of both types, and also before steep grades posted with brake check signs.
 [C09-005] Chapter 9 | Guide p.190 | own
 Q: What's the maximum available stroke of a standard Type 30 brake chamber?
-A) 1 inch
-B) 1¾ inches
-C) 2½ inches (65 mm)
-D) 4 inches
-ANSWER: C
-WHY: A Type 30 has 2½ inches of maximum stroke. A Type 30LS (long stroke) has 3 inches.
+A) 2 1/2 inches (65 mm)
+B) 2 inches (51 mm)
+C) 1 3/4 inches (45 mm)
+D) 3 inches (76 mm)
+ANSWER: A
+WHY: A Type 30 has 2 1/2 inches of maximum stroke. A Type 30LS (long stroke) has 3 inches. 1 3/4 inches is the manual adjustment limit.
 [C09-006] Chapter 9 | Guide p.191 | own
 Q: Why is a brake that's barely in adjustment dangerous on a long downgrade?
-A) The linings swell when wet
-B) Hot drums expand, so the chamber strokes farther and can bottom out, causing a loss of braking
-C) The compressor can't keep up
-D) The spring brakes apply on their own
+A) Hot air in the chamber loses pressure
+B) Hot drums expand, so the chamber can bottom out
+C) Hot drums contract and lock the brake on
+D) Hot linings shrink, so the slack adjuster backs off
 ANSWER: B
-WHY: Cast iron drums expand when hot. A brake that seemed fine when cool can bottom out and lose its braking power.
+WHY: Cast iron drums expand when hot, so the pushrod has to travel farther. A brake that seemed fine when cool can bottom out and lose its braking power.
 [C09-007] Chapter 9 | Guide p.191 | own
 Q: What's the first thing to do before checking brake adjustment?
-A) Start the engine
-B) Make sure the vehicle is safely parked and block the wheels
-C) Apply the spring parking brakes
-D) Drain the reservoirs
+A) Drain all the air reservoirs
+B) Park safely and block the wheels
+C) Start the engine and build full air
+D) Apply the spring parking brakes
 ANSWER: B
 WHY: Block the wheels first. Then have full air pressure, spring brakes released, and the engine off so you can hear leaks.
 [C09-008] Chapter 9 | Guide p.192 | own
 Q: Using the applied stroke method, how much brake application pressure should you hold?
-A) 20 to 30 psi
-B) 50 to 60 psi
-C) 90 to 100 psi
-D) 125 to 135 psi
-ANSWER: C
+A) 60 to 70 psi
+B) 90 to 100 psi
+C) 120 to 130 psi
+D) 20 to 30 psi
+ANSWER: B
 WHY: Make and hold a full application of 90 to 100 psi (620 to 690 kPa), with reservoir pressure at least 100 psi.
 [C09-009] Chapter 9 | Guide p.193 | own
 Q: With a Type 30 chamber and a manual slack adjuster, the brake needs adjusting if the applied stroke is more than:
-A) ½ inch
-B) 1 inch
-C) 1¾ inches (45 mm)
-D) 2½ inches
+A) 1 inch (25 mm)
+B) 2 inches (51 mm)
+C) 1 3/4 inches (45 mm)
+D) 2 1/2 inches (65 mm)
 ANSWER: C
-WHY: A good applied stroke is 1 to 1½ inches. More than 1¾ inches (45 mm) means adjust. (With automatic slack adjusters, more than 2 inches means repair.)
+WHY: A good applied stroke is 1 to 1 1/2 inches. More than 1 3/4 inches (45 mm) means adjust. (With automatic slack adjusters, more than 2 inches means repair.)
 [C09-010] Chapter 9 | Guide p.193 | own
 Q: Using the pry method, the brake needs adjusting if the free stroke is more than:
-A) ¼ inch
-B) ¾ inch (20 mm)
-C) 1¾ inches
-D) 2 inches
-ANSWER: B
-WHY: A good free stroke is ½ to ¾ inch. More than ¾ inch (20 mm) means the brake needs adjustment.
+A) 3/4 inch (20 mm)
+B) 1 inch (25 mm)
+C) 1 3/4 inches (45 mm)
+D) 1/2 inch (13 mm)
+ANSWER: A
+WHY: A good free stroke is 1/2 to 3/4 inch. More than 3/4 inch (20 mm) means the brake needs adjustment.
 [C09-011] Chapter 9 | Guide p.193 | own
 Q: The red marking on a brake chamber pushrod is showing. What does it mean?
-A) The brake is correctly adjusted
-B) The brake is dangerously out of adjustment and needs immediate attention
-C) The chamber is a long stroke type
-D) The spring brake is caged
-ANSWER: B
-WHY: The marking shows when pushrod travel is excessive. Don't wait until it's visible before adjusting.
+A) The brake is badly out of adjustment
+B) The spring brake has been caged
+C) The brake is at its ideal stroke
+D) The chamber is a long stroke type
+ANSWER: A
+WHY: The marking shows when pushrod travel is excessive and needs immediate attention. Don't wait until it's visible before adjusting.
 [C09-012] Chapter 9 | Guide p.194 | own
 Q: While turning a manual slack adjuster's adjusting bolt, how do you know you're turning it the right way?
-A) It always tightens clockwise
-B) The s-cam rotates the same way it would when the brakes are applied
-C) The pushrod moves out of the chamber
-D) You hear a click
+A) The cam turns the way it does when the brakes release
+B) The cam turns the way it does when the brakes apply
+C) The pushrod moves out of the chamber as you turn
+D) The bolt always tightens in a clockwise direction
 ANSWER: B
-WHY: The cam should turn in the brake-applying direction. If the slack adjuster pulls the pushrod out, you're turning the wrong way; stop.
+WHY: The cam should turn in the brake-applying direction. If the slack adjuster pulls the pushrod out, you're turning the wrong way; stop. Depending on the setup, the right way may be clockwise or counter-clockwise.
 [C09-013] Chapter 9 | Guide p.194 | own
 Q: After turning a manual slack adjuster until the linings contact the drum, you should back it off about:
-A) ⅓ of a turn
-B) 1 full turn
-C) 3 full turns
-D) Not at all
+A) 1/3 of a turn
+B) 2 full turns
+C) 1 full turn
+D) 1/2 of a turn
 ANSWER: A
-WHY: Backing off about ⅓ turn gives the correct running clearance. Make sure the locking sleeve re-engages, then re-measure.
+WHY: Backing off about 1/3 turn gives the correct running clearance. Make sure the locking sleeve re-engages, then re-measure. (Half a turn is for some automatic slack adjusters in an emergency.)
 [C09-014] Chapter 9 | Guide p.195 | own
 Q: Do automatic slack adjusters need to be checked?
-A) No, they adjust themselves
-B) Yes, daily as part of the pre-trip; excessive stroke means a problem a mechanic must repair
-C) Only once a year
-D) Only if the ABS lamp comes on
-ANSWER: B
-WHY: They must still be checked daily. Too much stroke means a failed adjuster, a bad install or a foundation brake problem.
+A) Yes, daily; too much stroke means a mechanic must repair it
+B) No, they adjust themselves as the linings wear
+C) Only at the annual inspection
+D) Yes, daily; too much stroke means you adjust it yourself
+ANSWER: A
+WHY: They must still be checked daily. Too much stroke means a failed adjuster, a bad install or a foundation brake problem. Manual adjustment is an emergency measure only.
 [C09-015] Chapter 9 | Guide p.195 | own
 Q: Why is it dangerous to keep manually adjusting automatic slack adjusters?
-A) It voids the warranty only
-B) It gives a false sense of security and can hide other brake problems
-C) It makes the brakes too strong
-D) It's not dangerous
+A) It makes the brakes grab too hard
+B) It can hide a real brake problem
+C) It strips the adjuster's internal gears
+D) It isn't dangerous; it's normal upkeep
 ANSWER: B
-WHY: Manual adjustment only shortens the stroke temporarily and can mask problems. It's for emergencies only, to reach a repair shop, and must be noted on your report.
+WHY: Manual adjustment only shortens the stroke temporarily and gives a false sense of security. It's for emergencies only, to reach a repair shop, and must be noted on your report.
 [C09-016] Chapter 9 | Guide p.197 | own
 Q: Which of these is a reliable way to check brake adjustment?
-A) Watching for an 8 to 12 psi drop on the gauge after a full application
-B) Checking for a 90-degree angle between the slack adjuster and pushrod
-C) Physically measuring pushrod stroke
-D) Seeing that the dash valves are open
-ANSWER: C
+A) Watching for an 8 to 12 psi drop after a full application
+B) Checking for a 90-degree angle at the slack adjuster
+C) Seeing that the dash valves are in the open position
+D) Physically measuring pushrod stroke
+ANSWER: D
 WHY: The other three are myths. There's no reliable substitute for physically checking brake adjustment.
 [C09-017] Chapter 9 | Guide p.198 | own
 Q: Can you replace automatic slack adjusters with manual ones in B.C.?
-A) Yes, it's recommended
-B) Yes, if you adjust them daily
-C) No, it's illegal on a vehicle built with automatic slack adjusters
-D) Only on trailers
-ANSWER: C
+A) No, it's illegal on a vehicle built with automatics
+B) Yes, on any vehicle built before 2010
+C) Yes, on trailers, but not on trucks or tractors
+D) Yes, as long as you check and adjust them daily
+ANSWER: A
 WHY: It's illegal under CVSE rules. Vehicles with manual slack adjusters are put out of service far more often.
 [C10-027] Chapter 10 | Guide p.221 | own
 Q: In the Class 3 air brake leak test, you hold a full brake application for one minute. After the initial drop, air loss must be no more than:
-A) 1 psi per minute
-B) 3 psi per minute
-C) 10 psi per minute
-D) 20 psi per minute
-ANSWER: B
+A) 6 psi per minute
+B) 2 psi per minute
+C) 3 psi per minute
+D) 4 psi per minute
+ANSWER: C
 WHY: For a single truck, no more than 3 psi (20.7 kPa) a minute, with no audible leaks. Tractor-trailers allow 4 psi, or 6 psi with two trailers.
 [C10-028] Chapter 10 | Guide p.205 | own
 Q: Which reservoir are you required to drain during the road test pre-trip?
 A) The supply (wet) reservoir
-B) The primary reservoir
-C) The secondary reservoir
-D) All of them
+B) The secondary reservoir
+C) All of them
+D) The primary reservoir
 ANSWER: A
 WHY: For the road test you're only required to drain the supply reservoir. Then check that the other reservoirs didn't lose pressure.
 [C10-029] Chapter 10 | Guide p.218 | own
 Q: In the air brake test, you pump the pressure down to about 80% of maximum and pause. What are you checking?
 LINK: C10-022
-A) That the low-air warning comes on
-B) That the governor cuts the compressor back in
+A) That the safety valve releases excess air
+B) That the governor cuts the compressor in
 C) That the spring brakes apply
-D) That the safety valve pops
+D) That the low-air warning light comes on
 ANSWER: B
 WHY: Pressure should start building again, confirming the governor cut-in. It must always cut in before pressure falls below 80 psi.

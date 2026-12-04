@@ -93,6 +93,7 @@
 **The fix:**
 - Pick a gear **lower than you'd use to climb the same hill**, and pick it **before** you start down. (p.24)
 - Let the engine hold you back so the brakes stay cool.
+- **Speed creeping up on a long downgrade:** brake firmly to reduce speed by 10 to 15 km/h while the brakes are cold, then downshift to a lower main gear. Repeat if speed builds again. Keep the vehicle in gear. (p.24)
 
 ### Retarders (engine brakes)
 - **What it does:** slows the truck without using the service brakes. (p.22)
@@ -115,6 +116,7 @@
 **ATC (automatic traction control)** (p.27)
 - Limits wheel spin when you **accelerate** on slippery roads.
 - ABS is mandatory on trucks and buses over 4,560 kg manufactured since April 1, 2000, and on all commercial trailers equipped with air brakes. (p.25)
+- **Emergency stop with ABS:** apply firm, hard, continuous pressure until you stop. Pumping turns the system on and off. Noise, pedal movement and shudder are normal; keep the pressure on. (p.26)
 
 ### Jackknifes and other situations
 **Jackknife** (p.25, p.26)
@@ -224,6 +226,7 @@
 - On ice or snow, test your steering and brakes at a slow speed when you start out. (p.56)
 - Dim to low beams within **150 m** of a vehicle you're meeting or following. If an oncoming driver doesn't dim, slow down and look toward the right edge of the road. (p.57)
 - High beams only light about 100 m, and a loaded truck at 80 km/h can need more than that to stop. Drive at a speed that lets you stop within what you can see. (p.57)
+- **Wildlife:** be alert especially at dusk and dawn, and take extra care in spring and fall. If you see one animal, there may be more. (p.56)
 
 ### Tires and wheels
 **Tires are defective with less tread than** (p.58, p.59):
@@ -239,6 +242,7 @@
 - After changing a wheel, recheck the nuts with a torque wrench after a short drive. (p.58)
 - **Rust streaks** around wheel nuts can mean a loose nut or a cracked rim. Loose or missing nuts, stripped studs or rim cracks mean **don't drive**. (p.60)
 - Driving on a flat can start a **tire fire**. (p.58)
+- **Disk wheels:** loose or missing lug nuts, stripped studs or rim cracks mean don't drive. Paint flakes around nuts mean investigate further. (p.60)
 
 ### Safety equipment and rules
 - Every motor vehicle needs at least **two braking systems**, one of them mechanical. (p.60)
@@ -248,6 +252,7 @@
 - No hand-held phones while driving; the only exception is calling **9-1-1**. (p.63)
 - Driving **40 km/h or more over the limit** gets your vehicle impounded (seven days the first time). (p.65)
 - **Seatbelt exemption:** drivers who get in and out frequently (such as inner-city delivery, bus and emergency vehicle drivers) may be exempt at 40 km/h or less. Wearing one always makes sense. (p.62)
+- **Seatbelts:** correct use of a lap and shoulder belt is estimated to reduce the likelihood of death in a crash by 50 per cent. (p.62)
 
 ### Fires
 - **Never open the hood** on an engine fire; it feeds the fire air. Aim the extinguisher from underneath or through the grille, with the wind at your back. (p.66)
@@ -284,6 +289,7 @@
 - Low-viscosity lubricants can improve fuel economy by up to 4 per cent. (p.73)
 - **Two trucks, same payload:** the lighter one gives better fuel economy and lower operating costs. (p.74)
 - Misaligned wheels add drag. Aerodynamic features like skirts, air dams and gap reducers can improve economy 15 to 20 per cent. (p.75)
+- **Super-single tires** on drive axles also have low rolling resistance and are lighter. (p.75)
 
 ### Winter and fuel
 - **Winter:** snow-covered roads raise fuel use by 15 to 20%. Fuel heaters stop diesel from gelling. Summer fuel saves a little but causes problems in the cold. (p.70, p.75)
@@ -385,6 +391,10 @@
 - **Logs:** need bunks or stakes; inspect before entering the highway from a logging road. (p.104, p.105)
 - **Boulders:** flattest side down, on hardwood blocks, with at least two chains. (p.109)
 - **Livestock, hanging meat and liquid tankers** all shift or sway, so slow down for curves. (p.109)
+- **Unmarked friction mat:** assumed to resist horizontal movement equal to 50 per cent of the weight of the cargo on it. (p.98)
+- **Bagged products on pallets** (cement, for example): interlocking bags and wedging pallets isn't enough. Use tiedowns and corner boards. (p.101)
+- **Cargo that may roll** must be restrained by chocks, wedges, a cradle or another securing device. (p.101)
+- **Logs and poles:** haulers need bunks, bolsters, stakes or other cradling devices. Stakes must form an angle of 90 degrees or less with the bunk. (p.104)
 
 ### Size and weight limits
 - Max **height 4.15 m**, max **width 2.6 m** (loose hay or straw 3.1 m). Mirrors may stick out 20 cm, and small items like clearance lights 10 cm. Mirrors must always reach past the load. (p.112)
@@ -398,6 +408,7 @@
 - **Weigh scales:** (p.115)
   - Licensed GVW over **5,500 kg**: you must pull in when a sign or officer tells you to.
   - Bring your registration, permits, log book and trip inspection report if asked.
+- **Local roads:** you may also need a city or municipal permit. (p.114)
 
 ### Dangerous goods
 - **Nine classes.**
@@ -452,6 +463,7 @@
 - **Local exemption:** if you stay within **160 km** of home and return each day for 10 hours off, you don't need logs. (p.142)
 - **Certifying your RODS:** certify immediately after the last entry for a day. A driver must not use more than one ELD at the same time. (p.139)
 - You must present your RODS and supporting records, such as bills of lading, shipping documents, fuel receipts and accommodation receipts, when asked. (p.141)
+- **ELD mounting:** an ELD must be mounted in a fixed position visible to the driver. (p.138)
 
 ### Other places
 - **North of 60 (Yukon, NWT, Nunavut):** up to 15 hours driving and 18 on duty. (p.142)
@@ -621,6 +633,7 @@ Even if your truck never tows a trailer with air brakes, the knowledge test asks
 - Make sure the locking sleeve snaps back over the bolt.
 - **Tandems:** one axle may adjust clockwise and the other counter-clockwise.
 - Re-measure when you're done.
+- **Running clearance:** back off about 1/3 turn once the linings contact the drum. Make sure the locking sleeve re-engages, then re-measure. (Half a turn is for some automatic slack adjusters in an emergency.) (p.194)
 
 ### Automatic slack adjusters (p.195, p.196, p.198)
 - On every new air-braked truck and trailer since **1996**.
@@ -686,6 +699,7 @@ Even if your truck never tows a trailer with air brakes, the knowledge test asks
 - Carry a rag to wipe lights and reflective tape. Trailers **2.05 m** or wider need reflective markings on the sides and rear. (p.209, p.235)
 - **Parts you can't inspect safely** (low ground clearance, air suspension): components you can't safely inspect should be checked by a mechanic as part of preventive maintenance. (p.202)
 - **Pre-trip order:** any order is allowed, but a consistent habit avoids missed items. (p.203)
+- **Wheels:** rust streaks may mean loose wheel nuts. On spoke wheels, shiny areas at clamps may mean rim slippage. (p.205)
 
 ### The air brake test (Class 3 truck with air brakes)
 This is part of the road test pre-trip. Do it in this order. (p.205, p.218, p.221)
@@ -731,6 +745,8 @@ Tractor-trailers add a step: the trailer air supply valve must close when pressu
 - A single bend means a curve ahead: slow down. A winding road sign shows a snaking line with several bends. (p.241)
 - **Road narrows sign:** both edges come in: the road narrows ahead. With a wide truck, check your position and watch for oncoming traffic. Right lane ends shows only one side coming in. (p.241)
 - A truck in a red circle with a slash means commercial vehicles aren't permitted on this road. (p.111)
+- **Recommended exit speed:** it's a recommended speed, not a legal limit. In poor conditions, drive slower. Loaded trucks often need to go well below it. (p.242)
+- **School zone sign with no tab:** reduce speed when children are present. (p.239)
 
 ### Traffic lights (p.245)
 | Light | What to do |
@@ -744,6 +760,7 @@ Tractor-trailers add a step: the trailer air supply valve must close when pressu
 | Flashing green arrow + green | Turn or go straight. |
 | Yellow arrow | The turn signal is about to change; stop if you safely can. |
 | White bar | Buses only. |
+- **Steady yellow with a heavy truck:** judge it early. You need much more distance to stop. (p.245)
 
 ### Lane signals over the road (p.244)
 - **Green arrow:** use this lane.
@@ -759,6 +776,7 @@ Tractor-trailers add a step: the trailer air supply valve must close when pressu
 - Double broken yellow: a **reversible lane**; overhead signals tell you if you can use it.
 - Solid white: don't change lanes. Broken white: change lanes when safe.
 - Never drive over **wet, fresh paint**, or on a **painted island**. (p.246, p.248)
+- **Two-way left-turn lane:** drivers travelling in opposite directions share it for left turns. A lane whose direction changes is a reversible lane (double broken yellow lines). (p.246)
 
 ### Railway crossings
 - Stay stopped until the gate is **fully up**.

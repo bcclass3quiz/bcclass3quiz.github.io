@@ -3885,7 +3885,7 @@ WHY: They must still be checked daily. Too much stroke means a failed adjuster, 
 Q: Why is it dangerous to keep manually adjusting automatic slack adjusters?
 A) It makes the brakes grab too hard
 B) It can hide a real brake problem
-C) It strips the adjuster's internal gears
+C) It can make the spring brakes apply on their own
 D) It isn't dangerous; it's normal upkeep
 ANSWER: B
 WHY: Manual adjustment only shortens the stroke temporarily and gives a false sense of security. It's for emergencies only, to reach a repair shop, and must be noted on your report.

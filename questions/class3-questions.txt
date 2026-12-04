@@ -279,7 +279,7 @@ Q: About how long is an average driver's reaction time?
 A) 4/10 of a second
 B) 1/10 of a second
 C) 3/4 of a second
-D) 1 1/2 seconds
+D) 1 second
 ANSWER: C
 WHY: About 3/4 of a second to perceive the hazard, and another 3/4 of a second to react. 4/10 of a second is the air brake lag.
 [C02-014] Chapter 2 | Guide p.21 | own (gap check)
@@ -2047,7 +2047,7 @@ Q: How do you check that the fifth wheel jaws have locked onto the kingpin?
 A) Look under with a flashlight: jaws closed, no gap, handle locked
 B) Check in the mirror that the trailer sits level
 C) Listen for the click, then check the release handle is in
-D) Do a tug test; if it holds, the jaws are locked
+D) Pull the release handle slightly; it should spring back
 ANSWER: A
 WHY: Look for jaws closed on the kingpin, no space or daylight between fifth wheel and apron, and the release handle in the locked position. Remove the ignition keys first.
 [C05-028e] Chapter 5 | Guide p.84 | variant of C05-028
@@ -2349,8 +2349,8 @@ ANSWER: C
 WHY: Report spills, leaks, fires, explosions or damaged containers immediately to the nearest police agency or the Provincial Emergency Program.
 [C05-044] Chapter 5 | Guide p.112 | own (gap check)
 Q: Which items may extend up to 10 cm beyond the side of a vehicle without counting in its overall width?
-A) Clearance lights, ladders, glad hands and binders
-B) Side mirrors, ladders and clearance lights
+A) Clearance lights, ladders, glad hands and load-securing devices
+B) Cargo overhang, ladders and clearance lights
 C) Cargo that is properly flagged and lit
 D) Anything bolted solidly to the vehicle frame
 ANSWER: A

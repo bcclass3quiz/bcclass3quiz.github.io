@@ -57,6 +57,6 @@ The pass mark comes from ICBC's [knowledge test tip sheet](https://www.icbc.com/
 
 ## Where to change things
 
-The code is in the `<script>` at the bottom of the template. The main functions are `start()` (home page), `ask()` (a question), `answer()`, `next()` and `finish()` (results). The version label (`VERSION`) is near the top. The project is pre-release, so versions are `0.x` (currently `0.8`). Raise the number when you release a change.
+The code is in the `<script>` at the bottom of the template. The main functions are `start()` (home page), `ask()` (a question), `answer()`, `next()` and `finish()` (results). The version label (`VERSION`) is near the top. The project is pre-release, so versions are `0.x` (currently `0.9`). Raise the number when you release a change.
 
 After any change, rebuild (`python3 tools/build.py`) and try the page in a browser at desktop and phone width.

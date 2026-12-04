@@ -60,7 +60,7 @@ footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 0 30px}
 <footer>Unofficial practice quiz. Not produced or endorsed by ICBC. Always study the official guide.<br><span id="ver"></span></footer>
 <script>
 "use strict";
-const VERSION = "v0.8";
+const VERSION = "v0.9";
 const DATA = /*__DATA__*/null;
 // Built-in pictures (SVG), keyed by the IMG: name in the question file.
 const PICS = DATA.pics || {};
@@ -129,9 +129,6 @@ function start() {
   ${saved ? `<div class="card"><h2>${saved.mock ? "Mock test in progress" : "Quiz in progress"}</h2>
    <div class="mute">You stopped at question ${saved.right + saved.missed.length + 1} of ${saved.total}${saved.mock ? "" : " (" + saved.right + " right so far)"}.</div>
    <div class="links" style="margin-top:10px"><button class="primary" id="resume">${saved.mock ? "Resume test" : "Resume quiz"}</button><button id="discard">Discard</button></div></div>` : ""}
-  <div class="card"><h2>Mock test</h2>
-   <div class="mute">35 questions from all chapters. No answers are shown until the end, and you need 28 right (80%) to pass, as on the real test.</div>
-   <div class="links" style="margin-top:10px"><button class="primary" id="mock">Start a mock test</button></div></div>
   ${hasProgress ? `<div class="card"><h2>Your progress</h2>
    <div class="stack">
     ${wk.length ? `<button id="pweak">Practise weak spots (${wk.length}${wk.length > 25 ? ", 25 at a time" : ""})</button>` : `<div class="mute">No weak spots right now.</div>`}
@@ -153,7 +150,10 @@ function start() {
    <label class="row" style="margin-top:10px"><input type="checkbox" id="onev" ${settings.oneVariant ? "checked" : ""}><span>No near-duplicates in one quiz<br><span class="mute">Questions on the same fact never appear together</span></span></label>
    <label class="row"><input type="checkbox" id="fresh" ${settings.fresh ? "checked" : ""}><span>New topics first<br><span class="mute">Topics you haven't had come up before repeats. Seen so far: <span id="seenn"></span></span></span></label>
    <div class="links" style="margin-top:8px"><button id="reset">Start the cycle over</button></div></div>
-  <button class="primary" id="go">Start</button>`;
+  <button class="primary" id="go">Start</button>
+  <div class="card" style="margin-top:16px"><h2>Mock test</h2>
+   <div class="mute">35 questions from all chapters. No answers are shown until the end, and you need 28 right (80%) to pass, as on the real test.</div>
+   <div class="links" style="margin-top:10px"><button class="primary" id="mock">Start a mock test</button></div></div>`;
   const boxes = () => [...app.querySelectorAll('input[type=checkbox][value]')];
   const groupsIn = () => new Set(DATA.questions.filter(q => boxes().filter(b => b.checked).map(b => b.value).includes(q.ch)).map(q => q.group));
   const showSeen = () => { const g = groupsIn(); $("#seenn").textContent = [...g].filter(x => seen.has(x)).length + " of " + g.size + " topics"; };

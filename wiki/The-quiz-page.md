@@ -33,6 +33,16 @@ Everything is in the browser's local storage, under keys starting `c3q.`. Nothin
 - **Resume:** the quiz saves after every answer. Quit counts as finishing and clears the saved place.
 - **Keyboard:** A–D or 1–4 to answer, Enter or Space for Next, F to flag, S to skip.
 
+## The results page
+
+- **Score ring** with a tick at the 80% pass mark, a pass or below line, and how you compare with your last 5 quizzes.
+- **Tiles** for right, missed and not answered.
+- **By chapter** bars for this quiz, coloured green (80% or more), amber (60–79%) or red, with a "Focus next" line for the weakest chapter when two or more chapters were asked.
+- **Review** cards for what you missed and what you flagged.
+- **Buttons:** Retry (the missed questions, or the whole quiz again after a perfect score), New quiz (starts at once with your last settings) and Quit (back to the start page).
+
+The pass mark comes from ICBC's [knowledge test tip sheet](https://www.icbc.com/assets/en/4zwylo9j9OaOX2I7Q8Epat/knowledge-test-tip-sheet.pdf): the Class 2/3/4 test has 35 questions and needs 28 right (80%). The sheet also lists a 45-minute maximum, which this quiz doesn't time.
+
 ## Where to change things
 
 The code is in the `<script>` at the bottom of the template. The main functions are `start()` (home page), `ask()` (a question), `answer()`, `next()` and `finish()` (results). The version label (`VERSION`) is near the top; change it when you release a new version.

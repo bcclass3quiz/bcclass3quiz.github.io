@@ -42,15 +42,25 @@ WHY: The licence class table lists 18 for Class 3. Classes 1, 2 and 4 are 19; Cl
 LEVEL: standard
 TOPIC: Getting there
 [C01-003] Chapter 1 | Guide p.3 | own
-Q: Before you can apply for a commercial licence such as Class 3, you must hold:
+Q: Before you can apply for a heavy trailer endorsement (code 20), you must hold:
 A) a Class 5 or equivalent licence
 B) a Class 3 learner's licence
 C) a Class 5 licence and an air brake endorsement
 D) an air brake endorsement alone
 ANSWER: A
-WHY: You must hold a Class 5 or equivalent licence before you can apply for a commercial licence.
+WHY: You must hold a Class 5 or equivalent licence before you can apply for a commercial licence, a heavy trailer endorsement or a house trailer endorsement. Code 20 is for units WITHOUT air brakes, so no air brake endorsement is needed.
 LEVEL: standard
 TOPIC: What a Class 3 licence lets you drive
+[C01-004] Chapter 1 | Guide p.9 | own
+Q: While you practise on a heavy trailer learner's licence, your supervisor must be:
+A) at least 19, with a full Class 5 licence
+B) at least 25, with any commercial licence
+C) at least 21, with a Class 1 licence
+D) at least 19, with a Class 1, 2 or 3 licence
+ANSWER: D
+WHY: The supervisor must be at least 19, hold a Class 1, 2 or 3 licence, and sit beside you (or immediately behind and to the right if there's no seat beside you).
+LEVEL: hard
+TOPIC: Learning and testing
 [C01-005] Chapter 1 | Guide p.7 | own
 Q: How long is the learner's licence valid?
 A) 1 year
@@ -61,8 +71,18 @@ ANSWER: A
 WHY: The learner's licence is valid for one year and lets you practise with a supervisor.
 LEVEL: basic
 TOPIC: Learning and testing
+[C01-006] Chapter 1 | Guide p.7 | own
+Q: In what language is the licensing process for a heavy trailer endorsement done?
+A) English or French, without help
+B) Any language for the knowledge test; English for the road test
+C) English, with an interpreter allowed for the knowledge test
+D) English only, spoken and written, without help
+ANSWER: D
+WHY: The process is conducted entirely in English. You must communicate in spoken and written English without assistance.
+LEVEL: basic
+TOPIC: Getting there
 [C01-007] Chapter 1 | Guide p.5 | own
-Q: When you apply for a commercial licence, what medical step is part of the process?
+Q: When you apply for a commercial licence or heavy trailer endorsement, what medical step is part of the process?
 A) A doctor's medical is needed only if you're over 45
 B) Declare medical conditions; a doctor completes a medical report
 C) Pass a doctor's medical before you take the knowledge test
@@ -72,13 +92,13 @@ WHY: You declare medical conditions at the office. After you pass your tests, yo
 LEVEL: basic
 TOPIC: Getting there
 [C01-008] Chapter 1 | Guide p.10 | own (gap check)
-Q: How long does a Class 3 road test take?
+Q: How long does a Class 3 or heavy trailer endorsement road test take?
 A) About three hours
 B) About two hours
 C) More than two hours
 D) Less than two hours
 ANSWER: D
-WHY: Class 2, 3 and 4 road tests take less than two hours. A Class 1 road test takes about two hours.
+WHY: Class 2, 3, 4 and heavy trailer endorsement road tests take less than two hours. A Class 1 road test takes about two hours.
 LEVEL: standard
 TOPIC: Learning and testing
 [C01-009] Chapter 1 | Guide p.7 | own (gap check)
@@ -131,6 +151,16 @@ ANSWER: A
 WHY: Fewer than four offences carrying penalty points in the previous 2 years, and zero motor-vehicle-related Criminal Code convictions in the previous 3 years.
 LEVEL: hard
 TOPIC: After you're licensed
+[C01-016] Chapter 1 | Guide p.12 | own (gap check)
+Q: What vehicle do you need for a heavy trailer endorsement (code 20) road test?
+A) A truck and trailer without air brakes; loaded trailer at least 4,600 kg
+B) Any truck and trailer combination; the trailer may be empty or partly loaded
+C) A truck and trailer with air brakes, with the loaded trailer at least 4,600 kg
+D) A loaded truck and trailer with a combined weight of at least 28,000 kg
+ANSWER: A
+WHY: Code 20 test: a loaded truck and trailer combination without air brakes, and the trailer with its load must weigh at least 4,600 kg. 28,000 kg is the Class 1 test vehicle.
+LEVEL: standard
+TOPIC: Learning and testing
 [C01-017] Chapter 1 | Guide p.11 | own (gap check)
 Q: You take your Class 3 road test in a truck with an automatic transmission. What happens?
 A) Nothing; the licence covers both types

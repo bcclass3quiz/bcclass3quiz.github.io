@@ -36,6 +36,7 @@
 **Trailers** (p.3)
 - You may tow a trailer up to **4,600 kg**.
 - Heavier only if neither the truck nor the trailer has air brakes.
+- Towing heavier trailers is what the **heavy trailer endorsement (Code 20)** is for.
 
 ### Getting there
 - You must be at least **18** (Class 1 is 19). (p.3)

@@ -3668,6 +3668,24 @@ D) Winding road for 5 km
 ANSWER: B
 WHY: Yellow diamond warning signs warn of hazards ahead. This one: a curve ahead, so slow down.
 
+[C11-038] Chapter 11 | Guide p.241 | own (picture)
+Q: What does this sign warn of?
+IMG: sign-road-narrows
+A) Divided highway begins
+B) The road narrows ahead
+C) A bridge is closed
+D) Two-way traffic ends
+ANSWER: B
+WHY: The road narrows ahead. With a wide truck, check your position and oncoming traffic.
+[C11-039] Chapter 11 | Guide p.241 | own (picture)
+Q: What does this sign warn of?
+IMG: sign-steep-hill
+A) Runaway lane ahead
+B) A steep hill ahead: slow down
+C) Truck route
+D) Falling rock
+ANSWER: B
+WHY: Steep hill ahead: slow down, and select the right gear before the downgrade.
 [C11-040] Chapter 11 | Guide p.244 | own (picture)
 Q: What does this sign mark?
 IMG: sign-railway-crossbuck

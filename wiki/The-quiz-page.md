@@ -33,6 +33,17 @@ Everything is in the browser's local storage, under keys starting `c3q.`. Nothin
 - **Resume:** the quiz saves after every answer. Quit counts as finishing and clears the saved place.
 - **Keyboard:** A–D or 1–4 to answer, Enter or Space for Next, F to flag, S to skip.
 
+## Mock test
+
+The "Mock test" card on the start page builds a 35-question test:
+
+- Questions come from every chapter in proportion to how many each has in the bank, with one question per topic group. The real test's chapter mix isn't published, so this is only an approximation.
+- No right or wrong feedback and no running score until the end. You pick an answer and press Next. Skip, flag and the keyboard shortcuts still work, and skipped questions come back at the end.
+- It is scored out of 35, so a question you never answer counts as wrong. You need 28 (80%) to pass, like the real test.
+- The results page shows Pass or Not yet, with a review of every missed or unanswered question. "Retry missed" then re-asks those as ordinary practice, with feedback.
+- Mock tests are saved in your history with a flag, shown as dark bars on the start page, and the progress card counts how many you have taken, your best score and how many passed. A mock test in progress can be resumed like any quiz.
+- There is no timer.
+
 ## The results page
 
 - **Score ring** with a tick at the 80% pass mark, a pass or below line, and how you compare with your last 5 quizzes.
@@ -45,6 +56,6 @@ The pass mark comes from ICBC's [knowledge test tip sheet](https://www.icbc.com/
 
 ## Where to change things
 
-The code is in the `<script>` at the bottom of the template. The main functions are `start()` (home page), `ask()` (a question), `answer()`, `next()` and `finish()` (results). The version label (`VERSION`) is near the top; change it when you release a new version.
+The code is in the `<script>` at the bottom of the template. The main functions are `start()` (home page), `ask()` (a question), `answer()`, `next()` and `finish()` (results). The version label (`VERSION`) is near the top. The project is pre-release, so versions are `0.x` (currently `0.6`). Raise the number when you release a change.
 
 After any change, rebuild (`python3 tools/build.py`) and try the page in a browser at desktop and phone width.

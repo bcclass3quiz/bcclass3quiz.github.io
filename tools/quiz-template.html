@@ -39,6 +39,8 @@ input[type=checkbox]{width:20px;height:20px}
 .spark span{flex:1;max-width:28px;background:var(--acc);border-radius:2px 2px 0 0;opacity:.85}
 .keys{margin:10px 0 0;text-align:center}
 .stack{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.opt.pick{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+.spark span.m{background:var(--ink);opacity:.55}
 .hero{text-align:center}.ring{width:176px;height:176px;display:block;margin:2px auto 6px}
 #arc{transition:stroke-dasharray .9s ease}
 @media (prefers-reduced-motion:reduce){#arc{transition:none}}
@@ -58,7 +60,7 @@ footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 0 30px}
 <footer>Unofficial practice quiz. Not produced or endorsed by ICBC. Always study the official guide.<br><span id="ver"></span></footer>
 <script>
 "use strict";
-const VERSION = "v1.5";
+const VERSION = "v0.6";
 const DATA = /*__DATA__*/null;
 // Built-in pictures (SVG), keyed by the IMG: name in the question file.
 const PICS = DATA.pics || {};
@@ -86,7 +88,7 @@ const finePointer = window.matchMedia && matchMedia("(hover:hover) and (pointer:
 
 // ---- saved quiz in progress (resume)
 function persist(i) {
-  store.set("run", { ids: run.list.map(q => q.id), i: i === undefined ? run.i : i, right: run.right, ok: run.ok.map(q => q.id),
+  store.set("run", { ids: run.list.map(q => q.id), i: i === undefined ? run.i : i, right: run.right, ok: run.ok.map(q => q.id), mock: !!run.mock,
                      missed: run.missed.map(m => ({ id: m.q.id, picked: m.picked })) });
 }
 function savedRun() {
@@ -96,13 +98,14 @@ function savedRun() {
   const missed = (s.missed || []).map(m => ({ q: byId[m.id], picked: m.picked }));
   if (list.some(q => !q) || missed.some(m => !m.q) || !(s.i >= 0 && s.i < list.length)) return null;
   const ok = (s.ok || []).map(id => byId[id]).filter(Boolean);
-  return { list, i: s.i, right: s.right | 0, ok, missed, total: list.length };
+  return { list, i: s.i, right: s.right | 0, ok, missed, total: list.length, mock: !!s.mock };
 }
 function recordRun() {
   if (run.recorded) return; run.recorded = true;
   store.set("run", null);
   const done = run.right + run.missed.length; if (!done) return;
-  hist.push({ t: Date.now(), p: Math.round(run.right / done * 100), r: run.right, d: done });
+  const n = run.mock ? run.total : done;   // a mock test is scored out of all its questions
+  hist.push({ t: Date.now(), p: Math.round(run.right / n * 100), r: run.right, d: n, m: run.mock ? 1 : 0 });
   hist = hist.slice(-20); store.set("hist", hist);
 }
 
@@ -123,9 +126,12 @@ function start() {
   <div class="card"><h1>BC Class 3 Knowledge Test Practice</h1>
    <div class="mute">Multiple-choice practice written from ICBC's <i>Driving Commercial Vehicles</i> guide. Every answer shows the guide page to read.</div>
    <div class="links" style="margin-top:12px"><a class="btn" href="cheat-sheet.html">Quick cheat sheet</a><a class="btn" href="study-guide.html">Study guide</a></div></div>
-  ${saved ? `<div class="card"><h2>Quiz in progress</h2>
-   <div class="mute">You stopped at question ${saved.right + saved.missed.length + 1} of ${saved.total} (${saved.right} right so far).</div>
-   <div class="links" style="margin-top:10px"><button class="primary" id="resume">Resume quiz</button><button id="discard">Discard</button></div></div>` : ""}
+  ${saved ? `<div class="card"><h2>${saved.mock ? "Mock test in progress" : "Quiz in progress"}</h2>
+   <div class="mute">You stopped at question ${saved.right + saved.missed.length + 1} of ${saved.total}${saved.mock ? "" : " (" + saved.right + " right so far)"}.</div>
+   <div class="links" style="margin-top:10px"><button class="primary" id="resume">${saved.mock ? "Resume test" : "Resume quiz"}</button><button id="discard">Discard</button></div></div>` : ""}
+  <div class="card"><h2>Mock test</h2>
+   <div class="mute">35 questions from all chapters. No answers are shown until the end, and you need 28 right (80%) to pass, as on the real test.</div>
+   <div class="links" style="margin-top:10px"><button class="primary" id="mock">Start a mock test</button></div></div>
   ${hasProgress ? `<div class="card"><h2>Your progress</h2>
    <div class="stack">
     ${wk.length ? `<button id="pweak">Practise weak spots (${wk.length}${wk.length > 25 ? ", 25 at a time" : ""})</button>` : `<div class="mute">No weak spots right now.</div>`}
@@ -133,8 +139,9 @@ function start() {
    </div>
    ${chRows ? `<h2 style="margin-top:16px">By chapter</h2><div class="mute" style="margin-bottom:4px">Share of questions you got right the last time you saw them</div>${chRows}` : ""}
    ${hist.length ? `<h2 style="margin-top:16px">Recent quizzes</h2>
-    <div class="spark">${hist.map(h => `<span title="${h.p}% · ${h.r} of ${h.d} · ${new Date(h.t).toLocaleDateString()}" style="height:${Math.max(h.p, 4)}%"></span>`).join("")}</div>
+    <div class="spark">${hist.map(h => `<span class="${h.m ? "m" : ""}" title="${h.m ? "Mock test · " : ""}${h.p}% · ${h.r} of ${h.d} · ${new Date(h.t).toLocaleDateString()}" style="height:${Math.max(h.p, 4)}%"></span>`).join("")}</div>
     <div class="mute">Average ${avg}% over the last ${hist.length} quiz${hist.length > 1 ? "zes" : ""} · latest ${hist[hist.length - 1].p}%</div>` : ""}
+   ${hist.some(h => h.m) ? `<div class="mute" style="margin-top:6px">Dark bars are mock tests. Mock tests: ${hist.filter(h => h.m).length} taken · best ${Math.max(...hist.filter(h => h.m).map(h => h.r))} of ${hist.find(h => h.m).d} · passed ${hist.filter(h => h.m && h.r >= Math.ceil(PASS / 100 * h.d)).length}</div>` : ""}
    <div class="mute" style="margin-top:12px">Saved only in this browser. Nothing is sent anywhere.</div>
    <div class="links" style="margin-top:8px"><button id="clear">Clear my data</button></div></div>` : ""}
   <div class="card"><h2>Chapters</h2>
@@ -155,6 +162,7 @@ function start() {
   $("#all").onclick = () => { boxes().forEach(b => b.checked = true); showSeen(); };
   $("#none").onclick = () => { boxes().forEach(b => b.checked = false); showSeen(); };
   showSeen();
+  $("#mock").onclick = () => begin(buildMockPool(), true);
   if (saved) {
     $("#resume").onclick = () => { run = Object.assign(saved, { recorded: false }); ask(); window.scrollTo(0, 0); };
     $("#discard").onclick = () => { store.set("run", null); start(); };
@@ -195,12 +203,26 @@ function buildPool() {
   return pool;
 }
 
+// A mock test: 35 questions from every chapter in proportion to its size, one per topic group.
+function buildMockPool(size) {
+  size = size || 35;
+  const used = new Set(), lists = {};
+  const byCh = {}; shuffle(DATA.questions).forEach(q => (byCh[q.ch] = byCh[q.ch] || []).push(q));
+  chKeys.forEach(c => { lists[c] = (byCh[c] || []).filter(q => !used.has(q.group) && used.add(q.group)); });
+  const total = chKeys.reduce((t, c) => t + lists[c].length, 0), n = Math.min(size, total);
+  const quota = {}, rem = []; let given = 0;
+  chKeys.forEach(c => { const x = n * lists[c].length / total; quota[c] = Math.floor(x); given += quota[c]; rem.push([x - quota[c], c]); });
+  rem.sort((a, b) => b[0] - a[0]);
+  for (let i = 0; given < n && i < rem.length * 3; i++) { const c = rem[i % rem.length][1]; if (quota[c] < lists[c].length) { quota[c]++; given++; } }
+  return shuffle(chKeys.flatMap(c => lists[c].slice(0, quota[c])));
+}
+
 function alertBox(msg) {
   let el = $("#msg"); if (!el) { el = document.createElement("div"); el.id = "msg"; el.className = "card"; app.prepend(el); }
   el.innerHTML = `<b>${esc(msg)}</b>`; window.scrollTo(0, 0);
 }
 
-function begin(list) { run = { list: list.slice(), i: 0, right: 0, ok: [], missed: [], total: list.length, recorded: false }; persist(); ask(); window.scrollTo(0, 0); }
+function begin(list, mock) { run = { list: list.slice(), i: 0, right: 0, ok: [], missed: [], total: list.length, mock: !!mock, recorded: false }; persist(); ask(); window.scrollTo(0, 0); }
 function markSeen(q) { seen.add(q.group); store.set("seen", [...seen]); }
 
 function ask() {
@@ -208,7 +230,7 @@ function ask() {
   const q = run.list[run.i], n = run.total, done = run.right + run.missed.length;
   const order = shuffle([0, 1, 2, 3]);
   app.innerHTML = `
-  <div class="mute">Question ${done + 1} of ${n} · ${run.right} right</div>
+  <div class="mute">${run.mock ? "Mock test · " : ""}Question ${done + 1} of ${n}${run.mock ? "" : " · " + run.right + " right"}</div>
   <div class="bar"><div style="width:${done / n * 100}%"></div></div>
   <div class="card"><div class="top"><span class="mute">Chapter ${q.ch} · ${esc(DATA.chapters[q.ch])}</span>
     <button class="flag ${flags.has(q.id) ? "on" : ""}" id="flag">${flags.has(q.id) ? "⚑ Flagged" : "⚑ Flag"}</button></div>
@@ -216,7 +238,7 @@ function ask() {
    <h2>${esc(q.q)}</h2>
    ${order.map((o, k) => `<button class="opt" data-o="${o}">${"ABCD"[k]})&nbsp; ${esc(q.opts[o])}</button>`).join("")}
    <div id="fb"></div></div>
-  <div class="links">${run.list.length - run.i > 1 ? `<button id="skip">Skip for now</button>` : ""}<button id="quit">Quit</button></div>
+  <div class="links">${run.list.length - run.i > 1 ? `<button id="skip">Skip for now</button>` : ""}<button id="quit">${run.mock ? "End test" : "Quit"}</button></div>
   ${finePointer ? `<div class="mute keys">Keys: A–D answer · Enter next · F flag · S skip</div>` : ""}`;
   $("#quit").onclick = finish;
   $("#flag").onclick = toggleFlag;
@@ -247,6 +269,14 @@ function answer(q, picked) {
   if (ok) { run.right++; run.ok.push(q); } else run.missed.push({ q, picked });
   const last = run.i === run.list.length - 1;
   if (last) recordRun(); else persist(run.i + 1);
+  if (run.mock) {   // no right or wrong feedback until the end
+    app.querySelectorAll(".opt").forEach(b => { b.disabled = true; if (+b.dataset.o === picked) b.classList.add("pick"); });
+    if ($("#skip")) $("#skip").remove();
+    $("#fb").innerHTML = `<button class="primary" id="next" style="margin-top:12px">${last ? "Finish test" : "Next"}</button>`;
+    $("#next").onclick = next;
+    $("#next").scrollIntoView({ behavior: "smooth", block: "nearest" });
+    return;
+  }
   app.querySelectorAll(".opt").forEach(b => {
     b.disabled = true; const o = +b.dataset.o;
     if (o === q.ans) b.classList.add("ok"); else if (o === picked) b.classList.add("bad"); });
@@ -270,14 +300,23 @@ function finish() {
   phase = "";
   recordRun();
   const done = run.right + run.missed.length, skipped = run.total - done;
-  const pct = done ? Math.round(run.right / done * 100) : 0;
+  const base = run.mock ? run.total : done;   // a mock test is scored out of all its questions
+  const pct = base ? Math.round(run.right / base * 100) : 0;
+  const need = Math.ceil(PASS / 100 * run.total);
+  const answeredIds = new Set([...run.ok.map(q => q.id), ...run.missed.map(m => m.q.id)]);
+  const unanswered = run.mock ? run.list.filter(q => !answeredIds.has(q.id)) : [];
   const flaggedHere = run.list.filter(q => flags.has(q.id));
 
   // compared with your earlier quizzes (this one is already the newest entry in hist)
-  const prev = done ? hist.slice(0, -1).slice(-5) : [];
+  const noun = run.mock ? ["mock test", "mock tests"] : ["quiz", "quizzes"];
+  const prev = done ? hist.filter(h => !!h.m === !!run.mock).slice(0, -1).slice(-5) : [];
   const delta = prev.length ? pct - Math.round(prev.reduce((t, h) => t + h.p, 0) / prev.length) : null;
-  const cmp = delta === null ? "" : delta === 0 ? `In line with your last ${prev.length} quiz${prev.length > 1 ? "zes" : ""}`
-    : `${delta > 0 ? "+" : "−"}${Math.abs(delta)} points vs your last ${prev.length} quiz${prev.length > 1 ? "zes" : ""}`;
+  const cmp = delta === null ? "" : delta === 0 ? `In line with your last ${prev.length} ${noun[prev.length > 1 ? 1 : 0]}`
+    : `${delta > 0 ? "+" : "−"}${Math.abs(delta)} points vs your last ${prev.length} ${noun[prev.length > 1 ? 1 : 0]}`;
+  const verdict = !done ? "No questions answered" : run.mock ? (run.right >= need ? "✓ Pass" : "Not yet")
+    : pct >= PASS ? "✓ Above the " + PASS + "% pass mark" : "Below the " + PASS + "% pass mark";
+  const sub = run.mock ? `Mock test: ${run.right} of ${run.total} right. You need ${need} to pass (${PASS}%).`
+    : `The real test: 35 questions, 28 right (${PASS}%) to pass.`;
 
   // score ring with a tick at the pass mark
   const R = 62, C = 2 * Math.PI * R, ang = (PASS / 100 * 360 - 90) * Math.PI / 180;
@@ -286,20 +325,22 @@ function finish() {
     <circle cx="80" cy="80" r="${R}" fill="none" style="stroke:var(--line)" stroke-width="14"/>
     ${pct > 0 ? `<circle id="arc" cx="80" cy="80" r="${R}" fill="none" style="stroke:var(--${tone(pct)})" stroke-width="14" stroke-linecap="round" stroke-dasharray="0 ${C}" transform="rotate(-90 80 80)"/>` : ""}
     <line x1="${tx(53)}" y1="${ty(53)}" x2="${tx(71)}" y2="${ty(71)}" style="stroke:var(--ink)" stroke-width="3"/>
-    <text x="80" y="90" text-anchor="middle" font-size="34" font-weight="700" style="fill:var(--ink)">${pct}%</text></svg>`;
+    <text x="80" y="90" text-anchor="middle" font-size="${pct >= 100 ? 28 : 34}" font-weight="700" style="fill:var(--ink)">${pct}%</text></svg>`;
 
   // per-chapter results for this quiz
   const byCh = {};
   run.ok.forEach(q => { (byCh[q.ch] = byCh[q.ch] || { r: 0, t: 0 }).r++; byCh[q.ch].t++; });
   run.missed.forEach(m => { (byCh[m.q.ch] = byCh[m.q.ch] || { r: 0, t: 0 }).t++; });
+  unanswered.forEach(q => { (byCh[q.ch] = byCh[q.ch] || { r: 0, t: 0 }).t++; });
   const rows = run.ok.length === run.right ? chKeys.filter(c => byCh[c]).map(c => ({ c, r: byCh[c].r, t: byCh[c].t, p: Math.round(byCh[c].r / byCh[c].t * 100) })) : [];
   const weak = rows.length >= 2 ? rows.filter(x => x.p < PASS).sort((x, y) => x.p - y.p || (y.t - y.r) - (x.t - x.r))[0] : null;
 
+  const retryQs = [...run.missed.map(m => m.q), ...unanswered];   // retried as ordinary practice, with feedback
   app.innerHTML = `
   <div class="card hero">${ring}
-   <div class="verdict-line" style="color:var(--${done ? tone(pct) : "mute"})">${!done ? "No questions answered" : pct >= PASS ? "✓ Above the " + PASS + "% pass mark" : "Below the " + PASS + "% pass mark"}</div>
+   <div class="verdict-line" style="color:var(--${done ? tone(pct) : "mute"})">${verdict}</div>
    ${cmp ? `<div class="mute" style="margin-top:2px">${cmp}</div>` : ""}
-   <div class="mute" style="margin-top:6px">The real test: 35 questions, 28 right (${PASS}%) to pass.</div></div>
+   <div class="mute" style="margin-top:6px">${sub}</div></div>
   <div class="tiles">
    <div class="tile ${run.right ? "" : "zero"}"><b style="color:var(--ok)">${run.right}</b><span>Right</span></div>
    <div class="tile ${run.missed.length ? "" : "zero"}"><b style="color:var(--bad)">${run.missed.length}</b><span>Missed</span></div>
@@ -313,15 +354,19 @@ function finish() {
      <span class="verdict bad">You said:</span> ${esc(m.q.opts[m.picked])}<br>
      <span class="verdict ok">Answer:</span> ${esc(m.q.opts[m.q.ans])}<br>
      <span class="mute">${esc(m.q.why)} (Guide p.${m.q.page})</span></div>`).join("")}</div>` : ""}
+  ${unanswered.length ? `<div class="card"><h2>Not answered</h2>
+   ${unanswered.map(q => `<div class="miss"><b>${esc(q.q)}</b><br>
+     <span class="verdict ok">Answer:</span> ${esc(q.opts[q.ans])}<br>
+     <span class="mute">${esc(q.why)} (Guide p.${q.page})</span></div>`).join("")}</div>` : ""}
   ${flaggedHere.length ? `<div class="card"><h2>Flagged in this quiz</h2>
    ${flaggedHere.map(q => `<div class="miss"><b>${esc(q.q)}</b><br>
      <span class="verdict ok">Answer:</span> ${esc(q.opts[q.ans])}<br>
      <span class="mute">${esc(q.why)} (Guide p.${q.page})</span></div>`).join("")}
    <div class="links" style="margin-top:10px"><button id="pflag">Practise all flagged (${flags.size})</button></div></div>` : ""}
-  <div class="links"><button id="retry">${run.missed.length ? "Retry missed (" + run.missed.length + ")" : "Retry quiz"}</button><button class="primary" id="again">New quiz</button><button id="quit">Quit</button></div>`;
+  <div class="links"><button id="retry">${retryQs.length ? "Retry missed (" + retryQs.length + ")" : run.mock ? "Retry test" : "Retry quiz"}</button><button class="primary" id="again">${run.mock ? "New mock test" : "New quiz"}</button><button id="quit">Quit</button></div>`;
   const arc = $("#arc"); if (arc) requestAnimationFrame(() => requestAnimationFrame(() => arc.setAttribute("stroke-dasharray", `${C * pct / 100} ${C}`)));
-  $("#retry").onclick = () => begin(shuffle(run.missed.length ? run.missed.map(m => m.q) : run.list));
-  $("#again").onclick = () => begin(buildPool());
+  $("#retry").onclick = () => retryQs.length ? begin(shuffle(retryQs)) : begin(shuffle(run.list), run.mock);
+  $("#again").onclick = () => run.mock ? begin(buildMockPool(), true) : begin(buildPool());
   $("#quit").onclick = start;
   if ($("#pflag")) $("#pflag").onclick = () => begin(shuffle(flaggedQs()));
   window.scrollTo(0, 0);

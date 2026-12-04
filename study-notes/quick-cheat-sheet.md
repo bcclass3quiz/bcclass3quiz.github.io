@@ -528,7 +528,6 @@
 - **Walk counter-clockwise,** facing traffic.
 - **Point, touch and say** what you're checking.
 - **Time:** Class 3 under **30 minutes**; Class 1 under 45.
-- **Code 20 (heavy trailer endorsement):** the Class 1 pre-trip without the air brake steps.
 - **Last step:** pull ahead slowly to test the brakes and steering.
 
 **Out of service and equipment**

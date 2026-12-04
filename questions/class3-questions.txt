@@ -2393,139 +2393,139 @@ CHAPTER 7: HOURS OF SERVICE
 ======================================================================
 [C07-001] Chapter 7 | Guide p.133 | guide review Q1
 Q: Why do hours-of-service rules exist?
-A) To reduce fatigue so drivers stay alert and safe
-B) To protect cargo
-C) To reduce road wear
-D) To limit fuel use
-ANSWER: A
-WHY: The rules limit driving and on-duty time to prevent fatigued driving.
+A) To spread delivery work fairly among drivers
+B) To limit wear on vehicles and roads
+C) To control overtime costs for carriers
+D) To reduce the risk of fatigue-related crashes
+ANSWER: D
+WHY: The rules limit driving and on-duty time to prevent fatigued driving. A fatigued driver is more likely to be in a crash.
 [C07-002] Chapter 7 | Guide p.134 | guide review Q4
 Q: Under B.C. hours-of-service rules, what is the maximum driving time in a day?
-A) 13 hours
+A) 14 hours
 B) 11 hours
-C) 10 hours
+C) 13 hours
 D) 16 hours
-ANSWER: A
-WHY: 13 hours driving, 14 hours on duty, and no driving after 16 hours have passed in a work shift.
+ANSWER: C
+WHY: 13 hours driving, no driving after 14 hours on duty, and no driving after 16 hours have passed in a work shift. (11 hours is the U.S. rule.)
 [C07-003] Chapter 7 | Guide p.134 | guide review Q5
 Q: How much off-duty time must a driver take each day?
-A) 12 hours
-B) 10 hours
-C) 6 hours
-D) 8 hours
-ANSWER: B
+A) At least 24 hours every 7 days only
+B) At least 12 hours
+C) At least 10 hours
+D) At least 8 hours
+ANSWER: C
 WHY: At least 10 hours off duty per day. Two of those hours can be outside the 8-hour block, in periods of 30 minutes or more.
 [C07-004] Chapter 7 | Guide p.135 | guide review Q6
 Q: Under Cycle 1, how many on-duty hours are allowed in 7 days?
-A) 70
+A) 60
 B) 120
-C) 60
+C) 70
 D) 80
-ANSWER: A
-WHY: Cycle 1 is 70 hours in 7 days. Cycle 2 is 120 hours in 14 days.
+ANSWER: C
+WHY: Cycle 1 is 70 hours in 7 days. Cycle 2 is 120 hours in 14 days. (80 hours in 7 days is the rule north of 60.)
 [C07-005] Chapter 7 | Guide p.136 | guide review Q7
 Q: What is the off-duty period that resets Cycle 1?
-A) 48 hours
-B) 36 hours
-C) 24 hours
-D) 72 hours
-ANSWER: B
-WHY: 36 consecutive hours off resets Cycle 1; Cycle 2 takes 72 hours.
+A) 34 consecutive hours
+B) 24 consecutive hours
+C) 36 consecutive hours
+D) 72 consecutive hours
+ANSWER: C
+WHY: 36 consecutive hours off resets Cycle 1; Cycle 2 takes 72 hours. (34 hours is the U.S. restart.)
 [C07-006] Chapter 7 | Guide p.136 | guide review Q2
 Q: Can you count rest in a reclining passenger seat as sleeper berth time?
-A) Only for team drivers
-B) Yes
-C) Only on trips over 500 km
-D) No
-ANSWER: D
+A) Only if the vehicle has no sleeper berth
+B) No
+C) Only for team drivers
+D) Yes, if the seat reclines fully
+ANSWER: B
 WHY: A reclining seat or a back seat is not a sleeper berth.
 [C07-007] Chapter 7 | Guide p.140 | guide review Q12
 Q: A driver exceeds the hours-of-service limits. What happens?
-A) The driver is placed out of service; another driver can take the vehicle
-B) The vehicle is impounded
-C) Nothing until the cycle ends
-D) Only a warning is given
-ANSWER: A
+A) The driver and the vehicle are both put out of service at once
+B) The driver is out of service; another driver may take the vehicle
+C) The carrier gets a warning, and the driver may carry on
+D) The vehicle is impounded until the driver has fully rested
+ANSWER: B
 WHY: A peace officer can order you out of service. Only you are out of service, not the vehicle.
 [C07-008] Chapter 7 | Guide p.140 | guide review Q11
 Q: Within how many days must records of duty status be submitted to the carrier?
-A) 7
-B) 14
-C) 20
+A) 20
+B) 7
+C) 14
 D) 30
-ANSWER: C
+ANSWER: A
 WHY: Submit within 20 days. Carry today's record plus the previous 14 days.
 [C07-009] Chapter 7 | Guide p.133 | own (gap check)
 Q: Which vehicles are included in the National Safety Code program?
-A) Only tractor-trailers
-B) Commercial vehicles licensed over 5,000 kg GVW, Passenger Transportation Act vehicles, and vehicles seating 10 or more plus the driver
-C) All vehicles over 11,794 kg
-D) Only vehicles crossing provincial borders
-ANSWER: B
-WHY: NSC covers commercial vehicles over 5,000 kg licensed GVW, taxis, buses and limousines, and vehicles seating 10+ passengers plus the driver.
+A) Commercial vehicles over 5,500 kg licensed GVW, and buses or vans seating 25 or more
+B) Commercial vehicles over 4,600 kg GVW, all vehicles with air brakes, and all taxis
+C) Only commercial vehicles that regularly cross provincial or national borders
+D) Commercial vehicles over 5,000 kg licensed GVW, buses, taxis, and vehicles seating 10+ plus driver
+ANSWER: D
+WHY: NSC covers commercial vehicles licensed over 5,000 kg GVW, Passenger Transportation Act vehicles (taxis, buses, limousines), and vehicles seating 10 or more passengers plus the driver.
 [C07-010] Chapter 7 | Guide p.134 | own (gap check)
 Q: Which of these counts as ON-duty time?
-A) Time in the sleeper berth
-B) Waiting at a weigh scale or customs for the vehicle or load to be checked
+A) Waiting at a weigh scale or customs for an inspection
+B) Time spent in the sleeper berth
 C) Time on a ferry when you're not working
-D) Driving the truck for personal use within the exemption
-ANSWER: B
+D) Personal driving within the 75 km personal-use exemption
+ANSWER: A
 WHY: Waiting at customs, a scale or for a peace officer is on duty. So are inspecting, loading, fuelling, repairs and waiting along the route after a crash.
 [C07-010b] Chapter 7 | Guide p.134 | variant of C07-010
 Q: Is time spent on a ferry on-duty time?
-A) Always
-B) No, unless you're working (for example, a bus driver selling tickets)
-C) Only on overnight ferries
-D) Only for team drivers
-ANSWER: B
-WHY: On-duty time doesn't include time spent on a ferry unless you're working.
+A) Only if you stay in the cab
+B) Only on overnight sailings
+C) Yes, always, because you're with the vehicle
+D) No, unless you're working on board
+ANSWER: D
+WHY: On-duty time doesn't include time spent on a ferry unless you're working (for example, a bus driver selling tickets).
 [C07-010c] Chapter 7 | Guide p.134 | variant of C07-010
 Q: You ride as a passenger to where you'll start driving. When is that on-duty time?
-A) Never
-B) When the carrier asked you to make the trip AND you didn't have 8 consecutive hours off duty just before you began driving
-C) Always
-D) Only if it's over 2 hours
-ANSWER: B
-WHY: Both conditions must apply.
+A) Never; only driving and working count as on-duty time
+B) Whenever the carrier asked you to make the trip
+C) When the carrier asked you AND you had under 8 hours off before
+D) Whenever you had under 8 hours off just before you drive
+ANSWER: C
+WHY: Both conditions must apply: the carrier requested the trip, and you didn't have eight consecutive hours off duty immediately before you began driving.
 [C07-011] Chapter 7 | Guide p.134 | own (gap check)
 Q: In a day, after how many hours on duty may you no longer drive?
-A) 12
-B) 13
-C) 14
+A) 13
+B) 14
+C) 12
 D) 16
-ANSWER: C
-WHY: Daily limits: at least 10 hours off, no more than 13 hours driving, no driving after 14 hours on duty.
+ANSWER: B
+WHY: Daily limits: at least 10 hours off, no more than 13 hours driving, no driving after 14 hours on duty. 16 hours is the elapsed-time limit for a work shift.
 [C07-011b] Chapter 7 | Guide p.134 | variant of C07-011
 Q: The 10 daily off-duty hours include 8 consecutive hours. How may the other off-duty time be taken?
-A) In blocks of 30 minutes or more, including at least 2 hours not part of the 8-hour block
-B) In blocks of 5 minutes
-C) All at once only
-D) It must be taken in the sleeper berth
-ANSWER: A
+A) Only in the sleeper berth
+B) In blocks of 30 minutes or more
+C) In one block of at least 2 hours
+D) In blocks of 15 minutes or more
+ANSWER: B
 WHY: Off-duty time beyond the 8 consecutive hours may be taken in blocks of 30 minutes or more, and at least 2 hours must be outside the 8-hour block.
 [C07-011c] Chapter 7 | Guide p.134 | variant of C07-011
-Q: Regardless of cycle, how often must every driver take 24 consecutive hours off duty?
-A) Every 7 days
-B) Every 14 days
-C) Every 30 days
-D) Only to reset a cycle
-ANSWER: B
+Q: Whatever cycle you're on, how often must you take 24 consecutive hours off duty?
+A) Every 14 days
+B) Every 30 days
+C) Every 10 days
+D) Every 7 days
+ANSWER: A
 WHY: All drivers must take 24 consecutive hours off duty every 14 days.
 [C07-012] Chapter 7 | Guide p.135 | own (gap check)
 Q: What is a work shift, and what's its limit?
-A) Any 24-hour period; no driving after 13 hours
-B) The elapsed time between two off-duty periods of at least 8 consecutive hours; no driving after 16 hours elapsed
-C) The time from first to last delivery; 12 hours
-D) A carrier-chosen period; 14 hours
-ANSWER: B
-WHY: No driving after 16 hours of elapsed time until you take at least 8 consecutive hours off. Each 8-hour-plus off period resets the shift.
+A) Time between 8-hour off-duty periods; no driving after 16 hours elapsed
+B) Any 24-hour period set by the carrier; no driving after 13 hours
+C) Time between 10-hour off-duty periods; no driving after 16 hours elapsed
+D) Time between 8-hour off-duty periods; no driving after 14 hours elapsed
+ANSWER: A
+WHY: A work shift is the elapsed time between two off-duty periods of at least 8 consecutive hours. No driving after 16 hours of elapsed time until you take at least 8 consecutive hours off.
 [C07-013] Chapter 7 | Guide p.136 | guide review Q6
 Q: What's the on-duty limit in Cycle 2?
-A) 70 hours in 7 days
-B) 120 hours in 14 days, with 24 consecutive hours off before reaching 70 hours on duty
-C) 80 hours in 8 days
-D) 120 hours in 7 days
-ANSWER: B
+A) 120 hours in 14 days, with 24 hours off before reaching 70
+B) 70 hours in 14 days, with 24 hours off before reaching 60
+C) 120 hours in 14 days, with 36 hours off before reaching 70
+D) 120 hours in 7 days, with 24 hours off before reaching 70
+ANSWER: A
 WHY: Cycle 2: no driving after 120 hours in 14 days, and 24 consecutive hours off duty before accumulating 70 hours.
 [C07-013b] Chapter 7 | Guide p.136 | guide review Q9
 Q: How many consecutive hours off duty reset Cycle 2?
@@ -2538,107 +2538,107 @@ WHY: 36 consecutive hours off resets Cycle 1; 72 consecutive hours off resets Cy
 [C07-014] Chapter 7 | Guide p.136 | own (gap check)
 Q: You may defer up to how many hours of your daily off-duty time to the next day?
 A) 1 hour
-B) 2 hours
+B) None
 C) 4 hours
-D) None
-ANSWER: B
-WHY: Up to 2 hours, if they're not part of the 8 consecutive hours, are added to the next day's 8-hour rest, and you mark 'Day 1' and 'Day 2' on your RODS.
+D) 2 hours
+ANSWER: D
+WHY: Up to 2 hours, if they're not part of the 8 consecutive hours, can be added to the next day's 8-hour rest. Mark 'Day 1' and 'Day 2' on your RODS.
 [C07-015] Chapter 7 | Guide p.137 | own (gap check)
 Q: A SINGLE driver using a sleeper berth splits off-duty time into two periods. What are the rules?
-A) Neither period under 2 hours, and at least 10 hours total off duty
-B) Neither period under 4 hours, at least 8 hours together
-C) Two 5-hour periods exactly
-D) Splitting isn't allowed
+A) Neither period under 2 hours; at least 10 hours off in total
+B) Neither period under 4 hours; at least 10 hours off in total
+C) Neither period under 4 hours; at least 8 hours together
+D) Neither period under 2 hours; at least 8 hours off in total
 ANSWER: A
-WHY: Single drivers: neither period less than 2 hours, total off-duty at least 10 hours.
+WHY: Single drivers: neither period less than 2 hours, and total off-duty time at least 10 hours. Team drivers: neither under 4 hours, at least 8 together, 10 in total.
 [C07-015b] Chapter 7 | Guide p.137 | variant of C07-015
 Q: TEAM drivers using a sleeper berth may split off-duty time into two periods if:
-A) Neither is less than 2 hours
-B) Neither is less than 4 hours, the two total at least 8 hours, and total off-duty is at least 10 hours
-C) Both are exactly 5 hours
-D) Team drivers can't split
-ANSWER: B
+A) Each at least 5 hours, together at least 10, and 10 off in total
+B) Each at least 4 hours, together at least 10, and 12 off in total
+C) Each at least 2 hours, together at least 8, and 10 off in total
+D) Each at least 4 hours, together at least 8, and 10 off in total
+ANSWER: D
 WHY: Team drivers: each period at least 4 hours, the two at least 8 together, and 10 hours total off duty.
 [C07-016] Chapter 7 | Guide p.138 | own (gap check)
 Q: Driving a commercial vehicle for personal use isn't on-duty time if, among other conditions, you drive no more than:
-A) 25 km a day
+A) 160 km a day
 B) 75 km a day
-C) 160 km a day
+C) 25 km a day
 D) 250 km a day
 ANSWER: B
 WHY: Unloaded, no trailer, not on carrier business, max 75 km a day, odometer readings recorded in your RODS, and not under an out-of-service declaration.
 [C07-017] Chapter 7 | Guide p.138 | own (gap check)
 Q: As of August 1, 2023, what must most carriers equip their commercial vehicles with?
-A) A paper log book only
+A) A forward-facing dash camera
 B) An electronic logging device (ELD)
-C) A dash camera
-D) A speed limiter
+C) A GPS tracker that reports to CVSE
+D) A speed limiter set to 105 km/h
 ANSWER: B
-WHY: ELDs are required as of August 1, 2023, unless exempted (for example, local driving hours). It must be mounted in a fixed position visible to the driver.
+WHY: ELDs are required as of August 1, 2023, unless exempted (for example, local driving). It must be mounted in a fixed position visible to the driver.
 [C07-017b] Chapter 7 | Guide p.139 | variant of C07-017
 Q: Your ELD malfunctions. What happens?
-A) You must stop driving until it's fixed
-B) Notify the carrier when parked; the carrier must repair or replace it within 14 days, and you may use another form of RODS meanwhile
-C) You keep no records until it's fixed
-D) Call the police
+A) Tell the carrier at the end of the trip; no records are needed meanwhile
+B) Tell the carrier when parked; it must be fixed within 14 days; keep RODS another way
+C) Tell the carrier when parked; it must be fixed within 30 days; no records meanwhile
+D) Stop driving where you are until the carrier can fix or replace it
 ANSWER: B
-WHY: Notify the carrier as soon as the vehicle is parked. Repair or replace within 14 days (or at the end of a longer trip). Use an alternate RODS meanwhile.
+WHY: Notify the carrier as soon as the vehicle is parked. It must be repaired or replaced within 14 days (or at the end of a longer trip). Use an alternate RODS meanwhile.
 [C07-017c] Chapter 7 | Guide p.139 | variant of C07-017
 Q: When must you certify the accuracy of your RODS?
-A) At the end of the week
-B) Immediately after recording the last entry for the day
-C) When the carrier asks
-D) Within 20 days
-ANSWER: B
+A) Within 20 days of the day recorded
+B) When you submit them to the carrier
+C) At the end of each work week
+D) Right after the last entry for the day
+ANSWER: D
 WHY: Certify immediately after the last entry for a day. A driver must not use more than one ELD at the same time.
 [C07-018] Chapter 7 | Guide p.140 | own (gap check)
 Q: On your RODS, the totals for each duty status must add up to:
-A) 12 hours
-B) 14 hours
-C) 24 hours
-D) Your driving time
-ANSWER: C
+A) Your on-duty time
+B) 24 hours
+C) 16 hours
+D) 14 hours
+ANSWER: B
 WHY: Total hours in on duty, off duty, driving and sleeper berth must equal 24.
 [C07-018b] Chapter 7 | Guide p.140 | variant of C07-018
-Q: Which RODS must you keep in your possession?
-A) Only today's
-B) Today's (updated to your last duty-status change) and the previous 14 days, plus supporting records
-C) The last 30 days
-D) None; the carrier keeps them
-ANSWER: B
-WHY: Keep RODS for the present day and previous 14 days (24 days on oilwell service hours) and supporting records from the trip.
+Q: Which RODS must you keep with you?
+A) Today's and the previous 14 days, plus supporting records
+B) Today's only; the carrier keeps the rest
+C) Today's and the previous 7 days, plus supporting records
+D) Today's and the previous 20 days only
+ANSWER: A
+WHY: Keep RODS for the present day (updated to your last duty-status change) and the previous 14 days (24 days on oilwell service hours), plus supporting records from the trip.
 [C07-018c] Chapter 7 | Guide p.140 | variant of C07-018
 Q: A peace officer orders you out of service for exceeding your cycle hours. Who is out of service?
 LINK: C07-007
-A) The vehicle
-B) Only you, not the vehicle
+A) Only you, not the vehicle
+B) The vehicle, not you
 C) You and the vehicle
-D) The carrier
-ANSWER: B
+D) You, the vehicle and the carrier
+ANSWER: A
 WHY: Only the driver is out of service, not the vehicle.
 [C07-019] Chapter 7 | Guide p.141 | own (gap check)
 Q: A peace officer asks to see your RODS. What supporting records might you also need to show?
-A) Your tax return
-B) Bills of lading, shipping documents, fuel receipts and accommodation receipts
-C) Your licence history
-D) None
+A) Your driver's abstract and medical report
+B) Bills of lading, fuel and accommodation receipts
+C) Your pay stubs and timesheets
+D) Your vehicle's maintenance and repair records
 ANSWER: B
-WHY: You must present your RODS and supporting records when asked.
+WHY: You must present your RODS and supporting records, such as bills of lading, shipping documents, fuel receipts and accommodation receipts, when asked.
 [C07-020] Chapter 7 | Guide p.142 | own (gap check)
 Q: You're exempt from RODS and an ELD if, among other conditions, you stay within what radius of your home terminal?
 A) 50 km
-B) 100 km
+B) 250 km
 C) 160 km
-D) 250 km
+D) 75 km
 ANSWER: C
 WHY: Within 160 km, taking 10 hours off a day, returning to the home terminal daily for at least 10 consecutive hours off, with no deferral. The carrier keeps time records for at least 6 months.
 [C07-021] Chapter 7 | Guide p.142 | own (gap check)
 Q: North of the 60th parallel (Yukon, NWT, Nunavut), what are the daily limits?
-A) 13 hours driving, 14 on duty
-B) 15 hours driving, no driving after 18 hours on duty
-C) 11 hours driving, 14 on duty
-D) No limits
-ANSWER: B
+A) 13 hours driving; no driving after 14 hours on duty
+B) 11 hours driving; no driving after 14 hours on duty
+C) 15 hours driving; no driving after 18 hours on duty
+D) 15 hours driving; no driving after 16 hours on duty
+ANSWER: C
 WHY: Up to 15 hours driving, no driving after 18 hours on duty, then 8 consecutive hours off. Cycle 1 there is 80 hours in 7 days.
 [C07-022] Chapter 7 | Guide p.143 | own (gap check)
 Q: Driving in the U.S., how many hours may you drive after 10 hours off duty?
@@ -2650,12 +2650,12 @@ ANSWER: B
 WHY: U.S.: 11 hours driving after 10 off; no driving beyond the 14th hour after coming on duty; 60 h/7 days or 70 h/8 days; restart after 34 hours off.
 [C07-022b] Chapter 7 | Guide p.143 | variant of C07-022
 Q: A B.C. driver may NOT operate a commercial vehicle in the U.S. if they:
-A) Wear glasses
-B) Have a history of epilepsy, insulin-controlled diabetes, or don't meet U.S. hearing standards
-C) Are over 65
-D) Have a Class 3 licence
-ANSWER: B
-WHY: Those three conditions bar a B.C. driver from operating a commercial vehicle in the U.S. You'll also be in your employer's drug and alcohol testing program.
+A) Are over 65 years old
+B) Hold a Class 3 licence rather than a Class 1
+C) Need glasses or contact lenses to drive
+D) Have insulin-controlled diabetes or epilepsy
+ANSWER: D
+WHY: A history of epilepsy, insulin-controlled diabetes, or not meeting U.S. hearing standards bars a B.C. driver from operating a commercial vehicle in the U.S.
 
 ======================================================================
 CHAPTER 10: PRE-TRIP AND TRIP INSPECTIONS
@@ -3377,20 +3377,20 @@ WHY: Air takes about 4/10 of a second to reach the brakes, adding to your stoppi
 [C08-001] Chapter 8 | Guide p.158 | own
 Q: At what pressure must the low-air warning come on?
 LINK: C10-022
-A) Below 60 psi (414 kPa)
-B) Below 90 psi
-C) Below 120 psi
-D) Below 30 psi
-ANSWER: A
-WHY: If it comes on, pull over and stop; don't go on until the system is safe.
+A) Below 80 psi (552 kPa)
+B) Below 90 psi (620 kPa)
+C) Below 45 psi (310 kPa)
+D) Below 60 psi (414 kPa)
+ANSWER: D
+WHY: The warning must come on before pressure drops below 60 psi. If it comes on, pull over and stop; don't go on until the system is safe. (80 psi is the latest cut-in; 20 to 45 psi is where spring brakes fully apply.)
 [C08-002] Chapter 8 | Guide p.168 | own
 Q: On air brake glad hands, which colour usually marks the control (service) line?
 A) Red
-B) Yellow
+B) Green
 C) Blue
-D) Green
+D) Yellow
 ANSWER: C
-WHY: Blue is the control line; red is the supply (emergency) line.
+WHY: Blue is the control (service) line; red is the supply (emergency) line.
 [C09-001] Chapter 9 | Guide p.189 | own
 Q: Operating a vehicle with defective brakes, including excess pushrod stroke, can bring a fine of up to:
 A) $200
@@ -3401,382 +3401,382 @@ ANSWER: B
 WHY: Up to $2,000. You must check slack adjusters, manual and automatic, daily.
 [C08-003] Chapter 8 | Guide p.145 | own
 Q: Why do heavy commercial vehicles use air brakes instead of hydraulic brakes?
-A) Air brakes are cheaper to maintain
-B) Air brakes apply much more force and tolerate small leaks, because the compressor makes more air
-C) Air brakes don't need adjustment
-D) Air brakes work without the engine running
+A) They keep working with the engine shut off for hours
+B) More braking force, and a small leak won't cause failure
+C) They apply faster than hydraulic brakes, with no lag
+D) They need no adjustment as the linings wear
 ANSWER: B
-WHY: Air brakes give far more braking force for heavy loads, and a small leak won't cause failure because the compressor keeps supplying air.
+WHY: Air brakes give far more braking force for heavy loads, and a small leak won't cause failure because the compressor keeps supplying air. They do have brake lag and need adjustment.
 [C08-004] Chapter 8 | Guide p.146 | own
 Q: Which of these is NOT one of the five basic parts of a simple air brake system?
-A) Compressor with a governor
-B) Reservoir
+A) Foundation brakes
+B) Compressor with a governor
 C) Foot valve
 D) Hydraulic master cylinder
 ANSWER: D
 WHY: The five parts are the compressor (with governor), reservoir, foot valve, air lines and foundation brakes.
 [C08-005] Chapter 8 | Guide p.149 | own
 Q: A typical Type 30 brake chamber applied at 100 psi develops a pushrod force of about:
-A) 300 lb
-B) 1,000 lb
-C) 3,000 lb
-D) 10,000 lb
-ANSWER: C
+A) 3,000 lb
+B) 10,000 lb
+C) 1,000 lb
+D) 300 lb
+ANSWER: A
 WHY: Air chambers are very powerful: a Type 30 chamber at 100 psi (690 kPa) produces about 3,000 lb of pushrod force.
 [C08-006] Chapter 8 | Guide p.149 | own
 Q: How much application pressure is usually used for a normal stop?
-A) Less than 20 psi
+A) About 40 psi
 B) About 60 psi
-C) About 100 psi
-D) Full reservoir pressure
-ANSWER: A
+C) Less than 20 psi
+D) About 90 psi
+ANSWER: C
 WHY: System pressure is 100 psi and up, but normal stops usually take less than 20 psi (138 kPa).
 [C08-007] Chapter 8 | Guide p.148 | own
 Q: How can you identify a long stroke brake chamber?
-A) It's painted red
-B) By square-shaped inlet ports and/or a trapezoid-shaped name tag
-C) It has two pushrods
-D) It's mounted on the steering axle only
-ANSWER: B
+A) Square inlet ports and/or a trapezoid-shaped tag
+B) Round inlet ports and a round tag
+C) A yellow band painted around the chamber
+D) A longer slack adjuster than a standard chamber
+ANSWER: A
 WHY: Long stroke chambers have a longer pushrod stroke and are identified by square inlet ports and/or a trapezoid-shaped tag on a clamp bolt.
 [C08-008] Chapter 8 | Guide p.149 | own
 Q: In an s-cam foundation brake, what does the slack adjuster do?
-A) It stores compressed air
-B) It acts as a lever that turns the s-cam, and is used to adjust for lining and drum wear
-C) It releases air quickly from the brake chamber
-D) It controls the compressor
-ANSWER: B
+A) Levers the s-cam, and adjusts for lining wear
+B) Limits how far the pushrod can travel
+C) Releases air quickly from the brake chamber
+D) Pushes the linings straight against the drum
+ANSWER: A
 WHY: The pushrod pushes the slack adjuster, which rotates the s-cam to force the linings against the drum. It's also how brakes are adjusted for wear.
 [C08-009] Chapter 8 | Guide p.150 | own
 Q: When does the air compressor run?
-A) Only when you press the brake pedal
-B) Whenever the engine is running
-C) Only when the low-air warning is on
-D) Only when the parking brake is released
-ANSWER: B
-WHY: The compressor is driven by the engine (by gears or a belt), so it runs whenever the engine runs. The governor controls when it actually pumps.
+A) Whenever the engine is running
+B) Only when reservoir pressure is low
+C) Only when the governor signals it
+D) Only when you press the brake pedal
+ANSWER: A
+WHY: The compressor is driven by the engine (by gears or a belt), so it turns whenever the engine runs. The governor controls when it actually pumps air into the system.
 [C08-010] Chapter 8 | Guide p.152 | own
 Q: On most current air brake systems, the governor stops the compressor (cut-out) at about:
-A) 80 psi
+A) 150 psi
 B) 100 psi
-C) 125 psi
-D) 150 psi
-ANSWER: C
-WHY: Most systems cut out at about 125 psi (862 kPa). Maximum pressure can range from 105 to 135 psi.
+C) 110 psi
+D) 125 psi
+ANSWER: D
+WHY: Most systems cut out at about 125 psi (862 kPa). Maximum pressure can range from 105 to 135 psi. 150 psi is the safety valve.
 [C08-011] Chapter 8 | Guide p.152 | own
 Q: The governor must make the compressor start pumping again (cut-in) before pressure drops below:
 LINK: C10-022
-A) 60 psi
-B) 80 psi
-C) 100 psi
-D) 110 psi
-ANSWER: B
+A) 80 psi
+B) 100 psi
+C) 105 psi
+D) 60 psi
+ANSWER: A
 WHY: Cut-in is usually about 20 psi below cut-out, but in all cases it must happen before pressure falls below 80 psi (552 kPa).
 [C08-012] Chapter 8 | Guide p.152 | own
 Q: How fast must the compressor build reservoir pressure at fast idle (1,000 to 1,200 r.p.m.)?
 LINK: C10-022
-A) From 0 to 125 psi within 1 minute
-B) From 50 to 90 psi within 3 minutes
-C) From 60 to 100 psi within 10 minutes
-D) From 20 to 45 psi within 5 minutes
-ANSWER: B
+A) From 0 to 125 psi within 2 minutes
+B) From 50 to 90 psi within 5 minutes
+C) From 60 to 100 psi within 3 minutes
+D) From 50 to 90 psi within 3 minutes
+ANSWER: D
 WHY: The compressor must build pressure from 50 to 90 psi (345 to 620 kPa) within three minutes at fast idle.
 [C08-013] Chapter 8 | Guide p.153 | own
 Q: The safety (pop-off) valve on the first reservoir normally releases air at about:
-A) 60 psi
-B) 105 psi
-C) 125 psi
+A) 125 psi
+B) 175 psi
+C) 135 psi
 D) 150 psi
 ANSWER: D
 WHY: It vents at about 150 psi (1,034 kPa) so the tanks can't burst if the governor fails. If it pops, the governor or compressor needs repair by a qualified mechanic.
 [C08-014] Chapter 8 | Guide p.153 | own
 Q: Why is the supply reservoir often called the "wet tank"?
-A) It holds the windshield washer fluid
-B) Water vapour, oil and carbon from the compressor collect there as sludge
-C) It's mounted below the fuel tank
-D) It's filled with alcohol antifreeze
-ANSWER: B
-WHY: Water condenses from the compressed air and mixes with oil and carbon into a grey sludge, which settles in the supply reservoir.
+A) Water, oil and carbon from the compressor collect there
+B) It's the only tank that needs draining
+C) It's the tank closest to the engine's cooling system
+D) It holds alcohol to stop the air lines freezing
+ANSWER: A
+WHY: Water condenses from the compressed air and mixes with oil and carbon into a grey sludge, which settles in the supply reservoir. All reservoirs should still be drained.
 [C08-015] Chapter 8 | Guide p.153 | own
 Q: How often do most manufacturers recommend draining the air reservoirs?
 A) Daily
-B) Weekly
-C) Monthly
-D) Only at each service
+B) Monthly
+C) Weekly
+D) At each scheduled service
 ANSWER: A
 WHY: Drain daily so sludge doesn't reach the valves; water in the system can also freeze in winter. Stay out of the blast of air and let them drain completely.
 [C08-016] Chapter 8 | Guide p.154 | own
 Q: How is applying an air brake foot valve different from a car's hydraulic brake pedal?
-A) You press it farther, not harder, to get more braking
-B) You must pump it to build pressure
-C) It only has two positions, on and off
-D) It needs more force than a car pedal
+A) You press it farther, not harder, for more braking
+B) You pump it to build up braking pressure
+C) It's either fully on or fully off
+D) It needs much more foot force than a car pedal
 ANSWER: A
 WHY: The foot valve is a foot-controlled pressure regulator: press it farther for more braking. Held still, it keeps a steady pressure even with small leaks.
 [C08-017] Chapter 8 | Guide p.154 | own
 Q: Reservoir pressure is 80 psi. What's the most brake application pressure you can make?
 A) 125 psi
-B) 100 psi
-C) 80 psi
-D) It depends on how hard you press
-ANSWER: C
+B) 80 psi
+C) It depends how hard you press
+D) 100 psi
+ANSWER: B
 WHY: The maximum brake application can't exceed the pressure in the reservoirs.
 [C08-018] Chapter 8 | Guide p.156 | own
 Q: In a typical dual air brake system, the primary system usually operates the:
-A) Steering axle brakes
+A) Spring parking brakes
 B) Drive axle brakes
-C) Parking brakes only
-D) Trailer brakes only
+C) Trailer brakes
+D) Steering axle brakes
 ANSWER: B
 WHY: The primary section usually works the drive (rear) axle brakes and the secondary usually works the steering (front) axle brakes.
 [C08-019] Chapter 8 | Guide p.156 | own
 Q: What's the main advantage of a dual air brake system?
-A) The brakes never need adjustment
-B) If one half fails, you can still make a controlled stop with the other half
-C) It doubles the braking force
-D) It doesn't need a compressor
+A) It keeps the spring brakes from ever applying
+B) If one half fails, the other half can still stop you
+C) It lets the brakes adjust themselves for wear
+D) It doubles the braking force at each wheel
 ANSWER: B
 WHY: The system is split into two independent halves. If one fails, you can still stop under control, though braking force is reduced.
 [C08-020] Chapter 8 | Guide p.156 | own
 Q: What does a one-way check valve between the supply reservoir and the service reservoirs do?
-A) Lets air flow back to the compressor when you stop
-B) Keeps air in the primary and secondary reservoirs from flowing back and being lost if the supply side fails
+A) Sends air from whichever service tank has the higher pressure
+B) Stops service tank air from flowing back if the supply side fails
 C) Releases air quickly from the brake chambers
-D) Picks the higher of two pressures
+D) Lets air flow back to the compressor when the engine stops
 ANSWER: B
-WHY: Air can only flow one way, so a failure in the compressor, discharge line or supply reservoir won't drain the service reservoirs.
+WHY: Air can only flow one way, so a failure in the compressor, discharge line or supply reservoir won't drain the primary and secondary reservoirs. Choosing the higher pressure is the two-way check valve.
 [C08-021] Chapter 8 | Guide p.160 | own
 Q: A line breaks and the primary reservoir loses all its air. What happens when you brake?
-A) No brakes work at all
-B) The spring brakes lock all wheels
-C) You can make a controlled stop, but only the steering axle brakes apply and stopping takes longer
-D) Braking is normal
-ANSWER: C
+A) No service brakes work, so the spring brakes apply
+B) Only the steering axle brakes apply; stopping takes longer
+C) All brakes still work normally from the secondary tank
+D) Only the drive axle brakes apply; stopping takes longer
+ANSWER: B
 WHY: The one-way check valve protects the secondary reservoir, so the front (secondary) brakes still work. Stop and don't go on until it's repaired.
 [C08-022] Chapter 8 | Guide p.158 | own
 Q: The low-air warning comes on while you're driving. What should you do?
-A) Keep driving to the next service centre
-B) Pump the brakes to raise the pressure
-C) Stop, find the cause, and don't go on until the air brake system is safe
-D) Pull the parking brake control valve immediately at speed
-ANSWER: C
+A) Keep driving gently to the next service centre
+B) Stop, find the cause, and don't go on until it's safe
+C) Pull the parking brake control right away, at speed
+D) Pump the brake pedal to build the pressure back up
+ANSWER: B
 WHY: The air left (about 60 psi) is enough to stop if you act promptly. Don't continue until you know why it came on.
 [C08-023] Chapter 8 | Guide p.158 | own
 Q: On some older vehicles, what is a "wig-wag"?
-A) A trailer hitch
-B) A low-air warning arm that drops into the driver's view
-C) A type of slack adjuster
-D) An air horn
-ANSWER: B
+A) A valve that drains water from the wet tank
+B) A lever that applies the trailer brakes alone
+C) A low-air warning arm that drops into view
+D) A gauge that shows brake application pressure
+ANSWER: C
 WHY: A wig-wag is a low-air warning device near the top of the windshield that drops into view when pressure falls below about 60 psi.
 [C08-024] Chapter 8 | Guide p.158 | own
 Q: What does a quick release valve do?
-A) Lets the brakes release quickly by exhausting air near the brake chambers
-B) Releases the spring parking brakes in an emergency
-C) Releases the trailer from the fifth wheel
-D) Lets air out of the tires
-ANSWER: A
-WHY: Instead of travelling all the way back to the foot valve, air from the chambers exhausts at the quick release valve, so the brakes release faster.
+A) Releases the spring parking brakes in an emergency
+B) Lets the brakes apply quickly using air straight from a tank
+C) Lets the brakes release quickly by venting air near the chambers
+D) Vents the reservoirs if the pressure gets too high
+ANSWER: C
+WHY: Instead of travelling all the way back to the foot valve, air from the chambers exhausts at the quick release valve, so the brakes release faster. Faster application is the relay valve's job.
 [C08-025] Chapter 8 | Guide p.159 | own
 Q: Why is a relay valve used on the rear brakes?
-A) To reduce lag when the brakes apply and release, using a large supply line straight from the reservoir
-B) To limit rear brake pressure when bobtailing
-C) To store extra air for parking
-D) To warn the driver of low air
-ANSWER: A
-WHY: A relay valve is a remote-controlled valve near the chambers. It takes reservoir air directly, at the same pressure the foot valve signals, so the brakes act faster.
+A) To keep the rear brakes from locking on ice
+B) To cut lag, using air from a nearby reservoir
+C) To limit rear brake pressure when you're bobtailing
+D) To release the brakes faster after a stop
+ANSWER: B
+WHY: A relay valve is a remote-controlled valve near the chambers. It takes reservoir air directly, at the pressure the foot valve signals, so the brakes act faster.
 [C08-026] Chapter 8 | Guide p.160 | own
 Q: Why can't you rely on the service air brakes for parking?
-A) They're too weak
-B) Any leak or failure would lose the air and the vehicle could roll away; parking force must be mechanical
-C) They overheat when parked
-D) It wears out the compressor
+A) Holding them on wears out the compressor
+B) Air can leak away and the vehicle could roll
+C) They overheat if held on for a long time
+D) They only hold on the drive axles
 ANSWER: B
-WHY: Parking on air alone is unreliable and illegal. Parking brakes must hold mechanically and not depend on air pressure.
+WHY: Parking on air alone is unreliable and illegal. Any leak or failure would lose the air. Parking brakes must hold mechanically and not depend on air pressure.
 [C08-027] Chapter 8 | Guide p.161 | own
 Q: How does a spring parking brake work?
-A) Air pressure applies it and a spring releases it
-B) A powerful spring applies it, and air pressure holds the spring back to keep it released
-C) It's applied by a cable from the cab
-D) It uses hydraulic fluid
-ANSWER: B
+A) A spring applies it; a cable from the cab releases it
+B) Air pressure applies it; a cable holds it on
+C) Air pressure applies it; a spring releases it
+D) A spring applies it; air pressure holds it released
+ANSWER: D
 WHY: A coil spring (1,500 to 2,000 lb) applies the brake through the service pushrod. Air in the spring chamber compresses the spring to release it.
 [C08-028] Chapter 8 | Guide p.161 | own
 Q: Where are spring parking brakes mounted on a truck?
 A) On all axles, including the steering axle
-B) On the rear axles only, not on steering axles
-C) On the steering axle only
-D) On the trailer only
-ANSWER: B
+B) On the drive axles and the trailer only when coupled
+C) On the steering axle and the first drive axle
+D) On the rear axles only, not the steering axle
+ANSWER: D
 WHY: Spring parking brakes are on rear axles only, never on steering axles.
 [C08-029] Chapter 8 | Guide p.162 | own
 Q: If air pressure keeps dropping, at about what pressure may the spring parking brakes fully apply on their own?
-A) 100 to 110 psi
-B) 60 to 80 psi
-C) 20 to 45 psi
-D) 0 psi only
-ANSWER: C
+A) 80 to 90 psi
+B) 20 to 45 psi
+C) 0 to 10 psi
+D) 60 to 80 psi
+ANSWER: B
 WHY: They may start to drag below about 60 psi and fully apply at 20 to 45 psi (138 to 310 kPa). Some begin to apply at 90 psi or higher.
 [C08-030] Chapter 8 | Guide p.163 | own
 Q: The parking brake control valve on the dash is usually what colour?
-A) Red
-B) Blue
-C) Yellow
+A) Yellow
+B) Red
+C) Blue
 D) Green
-ANSWER: C
-WHY: It's usually a yellow button. Pushing it in usually releases the spring brakes; pulling it out applies them.
+ANSWER: A
+WHY: It's usually a yellow button. Pushing it in usually releases the spring brakes; pulling it out applies them. The trailer air supply valve is usually a red octagon.
 [C08-031] Chapter 8 | Guide p.164 | own
 Q: What is "compounding" the brakes?
-A) Applying the hand valve and foot valve together
-B) Making a heavy service brake application while the spring parking brakes are applied, adding both forces together
-C) Draining all reservoirs at once
-D) Adjusting both slack adjusters on an axle
+A) Using the hand valve and foot valve at the same time
+B) A heavy service application while the spring brakes are on
+C) A heavy service application right after releasing the spring brakes
+D) Holding a light service application while parking
 ANSWER: B
 WHY: Spring force (up to 2,000 lb) plus a heavy air application (up to 3,000 lb) can reach 5,000 lb and damage slack adjusters, s-cams and drums. Release the spring brakes first.
 [C08-031b] Chapter 8 | Guide p.164 | variant of C08-031
 Q: To avoid compounding the brakes during a pre-trip, you should:
-A) Release the spring parking brakes before making a heavy service brake application
-B) Only test the brakes with the engine off
-C) Pump the brake pedal several times first
-D) Use the hand valve instead of the foot valve
+A) Release the spring brakes before a heavy brake application
+B) Use the hand valve instead of the foot valve
+C) Apply the spring brakes before a heavy brake application
+D) Make all brake applications with the engine off
 ANSWER: A
 WHY: Always release the spring brakes before a heavy brake application. A light application of under 30 to 40 psi to keep the vehicle from rolling isn't harmful.
 [C08-032] Chapter 8 | Guide p.164 | own
 Q: When is caging (manually releasing) a spring parking brake appropriate?
-A) Every time you park on a hill
-B) Only in an emergency, such as towing a vehicle that has lost all its air, with the wheels blocked first
-C) During every pre-trip inspection
-D) Whenever the low-air warning comes on
-ANSWER: B
-WHY: Caging is for mechanics or emergencies only. Block the wheels first; once caged, that wheel has no parking brake.
+A) Before parking on a steep hill overnight
+B) During the brake adjustment check on a pre-trip
+C) Whenever you need to move a vehicle with low air
+D) Only in an emergency, with the wheels blocked first
+ANSWER: D
+WHY: Caging is for mechanics or emergencies only, such as towing a vehicle that has lost all its air. Block the wheels first; once caged, that wheel has no parking brake.
 [C08-033] Chapter 8 | Guide p.166 | own
 Q: In a dual system, what does the two-way check valve supplying the parking brake control do?
-A) Supplies air from whichever service reservoir has the higher pressure
-B) Lets air flow back to the compressor
-C) Applies the spring brakes at 60 psi
-D) Splits air equally between the tractor and trailer
-ANSWER: A
-WHY: It delivers "blended air" from the tank with the higher pressure, so losing one reservoir won't automatically apply the spring brakes.
+A) Stops air flowing back from the service tanks to the wet tank
+B) Applies the spring brakes when pressure drops to 60 psi
+C) Supplies air from whichever service tank has more pressure
+D) Splits air equally between the tractor and the trailer
+ANSWER: C
+WHY: It delivers "blended air" from the tank with the higher pressure, so losing one reservoir won't automatically apply the spring brakes. Stopping back-flow is the one-way check valve.
 [C08-034] Chapter 8 | Guide p.168 | own
 Q: Between a tractor and trailer, which air line fills the trailer reservoirs?
-A) The control line, also called the service line
-B) The supply line, also called the emergency line
-C) The electrical line
-D) The hand valve line
-ANSWER: B
+A) The supply line, also called the emergency line
+B) Both lines, equally
+C) The control line, also called the service line
+D) The control line, when the brakes are released
+ANSWER: A
 WHY: The supply (emergency) line carries full tractor reservoir pressure to fill the trailer tanks. The control (service) line carries the brake signal.
 [C08-035] Chapter 8 | Guide p.170 | own
 Q: If the supply line breaks or the trailer separates, what happens to the trailer brakes?
-A) They release
-B) They apply automatically ("dynamite")
-C) Nothing, until you press the brake pedal
-D) Only the trailer's front axle brakes apply
-ANSWER: B
+A) They release, and the trailer rolls free
+B) They apply only when you use the hand valve
+C) They apply automatically ("dynamite")
+D) Nothing, until you press the brake pedal
+ANSWER: C
 WHY: The trailer brakes apply automatically when supply pressure is lost. This also happens when you disconnect the glad hands or close the trailer supply valve.
 [C08-036] Chapter 8 | Guide p.171 | own
 Q: After coupling, the trailer spring brakes won't release and the trailer service brakes don't work. The most likely cause is:
-A) The trailer reservoir is too full
-B) The supply and control lines are connected the wrong way around
-C) The hand valve is applied
-D) The tractor protection valve is open
+A) The trailer reservoirs haven't been drained
+B) The supply and control lines are swapped
+C) The tractor parking brake is still set
+D) The trailer hand valve is still applied
 ANSWER: B
 WHY: Reversed supply and control connections cause exactly this. Take care when coupling, and always do a tug test afterwards.
 [C08-037] Chapter 8 | Guide p.173 | own
 Q: On most tractors, the trailer air supply valve is a:
-A) Yellow diamond button
-B) Red octagon-shaped button
-C) Blue round button
-D) Lever on the steering column
-ANSWER: B
+A) Red octagon-shaped button
+B) Blue round button
+C) Yellow octagon-shaped button
+D) Red round button
+ANSWER: A
 WHY: Most trailer air supply valves are red, octagon-shaped buttons. The parking brake control is usually yellow.
 [C08-038] Chapter 8 | Guide p.172 | own
 Q: What does the tractor protection system do if the trailer breaks away?
-A) Applies the tractor's spring brakes
-B) Shuts off the air going to the trailer, so the tractor keeps enough pressure to stop
-C) Releases the trailer brakes
-D) Sounds the horn
-ANSWER: B
-WHY: It stops tractor air from rushing out through the broken lines. Check that it works in every pre-trip.
+A) Shuts off air to the trailer, saving tractor air
+B) Applies the tractor's spring brakes at once
+C) Releases the trailer brakes so the lines don't tear
+D) Sends full tank pressure to the trailer brakes
+ANSWER: A
+WHY: It stops tractor air from rushing out through the broken lines, so the tractor keeps enough pressure to stop. Check that it works in every pre-trip.
 [C08-039] Chapter 8 | Guide p.176 | own
 Q: As tractor pressure drops, the trailer air supply valve must close automatically when pressure is between:
-A) 20 and 45 psi
-B) 60 and 80 psi
+A) 45 and 60 psi
+B) 20 and 45 psi
 C) 80 and 100 psi
-D) 105 and 135 psi
-ANSWER: A
+D) 60 and 80 psi
+ANSWER: B
 WHY: Safety standards require the automatic shutoff at 20 to 45 psi (138 to 310 kPa). If it doesn't work, the vehicle must be put out of service until repaired.
 [C08-040] Chapter 8 | Guide p.173 | own
 Q: What is the hand valve (trailer hand control) for?
-A) Parking the trailer
-B) Normal stops when the foot valve is tiring
-C) Applying the trailer brakes alone, for example when coupling
-D) Emergency stops
-ANSWER: C
+A) Holding the trailer when you park for a short time
+B) Applying the trailer brakes alone, e.g. when coupling
+C) Normal stops, to save wear on the tractor brakes
+D) Emergency stops, together with the foot valve
+ANSWER: B
 WHY: It applies the trailer brakes independently. Never use it for parking, and use the foot valve for normal and emergency braking.
 [C08-041] Chapter 8 | Guide p.177 | own
 Q: The control line to the trailer comes apart while you're driving. What happens?
-A) The trailer brakes dynamite immediately
-B) Nothing until you apply the brakes; then the tractor protection system activates
-C) The tractor loses all air at once
-D) The low-air warning comes on immediately
-ANSWER: B
+A) The trailer brakes apply right away, as with a supply line break
+B) Nothing; the trailer brakes keep working through the supply line
+C) The tractor loses all its air right away
+D) Nothing until you brake; then tractor protection closes off the trailer
+ANSWER: D
 WHY: Air only flows in the control line when you brake. When you do, the tractor protection system shuts it off to save tractor air.
 [C08-042] Chapter 8 | Guide p.174 | own
 Q: Why is braking tricky when bobtailing (driving a tractor without a trailer)?
-A) There's little weight on the drive axles, so the rear brakes lock up easily
-B) The trailer supply valve is open
-C) The steering axle has no brakes
-D) The compressor stops working
+A) With little weight on the drive axles, the rear brakes lock easily
+B) With no trailer, the steering axle brakes are switched off
+C) With no trailer, the spring brakes can't be released
+D) With the trailer supply closed, the tractor has less air
 ANSWER: A
 WHY: With little weight on the rear, even light braking can lock the drive wheels. Some tractors have a bobtail proportioning system that cuts rear pressure by up to 75%.
 [C08-043] Chapter 8 | Guide p.178 | own
 Q: Who should adjust wedge brakes and air disc brakes?
-A) The driver, every morning
-B) A qualified mechanic; drivers can't easily check their adjustment
-C) Anyone with a 9/16 inch wrench
-D) They never need adjustment
-ANSWER: B
+A) The driver, using the manual adjusting nut
+B) The driver, during each pre-trip
+C) No one; they never need adjustment
+D) A qualified mechanic
+ANSWER: D
 WHY: Both usually have internal automatic adjusters that drivers can't easily check. Adjustment and repairs should be done by a qualified mechanic.
 [C08-044] Chapter 8 | Guide p.180 | own
 Q: Your truck has an air dryer. Do you still need to drain the reservoirs?
-A) No, the dryer removes all moisture
-B) Yes; more than a few drops of water means the dryer or compressor needs service
-C) Only in summer
-D) Only if the low-air warning comes on
+A) Only if the dryer's warning light comes on
+B) Yes; more than a few drops means service is needed
+C) Only in winter, when water can freeze
+D) No; the dryer removes all the moisture
 ANSWER: B
-WHY: Even with an air dryer, drain the reservoirs regularly to check for contaminants.
+WHY: Even with an air dryer, drain the reservoirs regularly to check for contaminants. More than a few drops of water means the dryer or compressor needs service.
 [C08-045] Chapter 8 | Guide p.182 | own
 Q: What should an alcohol evaporator be filled with?
-A) Windshield washer fluid
-B) Methyl hydrate made for use in alcohol evaporators
-C) Engine oil
-D) Diesel fuel
-ANSWER: B
+A) Any brand of gas line antifreeze
+B) Ethylene glycol antifreeze
+C) Windshield washer fluid rated for winter
+D) Methyl hydrate made for alcohol evaporators
+ANSWER: D
 WHY: It acts as an antifreeze for moisture in the air system. Use only methyl hydrate formulated for it, and start before the first freeze.
 [C08-046] Chapter 8 | Guide p.184 | own
 Q: What do pressure protection valves do?
-A) Stop the reservoirs from bursting
-B) Cut off air to accessories like air seats, horns and suspension if pressure drops too low, saving air for the brakes
-C) Limit pressure to the steering axle brakes
-D) Release the spring brakes
-ANSWER: B
-WHY: They shut off non-essential accessories at a preset pressure (60 to 90 psi) so enough air remains to stop safely.
+A) Keep the spring brakes from applying when pressure drops
+B) Limit the pressure sent to the steering axle brakes
+C) Vent the reservoirs before the pressure gets high enough to burst them
+D) Cut air to accessories when pressure drops, saving it for the brakes
+ANSWER: D
+WHY: They shut off non-essential accessories like air seats, horns and suspension at a preset pressure (60 to 90 psi), so enough air remains to stop safely.
 [C08-047] Chapter 8 | Guide p.185 | own
 Q: The ABS warning lamp stays on while you're driving. What does it mean?
-A) The brakes have failed completely
-B) The anti-lock feature isn't working, but normal braking still works
-C) The air pressure is too low
-D) The spring brakes are applied
-ANSWER: B
+A) The service brakes have failed; stop right away
+B) The traction control has switched off the engine
+C) Air pressure is too low for the brakes to work
+D) Anti-lock isn't working, but normal braking still works
+ANSWER: D
 WHY: The lamp signals an ABS fault. Normal braking is still there; only the anti-lock function is off. The vehicle may be driven to a service depot.
 [C08-048] Chapter 8 | Guide p.183 | own
 Q: With a manual front wheel limiting valve, which position should normally be used?
-A) "Slippery road"
-B) "Dry road" (normal), using "slippery" only when conditions make it essential for safety
-C) Either; it makes no difference
-D) "Slippery road" in winter, always
+A) Whichever the load needs
+B) "Dry road" (normal)
+C) "Slippery road"
+D) "Slippery road" all winter
 ANSWER: B
-WHY: Keep it in the normal (dry road) position. Reduced front braking is only allowed when weather and road conditions make it essential.
+WHY: Keep it in the normal (dry road) position. Use "slippery road" (reduced front braking) only when weather and road conditions make it essential for safety.
 [C09-002] Chapter 9 | Guide p.189 | own
 Q: Who is ultimately responsible for making sure the brakes are properly adjusted before the vehicle moves?
 A) The company mechanic

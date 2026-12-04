@@ -56,115 +56,115 @@ CHAPTER 1: GETTING YOUR LICENCE
 ======================================================================
 [C01-001] Chapter 1 | Guide p.3 | own (Class 3)
 Q: Which of these vehicles needs a Class 3 licence?
-A) A two-axle pickup truck
-B) A bus carrying passengers
-C) A motorcycle
-D) A truck with more than two axles, such as a dump truck
-ANSWER: D
-WHY: Class 3 covers trucks with more than two axles, such as dump trucks and large tow trucks, but not a bus carrying passengers.
+A) A truck with more than two axles, such as a dump truck
+B) A motorhome with three axles
+C) A three-axle grader doing road work
+D) A two-axle tow truck pulling a small car
+ANSWER: A
+WHY: Class 3 covers trucks with more than two axles, such as dump trucks and large tow trucks. Two-axle tow trucks, motorhomes (even with more than two axles) and construction vehicles like graders are Class 5.
 [C01-001b] Chapter 1 | Guide p.3 | variant of C01-001
 Q: With a Class 3 licence, how heavy may a towed trailer be?
-A) Up to 10,000 kg with any brakes
-B) Up to 2,000 kg
-C) Up to 4,600 kg, or more only if neither the truck nor the trailer has air brakes
-D) Any weight
-ANSWER: C
-WHY: Class 3 trailers may not exceed 4,600 kg, unless the truck and trailer don't have air brakes.
+A) Up to 10,000 kg if the truck has air brakes
+B) Up to 4,600 kg, whatever brakes the units have
+C) Any weight, as long as the trailer has air brakes
+D) Up to 4,600 kg; more only if neither unit has air brakes
+ANSWER: D
+WHY: Class 3 trailers may not exceed 4,600 kg, unless the truck and trailer don't have air brakes. A heavier trailer with air brakes needs Class 1.
 [C01-001c] Chapter 1 | Guide p.3 | variant of C01-001
 Q: Which of these may a Class 3 driver also operate?
-A) A semi-trailer truck
-B) A tow car towing a vehicle of any weight, or a mobile truck crane
-C) A school bus with passengers
-D) A motorcycle
-ANSWER: B
-WHY: Class 3 includes tow cars towing any weight, mobile truck cranes, and anything in Class 5. Semi-trailers need Class 1; buses need Class 2 or 4.
+A) A taxi carrying paying passengers
+B) A semi-trailer truck carrying a light load
+C) A tow car towing a vehicle of any weight
+D) A three-axle bus carrying passengers
+ANSWER: C
+WHY: Class 3 includes tow cars towing any weight, mobile truck cranes, and anything in Class 5. Semi-trailers need Class 1, taxis need Class 4, and a bus carrying passengers needs Class 2 or 4, even if it has three axles.
 [C01-002] Chapter 1 | Guide p.3 | own
 Q: What is the minimum age for a Class 3 licence?
-A) 16
-B) 18
+A) 18
+B) 16
 C) 21
 D) 19
-ANSWER: B
-WHY: The licence class table lists 18 for Class 3. Class 1 is 19.
-[C01-003] Chapter 1 | Guide p.3 | own
-Q: Before you can apply for a heavy trailer endorsement, you must hold:
-A) a Class 5 learner's licence
-B) a Class 3 licence
-C) a full-privilege Class 5 or equivalent licence
-D) a novice (N) Class 5 licence
-ANSWER: C
-WHY: A full-privilege Class 5 (or equivalent) is required before you can apply for a commercial licence, a heavy trailer endorsement or a house trailer endorsement.
-[C01-004] Chapter 1 | Guide p.9 | own
-Q: While practising on a learner's licence, your supervisor must be at least:
-A) 19 years old with a Class 1, 2 or 3 licence
-B) 25 years old with a Class 1 licence
-C) 21 years old with any licence
-D) 18 years old with a Class 5 licence
 ANSWER: A
-WHY: The supervisor must be at least 19, hold a Class 1, 2 or 3 licence, and sit beside you (or immediately behind and to the right if there is no seat beside you).
+WHY: The licence class table lists 18 for Class 3. Classes 1, 2 and 4 are 19; Class 5 is 16.
+[C01-003] Chapter 1 | Guide p.3 | own
+Q: Before you can apply for a heavy trailer endorsement (code 20), you must hold:
+A) a Class 5 or equivalent licence
+B) a Class 3 learner's licence
+C) a Class 5 licence and an air brake endorsement
+D) a novice Class 7 licence
+ANSWER: A
+WHY: You must hold a Class 5 or equivalent licence before you can apply for a commercial licence, a heavy trailer endorsement or a house trailer endorsement. Code 20 is for units WITHOUT air brakes, so no air brake endorsement is needed.
+[C01-004] Chapter 1 | Guide p.9 | own
+Q: While you practise on a heavy trailer learner's licence, your supervisor must be:
+A) at least 19, with a full Class 5 licence
+B) at least 25, with any commercial licence
+C) at least 21, with a Class 1 licence
+D) at least 19, with a Class 1, 2 or 3 licence
+ANSWER: D
+WHY: The supervisor must be at least 19, hold a Class 1, 2 or 3 licence, and sit beside you (or immediately behind and to the right if there's no seat beside you).
 [C01-005] Chapter 1 | Guide p.7 | own
 Q: How long is the learner's licence valid?
-A) 3 months
+A) 1 year
 B) 6 months
-C) 2 years
-D) 1 year
-ANSWER: D
+C) 5 years
+D) 2 years
+ANSWER: A
 WHY: The learner's licence is valid for one year and lets you practise with a supervisor.
 [C01-006] Chapter 1 | Guide p.7 | own
 Q: In what language is the licensing process for a heavy trailer endorsement done?
-A) English or French
-B) Any language, with an interpreter
-C) Any language for the knowledge test, English for the road test
-D) English only, spoken and written, without assistance
+A) English or French, without help
+B) Any language for the knowledge test; English for the road test
+C) English, with an interpreter allowed for the knowledge test
+D) English only, spoken and written, without help
 ANSWER: D
-WHY: The process is conducted entirely in English; you must communicate in spoken and written English without help.
+WHY: The process is conducted entirely in English. You must communicate in spoken and written English without assistance.
 [C01-007] Chapter 1 | Guide p.5 | own
-Q: When you apply for a commercial licence, what medical step is part of the process?
-A) None; medicals are only for Class 1
-B) A medical conditions declaration and a Driver's Medical Examination Report
-C) A blood test at ICBC
-D) A hearing test only
+Q: When you apply for a commercial licence or heavy trailer endorsement, what medical step is part of the process?
+A) A doctor's medical is needed only if you're over 45
+B) Declare medical conditions; a doctor completes a medical report
+C) Pass a doctor's medical before you take the knowledge test
+D) Declare medical conditions only; no doctor's report is needed
 ANSWER: B
-WHY: You declare medical conditions and are given a Driver's Medical Examination Report to have completed.
+WHY: You declare medical conditions at the office. After you pass your tests, you're given a Driver's Medical Examination Report for a doctor to complete and send to RoadSafetyBC.
 [C01-008] Chapter 1 | Guide p.10 | own (gap check)
 Q: How long does a Class 3 or heavy trailer endorsement road test take?
-A) About four hours
-B) Less than two hours
+A) About three hours
+B) About two hours
 C) About 30 minutes
-D) A full day
-ANSWER: B
-WHY: A Class 1 road test takes about two hours. Class 2, 3, 4 and heavy trailer endorsement road tests take less than two hours.
+D) Less than two hours
+ANSWER: D
+WHY: Class 2, 3, 4 and heavy trailer endorsement road tests take less than two hours. A Class 1 road test takes about two hours.
 [C01-009] Chapter 1 | Guide p.7 | own (gap check)
 Q: What does the Class 3 road test include?
-A) Only a drive in traffic
-B) A written test and a drive
-C) A pre-trip inspection test, plus an air brake pre-trip inspection test if the vehicle has air brakes
-D) An air brake pre-trip inspection test, whether or not the vehicle has air brakes
-ANSWER: C
+A) A pre-trip and an air brake pre-trip, even without air brakes
+B) A drive only; the pre-trip is a separate appointment
+C) A pre-trip and a drive; air brakes are tested separately
+D) A pre-trip, plus an air brake pre-trip if the truck has air brakes
+ANSWER: D
 WHY: The road test includes a pre-trip inspection test, and an air brake pre-trip inspection test only if your vehicle has air brakes.
 [C01-010] Chapter 1 | Guide p.6 | own (gap check)
 Q: How often must a carrier you work for check your driving record?
-A) Only when you apply for a commercial licence
-B) Every five years
-C) Never; ICBC does it
-D) Before hiring you and once a year after hiring you
+A) Only before hiring you
+B) Before hiring you and every three years after that
+C) Once a year, starting a year after you're hired
+D) Before hiring you and once a year after that
 ANSWER: D
 WHY: Every carrier you work for must check your driving record before hiring you and once a year after that.
 [C01-011] Chapter 1 | Guide p.15 | own (gap check)
 Q: You want to downgrade from a commercial licence to a non-commercial licence, such as Class 5. What must you do?
-A) Visit a driver licensing office and apply for a new licence
-B) Nothing; it happens automatically after five years
-C) Stop sending in your medical reports
-D) Take a new road test
-ANSWER: A
-WHY: To downgrade to a non-commercial class, visit a driver licensing office to apply for a new licence. Failing to send in a medical report does not downgrade your licence.
+A) Have your doctor notify RoadSafetyBC
+B) Stop sending in your routine medical reports
+C) Nothing; it happens when your licence comes up for renewal
+D) Apply for a new licence at a driver licensing office
+ANSWER: D
+WHY: To downgrade to a non-commercial class, visit a driver licensing office to apply for a new licence. Failing to send in a medical report does NOT downgrade your licence; it can get it cancelled.
 [C01-012] Chapter 1 | Guide p.6 | own (gap check)
-Q: To apply for a commercial licence, how much non-learner driving experience do you need (without an ICBC-approved GLP course)?
-A) 6 months
-B) 12 months
-C) 24 months
-D) 5 years
-ANSWER: C
+Q: To apply for a commercial licence without an ICBC-approved GLP course, how much non-learner driving experience do you need?
+A) 12 months
+B) 24 months
+C) 36 months
+D) 18 months
+ANSWER: B
 WHY: At least 24 months of non-learner experience, or 18 months if you took an ICBC-approved GLP course in the Class 7 learner stage.
 
 ======================================================================
@@ -196,211 +196,211 @@ ANSWER: A
 WHY: Weight ×2 and speed ×4 combine: 2 × 4 = 8 times the stopping power.
 [C02-002] Chapter 2 | Guide p.17 | guide review Q2
 Q: How is the heat produced by braking got rid of?
-A) Through the brake fluid
-B) Through the brake drums or rotors into the air
-C) Through the engine cooling system
-D) Through the tires into the road
-ANSWER: B
-WHY: Braking turns motion into heat; the drums (or rotors) absorb it and pass it to the surrounding air.
+A) Through the brake drums or rotors into the air
+B) Through the brake linings into the axle
+C) Through the wheel bearings and hubs
+D) Through the tires into the road surface
+ANSWER: A
+WHY: Braking turns motion into heat. The drums (or rotors) absorb it and pass it to the surrounding air.
 [C02-003] Chapter 2 | Guide p.21 | guide review Q4
 Q: What is brake fade?
-A) Loss of braking power when the brakes overheat
-B) The delay before the brakes apply
-C) Brake pads wearing thin over time
-D) The brakes locking up on ice
-ANSWER: A
-WHY: Overheated drums expand away from the linings, so the brakes lose effectiveness. Avoid it by using a lower gear on downgrades instead of riding the brakes.
-[C02-004] Chapter 2 | Guide p.25 | guide review Q5
-Q: Which of these can cause a combination vehicle to jackknife?
-A) Using a lower gear on a downgrade
-B) Keeping a five-second following distance
-C) Braking too hard, or braking with the trailer brakes only, on a slippery road
-D) Braking gently and early
+A) The delay before air brakes start to apply
+B) Brakes pulling to one side when they're wet
+C) Loss of braking power when the brakes overheat
+D) Loss of braking power when air pressure drops
 ANSWER: C
-WHY: Poor braking, too much brake force, retarder misuse, or trailer-only braking on slippery roads can all cause a jackknife.
+WHY: Overheated drums expand away from the linings, so the brakes lose effectiveness. Avoid it by using a lower gear on downgrades instead of riding the brakes. The delay before air brakes apply is brake lag.
+[C02-004] Chapter 2 | Guide p.25 | guide review Q5
+Q: Which of these is most likely to cause a combination vehicle to jackknife?
+A) Braking too hard, or trailer-only, on a slippery road
+B) Using a lower gear than usual on a downgrade
+C) Driving through deep water without braking
+D) Riding the brakes on a long downgrade
+ANSWER: A
+WHY: Poor braking, too much brake force, misuse of retarders, or braking with only the trailer brakes on slippery roads can lock wheels and cause a jackknife. Riding the brakes causes brake fade; water causes wet, weak brakes.
 [C02-005] Chapter 2 | Guide p.25 | guide review Q6
 Q: What does an anti-lock braking system (ABS) do?
-A) It stops the wheels from spinning when you accelerate
-B) It replaces the need for a parking brake
-C) It keeps the wheels from locking so you can keep steering control
-D) It always shortens your stopping distance
-ANSWER: C
-WHY: ABS prevents wheel lock-up so you keep steering control. It does not always stop you faster, and on gravel it can take longer.
-[C02-005b] Chapter 2 | Guide p.25 | variant of C02-005
+A) Stops the drive wheels spinning when you accelerate
+B) Applies the brakes if you get too close to a vehicle
+C) Shortens your stopping distance on every surface
+D) Keeps the wheels from locking so you can still steer
+ANSWER: D
+WHY: ABS prevents wheel lock-up so you keep steering control. It doesn't always stop you faster; on gravel it can take longer. Limiting wheel spin under power is traction control (ATC).
+[C02-005b] Chapter 2 | Guide p.26 | variant of C02-005
 Q: How should you brake in an emergency in a vehicle with ABS?
-A) Pump the brake pedal rapidly
-B) Apply firm, continuous pressure and don't pump
-C) Shift to neutral and brake lightly
-D) Apply the trailer brakes only
-ANSWER: B
-WHY: With ABS, use firm, steady pressure and let the system work. Pumping defeats it.
+A) Firm, continuous pressure; don't pump the pedal
+B) Pump the pedal so the wheels don't lock
+C) Firm pressure, easing off if the pedal shudders
+D) Light, steady pressure so the ABS doesn't kick in
+ANSWER: A
+WHY: Apply firm, hard, continuous pressure until you stop. Pumping turns the system on and off. Noise, pedal movement and shudder are normal; keep the pressure on.
 [C02-006] Chapter 2 | Guide p.27 | guide review Q6 (ATC part)
 Q: What does automatic traction control (ATC) do?
-A) Prevents the wheels from locking when braking
-B) Automatically adjusts the brakes
-C) Reduces wheel spin when accelerating on slippery surfaces
-D) Holds the vehicle on a hill
-ANSWER: C
-WHY: ATC works with ABS to limit wheel spin under power. ABS is about braking; ATC is about accelerating.
+A) Reduces drive-wheel spin when accelerating on slippery roads
+B) Applies the trailer brakes if the trailer starts to sway
+C) Prevents the wheels from locking when you brake hard
+D) Keeps the vehicle from rolling back on a hill
+ANSWER: A
+WHY: ATC uses the ABS wheel sensors to detect a spinning drive wheel. It brakes that wheel or cuts engine power. ABS is about braking; ATC is about accelerating.
 [C02-007] Chapter 2 | Guide p.24 | own
 Q: On a long downgrade, which gear should you use?
-A) The same gear you used to climb the hill
-B) Neutral, to save fuel
-C) The highest gear possible
-D) A lower gear than you would use to climb the same hill
-ANSWER: D
-WHY: Choose a gear lower than the one you'd climb with, before you start down, so the engine holds you back and the brakes stay cool.
+A) The same gear you'd use to climb the same hill
+B) A lower gear than you'd use to climb the same hill
+C) Your current gear; downshift once your speed builds
+D) A higher gear, using the brakes to hold your speed
+ANSWER: B
+WHY: Choose a gear lower than the one you'd climb with, before you start down, so the engine holds you back and the brakes stay cool. You're more likely to miss a shift once you're on the grade.
 [C02-008] Chapter 2 | Guide p.25 | own
 Q: You can't avoid driving through a large pool of water on the road. What should you do?
-A) Shift to neutral and coast through
-B) Pump the brakes hard while in the water
-C) Slow down before it and keep a slight drag on the brakes while driving through
-D) Speed up so you're through it quickly
-ANSWER: C
-WHY: Reduce speed first. A slight drag on the brakes keeps water out of the drums and shoes.
+A) Slow down first, then pump the brakes while you're in the water
+B) Keep your speed so you don't bog down, then test the brakes after
+C) Slow down first, then stay off the brakes until you're through
+D) Slow down first, then keep a slight drag on the brakes through it
+ANSWER: D
+WHY: Reduce speed before the water. A slight constant drag on the brakes while you drive through keeps water out of the drums and shoes.
 [C02-012] Chapter 2 | Guide p.17 | guide review Q1
 Q: What's the final factor that decides whether a vehicle will move or stop?
-A) The size of the engine
-B) The contact between the vehicle and the road through the tires
-C) The brake linings
-D) The transmission
-ANSWER: B
-WHY: The vehicle won't go or stop without traction. The final factor is the contact between the vehicle and the road through the tires.
+A) The engine's power and the gearing
+B) The friction between the linings and the drums
+C) The contact between the tires and the road
+D) The air pressure available to the brakes
+ANSWER: C
+WHY: A vehicle won't go or stop without traction. The final factor is the contact between the vehicle and the road through the tires.
 [C02-013] Chapter 2 | Guide p.19 | own (gap check)
 Q: Total stopping distance in a vehicle with air brakes is made up of:
-A) Perception time, reaction time, brake lag time and braking time
-B) Reaction time and braking time only
-C) Braking time only
-D) Perception time and brake lag time only
-ANSWER: A
-WHY: Perception time + reaction time + brake lag time + braking time = total stopping time.
+A) Perception, reaction and braking time
+B) Reaction, brake lag and braking time
+C) Perception, reaction, brake lag and braking time
+D) Perception, brake lag and braking time
+ANSWER: C
+WHY: Perception time + reaction time + brake lag time + braking time = total stopping time. Brake lag is what air brakes add compared with a car.
 [C02-013b] Chapter 2 | Guide p.19 | variant of C02-013
 Q: About how long is an average driver's reaction time?
-A) 1/10 of a second
-B) 2 seconds
+A) 4/10 of a second
+B) 1/10 of a second
 C) 3/4 of a second
-D) 4/10 of a second
+D) 1 1/2 seconds
 ANSWER: C
-WHY: About 3/4 of a second to perceive the hazard, and another 3/4 of a second to react.
+WHY: About 3/4 of a second to perceive the hazard, and another 3/4 of a second to react. 4/10 of a second is the air brake lag.
 [C02-014] Chapter 2 | Guide p.21 | own (gap check)
 Q: At about what temperature do most brake components work best?
 A) 50 °C
 B) 250 °C
-C) 500 °C
-D) 120 °C
-ANSWER: D
+C) 120 °C
+D) 500 °C
+ANSWER: C
 WHY: Most brake components work best around 120 °C and should not go over 250 °C.
 [C02-015] Chapter 2 | Guide p.20 | own (gap check)
 Q: What are the top two factors for commercial drivers in police-reported casualty crashes?
-A) Fatigue and mechanical failure
-B) Driving without due care and attention, and unsafe speed
-C) Weather and road conditions
-D) Impairment and cellphone use
-ANSWER: B
+A) Driving without due care and attention, and unsafe speed
+B) Unsafe speed, and brakes out of adjustment
+C) Driving without due care and attention, and impairment
+D) Driver fatigue, and following too closely
+ANSWER: A
 WHY: Driving without due care and attention and unsafe speed are the top two factors.
 [C02-016] Chapter 2 | Guide p.22 | own (gap check)
 Q: What are the four main types of retarders?
-A) Engine, exhaust, hydraulic driveline and electric driveline
-B) Air, spring, parking and service
-C) Disc, drum, wedge and cam
-D) Engine, transmission, axle and wheel
-ANSWER: A
+A) Exhaust, driveline, wheel and compression
+B) Engine, exhaust, transmission and air
+C) Engine, hydraulic, spring and electric
+D) Engine, exhaust, hydraulic driveline and electric driveline
+ANSWER: D
 WHY: The four main types are engine, exhaust, hydraulic driveline and electric driveline retarders.
 [C02-016b] Chapter 2 | Guide p.22 | variant of C02-016
 Q: A town has posted signs restricting the use of engine brakes. What do you do?
-A) Use them anyway if your muffler is in good shape
-B) Use them only at night
-C) Obey the signs
-D) Use them only on downgrades
+A) Use it only if your muffler is in good shape
+B) Use it only on steep downgrades in town
+C) Obey the signs and don't use the engine brake
+D) Use it only during daytime hours
 ANSWER: C
 WHY: Many municipalities post signs restricting engine retarders or engine brakes. Obey these signs.
 [C02-016c] Chapter 2 | Guide p.22 | variant of C02-016
 Q: An engine retarder works best at:
-A) Low engine r.p.m. and high vehicle speed
-B) Higher engine r.p.m. and lower vehicle speed
-C) Idle
-D) Any r.p.m., as long as you are in top gear
-ANSWER: B
+A) Higher engine r.p.m. and lower vehicle speed
+B) Lower engine r.p.m. and lower vehicle speed
+C) Lower engine r.p.m. and higher vehicle speed
+D) Higher engine r.p.m. and higher vehicle speed
+ANSWER: A
 WHY: A retarder is more efficient at a higher engine r.p.m. and a lower vehicle speed, so pick your gear before you start down the hill.
 [C02-016d] Chapter 2 | Guide p.22 | variant of C02-016
 Q: Why be cautious using an engine retarder on slippery roads?
-A) It uses too much fuel
-B) It can overheat the main brakes
-C) It makes too much noise
-D) It can lock the drive wheels, causing loss of control or a jackknife
+A) It can overheat the service brakes
+B) It stops working when the road is wet
+C) It can make the trailer brakes apply too hard
+D) It can lock the drive wheels and cause a jackknife
 ANSWER: D
 WHY: Some retarders can lock up the drive wheels on slippery surfaces, stall the engine and cause loss of control or a jackknife.
 [C02-017] Chapter 2 | Guide p.23 | own (gap check)
 Q: How do you stop on an icy road in a vehicle without ABS?
-A) Brake hard and hold it
-B) Use extremely light pressure on the brake to keep the wheels from locking
-C) Pump the brakes as fast as you can
-D) Use only the trailer brakes
-ANSWER: B
+A) Extremely light pressure, so the wheels don't lock
+B) Pump the brakes hard and fast
+C) Use the trailer brakes only, to stay straight
+D) Firm, steady pressure until you stop
+ANSWER: A
 WHY: Use extremely light pressure. A slowly turning wheel on ice works better than a locked, skidding wheel.
 [C02-018] Chapter 2 | Guide p.23 | own (gap check)
 Q: How do you keep the vehicle from jerking back as it comes to a stop?
-A) Ease off the brake pedal just before the vehicle comes to a full stop
-B) Press harder just before stopping
-C) Shift to neutral
-D) Apply the parking brake while still moving
-ANSWER: A
-WHY: Reduce pressure on the brake pedal just before the full stop to prevent the vehicle from jerking back.
+A) Shift to neutral just before you stop
+B) Ease off the brake pedal just before you stop
+C) Set the parking brake just before you stop
+D) Press harder on the pedal just before you stop
+ANSWER: B
+WHY: Reduce pressure on the brake pedal just before the full stop to keep the vehicle from jerking back.
 [C02-019] Chapter 2 | Guide p.25 | own (gap check)
 Q: After driving through water, how do you dry out your brakes?
-A) Drive fast to blow them dry
-B) Pump the brakes hard several times
-C) Apply slight pressure on the brake pedal for a short distance
-D) Wait 30 minutes before driving on
-ANSWER: C
+A) Apply light pressure for a short distance
+B) Stop and let them air-dry for a few minutes
+C) Drive at highway speed to air-dry them
+D) Pump the brakes hard a few times
+ANSWER: A
 WHY: Test the brakes with slight pressure and keep it on for a short distance to dry them.
 [C02-020] Chapter 2 | Guide p.25 | own (gap check)
 Q: What are runaway lanes for?
-A) Parking to check your brakes
-B) Passing slow trucks on a hill
-C) Chaining up
-D) Helping slow and stop a vehicle whose brakes fail going downhill
+A) Letting slow trucks move aside on a climb
+B) Pulling over to chain up out of traffic
+C) Pulling over to check your brakes before a hill
+D) Slowing and stopping a vehicle whose brakes fail downhill
 ANSWER: D
 WHY: Runaway lanes help slow and stop vehicles whose brakes fail on a downgrade. Use them only for that.
 [C02-021] Chapter 2 | Guide p.25 | own (gap check)
 Q: When do the brakes, tires and suspension of a combination vehicle work best?
-A) When it is empty
-B) When it is legally loaded and the load is properly distributed among the axles
-C) When it is overloaded slightly
-D) When most of the load is on the trailer's rear axle
-ANSWER: B
-WHY: They work best when legally loaded with the load properly distributed. Empty, without ABS, the wheels may bounce and lock up.
+A) Legally loaded, with the load spread properly among the axles
+B) Loaded, with most of the weight at the rear of the trailer
+C) Loaded, with most of the weight over the drive axles
+D) Empty, so there's less weight to stop
+ANSWER: A
+WHY: They work best when legally loaded with the load properly distributed among the axles. Empty, without ABS, the wheels may bounce and lock up, which makes braking harder.
 [C02-022] Chapter 2 | Guide p.26 | own (gap check)
 Q: Which statement about ABS is TRUE?
-A) It lets you stop sooner on every surface
-B) It lets you drive faster safely
-C) On some surfaces, such as gravel, stopping distance with ABS may be longer
-D) It replaces the need for good following distance
+A) ABS lets you stop sooner on every surface
+B) ABS lets you drive faster safely on slippery roads
+C) On some surfaces, like gravel, ABS can take longer to stop
+D) ABS means you can follow more closely safely
 ANSWER: C
 WHY: ABS doesn't let you drive faster or stop sooner. On gravel, braking distance may be longer. It helps you keep steering control.
 [C02-023] Chapter 2 | Guide p.26 | own (gap check)
-Q: A full jackknife is when the truck and trailer form an angle of:
-A) 90 degrees or less to each other
-B) 180 degrees
-C) 120 degrees or more
-D) 45 degrees or more
+Q: A full jackknife is when the truck and trailer form an angle to each other of:
+A) 90 degrees or less
+B) 120 to 150 degrees
+C) 180 degrees (a straight line)
+D) 160 to 170 degrees
 ANSWER: A
 WHY: A full jackknife is when the tractor and trailer form an angle of 90 degrees or less. It can happen even at very low speeds.
 [C02-024] Chapter 2 | Guide p.23 | own (gap check)
 Q: Where should you put on tire chains?
-A) Halfway up the hill, when you start to spin
-B) Anywhere on the shoulder
-C) After letting some air out of the tires
-D) At a designated chain-up area, before the steep hill
+A) On the shoulder once the drive wheels start to spin
+B) Before the hill, after letting some air out of the tires
+C) At the top of the hill, before you go down
+D) At a chain-up area before the steep hill
 ANSWER: D
-WHY: Use a designated chain-up area. It's very hard to mount chains on a hill, and you should never deflate tires to install chains.
+WHY: Use a designated chain-up area before the hill. It's very hard to mount chains on a hill, and you should never deflate tires to install chains.
 [C02-025] Chapter 2 | Guide p.21 | own (gap check)
 Q: Compared with a level road, how does a downgrade affect your stopping distance?
-A) It shortens it
-B) It lengthens it, because of gravity
-C) It has no effect
-D) It only matters when the road is wet
-ANSWER: B
+A) It shortens it, because the load presses on the tires
+B) It lengthens it only on wet or icy roads
+C) It lengthens it, because of gravity
+D) It has no effect if your brakes are adjusted
+ANSWER: C
 WHY: Going downhill you need a longer stopping distance because of gravity. Going uphill you stop in a shorter distance.
 
 ======================================================================
@@ -3022,366 +3022,366 @@ CHAPTER 11: SIGNS, SIGNALS AND ROAD MARKINGS
 [C11-001] Chapter 11 | Guide p.245 | guide review Q2
 Q: What does a flashing green light mean in B.C.?
 IMG: light-flash-green
-A) Stop, then go
-B) The light is about to turn red
-C) Pedestrian-controlled light; go only if the intersection is clear
-D) Advance left turn
-ANSWER: C
-WHY: Flashing green is a pedestrian-controlled light. Go only if the intersection is clear.
+A) The light is about to change; stop if you safely can
+B) Proceed with caution; cross traffic has a flashing red
+C) Advance left turn; oncoming traffic is stopped for you
+D) Pedestrian-controlled light; go only if the intersection is clear
+ANSWER: D
+WHY: In B.C. a flashing green is a pedestrian-controlled light: go only if the intersection is clear. Advance left turns use arrows, not a flashing green ball.
 [C11-002] Chapter 11 | Guide p.245 | guide review Q2
 Q: What must you do at a flashing red light?
 IMG: light-flash-red
-A) Go if the intersection is clear
+A) Stop and wait until the light turns green
 B) Slow down and proceed with caution
 C) Stop, then continue only when it's safe
-D) Yield only to pedestrians
+D) Yield to cross traffic; a full stop isn't needed
 ANSWER: C
-WHY: Treat it like a stop sign.
+WHY: Treat a flashing red like a stop sign: stop, then continue only when it's safe. It won't turn green. Slowing down with caution is the flashing yellow rule.
 [C11-003] Chapter 11 | Guide p.245 | guide review Q2
 Q: What does a flashing yellow light mean?
 IMG: light-flash-yellow
-A) Slow down and proceed with caution
-B) The light is about to turn green
-C) Stop
-D) Left turns only
-ANSWER: A
-WHY: Slow down and proceed with caution.
+A) Stop, then continue when it's safe
+B) Stop before the intersection unless you can't stop safely
+C) Slow down and proceed with caution
+D) Go only if the intersection is clear
+ANSWER: C
+WHY: Flashing yellow: slow down and proceed with caution. Stop-then-go is flashing red, stop-unless-you-can't is steady yellow, and go-only-if-clear is flashing green.
 [C11-004] Chapter 11 | Guide p.245 | guide review Q2
 Q: The light turns steady yellow as you approach. What should you do?
 IMG: light-steady-yellow
-A) Ignore it
-B) Slow down and stop before the intersection unless you can't stop safely in time
-C) Stop immediately, even in the intersection
-D) Speed up to clear the intersection
-ANSWER: B
-WHY: Stop unless you can't safely stop in time.
+A) Keep going so you clear the intersection before it turns red
+B) Slow down and proceed through the intersection with caution
+C) Come to a full stop, then continue when it's safe
+D) Stop before the intersection unless you can't stop safely in time
+ANSWER: D
+WHY: Steady yellow: slow down and stop before the intersection unless you can't safely stop in time. With a heavy truck, judge this early: you need much more distance to stop.
 [C11-005] Chapter 11 | Guide p.245 | guide review Q3
 Q: You see a flashing green arrow with a steady red light. What does it mean?
 IMG: light-red-flash-green-arrow
-A) Stop and wait
-B) Left turn allowed; through traffic must stop for the red light
-C) Everyone may go
-D) Right turn only
-ANSWER: B
-WHY: The arrow allows the turn; through traffic stops.
+A) Pedestrian-controlled; turn only if it's clear
+B) You may turn left or go straight through
+C) Left turn allowed; through traffic must stop for the red
+D) Turn left only after coming to a full stop
+ANSWER: C
+WHY: With a steady red, the flashing green arrow allows only the turn; through traffic must stop for the red. With a steady GREEN, you may turn or go straight.
 [C11-006] Chapter 11 | Guide p.237 | guide review Q1
 Q: What colour are school zone signs?
-A) Fluorescent yellow-green
-B) White
-C) Orange
-D) Yellow
-ANSWER: A
-WHY: School zone signs are fluorescent yellow-green.
+A) Fluorescent orange
+B) White with black letters
+C) Yellow, like other warning signs
+D) Fluorescent yellow-green
+ANSWER: D
+WHY: School zone and school crosswalk signs are fluorescent yellow-green. Orange is for construction, yellow for general warnings, white for regulatory signs.
 [C11-007] Chapter 11 | Guide p.240 | guide review Q5
-Q: What is the difference between a lane-use sign and a turn-control sign?
-A) None
-B) Lane-use signs show what each lane may do and are above or beside the lane before the intersection; turn-control signs are directly above the intersection
-C) Lane-use signs are only for trucks
-D) Turn-control signs are only at night
-ANSWER: B
-WHY: Lane-use signs are mounted before the intersection; turn-control signs hang directly above it. Both must be obeyed.
+Q: Where are turn-control signs mounted?
+A) Above or beside the lane, before the intersection
+B) Painted on the road surface in each lane
+C) Directly above the intersection
+D) On the right side, just past the intersection
+ANSWER: C
+WHY: Turn-control signs hang directly above the intersection. Lane-use signs are mounted above or beside the lane before the intersection. You must obey both.
 [C11-008] Chapter 11 | Guide p.246 | guide review Q7
-Q: According to the guide, may you pass where the centre is marked with a single yellow line?
+Q: The centre of the road is marked with a single solid yellow line. According to the guide, may you pass?
 IMG: line-single-yellow
-A) Only at night
-B) Never
-C) Only on the right
-D) Yes, with extra caution
-ANSWER: D
-WHY: A single yellow line allows passing with extra caution. A double solid line means no passing.
+A) Only where a passing lane sign is posted
+B) Yes, with extra caution
+C) Only if a broken line is on your side
+D) No, a solid yellow line means no passing
+ANSWER: B
+WHY: A single yellow line allows passing with extra caution. It's the DOUBLE solid yellow line that means no passing.
 [C11-008b] Chapter 11 | Guide p.246 | variant of C11-008
-Q: There's a broken line and a solid line. When may you pass?
+Q: There's a broken line and a solid line in the centre of the road. When may you pass?
 IMG: line-broken-solid-yellow
-A) Any time
-B) Never
-C) When the solid line is on your side
-D) When it's safe and the broken line is on your side
-ANSWER: D
-WHY: Pass only when safe and the broken line is on your side.
+A) Never; the solid line means no passing both ways
+B) When it's safe and the broken line is on your side
+C) When it's safe, whichever line is on your side
+D) When it's safe and the solid line is on your side
+ANSWER: B
+WHY: You may pass only when it's safe and the broken line is on your side. The solid line stops traffic on its side from passing.
 [C11-009] Chapter 11 | Guide p.247 | guide review Q8/Q9
-Q: What colour are lines that separate lanes moving in the SAME direction?
-A) Orange
-B) Blue
-C) Yellow
-D) White
-ANSWER: D
-WHY: White separates same-direction lanes; yellow divides opposite-direction traffic.
+Q: What colour are the lines that separate lanes moving in the SAME direction?
+A) Yellow on highways, white in cities
+B) Either; the colour shows if passing is allowed
+C) White
+D) Yellow
+ANSWER: C
+WHY: White lines separate lanes going the same way. Yellow lines divide traffic going in opposite directions: a yellow line on your left means oncoming traffic beyond it.
 [C11-010] Chapter 11 | Guide p.247 | own
-Q: What does a solid white line between lanes mean?
+Q: What does a solid white line between two lanes going the same way mean?
 IMG: line-solid-white
-A) Passing zone
+A) Lane changes allowed only to turn right
 B) Do not change lanes
-C) Lane changes allowed when safe
-D) Bus lane
+C) Change lanes only when it's safe
+D) The lane is reserved for buses and HOVs
 ANSWER: B
-WHY: Solid white: don't change lanes. Broken white: you may change lanes when safe.
+WHY: Solid white: don't change lanes. Broken white: you may change lanes when it's safe. Reserved lanes are marked with a white diamond.
 [C11-011] Chapter 11 | Guide p.237 | own (gap check)
-Q: What are the three ways to read a sign?
-A) Size, height and location
-B) Shape, colour and the message printed on it
-C) Colour, distance and speed
-D) Material, shape and size
-ANSWER: B
-WHY: Shape, colour and message. Knowing these helps you work out signs you haven't seen before.
+Q: The guide says there are three ways to read a sign. What are they?
+A) Shape, colour and message
+B) Shape, location and message
+C) Colour, size and location
+D) Shape, size and colour
+ANSWER: A
+WHY: Shape, colour and the message printed on it. Knowing these helps you work out signs you haven't seen before.
 [C11-012b] Chapter 11 | Guide p.238 | variant of C11-012
 Q: What does a posted maximum speed limit sign mean?
 IMG: sign-max-50
-A) The speed to drive in all conditions
-B) The maximum legal speed when the road is bare and dry and visibility is good
-C) The minimum speed
-D) The truck speed only
-ANSWER: B
-WHY: The maximum is for bare, dry roads with good visibility. Slow down when conditions are worse.
+A) The legal maximum when the road is bare and dry and visibility is good
+B) A recommended speed; you may go faster when it's safe
+C) The legal maximum in all road and weather conditions
+D) The legal maximum for cars; trucks must go 10 km/h slower
+ANSWER: A
+WHY: The maximum is for bare, dry roads with good visibility. When conditions are worse, you must slow down below it.
 [C11-013b] Chapter 11 | Guide p.239 | own (gap check)
-Q: A playground zone 30 km/h limit is in effect:
+Q: When is a playground zone's 30 km/h limit in effect?
 A) 8 a.m. to 5 p.m. on school days
-B) Every day from dawn to dusk
-C) Only when children are visible
-D) 24 hours a day
-ANSWER: B
+B) 8 a.m. to 5 p.m., every day
+C) Every day from dawn to dusk
+D) Only when children are on the road or shoulder
+ANSWER: C
 WHY: Playground zones: every day, dawn to dusk. A school zone with only a speed tab: 8 a.m. to 5 p.m. on school days.
 [C11-014] Chapter 11 | Guide p.240 | own (gap check)
 Q: How are reserved lanes marked on the road surface?
-A) A yellow X
-B) A white diamond
-C) A red stripe
-D) A green arrow
-ANSWER: B
-WHY: A white diamond marks reserved lanes, such as bus or HOV lanes. Signs over or beside the lane say who may use it.
+A) A white diamond
+B) A yellow diamond
+C) A double broken yellow line
+D) A white X
+ANSWER: A
+WHY: A white diamond marks reserved lanes, such as bus or HOV lanes. Signs over or beside the lane say who may use it. A double broken yellow line marks a reversible lane.
 [C11-015] Chapter 11 | Guide p.241 | own (gap check)
 Q: What colour and shape are most warning signs?
-A) Red octagon
-B) Yellow diamond
-C) White rectangle
-D) Orange triangle
-ANSWER: B
-WHY: Most warning signs are yellow and diamond-shaped. They warn of possible hazards ahead.
+A) Yellow-green pentagon
+B) White rectangle
+C) Orange diamond
+D) Yellow diamond
+ANSWER: D
+WHY: Most warning signs are yellow diamonds. Orange diamonds warn of construction, white rectangles are regulatory, and yellow-green pentagons are school signs.
 [C11-016] Chapter 11 | Guide p.242 | own (gap check)
 Q: Where are object markers mounted?
 IMG: sign-object-marker
-A) On overhead gantries
+A) At the start of a passing lane
 B) On obstructions
-C) On construction vehicles
-D) On railway gates
+C) Before a sharp curve
+D) At the end of a dead-end road
 ANSWER: B
-WHY: Object markers are mounted on obstructions. Pay special attention to them.
+WHY: Object markers are mounted on obstructions. Pay special attention to them, especially with a wide or long vehicle.
 [C11-016b] Chapter 11 | Guide p.242 | variant of C11-016
 Q: What does a recommended exit speed sign mean?
 IMG: sign-exit-speed
-A) The minimum speed on the ramp
-B) A suggested speed for the ramp; drive slower in poor conditions
-C) A legal maximum for cars only
-D) The speed for trucks only
+A) The minimum speed for merging onto the ramp
+B) A suggested ramp speed; go slower in bad conditions
+C) The legal maximum speed on the exit ramp
+D) The legal maximum for trucks; cars may go faster
 ANSWER: B
-WHY: It's a recommended speed. In poor conditions, drive slower.
+WHY: It's a recommended speed, not a legal limit. In poor conditions, drive slower. Loaded trucks often need to go well below it.
 [C11-018] Chapter 11 | Guide p.244 | own (gap check)
 Q: At a railway crossing with a gate, when may you proceed after a train passes?
-A) When the lights stop flashing
-B) Only when the gate is fully raised
-C) When the gate starts rising
-D) After counting to 10
-ANSWER: B
-WHY: Stay stopped until the gate is fully raised. You must always yield to trains.
+A) Only when the gate is fully raised
+B) When the gate starts to rise and the track is clear
+C) Once the train has cleared and you can see both ways
+D) As soon as the lights stop flashing
+ANSWER: A
+WHY: Stay stopped until the gate is fully raised. A second train may be coming. You must always yield to trains.
 [C11-019] Chapter 11 | Guide p.244 | own (gap check)
 Q: The lane control signals over ALL lanes are flashing yellow. What should you do?
 IMG: lane-all-yellow-x
-A) Stop
+A) Move into a lane with a green arrow
 B) Slow down and proceed with caution
-C) Change lanes immediately
-D) Speed up
+C) Stop; all the lanes ahead are closed
+D) Stop, then continue when it's safe
 ANSWER: B
-WHY: A flashing yellow X over a lane means move out of that lane into one with a green arrow. If all lanes are flashing yellow, slow down and proceed with caution.
+WHY: A flashing yellow X over one lane means move out of it into a lane with a green arrow. If all lanes are flashing yellow, slow down and proceed with caution.
 [C11-019b] Chapter 11 | Guide p.244 | variant of C11-019
 Q: A red X is lit over your lane. What does it mean?
 IMG: lane-red-x
-A) Drive in this lane
-B) Do not drive in this lane
-C) Lane ending in 1 km
-D) Toll lane
-ANSWER: B
-WHY: Red X: do not drive in this lane. Green arrow: drive in this lane.
+A) The lane is reversible; use it with caution
+B) The lane is for buses only
+C) Move out of this lane when it's safe
+D) Do not drive in this lane
+ANSWER: D
+WHY: Red X: do not drive in this lane. Flashing yellow X: move out of this lane into one with a green arrow. Green arrow: drive in this lane.
 [C11-020] Chapter 11 | Guide p.245 | own (gap check)
 Q: At a steady red light, after a full stop, what may you do unless a sign forbids it?
 IMG: light-steady-red
-A) Nothing until green
-B) Turn right, or turn left onto a one-way street
-C) Go straight if clear
-D) Turn left onto any street
-ANSWER: B
-WHY: After a full stop on a steady red, you may turn right or left onto a one-way street, unless a sign forbids it.
+A) Turn right only; left turns must wait for green
+B) Nothing; wait for the light to turn green
+C) Turn right, or turn left onto a one-way street
+D) Turn right or left, if no one is coming
+ANSWER: C
+WHY: After a full stop on a steady red, you may turn right, or turn left onto a one-way street, unless a sign forbids it.
 [C11-020b] Chapter 11 | Guide p.245 | variant of C11-020
-Q: A steady yellow arrow (advance left turn) comes on. What does it mean?
+Q: A steady yellow arrow comes on at an advance left-turn signal. What does it mean?
 IMG: light-yellow-arrow
-A) Turn quickly before red
-B) The signal is about to change; slow down and stop before the intersection unless you can't safely stop in time
-C) Left turns are now allowed
-D) Pedestrians only
-ANSWER: B
-WHY: The advance left turn signal is about to change. Stop unless you can't safely stop in time.
+A) Left turn allowed, but yield to oncoming traffic
+B) Left turn protected; oncoming traffic must stop
+C) The turn signal is ending; stop if you safely can
+D) Pedestrian signal; turn only when it's clear
+ANSWER: C
+WHY: The advance left-turn signal is about to change: slow down and stop before the intersection unless you can't safely stop in time.
 [C11-020c] Chapter 11 | Guide p.245 | variant of C11-020
-Q: A steady white rectangular light at an intersection means:
+Q: What does a steady white rectangular light at an intersection mean?
 IMG: light-transit-white
-A) All traffic may go
-B) Only buses may go on this signal (transit priority)
-C) Pedestrians may cross
-D) The light is broken
-ANSWER: B
-WHY: A transit priority signal: only buses may go.
+A) All traffic may go straight through
+B) Pedestrians may cross; vehicles must wait
+C) Only buses may go on this signal
+D) Emergency vehicle coming; pull over and stop
+ANSWER: C
+WHY: It's a transit priority signal: only buses may go.
 [C11-020d] Chapter 11 | Guide p.245 | variant of C11-020
 Q: A flashing green arrow shows with a steady GREEN light. What may you do?
 IMG: light-green-flash-green-arrow
-A) Turn only
-B) Turn in the direction of the arrow, or go straight
-C) Stop
-D) Go straight only
-ANSWER: B
-WHY: With a steady green, you may turn in the arrow's direction or proceed. With a steady red, only the turn is allowed.
+A) Turn in the direction of the arrow, or go straight
+B) Go straight only; no turns are allowed
+C) Turn only after oncoming traffic has stopped
+D) Turn in the direction of the arrow only
+ANSWER: A
+WHY: With a steady green, you may turn in the arrow's direction or proceed. With a steady RED, only the turn is allowed.
 [C11-021] Chapter 11 | Guide p.246 | own (gap check)
 Q: Is it legal to drive over freshly painted, wet pavement markings?
-A) Yes
-B) No, it's illegal
-C) Only at low speed
-D) Only if marked by cones
-ANSWER: B
+A) Yes, if no cones or signs are posted
+B) Yes, if you stay under 30 km/h
+C) Yes, but it's poor driving practice
+D) No, it's illegal
+ANSWER: D
 WHY: It's illegal to drive over freshly painted, wet pavement markings.
 [C11-021b] Chapter 11 | Guide p.246 | own (gap check)
 Q: What does a double broken yellow line mean?
 IMG: line-double-broken-yellow
-A) No passing
-B) A reversible lane; the lane control signal shows whether you may use it
-C) A bicycle lane
-D) A two-way left-turn lane
-ANSWER: B
-WHY: Double broken yellow lines mark a reversible lane, controlled by lane control signals.
+A) A reserved lane for buses and HOVs
+B) Passing is allowed in both directions when safe
+C) A two-way left-turn lane shared by both directions
+D) A reversible lane; a lane control signal shows if you may use it
+ANSWER: D
+WHY: Double broken yellow lines mark a reversible lane. Lane control signals show whether you may use it.
 [C11-021c] Chapter 11 | Guide p.246 | variant of C11-021b
 Q: What is a two-way left-turn lane?
 IMG: line-two-way-left-turn
-A) A lane for passing
-B) A centre lane that drivers from both directions share for left turns
-C) A lane where U-turns are required
-D) A bus lane
-ANSWER: B
-WHY: Drivers travelling in opposite directions share it for left turns.
+A) A centre lane whose direction changes by time of day
+B) Two lanes where all vehicles must turn left
+C) A centre lane for passing in both directions
+D) A centre lane both directions share for left turns
+ANSWER: D
+WHY: Drivers travelling in opposite directions share it for left turns. A lane whose direction changes is a reversible lane (double broken yellow lines).
 [C11-021d] Chapter 11 | Guide p.246 | own (gap check)
 Q: What does a double solid yellow line mean?
 IMG: line-double-solid-yellow
-A) Passing allowed with caution
-B) No passing allowed
-C) Reversible lane
-D) Bike lane
-ANSWER: B
-WHY: Double solid yellow: no passing. Yellow lines divide traffic moving in opposite directions.
+A) No passing allowed
+B) No passing for trucks; cars may pass when safe
+C) Passing allowed with extra caution
+D) A reversible lane controlled by signals
+ANSWER: A
+WHY: Double solid yellow: no passing. A SINGLE yellow line allows passing with extra caution.
 [C11-022b] Chapter 11 | Guide p.248 | variant of C11-022
 Q: In a bicycle lane, which way must cyclists travel?
-A) Either way
+A) Either direction, if the lane has a diamond
 B) The same direction as the traffic beside them
-C) Against traffic
-D) Only on weekdays
+C) Facing traffic, so they can see vehicles coming
+D) Either direction, keeping to the right
 ANSWER: B
 WHY: Bike lanes are for cyclists only, travelling in the same direction as the traffic beside them.
 [C11-033] Chapter 11 | Guide p.238 | own (picture)
 Q: You see this sign at a cross street. What does it tell you?
 IMG: sign-one-way
-A) Detour to the right
-B) One way: traffic on the cross street moves in the direction of the arrow
-C) Right turns only
-D) Passing lane ahead
-ANSWER: B
-WHY: A one-way sign gives the direction of traffic on the cross street.
+A) Traffic on the cross street goes the arrow's way
+B) Detour; follow the arrow to rejoin the route
+C) You must turn in the direction of the arrow
+D) Right lane ends; merge the arrow's way
+ANSWER: A
+WHY: A one-way sign gives the direction of traffic on the cross street. It doesn't order you to turn.
 [C11-034] Chapter 11 | Guide p.238 | own (picture)
 Q: What does this sign mean?
 IMG: sign-keep-right
-A) Keep right of the divider
-B) Sharp curve to the right
-C) U-turn permitted
-D) Right lane ends
-ANSWER: A
-WHY: Keep right of the divider or island ahead.
+A) Right turn only at the next intersection
+B) Keep right of the divider
+C) Right lane ends ahead; merge left
+D) Move right if slower than traffic
+ANSWER: B
+WHY: Keep right of the divider or island ahead. It's a regulatory sign (white), so it must be obeyed.
 [C11-035] Chapter 11 | Guide p.241 | own (picture)
 Q: What does this sign warn of?
 IMG: sign-curve-right
-A) A right turn is required
-B) A curve ahead: slow down
-C) Merging traffic
-D) Winding road for 5 km
-ANSWER: B
-WHY: Yellow diamond warning signs warn of hazards ahead. This one: a curve ahead, so slow down.
+A) The right lane ends ahead
+B) A hidden side road on the right
+C) A winding road ahead
+D) A curve ahead; slow down
+ANSWER: D
+WHY: A single bend means a curve ahead: slow down. A winding road sign shows a snaking line with several bends.
 [C11-038] Chapter 11 | Guide p.241 | own (picture)
 Q: What does this sign warn of?
 IMG: sign-road-narrows
-A) Divided highway begins
+A) Two-way traffic ahead
 B) The road narrows ahead
-C) A bridge is closed
-D) Two-way traffic ends
+C) A divided highway ends ahead
+D) The right lane ends ahead
 ANSWER: B
-WHY: The road narrows ahead. With a wide truck, check your position and oncoming traffic.
+WHY: Both edges come in: the road narrows ahead. With a wide truck, check your position and watch for oncoming traffic. Right lane ends shows only one side coming in.
 [C11-039] Chapter 11 | Guide p.241 | own (picture)
 Q: What does this sign warn of?
 IMG: sign-steep-hill
-A) Runaway lane ahead
-B) A steep hill ahead: slow down
-C) Truck route
-D) Falling rock
-ANSWER: B
+A) A steep hill ahead; slow down
+B) Trucks crossing ahead
+C) Road may be slippery ahead
+D) A runaway lane ahead
+ANSWER: A
 WHY: Steep hill ahead: slow down, and select the right gear before the downgrade.
 [C11-040] Chapter 11 | Guide p.244 | own (picture)
 Q: What does this sign mark?
 IMG: sign-railway-crossbuck
-A) A highway intersection
-B) A railway crossing; you must always yield to trains
-C) A no-parking zone
-D) A hospital
-ANSWER: B
-WHY: This marks a public railway crossing. Always yield to trains.
+A) A dangerous intersection; slow down
+B) A four-way stop at the intersection ahead
+C) A railway crossing; always yield to trains
+D) A railway crossing on a side road ahead
+ANSWER: C
+WHY: The crossbuck marks a public railway crossing. Always yield to trains. A railway crossing on a side road ahead uses a yellow warning sign.
 [C11-041] Chapter 11 | Guide p.111 | own (picture)
 Q: What does this sign mean?
 IMG: sign-no-trucks
-A) Truck route
-B) Commercial vehicles are not permitted on this road
-C) Truck parking only
-D) Weigh scale ahead
-ANSWER: B
+A) Truck route; trucks must use this road
+B) Trucks crossing ahead
+C) No commercial vehicles allowed on this road
+D) No truck parking on this road
+ANSWER: C
 WHY: A truck in a red circle with a slash means commercial vehicles aren't permitted on this road.
 [C11-042] Chapter 11 | Guide p.243 | own (picture)
 Q: What does this orange sign warn of?
 IMG: sign-flagger-ahead
-A) Pedestrian crossing
-B) A traffic-control person ahead
-C) Children playing
-D) Hiking trail
-ANSWER: B
-WHY: Orange signs warn of construction. Obey the traffic-control person and the posted speed.
+A) A traffic-control person ahead
+B) A pedestrian crosswalk ahead
+C) A survey crew ahead
+D) A crew working; obey the posted speed
+ANSWER: A
+WHY: Orange signs warn of construction. The person holding a sign or flag is a traffic-control person: obey their directions and the posted speed.
 [C11-043] Chapter 11 | Guide p.239 | own (picture)
-Q: You see this sign. What should you do?
+Q: You see this sign with no tab underneath. What should you do?
 IMG: sign-school-zone
-A) Nothing unless a crossing guard is present
+A) Slow to 30 km/h from 8 a.m. to 5 p.m. on school days
 B) Reduce speed when children are present
-C) Stop at the sign
-D) Sound your horn
+C) Yield to children crossing at the crosswalk
+D) Watch for a school bus stop ahead
 ANSWER: B
-WHY: This school zone sign is fluorescent yellow-green. Reduce speed when children are present.
+WHY: This school zone sign with no tab means reduce speed when children are present. The 30 km/h school-day limit applies only when a speed tab is underneath.
 [C11-044] Chapter 11 | Guide p.246 | own (picture)
 Q: The centre line is a single broken yellow line. May you pass?
 IMG: line-broken-yellow
 LINK: C11-008
-A) Never
-B) Yes, when it is safe
-C) Only trucks may pass
-D) Only at night
-ANSWER: B
-WHY: A broken yellow line means passing is allowed when it is safe.
+A) No, yellow centre lines mean no passing
+B) Only to pass a vehicle going under the limit
+C) Yes, when it's safe
+D) Only where a passing lane sign is posted
+ANSWER: C
+WHY: A broken yellow line means passing is allowed when it's safe.
 
 ======================================================================
 CHAPTER 8-9: AIR BRAKES (LIGHT COVERAGE)
 ======================================================================
 [C02-011] Chapter 2 | Guide p.19 | guide review ch2 Q9 (air brakes)
 Q: About how long is brake lag in an air brake system?
-A) 2 seconds
-B) 4/10 of a second
-C) 1/10 of a second
-D) 1 second
-ANSWER: B
-WHY: Air takes about 4/10 of a second to reach the brakes, adding to your stopping distance.
+A) 1 1/2 seconds
+B) 1/10 of a second
+C) 4/10 of a second
+D) 3/4 of a second
+ANSWER: C
+WHY: Air takes about 4/10 of a second to reach the brakes, adding to your stopping distance. 3/4 of a second is a driver's reaction time.
 [C08-001] Chapter 8 | Guide p.158 | own
 Q: At what pressure must the low-air warning come on?
 LINK: C10-022

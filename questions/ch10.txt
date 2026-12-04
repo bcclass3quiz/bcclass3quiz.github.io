@@ -9,6 +9,7 @@ C) To prove the vehicle passed its annual CVIP inspection
 D) To record defects affecting safe operation, or that there are none
 ANSWER: D
 WHY: The report lists defects that may affect safe operation (or says none were found), is signed and dated, and is completed before the first trip of the day.
+LEVEL: basic
 [C10-002] Chapter 10 | Guide p.201 | guide review Q2
 Q: Two drivers share a vehicle. When must BOTH sign the trip inspection report?
 A) Only when a defect has been found
@@ -17,6 +18,7 @@ C) Whenever both drove the vehicle that day
 D) When they disagree about the defects to report
 ANSWER: D
 WHY: One signature is enough if they agree. If they disagree, all drivers sign and describe the disagreement.
+LEVEL: standard
 [C10-003] Chapter 10 | Guide p.232 | guide review Q3
 Q: When must you do a pre-hill inspection?
 A) Where signs before a steep or long downgrade tell you to
@@ -25,6 +27,7 @@ C) Only when your vehicle is loaded over 10,000 kg GVW
 D) Before every downgrade steeper than 6 per cent
 ANSWER: A
 WHY: At posted pullouts before steep or long downgrades, stop and inspect the brakes and load security. You can be fined for not stopping.
+LEVEL: standard
 [C10-004] Chapter 10 | Guide p.200 | guide review Q4
 Q: After loading, within what distance must you re-check your cargo securement?
 A) 80 km
@@ -33,6 +36,7 @@ C) 240 km
 D) 160 km
 ANSWER: A
 WHY: Within 80 km of loading, then at the earliest of a duty status change, 3 hours of driving or 240 km.
+LEVEL: hard
 [C10-004b] Chapter 10 | Guide p.200 | variant of C10-004
 Q: After the first check, how often must you re-inspect cargo securement during a trip?
 A) At the latest of a duty status change, 3 hours or 240 km
@@ -41,6 +45,7 @@ C) At the earliest of a duty status change, 3 hours or 240 km
 D) Every 80 km, and at every rest stop
 ANSWER: C
 WHY: Whichever of those three comes first: a change in duty status, 3 hours of driving, or 240 km.
+LEVEL: hard
 [C10-005] Chapter 10 | Guide p.199 | guide review Q5
 Q: Whatever the company's maintenance policy, who is responsible for making sure the brakes work before the vehicle is driven?
 A) The dispatcher
@@ -49,6 +54,7 @@ C) The vehicle owner
 D) The driver
 ANSWER: D
 WHY: It's the driver's responsibility to ensure the safety features work. Drivers and carriers share responsibility for inspections being done.
+LEVEL: basic
 [C10-006] Chapter 10 | Guide p.200 | guide review Q6
 Q: What's an advantage of a regular pre-trip inspection?
 A) It prevents delays and crashes from mechanical failure
@@ -57,6 +63,7 @@ C) It extends the time between CVIP inspections
 D) It lets you skip en route inspections that day
 ANSWER: A
 WHY: Taking time for pre-trip inspections prevents costly en route delays and crashes caused by mechanical failure.
+LEVEL: basic
 [C10-007] Chapter 10 | Guide p.233 | guide review Q7
 Q: A sign requires trucks to stop and check brakes. Must you stop?
 LINK: C10-003
@@ -66,6 +73,7 @@ C) Only if you're loaded or towing
 D) Only if your brakes feel weak or hot
 ANSWER: B
 WHY: Commercial vehicles must stop at posted pullouts. Only heavy non-commercial vehicles like motorhomes are exempt (they may still use them).
+LEVEL: basic
 [C10-008] Chapter 10 | Guide p.200 | guide review Q8
 Q: When must commercial vehicles under the National Safety Code be inspected?
 A) Before first use each day only
@@ -74,6 +82,7 @@ C) Before each trip, and once a week by a licensed mechanic
 D) Before first use each day, and after the final trip of the day
 ANSWER: D
 WHY: Pre-trip before use each day, post-trip at the end of the day's final trip, plus en route checks.
+LEVEL: standard
 [C10-009] Chapter 10 | Guide p.200 | own
 Q: Which of these vehicles must complete daily written inspection reports?
 A) A two-axle truck licensed at 12,000 kg
@@ -82,6 +91,7 @@ C) A two-axle truck licensed at 10,000 kg
 D) A truck towing a trailer licensed over 8,200 kg
 ANSWER: D
 WHY: Includes two-axle trucks over 14,600 kg licensed GVW and trucks towing trailers licensed over 8,200 kg.
+LEVEL: hard
 [C10-010] Chapter 10 | Guide p.201 | own
 Q: You hook up a different trailer during the day. What about its trip inspection report?
 A) Your truck's report from the morning covers it
@@ -90,6 +100,7 @@ C) Note the trailer number on your truck's report
 D) No report is needed for it until the next day
 ANSWER: B
 WHY: You must obtain and carry that trailer's report for the day. If there isn't one, complete one.
+LEVEL: standard
 [C10-011] Chapter 10 | Guide p.233 | own
 Q: When doing a walk-around, which direction should you walk?
 A) Clockwise, so you start on the driver's side
@@ -98,6 +109,7 @@ C) Clockwise, so you face oncoming traffic
 D) Counter-clockwise, so you face oncoming traffic
 ANSWER: D
 WHY: Walk counter-clockwise so you're facing oncoming traffic. Be careful whenever your back is to traffic.
+LEVEL: standard
 [C10-012] Chapter 10 | Guide p.204 | own (road test)
 Q: Before you start the pre-trip inspection, what three things should you do?
 A) Set the parking brakes, start the engine, block the wheels
@@ -106,6 +118,7 @@ C) Set the parking brakes, shut off the engine, open the hood
 D) Set the parking brakes, shut off the engine, block the wheels
 ANSWER: D
 WHY: Set the parking brakes, shut off the engine and block the wheels before you begin.
+LEVEL: standard
 [C10-013] Chapter 10 | Guide p.199 | own (gap check)
 Q: You're taking a road test for a commercial licence or heavy trailer endorsement. What's part of it?
 LINK: C01-009
@@ -115,6 +128,7 @@ C) A drive only; the pre-trip is a separate test
 D) A pre-trip of the engine compartment only
 ANSWER: B
 WHY: You conduct a pre-trip inspection as part of the road test. With air brakes, you also inspect the air brake system.
+LEVEL: standard
 [C10-014] Chapter 10 | Guide p.200 | own (gap check)
 Q: Under the NSC, who is responsible for making sure trip inspections are done?
 LINK: C10-008
@@ -124,6 +138,7 @@ C) The carrier's licensed mechanic
 D) The driver and the carrier share it
 ANSWER: D
 WHY: Drivers and carriers share responsibility for inspections. Pre-trip before use each day and post-trip at the end of the final trip.
+LEVEL: standard
 [C10-014b] Chapter 10 | Guide p.200 | variant of C10-014
 Q: What can happen if you fail to carry a trip inspection report, or operate an unsafe vehicle?
 A) A warning the first time, then a fine after that
@@ -132,6 +147,7 @@ C) A fine, and an unsafe vehicle can be put out of service
 D) The carrier is fined, but not the driver
 ANSWER: C
 WHY: You may be fined for not carrying a trip inspection report. An unsafe vehicle can also be placed out of service.
+LEVEL: standard
 [C10-014c] Chapter 10 | Guide p.200 | variant of C10-014
 Q: When don't you have to inspect your cargo en route?
 A) When it's sealed and you've been told not to open it
@@ -140,6 +156,7 @@ C) When you're within 80 km of where it was loaded
 D) When the shipper loaded and secured it
 ANSWER: A
 WHY: Sealed cargo you've been ordered not to inspect, or inaccessible cargo, is exempt. Record cargo securement inspections on your daily logs.
+LEVEL: hard
 [C10-015] Chapter 10 | Guide p.201 | own (gap check)
 Q: What must every written trip inspection report include?
 A) Plate or unit numbers, route taken, date, signature
@@ -148,6 +165,7 @@ C) Plate or unit numbers, defects (or none), date, signature
 D) Driver's hours, defects found, date, signature
 ANSWER: C
 WHY: Plate or unit numbers, defects that may affect safe operation (or "no defect"), the date, and the signature of the person reporting. Done before the first trip of the day.
+LEVEL: standard
 [C10-015b] Chapter 10 | Guide p.201 | variant of C10-015
 Q: A trip lasts several days. When must new inspection reports be done?
 A) Every 240 km, or after 3 hours of driving
@@ -156,6 +174,7 @@ C) By the first rest stop of each following day
 D) At the end of the trip, covering every day
 ANSWER: C
 WHY: On multi-day trips, complete a new report no later than the first rest stop each following day.
+LEVEL: hard
 [C10-015c] Chapter 10 | Guide p.201 | variant of C10-015
 Q: For each defect recorded, what must the report state?
 A) That it's fixed, or that no correction is needed
@@ -164,6 +183,7 @@ C) The name of the mechanic who will repair it
 D) Who caused the defect, and when it happened
 ANSWER: A
 WHY: Each defect is marked as corrected, or as not needing correction for safe operation.
+LEVEL: standard
 [C10-015d] Chapter 10 | Guide p.201 | variant of C10-015
 Q: Within how long must trip inspection reports be given to the carrier?
 A) 14 days
@@ -172,6 +192,7 @@ C) 20 days
 D) 7 days
 ANSWER: C
 WHY: All trip inspection reports must be given to the carrier within 20 days.
+LEVEL: hard
 [C10-016] Chapter 10 | Guide p.202 | own (gap check)
 Q: A defect doesn't affect safe operation. What may you do?
 A) Tell the carrier by phone only
@@ -180,6 +201,7 @@ C) Let the repair wait, without recording it
 D) Fix it before moving the vehicle, always
 ANSWER: B
 WHY: Repairs may wait, but the defect must be recorded and marked as not needing immediate repair.
+LEVEL: standard
 [C10-016b] Chapter 10 | Guide p.202 | own (gap check)
 Q: Your vehicle has low ground clearance or air suspension and you can't safely reach some parts. What then?
 A) You raise the vehicle with a jack to check them
@@ -188,6 +210,7 @@ C) You skip them and note it on every report
 D) You check them with the engine running and air up
 ANSWER: B
 WHY: Components you can't safely inspect should be checked by a mechanic as part of preventive maintenance.
+LEVEL: standard
 [C10-017] Chapter 10 | Guide p.201 | own (gap check)
 Q: Which tools does the guide suggest bringing for a pre-trip inspection?
 A) Flashlight, tire gauge, chalk and ruler, pry tool, wrench, watch
@@ -196,6 +219,7 @@ C) Flashlight, tire gauge, torque wrench, creeper, multimeter
 D) Flashlight, wrench and watch only
 ANSWER: A
 WHY: Flashlight, tire gauge, chalk/marker and ruler for pushrod stroke, a pry tool, a wrench and a timer. Wear sturdy clothing, a hard hat and eye protection.
+LEVEL: standard
 [C10-018] Chapter 10 | Guide p.203 | own (gap check)
 Q: What's the final step of the pre-trip inspection?
 A) Check the lights with the four-way flashers on
@@ -204,6 +228,7 @@ C) Drain the air reservoirs
 D) Pull ahead slowly to check the brakes and steering
 ANSWER: D
 WHY: Inspections go under the hood, circle check, in cab, and finally pulling ahead slowly to check brakes and steering.
+LEVEL: standard
 [C10-018b] Chapter 10 | Guide p.203 | variant of C10-018
 Q: Does the pre-trip have to be done in a set order?
 A) Yes, starting with the lights each time
@@ -212,6 +237,7 @@ C) Yes, the exact order printed in the guide
 D) No, but use the same order each time
 ANSWER: D
 WHY: Any order is allowed, but a consistent habit avoids missed items.
+LEVEL: standard
 [C10-019] Chapter 10 | Guide p.214 | own (gap check)
 Q: You should be able to complete a Class 3 single-unit truck pre-trip inspection in under:
 A) 45 minutes
@@ -220,6 +246,7 @@ C) 30 minutes
 D) 60 minutes
 ANSWER: C
 WHY: Class 3: under 30 minutes. Class 1: under 45 minutes. With air brakes and manual slack adjusters, you also demonstrate a brake adjustment.
+LEVEL: hard
 [C10-019b] Chapter 10 | Guide p.204 | variant of C10-019
 Q: For a heavy trailer endorsement (code 20) road test, which pre-trip do you follow?
 A) The Class 3 pre-trip, plus a trailer walk-around
@@ -228,6 +255,7 @@ C) The Class 3 pre-trip, without the air brake steps
 D) The Class 1 pre-trip, without the air brake steps
 ANSWER: D
 WHY: Code 20 follows the Class 1 pre-trip without the air brake inspection steps.
+LEVEL: standard
 [C10-019c] Chapter 10 | Guide p.204 | variant of C10-019
 Q: During the pre-trip on your road test, what should you do as you check each item?
 A) Point to or touch it and say what you're checking
@@ -236,6 +264,7 @@ C) Name each item; you don't need to say why
 D) Write each item on the report as you go
 ANSWER: A
 WHY: Point or touch and say what you're checking, e.g. "front clearance lights work, lenses clean, not cracked, correct colour". Assume the vehicle hasn't been driven that day.
+LEVEL: basic
 [C10-020] Chapter 10 | Guide p.205 | own (gap check)
 Q: Why look under the vehicle as you walk up to it?
 A) Leaks are often easier to spot from a distance
@@ -244,6 +273,7 @@ C) To check the tires for proper inflation
 D) To make sure the wheels are blocked
 ANSWER: A
 WHY: Look for leaks and body damage as you approach. Also remove the ignition keys so nobody moves the vehicle while you're underneath.
+LEVEL: basic
 [C10-020b] Chapter 10 | Guide p.205 | variant of C10-020
 Q: Rust streaks around wheel nuts may indicate:
 A) Over-torqued wheel nuts
@@ -252,6 +282,7 @@ C) Normal weathering
 D) A leaking wheel seal
 ANSWER: B
 WHY: Rust streaks may mean loose wheel nuts. On spoke wheels, shiny areas at clamps may mean rim slippage.
+LEVEL: standard
 [C10-020c] Chapter 10 | Guide p.205 | variant of C10-020
 Q: How often should air reservoirs be drained?
 A) Weekly
@@ -260,6 +291,7 @@ C) Only when water is visible
 D) Monthly
 ANSWER: B
 WHY: All reservoirs should be drained daily. On the road test you only need to drain the supply reservoir.
+LEVEL: basic
 [C10-021] Chapter 10 | Guide p.206 | own (gap check)
 Q: A peace officer may put the vehicle out of service if drum brake linings are thinner than:
 A) 3/8 inch (9.5 mm)
@@ -268,6 +300,7 @@ C) 1/2 inch (12.7 mm)
 D) 1/4 inch (6.4 mm)
 ANSWER: D
 WHY: Drum linings under 1/4 inch (6.4 mm), or air disc pads under 1/8 inch (3.2 mm).
+LEVEL: hard
 [C10-022] Chapter 10 | Guide p.208 | own (gap check)
 Q: In the air brake test, the low-air warning must activate at or above:
 A) 90 psi (620 kPa)
@@ -276,6 +309,7 @@ C) 60 psi (414 kPa)
 D) 45 psi (310 kPa)
 ANSWER: C
 WHY: Low-air warning at or above 60 psi; governor cut-in before pressure falls below 80 psi; compressor cut-out between 105 and 135 psi.
+LEVEL: hard
 [C10-022b] Chapter 10 | Guide p.208 | variant of C10-022
 Q: At a fast idle, air pressure must build from 50 to 90 psi within:
 A) 1 minute
@@ -284,6 +318,7 @@ C) 2 minutes
 D) 3 minutes
 ANSWER: D
 WHY: 50 to 90 psi (345 to 620 kPa) within three minutes at 1,000 to 1,200 r.p.m.
+LEVEL: hard
 [C10-023] Chapter 10 | Guide p.209 | own (gap check)
 Q: What does the guide list as typical emergency equipment on a commercial vehicle?
 A) Flags or flares, a first aid kit and a fire extinguisher
@@ -292,6 +327,7 @@ C) A first aid kit, a spare tire and jumper cables
 D) A fire extinguisher, a flashlight and a jack
 ANSWER: A
 WHY: Flags or flares, a first aid kit and a fire extinguisher. Check the extinguisher's date is valid.
+LEVEL: basic
 [C10-023b] Chapter 10 | Guide p.209 | variant of C10-023
 Q: Why carry a rag on the lights circle check?
 A) To mark any tires that look low
@@ -300,6 +336,7 @@ C) To wipe your hands after checking the hubs
 D) To check the oil level on the dipstick
 ANSWER: B
 WHY: Wipe lenses as you check the lights and clean reflective tape so other road users can see it.
+LEVEL: basic
 [C10-024] Chapter 10 | Guide p.233 | own (gap check)
 Q: At a pre-hill brake check, must you check pushrod travel if you have automatic slack adjusters?
 A) Only if the drums are hot
@@ -308,6 +345,7 @@ C) Yes, even with automatic slack adjusters
 D) Only if the low-air warning has come on
 ANSWER: C
 WHY: Check compressor pressure, no audible leaks, lines secure, drums and hubs not overheated, and pushrod travel, even with automatic adjusters.
+LEVEL: hard
 [C10-024b] Chapter 10 | Guide p.233 | variant of C10-024
 Q: Your vehicle has hydraulic brakes. Before going down a hill, what do you check?
 A) Pedal reserve and brake fluid level only
@@ -316,6 +354,7 @@ C) Pedal reserve, drums not overheated, no fluid leaks
 D) Nothing; pre-hill checks are for air brakes only
 ANSWER: C
 WHY: Hydraulic brakes: adequate pedal reserve, drums not overheated, and no hydraulic fluid leaks.
+LEVEL: standard
 [C10-024c] Chapter 10 | Guide p.233 | variant of C10-024
 Q: How can you keep track of your brakes while driving (in-service checks)?
 A) Watch the air gauges and low-air warning, and feel the brakes
@@ -324,6 +363,7 @@ C) Stop every hour and check the pushrod travel
 D) Count how many brake applications you make per hour
 ANSWER: A
 WHY: Check air gauges frequently, check the low-air warning, and feel the brake response when you apply them.
+LEVEL: standard
 [C10-025] Chapter 10 | Guide p.234 | own (gap check)
 Q: On an en route check, a hub is smoking or too hot to touch. What should you do?
 A) Don't continue driving
@@ -332,6 +372,7 @@ C) Drive on slowly to let it cool
 D) Cool it with water, then carry on
 ANSWER: A
 WHY: Don't keep driving with smoke from an oil-filled hub or a hub too hot to touch.
+LEVEL: basic
 [C10-025b] Chapter 10 | Guide p.234 | variant of C10-025
 Q: Can the post-trip inspection report be added to that day's pre-trip report?
 A) No, it must be a separate report
@@ -340,6 +381,7 @@ C) Only if the same driver did both
 D) Only if no defects were found
 ANSWER: B
 WHY: Inspect at the end of the final trip and note any defects. The post-trip report may be added to that day's pre-trip report for the same vehicle.
+LEVEL: standard
 [C10-026] Chapter 10 | Guide p.235 | own (gap check)
 Q: Commercial trailers of what overall width or more must have reflective markings to the rear and sides?
 A) 2.3 m
@@ -348,6 +390,7 @@ C) 1.8 m
 D) 2.6 m
 ANSWER: B
 WHY: Trailers 2.05 m wide or more need rear and side reflective markings.
+LEVEL: hard
 [C10-027] Chapter 10 | Guide p.221 | own
 Q: In the Class 3 air brake leak test, you hold a full brake application for one minute. After the initial drop, air loss must be no more than:
 A) 6 psi per minute
@@ -356,6 +399,7 @@ C) 3 psi per minute
 D) 4 psi per minute
 ANSWER: C
 WHY: For a single truck, no more than 3 psi (20.7 kPa) a minute, with no audible leaks. Tractor-trailers allow 4 psi, or 6 psi with two trailers.
+LEVEL: hard
 [C10-028] Chapter 10 | Guide p.205 | own
 Q: Which reservoir are you required to drain during the road test pre-trip?
 A) The supply (wet) reservoir
@@ -364,6 +408,7 @@ C) All of them
 D) The primary reservoir
 ANSWER: A
 WHY: For the road test you're only required to drain the supply reservoir. Then check that the other reservoirs didn't lose pressure.
+LEVEL: standard
 [C10-029] Chapter 10 | Guide p.218 | own
 Q: In the air brake test, you pump the pressure down to about 80% of maximum and pause. What are you checking?
 LINK: C10-022
@@ -373,3 +418,4 @@ C) That the spring brakes apply
 D) That the low-air warning light comes on
 ANSWER: B
 WHY: Pressure should start building again, confirming the governor cut-in. It must always cut in before pressure falls below 80 psi.
+LEVEL: hard

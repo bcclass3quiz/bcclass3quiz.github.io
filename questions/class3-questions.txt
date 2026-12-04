@@ -2801,7 +2801,7 @@ ANSWER: A
 WHY: Sealed cargo you've been ordered not to inspect, or inaccessible cargo, is exempt. Record cargo securement inspections on your daily logs.
 [C10-015] Chapter 10 | Guide p.201 | own (gap check)
 Q: What must every written trip inspection report include?
-A) Plate or unit numbers, odometer reading, date, signature
+A) Plate or unit numbers, route taken, date, signature
 B) Defects found, repair costs, date, carrier's signature
 C) Plate or unit numbers, defects (or none), date, signature
 D) Driver's hours, defects found, date, signature
@@ -3464,7 +3464,7 @@ D) 125 psi
 ANSWER: D
 WHY: Most systems cut out at about 125 psi (862 kPa). Maximum pressure can range from 105 to 135 psi. 150 psi is the safety valve.
 [C08-011] Chapter 8 | Guide p.152 | own
-Q: The governor must make the compressor start pumping again (cut-in) before pressure drops below:
+Q: By safety standard, the governor must make the compressor start pumping again (cut-in) before pressure drops below:
 LINK: C10-022
 A) 80 psi
 B) 100 psi
@@ -3582,9 +3582,9 @@ Q: Why is a relay valve used on the rear brakes?
 A) To keep the rear brakes from locking on ice
 B) To cut lag, using air from a nearby reservoir
 C) To limit rear brake pressure when you're bobtailing
-D) To release the brakes faster after a stop
+D) To hold the rear brakes on while the vehicle is parked
 ANSWER: B
-WHY: A relay valve is a remote-controlled valve near the chambers. It takes reservoir air directly, at the pressure the foot valve signals, so the brakes act faster.
+WHY: A relay valve is a remote-controlled valve near the chambers. It takes reservoir air directly, at the pressure the foot valve signals, so the brakes apply and release faster. Holding the vehicle parked is the spring brakes' job.
 [C08-026] Chapter 8 | Guide p.160 | own
 Q: Why can't you rely on the service air brakes for parking?
 A) Holding them on wears out the compressor

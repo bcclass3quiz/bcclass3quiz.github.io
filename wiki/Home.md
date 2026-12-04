@@ -19,12 +19,16 @@ Never edit anything in `docs/` by hand. The next build overwrites it.
 
 ## Pages
 
-1. [How the build works](How-the-build-works.md)
-2. [Editing questions](Editing-questions.md)
-3. [The quiz page](The-quiz-page.md)
-4. [Pictures and study notes](Pictures-and-study-notes.md)
-5. [Publishing](Publishing.md)
+1. [Using the quiz](Using-the-quiz.md)
+2. [Quality and accuracy](Quality-and-accuracy.md)
+3. [Study resources](Study-resources.md)
+4. [Repository layout](Repository-layout.md)
+5. [How the build works](How-the-build-works.md)
+6. [Editing questions](Editing-questions.md)
+7. [The quiz page](The-quiz-page.md)
+8. [Pictures and study notes](Pictures-and-study-notes.md)
+9. [Publishing](Publishing.md)
 
 ## Quality in one paragraph
 
-Every question is written from ICBC's *Driving Commercial Vehicles* guide and cites the guide page. All questions were rewritten to standard multiple-choice rules and then reviewed a second time against the guide text. The project is unofficial, ICBC has not reviewed it, and the real test may word things differently.
+Every question is written from ICBC's *Driving Commercial Vehicles* guide and cites the guide page. Every answer key and number was checked against the guide, twice. The project is unofficial, ICBC has not reviewed it, and the real test may word things differently. Details: [Quality and accuracy](Quality-and-accuracy.md).

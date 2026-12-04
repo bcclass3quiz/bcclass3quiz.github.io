@@ -21,4 +21,4 @@ In the repository on GitHub: **Settings → Pages → Build and deployment**, ch
 
 ## Reporting problems
 
-Open an issue with the question ID (shown under each explanation, e.g. `C03-006b`) and the guide page. Pull requests are welcome.
+Open an issue with the question ID (shown under each explanation, e.g. `C03-033b`) and the guide page. Pull requests are welcome.

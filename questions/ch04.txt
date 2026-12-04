@@ -46,7 +46,7 @@ D) 3%
 ANSWER: A
 WHY: Each 10 psi of underinflation wastes about 1% of fuel, and wears the tire faster.
 LEVEL: hard
-[C04-005] Chapter 4 | Guide p.74 | guide review Q7
+[C04-005] Chapter 4 | Guide p.74 | own
 Q: Between 90 and 100 km/h, roughly how much of your fuel goes into overcoming air resistance?
 A) About 25%
 B) About 50%
@@ -87,14 +87,14 @@ Q: You fuelled up with summer fuel in California and are heading back to the B.C
 A) It isn't legal to use in B.C.
 B) It can cause engine problems in cold weather
 C) It burns faster, so you'll need more stops
-D) It reduces engine power on long climbs
+D) It can reduce engine power on long climbs
 ANSWER: B
 WHY: Summer fuel can improve economy by up to 3 per cent, but can cause engine problems in cold weather. Use the right fuel for the season and where you're going.
 LEVEL: standard
 [C04-010] Chapter 4 | Guide p.70 | own (gap check)
 Q: Which route is usually the most fuel-efficient?
 A) A flat multi-lane highway
-B) A shorter mountainous highway
+B) A mountainous highway
 C) Suburban roads that avoid the highway
 D) A flat two-lane highway
 ANSWER: A
@@ -109,14 +109,14 @@ D) Close to maximum governed r.p.m.
 ANSWER: C
 WHY: Run in the highest gear range to keep the r.p.m. low, and shift before maximum governed r.p.m.
 LEVEL: standard
-[C04-011b] Chapter 4 | Guide p.71 | variant of C04-011
+[C04-022] Chapter 4 | Guide p.71 | own (was C04-011b)
 Q: Why should you always use the clutch when shifting?
 A) Skipping it overheats the clutch brake
 B) Skipping it makes the engine lug and waste fuel
 C) Skipping it can wear the teeth on the transmission gears
 D) Skipping it can stall the engine at low speeds
 ANSWER: C
-WHY: Failing to use the clutch can wear down the gear teeth. Smooth shifting can improve operating costs by 30 per cent.
+WHY: Failing to use the clutch can wear down the gear teeth.
 LEVEL: standard
 [C04-012] Chapter 4 | Guide p.71 | own (gap check)
 Q: You're going over the top of a hill. What's the fuel-smart move?

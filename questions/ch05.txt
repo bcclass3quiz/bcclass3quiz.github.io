@@ -10,7 +10,7 @@ D) Not steering the truck to follow the trailer once it starts to turn
 ANSWER: D
 WHY: Start by turning opposite to where you want the trailer to go, then turn back so the truck follows the trailer. If the truck doesn't follow the trailer's path, you risk a jackknife.
 LEVEL: standard
-[C05-001b] Chapter 5 | Guide p.77 | variant of C05-001
+[C05-047] Chapter 5 | Guide p.77 | own (was C05-001b)
 Q: You want your trailer to go to the LEFT while backing. Which way do you first turn the steering wheel?
 A) Left, then quickly back to centre
 B) Right, the opposite direction
@@ -19,7 +19,7 @@ D) Keep it straight until the trailer starts moving
 ANSWER: B
 WHY: At the start, turn the wheel opposite to where you want the trailer to go. Then turn back so the truck follows the trailer.
 LEVEL: basic
-[C05-001c] Chapter 5 | Guide p.78 | variant of C05-001
+[C05-048] Chapter 5 | Guide p.78 | own (was C05-001c)
 Q: Backing a tractor-trailer into a normal right-angle turn, what path does the combination follow?
 A) A single smooth arc
 B) An S-shaped curve
@@ -31,17 +31,17 @@ LEVEL: standard
 [C05-002] Chapter 5 | Guide p.79 | guide review Q2
 Q: Your trailer starts to whip or swerve. What should you do?
 A) Brake hard right away to stop the swing
-B) Slow down and stop when it's safe, then find the cause
+B) Slow down, stop when safe, and find the cause
 C) Accelerate gently to pull the trailer straight
-D) Slow down, and carry on if it settles
+D) Slow down, and carry on if it settles down
 ANSWER: B
 WHY: Slow down and stop when it's safe. Even if it settles, stop and check: it may be a serious mechanical problem or a shifted load.
 LEVEL: basic
-[C05-002b] Chapter 5 | Guide p.79 | variant of C05-002
+[C05-049] Chapter 5 | Guide p.79 | own (was C05-002b)
 Q: Which of these can cause a trailer to whip or swerve?
 A) Tire chains on the drive axles
 B) A load placed slightly ahead of the trailer axles
-C) A heavier trailer coupled behind a lighter one
+C) Driving slowly in a straight line
 D) A shifting load or an improper trailer connection
 ANSWER: D
 WHY: Causes include speeding for conditions, sudden steering, improper connections, shifting loads, dragging brakes and a flat tire.
@@ -103,14 +103,14 @@ WHY: Block the wheels of a parked trailer so it can't roll. Trailer air pressure
 LEVEL: basic
 [C05-008] Chapter 5 | Guide p.94 | own
 Q: What's the most likely result of loading too much weight over one axle?
-A) Overloaded tires and axle, harder steering or braking
-B) Nothing, as long as the total weight is legal
-C) Higher fuel use, but no safety concern
-D) Better traction and shorter stopping distance
+A) Overloaded tires and axle, and harder steering or braking
+B) Only a fine; handling isn't affected
+C) Better braking, because that axle has more grip
+D) The other axles wear faster, but steering is unchanged
 ANSWER: A
 WHY: Poor weight distribution wears tires, makes the vehicle hard to steer and stop, and can cause collisions. Spread a concentrated heavy load over as many axles as possible.
 LEVEL: basic
-[C05-008b] Chapter 5 | Guide p.93 | guide review Q13
+[C05-050] Chapter 5 | Guide p.93 | guide review Q13 (was C05-008b)
 Q: On a single-unit truck, where should most of the load's weight be placed?
 A) Just behind the rear axle
 B) Up against the cab, ahead of the axles
@@ -119,7 +119,7 @@ D) Directly over the steering axle
 ANSWER: C
 WHY: Place the load partly over or just ahead of the rear axles. Never load on the tailgate, and don't concentrate heavy weight against the cab.
 LEVEL: standard
-[C05-008c] Chapter 5 | Guide p.93 | guide review Q14
+[C05-051] Chapter 5 | Guide p.93 | guide review Q14 (was C05-008c)
 Q: On a semi-trailer, where is the central weight distribution point?
 A) Directly over the kingpin
 B) Directly over the trailer axles
@@ -128,7 +128,7 @@ D) About a quarter back from the front
 ANSWER: C
 WHY: The average semi-trailer's central weight distribution point is about the middle of the trailer.
 LEVEL: standard
-[C05-008d] Chapter 5 | Guide p.78 | own
+[C05-052] Chapter 5 | Guide p.78 | own (was C05-008d)
 Q: How does a load that is piled high affect a vehicle?
 A) It has no effect if it's tied down properly
 B) It lowers the centre of gravity and adds stability
@@ -146,7 +146,7 @@ D) The load's own weight alone, if it's over 5,000 kg
 ANSWER: A
 WHY: A securement system can use the vehicle structure, blocking and bracing, and securing devices such as tiedowns.
 LEVEL: standard
-[C05-009b] Chapter 5 | Guide p.95 | own
+[C05-053] Chapter 5 | Guide p.95 | own (was C05-009b)
 Q: A securement system must withstand a forward deceleration force of:
 A) 0.8g
 B) 0.2g
@@ -155,7 +155,7 @@ D) 0.5g
 ANSWER: A
 WHY: 0.8g forward, 0.5g rearward, 0.5g either side, and a downward force of at least 20% of the cargo weight.
 LEVEL: hard
-[C05-009c] Chapter 5 | Guide p.95 | variant of C05-009
+[C05-053b] Chapter 5 | Guide p.95 | variant of C05-053 (was C05-009c)
 Q: A cargo securement system must withstand which forces to the REAR and to each SIDE?
 A) 0.5g rearward and 0.5g sideways
 B) 0.8g rearward and 0.5g sideways
@@ -173,7 +173,7 @@ D) Boards, blocks or mats that separate and protect cargo
 ANSWER: D
 WHY: Dunnage (for example, corner boards) separates cargo from itself and its restraints. Timber used must not split or crush.
 LEVEL: standard
-[C05-010b] Chapter 5 | Guide p.100 | variant of C05-010
+[C05-054] Chapter 5 | Guide p.100 | own (was C05-010b)
 Q: How strong must timber dunnage, chocks or cradles be?
 A) At least 2 x 4 inch lumber, any species
 B) Hardwood only, at least 10 cm thick
@@ -200,12 +200,12 @@ D) 4
 ANSWER: C
 WHY: 1.52 m or shorter and over 500 kg needs 2 tiedowns. Only if it's 500 kg or lighter is one enough.
 LEVEL: hard
-[C05-011c] Chapter 5 | Guide p.96 | own
+[C05-055] Chapter 5 | Guide p.96 | own (was C05-011c)
 Q: Cargo is butted against the front bulkhead, so it can't move forward. What's the minimum number of tiedowns?
-A) Two, whatever the length of the cargo
+A) None, as long as it's against the bulkhead
 B) The same as for cargo that isn't blocked
 C) One for every 3.04 m of length
-D) None, as long as it's against the bulkhead
+D) Half the number needed for unblocked cargo
 ANSWER: C
 WHY: When cargo is prevented from moving forward, the minimum is one tiedown for every 3.04 m of length. The tiedowns still need enough working load limit.
 LEVEL: hard
@@ -245,18 +245,17 @@ D) 2,000 kg
 ANSWER: D
 WHY: 50% of 4,000 kg = 2,000 kg aggregate working load limit.
 LEVEL: standard
-[C05-012c] Chapter 5 | Guide p.98 | variant of C05-012
+[C05-056] Chapter 5 | Guide p.98 | own (was C05-012c)
 Q: A tiedown, clevis hook or binder has no clear marking or tag. How should you rate it?
 A) As the lowest grade for its size
 B) As the highest grade for its size
 C) As an average grade for its size
 D) By its colour, using the maker's chart
 ANSWER: A
-WHY: Assume unmarked components are the lowest grade for their size. The Standard prohibits unmarked tiedowns in some uses.
+WHY: Assume any clevis hook, binder or other component with no clear marking or tag is the lowest grade for its size.
 LEVEL: standard
-[C05-012d] Chapter 5 | Guide p.97 | variant of C05-012
+[C05-011f] Chapter 5 | Guide p.97 | variant of C05-011 (was C05-012d)
 Q: A 600 kg article 3.65 m long needs three tiedowns. Your only tiedowns have a working load limit of 50 kg each. How many do you need?
-LINK: C05-011
 A) Six
 B) Four
 C) Twelve
@@ -264,7 +263,7 @@ D) Three
 ANSWER: A
 WHY: The aggregate must be at least 300 kg (50% of 600). At 50 kg each, that takes six. The number can never go below the minimum count.
 LEVEL: hard
-[C05-012e] Chapter 5 | Guide p.97 | variant of C05-012
+[C05-056b] Chapter 5 | Guide p.97 | variant of C05-056 (was C05-012e)
 Q: As of January 1, 2010, what does the Standard say about unmarked tiedowns?
 A) Each counts as half a tiedown
 B) Their use is prohibited
@@ -282,7 +281,7 @@ D) Whenever it's raining or snowing
 ANSWER: B
 WHY: Aggregate (like crushed stone) likely to escape must be covered if sideboards or tiedowns can't contain it. Also clean debris off ledges and the tailgate before you leave.
 LEVEL: standard
-[C05-013b] Chapter 5 | Guide p.101 | variant of C05-013
+[C05-057] Chapter 5 | Guide p.101 | own (was C05-013b)
 Q: What is an aggregate load?
 A) A mixed load of different machines and parts
 B) A load made up of bundles, like lumber or drywall
@@ -300,7 +299,7 @@ D) Anchoring a tiedown to the vehicle frame
 ANSWER: C
 WHY: Load binders tighten (bind) the chain or straps that secure the load.
 LEVEL: basic
-[C05-014b] Chapter 5 | Guide p.98 | variant of C05-014
+[C05-058] Chapter 5 | Guide p.98 | own (was C05-014b)
 Q: How must a load binder handle be secured?
 A) Locked in place, e.g. with the chain's free end
 B) It doesn't need to be, once it's fully tight
@@ -309,7 +308,7 @@ D) Taped down firmly with heavy-duty tape
 ANSWER: A
 WHY: Lock every binder handle in place with rope, wire, chain or a locking mechanism. Using the free end of the chain is adequate.
 LEVEL: standard
-[C05-014c] Chapter 5 | Guide p.98 | own (gap check)
+[C05-059] Chapter 5 | Guide p.98 | own (gap check) (was C05-014c)
 Q: A friction mat isn't marked with a working load limit. What resistance does it count for?
 A) 20 per cent of the weight of the cargo on it
 B) 50 per cent of the weight of the cargo on it
@@ -318,7 +317,7 @@ D) None; unmarked mats don't count
 ANSWER: B
 WHY: An unmarked friction mat is assumed to resist horizontal movement equal to 50 per cent of the weight of the cargo on it.
 LEVEL: hard
-[C05-014d] Chapter 5 | Guide p.98 | own (gap check)
+[C05-060] Chapter 5 | Guide p.98 | own (gap check) (was C05-014d)
 Q: A winch secures a wire rope. What kind of winch should it be?
 A) A webbing winch, with the cable wrapped twice
 B) One designed for use with wire cable
@@ -327,7 +326,7 @@ D) Any winch rated for the load
 ANSWER: B
 WHY: Use a winch designed for wire cable. If a webbing winch is used, anchor the wire rope securely to the drum.
 LEVEL: standard
-[C05-014e] Chapter 5 | Guide p.98 | own (gap check)
+[C05-061] Chapter 5 | Guide p.98 | own (gap check) (was C05-014e)
 Q: Are quick connectors suitable for heavy-duty chain work?
 A) Yes, if they're rated for the load
 B) Yes, if they match the chain grade
@@ -340,12 +339,12 @@ LEVEL: standard
 Q: Why protect tiedowns where they touch the load?
 A) Rubbing or sharp edges can cut or weaken them
 B) To keep the load from getting marked or dirty
-C) To stop the tiedowns from freezing to the load
+C) Ice can freeze the tiedowns to the load
 D) To make the tiedowns easier to tighten
 ANSWER: A
 WHY: Protect tiedown assemblies from abrasion; use edge protectors where a tiedown could be cut or scraped.
 LEVEL: basic
-[C05-015b] Chapter 5 | Guide p.98 | own
+[C05-062] Chapter 5 | Guide p.98 | own (was C05-015b)
 Q: Which tiedown must you NOT use?
 A) One worn beyond the maker's wear limit
 B) One located inboard of the rub rails
@@ -354,7 +353,7 @@ D) One with an edge protector on it
 ANSWER: A
 WHY: Don't use any tiedown assembly worn beyond its embossed wear limit or that is otherwise unsafe.
 LEVEL: standard
-[C05-015c] Chapter 5 | Guide p.95 | variant of C05-015
+[C05-063] Chapter 5 | Guide p.95 | own (was C05-015c)
 Q: Can one long chain be used as two tiedowns?
 A) No, each tiedown must be a separate chain
 B) Yes, if each part has its own tensioning device
@@ -363,7 +362,7 @@ D) Yes, if it's tightened with one binder in the middle
 ANSWER: B
 WHY: One chain can count as two tiedowns if each has an independent tensioner, so one failing doesn't make the other fail.
 LEVEL: standard
-[C05-015d] Chapter 5 | Guide p.95 | variant of C05-015
+[C05-064] Chapter 5 | Guide p.95 | own (was C05-015d)
 Q: Where should tiedowns be located if possible?
 A) Over the rub rails
 B) Inboard of the rub rails
@@ -399,7 +398,7 @@ D) 2.3 m
 ANSWER: B
 WHY: 2.6 m unless you have an oversize permit (loose hay or straw may be 3.1 m).
 LEVEL: hard
-[C05-018b] Chapter 5 | Guide p.112 | variant of C05-018
+[C05-065] Chapter 5 | Guide p.112 | own (was C05-018b)
 Q: How far may side mirrors stick out before they count in the vehicle's overall width?
 A) 50 cm
 B) 20 cm
@@ -417,7 +416,7 @@ D) A red flag or cloth on the end of the load
 ANSWER: D
 WHY: More than 1.2 m: a red flag or cloth in daylight, a red light at night.
 LEVEL: hard
-[C05-019b] Chapter 5 | Guide p.103 | own
+[C05-066] Chapter 5 | Guide p.103 | own (was C05-019b)
 Q: How far may a load extend beyond the front of the vehicle?
 A) 1.2 m past the front bumper, with a red flag
 B) 1 m past the front of the cab or hood
@@ -426,7 +425,7 @@ D) 2 m past the front wheels (or front bumper)
 ANSWER: C
 WHY: Loads can't extend more than one metre past the front wheels, or past the front bumper if the vehicle has one, without a permit.
 LEVEL: hard
-[C05-019c] Chapter 5 | Guide p.104 | variant of C05-019
+[C05-067] Chapter 5 | Guide p.104 | own (was C05-019c)
 Q: On a straight truck, how far may a load extend to the rear?
 A) No more than 4 m beyond the turn centre
 B) No more than 4 m past the rear bumper
@@ -453,16 +452,16 @@ D) The combined weight of the vehicle and its load
 ANSWER: D
 WHY: GVW is the vehicle plus its load. GVWR is the maker's rating. Licensed GVW is what the vehicle is licensed to carry or tow.
 LEVEL: standard
-[C05-020b] Chapter 5 | Guide p.113 | variant of C05-020
+[C05-068] Chapter 5 | Guide p.113 | own (was C05-020b)
 Q: What is the "licensed GVW"?
 A) The actual weight of the vehicle and load today
-B) 1.5 times the vehicle's empty weight, in every case
-C) The vehicle plus the maximum load it's licensed to carry or tow
+B) 1.5 times the empty weight of the vehicle, in every case
+C) The vehicle plus the most load it's licensed for
 D) The manufacturer's rating for the vehicle and its load
 ANSWER: C
 WHY: Licensed GVW is what you're licensed for. The MINIMUM licensed GVW of most commercial vehicles is 1.5 times the vehicle's net weight.
 LEVEL: standard
-[C05-020c] Chapter 5 | Guide p.113 | variant of C05-020
+[C05-069] Chapter 5 | Guide p.113 | own (was C05-020c)
 Q: What is GVWR?
 A) The weight the vehicle is licensed to carry or tow
 B) The actual weight of the vehicle and its load
@@ -471,7 +470,7 @@ D) The maximum weight allowed on one axle group
 ANSWER: C
 WHY: GVW is the actual vehicle plus load. GVWR is the manufacturer's rating. Licensed GVW is what it's licensed to carry or tow.
 LEVEL: standard
-[C05-020d] Chapter 5 | Guide p.113 | variant of C05-020
+[C05-070] Chapter 5 | Guide p.113 | own (was C05-020d)
 Q: The minimum licensed GVW of most commercial vehicles is:
 A) 5,500 kg, whatever the vehicle weighs
 B) Twice the net weight of the vehicle
@@ -498,7 +497,7 @@ D) Approval from your carrier's safety officer
 ANSWER: B
 WHY: You must have a permit before an oversize vehicle goes on the road. Permits for loaded vehicles are only given when the load can't be reduced. Flags or pilot cars may be conditions of the permit.
 LEVEL: basic
-[C05-022b] Chapter 5 | Guide p.115 | guide review Q30
+[C05-071] Chapter 5 | Guide p.115 | guide review Q30 (was C05-022b)
 Q: May you display a Wide Load sign when you're NOT carrying a wide load?
 A) Only if the sign is folded or half covered
 B) Yes, if you often haul wide loads on that route
@@ -507,7 +506,7 @@ D) No, only when you're actually hauling an oversize load
 ANSWER: D
 WHY: Display the appropriate signs whenever you transport an oversize load, and only then.
 LEVEL: standard
-[C05-022c] Chapter 5 | Guide p.114 | variant of C05-022
+[C05-072] Chapter 5 | Guide p.114 | own (was C05-022c)
 Q: Above what width are oversize permits normally NOT issued?
 A) 6.0 m
 B) 4.4 m
@@ -516,7 +515,7 @@ D) 2.6 m
 ANSWER: B
 WHY: Permits are not normally given for loads or vehicles wider than 4.4 m.
 LEVEL: hard
-[C05-022d] Chapter 5 | Guide p.114 | variant of C05-022
+[C05-073] Chapter 5 | Guide p.114 | own (was C05-022d)
 Q: How must the extremities of an oversize load be marked for night travel?
 A) Lights: red all round the load
 B) Lights: red to the front, amber to the rear
@@ -525,7 +524,7 @@ D) Lights: amber all round the load
 ANSWER: C
 WHY: By day, red flags at least 30 x 30 cm. At night, lights: amber to the front, red to the rear.
 LEVEL: standard
-[C05-022e] Chapter 5 | Guide p.114 | variant of C05-022
+[C05-074] Chapter 5 | Guide p.114 | own (was C05-022e)
 Q: When is a vehicle overloaded?
 A) Over regulation GVW, licensed GVW, or any axle limit
 B) Only when the total weight is over the regulation GVW
@@ -536,9 +535,9 @@ WHY: Going over any one of the three makes it overloaded: the regulation GVW, it
 LEVEL: standard
 [C05-022f] Chapter 5 | Guide p.114 | variant of C05-022
 Q: Does the oversize permit requirement apply to an EMPTY oversize vehicle?
-A) No, only when it's loaded
+A) No, the permit covers the load, not the vehicle
 B) Yes, loaded or not
-C) Only when it's on a highway at night
+C) Yes, but just at night on highways
 D) Only on municipal roads
 ANSWER: B
 WHY: A vehicle wider, longer or higher than allowed needs a permit whether loaded or not. You may also need a city or municipal permit on local roads.
@@ -552,16 +551,16 @@ D) Only when you're hauling under an oversize or overload permit
 ANSWER: A
 WHY: Over 5,500 kg licensed GVW, you must report whenever a sign, police officer or authorized person directs you. Bring in your papers if asked.
 LEVEL: hard
-[C05-023b] Chapter 5 | Guide p.115 | variant of C05-023
+[C05-075] Chapter 5 | Guide p.115 | own (was C05-023b)
 Q: At a scale, an inspector asks you to bring your papers into the office. What do you bring?
 A) Registration, permits, log book and trip inspection report
-B) Your licence, insurance and registration only
-C) Registration, permits, and your driver's licence only
-D) Your log book and the bill of lading for the load only
+B) Your licence, insurance and registration
+C) Registration, permits and your driver's licence
+D) Your log book and the bill of lading
 ANSWER: A
 WHY: Bring all registration and permit papers for your vehicles, plus your log book and trip inspection report.
 LEVEL: standard
-[C05-023c] Chapter 5 | Guide p.116 | variant of C05-023
+[C05-076] Chapter 5 | Guide p.116 | own (was C05-023c)
 Q: Where can you meet a portable weigh scale?
 A) Only on major highways
 B) On any public road in B.C.
@@ -588,7 +587,7 @@ D) Neither, below 50 km/h
 ANSWER: C
 WHY: A loaded vehicle is more likely to roll over. Trailer rollover, with the tractor following, is a major cause of death among truck drivers.
 LEVEL: basic
-[C05-024c] Chapter 5 | Guide p.78 | variant of C05-024
+[C05-077] Chapter 5 | Guide p.78 | own (was C05-024c)
 Q: To help prevent rollovers, how should cargo be placed?
 A) Stacked high in the centre, over the axles
 B) Concentrated at the front, against the bulkhead
@@ -606,7 +605,7 @@ D) The tractor
 ANSWER: C
 WHY: With doubles there's more chance of jackknife or rollover, and the last trailer is the most likely to roll over.
 LEVEL: standard
-[C05-025b] Chapter 5 | Guide p.79 | variant of C05-025
+[C05-078] Chapter 5 | Guide p.79 | own (was C05-025b)
 Q: Two trailers have different weights. How should you couple them?
 A) Lighter trailer next to the tractor, heavier behind
 B) Heavier trailer next to the tractor, lighter behind
@@ -615,7 +614,7 @@ D) Heavier trailer behind, for better traction
 ANSWER: B
 WHY: Couple the more heavily loaded trailer to the tractor with the lighter trailer behind.
 LEVEL: standard
-[C05-025c] Chapter 5 | Guide p.79 | variant of C05-025
+[C05-079] Chapter 5 | Guide p.79 | own (was C05-025c)
 Q: Why must you never unlock the pintle hook while the dolly is still under the rear trailer?
 A) The rear trailer's brakes will release
 B) The dolly tow bar may fly up and injure you
@@ -652,7 +651,7 @@ D) Level, with the jaws open
 ANSWER: C
 WHY: Check that the fifth wheel is tilted down toward the rear of the tractor and the coupler jaws are open. If it slides, check it's locked to the frame.
 LEVEL: standard
-[C05-028b] Chapter 5 | Guide p.82 | variant of C05-028
+[C05-080] Chapter 5 | Guide p.82 | own (was C05-028b)
 Q: Backing toward the trailer to couple, when do you first stop?
 A) When you hear the jaws lock onto the kingpin
 B) When the fifth wheel just touches the trailer apron
@@ -661,7 +660,7 @@ D) When the trailer's landing gear starts to lift
 ANSWER: B
 WHY: Stop when the fifth wheel just touches the apron, then set the brakes and check height and alignment before backing the rest of the way.
 LEVEL: standard
-[C05-028c] Chapter 5 | Guide p.82 | variant of C05-028
+[C05-081] Chapter 5 | Guide p.82 | own (was C05-028c)
 Q: The trailer apron touches the fifth wheel well ahead of or behind the pivot points. What does that tell you?
 A) The kingpin is set too far back
 B) The fifth wheel needs to slide forward
@@ -670,7 +669,7 @@ D) The trailer height needs adjusting
 ANSWER: D
 WHY: The apron should touch directly above the pivot points. If not, adjust height with the landing gear or air suspension.
 LEVEL: hard
-[C05-028d] Chapter 5 | Guide p.83 | variant of C05-028
+[C05-082] Chapter 5 | Guide p.83 | own (was C05-028d)
 Q: How do you check that the fifth wheel jaws have locked onto the kingpin?
 A) Look under with a flashlight: jaws closed, no gap, handle locked
 B) Check in the mirror that the trailer sits level
@@ -679,7 +678,7 @@ D) Pull the release handle slightly; it should spring back
 ANSWER: A
 WHY: Look for jaws closed on the kingpin, no space or daylight between fifth wheel and apron, and the release handle in the locked position. Remove the ignition keys first.
 LEVEL: standard
-[C05-028e] Chapter 5 | Guide p.84 | variant of C05-028
+[C05-083] Chapter 5 | Guide p.84 | own (was C05-028e)
 Q: How do you tug test a fifth wheel coupling?
 A) Landing gear just off the ground; tug gently against the trailer brakes
 B) Landing gear fully up; tug gently against the trailer brakes
@@ -688,7 +687,7 @@ D) Landing gear still down; pull forward until the trailer moves
 ANSWER: A
 WHY: Raise the landing gear until the legs are slightly off the ground (not all the way), then gently tug against the trailer parking brakes. The trailer should not move.
 LEVEL: standard
-[C05-028f] Chapter 5 | Guide p.83 | guide review Q5
+[C05-084] Chapter 5 | Guide p.83 | guide review Q5 (was C05-028f)
 Q: The trailer HAS spring brakes. When do you connect the air lines and electrical cable?
 A) After the tug test and the pull-away check
 B) Before you back under the trailer
@@ -706,7 +705,7 @@ D) After the tractor is fully clear of the trailer
 ANSWER: B
 WHY: Lower the landing gear, disconnect and secure the lines, then pull the release handle and move the tractor forward slowly.
 LEVEL: standard
-[C05-029b] Chapter 5 | Guide p.85 | variant of C05-029
+[C05-085] Chapter 5 | Guide p.85 | own (was C05-029b)
 Q: Before uncoupling, why do you back the tractor gently against the trailer and set the parking brake?
 A) To ease the pressure of the jaws on the kingpin
 B) To charge the trailer air system one last time
@@ -715,7 +714,7 @@ D) To test that the trailer brakes are holding
 ANSWER: A
 WHY: Backing gently against the trailer relieves the pressure on the locking jaws so they release easily.
 LEVEL: standard
-[C05-029c] Chapter 5 | Guide p.86 | variant of C05-029
+[C05-086] Chapter 5 | Guide p.86 | own (was C05-029c)
 Q: You're leaving a trailer on soft gravel or hot asphalt. What should you do?
 A) Lower the landing gear only partway
 B) Park with one landing gear leg on firm ground
@@ -724,7 +723,7 @@ D) Put blocks or pads under the landing gear
 ANSWER: D
 WHY: Pads spread the weight so the landing gear doesn't sink. Both landing gear supports must touch the ground.
 LEVEL: standard
-[C05-029d] Chapter 5 | Guide p.86 | variant of C05-029
+[C05-087] Chapter 5 | Guide p.86 | own (was C05-029d)
 Q: Why keep clear of the tractor wheels when uncoupling?
 A) The air lines may whip when disconnected
 B) The tractor's brakes release when the jaws open
@@ -742,7 +741,7 @@ D) A unit with an axle, a fifth wheel and a hitch
 ANSWER: D
 WHY: A converter dolly has an axle, a fifth wheel and a hitch. Make sure the brake lines through the dolly to the trailer are connected.
 LEVEL: standard
-[C05-030b] Chapter 5 | Guide p.87 | own (gap check)
+[C05-088] Chapter 5 | Guide p.87 | own (gap check) (was C05-030b)
 Q: Where must coupling devices be fastened?
 A) To a structurally adequate part of each frame
 B) To any point rated for the trailer's weight
@@ -760,7 +759,7 @@ D) Just before the pintle hook touches the eye
 ANSWER: D
 WHY: Stop just before the hook touches the eye, then check height and alignment. A block of wood beside a tire, visible in the mirror, helps you judge.
 LEVEL: standard
-[C05-031b] Chapter 5 | Guide p.89 | variant of C05-031
+[C05-089] Chapter 5 | Guide p.89 | own (was C05-031b)
 Q: When lining up a pintle hitch, how high should the pintle eye be compared with the hook?
 A) At least 30 cm higher than the hook
 B) Exactly level with the hook
@@ -769,16 +768,16 @@ D) Just slightly lower than the hook
 ANSWER: C
 WHY: Adjust the drawbar so the eye is slightly higher than the hook, back up until it's directly over, then lower it on and close the safety latch.
 LEVEL: standard
-[C05-031c] Chapter 5 | Guide p.90 | variant of C05-031
+[C05-090] Chapter 5 | Guide p.90 | own (was C05-031c)
 Q: You charge the trailer brake system but the trailer brakes don't release. What's a likely cause?
 A) The pintle latch isn't closed
 B) The air lines may be crossed
 C) The trailer is too lightly loaded
-D) The electrical cable isn't plugged in
+D) The electrical cable may not be plugged in
 ANSWER: B
 WHY: If the trailer brakes don't release when you charge the system, the air lines may be crossed.
 LEVEL: standard
-[C05-031d] Chapter 5 | Guide p.90 | variant of C05-031
+[C05-091] Chapter 5 | Guide p.90 | own (was C05-031d)
 Q: After coupling, how do you check the trailer service brakes as you pull away?
 A) At slow speed, apply the trailer hand valve
 B) At highway speed, brake firmly once
@@ -787,7 +786,7 @@ D) At slow speed, apply the tractor brakes only
 ANSWER: A
 WHY: At slow speed, apply the trailer hand valve to check the trailer service brakes and that the connection is secure.
 LEVEL: standard
-[C05-031e] Chapter 5 | Guide p.91 | own (gap check)
+[C05-092] Chapter 5 | Guide p.91 | own (gap check) (was C05-031e)
 Q: Where should disconnected air lines and other lines be stored?
 A) Coiled on the back of the cab
 B) Tucked into the frame rails
@@ -805,7 +804,7 @@ D) Nothing, if it's chained to the headache rack
 ANSWER: A
 WHY: A load against the cab may bend the frame, overload the front tires (risking a blowout), make steering hard and make the load top heavy.
 LEVEL: standard
-[C05-032b] Chapter 5 | Guide p.92 | variant of C05-032
+[C05-093] Chapter 5 | Guide p.92 | own (was C05-032b)
 Q: A very heavy load is placed on one side of the vehicle. What can happen?
 A) The heavy side's wheels may lock and skid
 B) The light side's wheels may lock and skid
@@ -814,7 +813,7 @@ D) Nothing, if the load is properly tied down
 ANSWER: B
 WHY: One-sided loading overloads the springs and tires on that side, and the under-loaded side's wheels may lock and skid on wet roads, causing flat spots on tires.
 LEVEL: standard
-[C05-032c] Chapter 5 | Guide p.93 | variant of C05-032
+[C05-094] Chapter 5 | Guide p.93 | own (was C05-032c)
 Q: Where should you never place items?
 A) On the tailgate
 B) Over the rear axle
@@ -832,7 +831,7 @@ D) 100 per cent
 ANSWER: B
 WHY: About 70 per cent rear and 30 per cent steering. Five-ton freight trucks are about 90 per cent rear and 10 per cent steering.
 LEVEL: hard
-[C05-033b] Chapter 5 | Guide p.94 | variant of C05-033
+[C05-095] Chapter 5 | Guide p.94 | own (was C05-033b)
 Q: A loaded semi-trailer combination should carry its cargo weight roughly as:
 A) 30% steering, 35% drive, 35% trailer axles
 B) 10% steering, 30% drive, 60% trailer axles
@@ -841,7 +840,7 @@ D) 20% steering, 40% drive, 40% trailer axles
 ANSWER: C
 WHY: About 45 per cent on the trailer axle unit, 45 per cent on the drive axle unit and 10 per cent on the steering axle.
 LEVEL: hard
-[C05-033c] Chapter 5 | Guide p.94 | variant of C05-033
+[C05-096] Chapter 5 | Guide p.94 | own (was C05-033c)
 Q: A loaded tridem drive truck must have a steering axle weight of at least what share of the tridem axle weight?
 A) 10 per cent
 B) 25 per cent
@@ -861,14 +860,14 @@ WHY: Division 35 and the Standard apply to all vehicles carrying cargo on highwa
 LEVEL: standard
 [C05-035] Chapter 5 | Guide p.101 | own (gap check)
 Q: A load is supported on rollers. What must you do?
-A) Lock at least one roller, and still use adequate tiedowns
+A) Lock at least one roller and use enough tiedowns
 B) Use extra tiedowns; the rollers can stay unlocked
 C) Lock the front roller only, against the bulkhead
 D) Lock all the rollers; then no tiedowns are needed
 ANSWER: A
 WHY: Lock at least one roller to prevent shifting, and the load still needs adequate tiedowns.
 LEVEL: standard
-[C05-035b] Chapter 5 | Guide p.101 | variant of C05-035
+[C05-097] Chapter 5 | Guide p.101 | own (was C05-035b)
 Q: How must bagged products, like cement on pallets, be secured?
 A) By interlocking the bags on each pallet
 B) With shrink wrap around each pallet
@@ -877,7 +876,7 @@ D) With tiedowns and corner boards (dunnage)
 ANSWER: D
 WHY: Interlocking bags and wedging pallets isn't enough. Use tiedowns and corner boards.
 LEVEL: standard
-[C05-035c] Chapter 5 | Guide p.101 | variant of C05-035
+[C05-098] Chapter 5 | Guide p.101 | own (was C05-035c)
 Q: Cargo could roll. How must it be restrained?
 A) By loading it against the side wall
 B) With chocks, wedges, a cradle or similar
@@ -895,7 +894,7 @@ D) Clear debris off the ledges and close the tailgate tight
 ANSWER: D
 WHY: Clear debris off the ledges outside the box and tailgate, and close the tailgate tight against the box so the load can't escape.
 LEVEL: standard
-[C05-036b] Chapter 5 | Guide p.102 | own (gap check)
+[C05-099] Chapter 5 | Guide p.102 | own (gap check) (was C05-036b)
 Q: Is a cab shield (headache rack) a front-end structure under the cargo securement Standard?
 A) No, it isn't part of the securement system
 B) Yes, if it's as wide as the vehicle
@@ -904,7 +903,7 @@ D) Yes, if it's at least 122 cm high
 ANSWER: A
 WHY: A cab shield is not a front-end structure under the Standard. A front-end structure is a vertical barrier across the front of the deck that stops cargo moving forward.
 LEVEL: hard
-[C05-036c] Chapter 5 | Guide p.102 | variant of C05-036b
+[C05-099b] Chapter 5 | Guide p.102 | variant of C05-099 (was C05-036c)
 Q: How tall must a front-end structure be, at minimum?
 A) 2 m above the deck, whatever the load
 B) 122 cm, or tall enough to stop the cargo
@@ -922,7 +921,7 @@ D) Solid side boards at least 1 m high
 ANSWER: A
 WHY: Log and pole haulers need bunks, bolsters, stakes or other cradling devices. Stakes must form an angle of 90 degrees or less with the bunk.
 LEVEL: basic
-[C05-037b] Chapter 5 | Guide p.105 | variant of C05-037
+[C05-100] Chapter 5 | Guide p.105 | own (was C05-037b)
 Q: A log truck is coming onto a highway from a private road. What must the driver do first?
 A) Nothing extra; the load was secured at the landing
 B) Inspect the vehicle, logs and securing devices
@@ -959,7 +958,7 @@ ANSWER: B
 WHY: Light vehicles need a minimum of two tiedowns, front and rear. A winch may be used as the front tiedown.
 LEVEL: hard
 [C05-040] Chapter 5 | Guide p.109 | own (gap check)
-Q: How do you secure a large boulder on a flatbed?
+Q: A boulder over 5,000 kg is carried on a flatbed. How do you secure it?
 A) Flattest side down, on hardwood blocking or a crib, with at least two chains
 B) Flattest side down, on blocking, with webbing straps only
 C) Flattest side down, directly on the deck, with at least one chain
@@ -995,7 +994,7 @@ D) Six
 ANSWER: B
 WHY: Nine: explosives, gases, flammable liquids, flammable solids, oxidizers/peroxides, toxic and infectious, radioactive, corrosive, and miscellaneous.
 LEVEL: hard
-[C05-043b] Chapter 5 | Guide p.110 | variant of C05-043
+[C05-101] Chapter 5 | Guide p.110 | own (was C05-043b)
 Q: When hauling dangerous goods, what must you carry?
 A) Complete shipping documents in the cab, and your training certificate
 B) Complete shipping documents only; training is on file at work
@@ -1004,7 +1003,7 @@ D) Your training certificate only; the shipper keeps the documents
 ANSWER: A
 WHY: Shipping documents must be complete, correct and readily available in the cab. Your employer must certify your training; carry the certificate.
 LEVEL: basic
-[C05-043c] Chapter 5 | Guide p.110 | variant of C05-043
+[C05-102] Chapter 5 | Guide p.110 | own (was C05-043c)
 Q: There's a spill or leak from your dangerous goods load. Who do you report it to?
 A) Your dispatcher, at the end of the shift
 B) The shipper, before you continue the trip
@@ -1015,14 +1014,14 @@ WHY: Report spills, leaks, fires, explosions or damaged containers immediately t
 LEVEL: standard
 [C05-044] Chapter 5 | Guide p.112 | own (gap check)
 Q: Which items may extend up to 10 cm beyond the side of a vehicle without counting in its overall width?
-A) Clearance lights, ladders, glad hands and load-securing devices
-B) Cargo overhang, ladders and clearance lights
-C) Cargo that is properly flagged and lit
+A) Clearance lights, ladders, glad hands and tiedown devices
+B) Cargo overhang, ladders, mirrors and clearance lights
+C) Cargo that is properly flagged, lit and tied down
 D) Anything bolted solidly to the vehicle frame
 ANSWER: A
 WHY: Anti-spray devices, load securing devices, ladders, DG placards, glad hands, connectors and clearance lights may stick out up to 10 cm. Mirrors may stick out 20 cm.
 LEVEL: hard
-[C05-044b] Chapter 5 | Guide p.112 | variant of C05-044
+[C05-103] Chapter 5 | Guide p.112 | own (was C05-044b)
 Q: A vehicle hauling loose hay or straw can be loaded to what overall width?
 A) 3.5 m
 B) 3.1 m
@@ -1031,7 +1030,7 @@ D) 2.6 m
 ANSWER: B
 WHY: Loose hay, straw or fodder can be loaded to 3.1 m overall width.
 LEVEL: hard
-[C05-044c] Chapter 5 | Guide p.112 | variant of C05-044
+[C05-104] Chapter 5 | Guide p.112 | own (was C05-044c)
 Q: Your load is oversize. Where must your side mirrors be?
 A) Extending beyond the load
 B) Even with the edge of the load
@@ -1057,4 +1056,13 @@ C) Yes, obey them whatever permit you hold
 D) Only if the permit doesn't name the road
 ANSWER: C
 WHY: Obey all signs limiting dimensions or weight regardless of the licence or permit you carry. Temporary weight restrictions may be posted at times of year.
+LEVEL: basic
+[C05-105] Chapter 5 | Guide p.83 | own (gap check)
+Q: Backing a truck up to couple a trailer, which gear should you use?
+A) The lowest reverse gear
+B) The highest reverse gear, to save time
+C) Whichever reverse gear moves you at walking pace
+D) Neutral, rolling back on a slight slope
+ANSWER: A
+WHY: Use the lowest reverse gear and back up slowly, so you can stop exactly where you need to.
 LEVEL: basic

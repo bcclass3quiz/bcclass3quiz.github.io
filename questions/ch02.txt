@@ -26,7 +26,7 @@ B) 6 times
 C) 4 times
 D) 2 times
 ANSWER: A
-WHY: Weight ×2 and speed ×4 combine: 2 × 4 = 8 times the stopping power.
+WHY: Doubling weight needs 2 times the stopping power and doubling speed needs 4 times, so doubling both needs 2 × 4 = 8 times.
 LEVEL: standard
 [C02-002] Chapter 2 | Guide p.17 | guide review Q2
 Q: How is the heat produced by braking got rid of?
@@ -47,10 +47,10 @@ ANSWER: C
 WHY: Overheated drums expand away from the linings, so the brakes lose effectiveness. Avoid it by using a lower gear on downgrades instead of riding the brakes. The delay before air brakes apply is brake lag.
 LEVEL: basic
 [C02-004] Chapter 2 | Guide p.25 | guide review Q5
-Q: Which of these is most likely to cause a combination vehicle to jackknife?
-A) Braking too hard, or trailer-only, on a slippery road
-B) Using a lower gear than usual on a downgrade
-C) Driving through deep water without braking
+Q: Which of these can cause a combination vehicle to jackknife?
+A) Braking too hard, or with only the trailer brakes, on a slippery road
+B) Using a lower gear than usual on a long, steep downgrade
+C) Driving slowly through deep water without braking
 D) Riding the brakes on a long downgrade
 ANSWER: A
 WHY: Poor braking, too much brake force, misuse of retarders, or braking with only the trailer brakes on slippery roads can lock wheels and cause a jackknife. Riding the brakes causes brake fade; water causes wet, weak brakes.
@@ -64,7 +64,7 @@ D) Keeps the wheels from locking so you can still steer
 ANSWER: D
 WHY: ABS prevents wheel lock-up so you keep steering control. It doesn't always stop you faster; on gravel it can take longer. Limiting wheel spin under power is traction control (ATC).
 LEVEL: basic
-[C02-005b] Chapter 2 | Guide p.26 | variant of C02-005
+[C02-026] Chapter 2 | Guide p.26 | own (was C02-005b)
 Q: How should you brake in an emergency in a vehicle with ABS?
 A) Firm, continuous pressure; don't pump the pedal
 B) Pump the pedal so the wheels don't lock
@@ -101,24 +101,24 @@ ANSWER: D
 WHY: Reduce speed before the water. A slight constant drag on the brakes while you drive through keeps water out of the drums and shoes.
 LEVEL: standard
 [C02-012] Chapter 2 | Guide p.17 | guide review Q1
-Q: What's the final factor that decides whether a vehicle will move or stop?
-A) The engine's power and the gearing
-B) The friction between the linings and the drums
+Q: According to the guide, what's the final factor that decides whether a vehicle will move or stop?
+A) The engine's power and gearing
+B) The size of the brake chambers
 C) The contact between the tires and the road
-D) The air pressure available to the brakes
+D) The air pressure in the reservoirs
 ANSWER: C
 WHY: A vehicle won't go or stop without traction. The final factor is the contact between the vehicle and the road through the tires.
 LEVEL: standard
 [C02-013] Chapter 2 | Guide p.19 | own (gap check)
 Q: Total stopping distance in a vehicle with air brakes is made up of:
-A) Perception, reaction and braking time
-B) Reaction, brake lag and braking time
+A) Perception, reaction, braking and recovery time
+B) Reaction, brake lag, braking and cooling time
 C) Perception, reaction, brake lag and braking time
-D) Perception, brake lag and braking time
+D) Perception, brake lag, braking and coasting time
 ANSWER: C
 WHY: Perception time + reaction time + brake lag time + braking time = total stopping time. Brake lag is what air brakes add compared with a car.
 LEVEL: standard
-[C02-013b] Chapter 2 | Guide p.19 | variant of C02-013
+[C02-027] Chapter 2 | Guide p.19 | own (was C02-013b)
 Q: About how long is an average driver's reaction time?
 A) 4/10 of a second
 B) 1/10 of a second
@@ -137,7 +137,7 @@ ANSWER: C
 WHY: Most brake components work best around 120 °C and should not go over 250 °C.
 LEVEL: hard
 [C02-015] Chapter 2 | Guide p.20 | own (gap check)
-Q: What are the top two factors for commercial drivers in police-reported casualty crashes?
+Q: According to the guide's B.C. collision statistics, what are the top two factors for commercial drivers in police-reported casualty crashes?
 A) Driving without due care and attention, and unsafe speed
 B) Unsafe speed, and brakes out of adjustment
 C) Driving without due care and attention, and impairment
@@ -147,23 +147,23 @@ WHY: Driving without due care and attention and unsafe speed are the top two fac
 LEVEL: hard
 [C02-016] Chapter 2 | Guide p.22 | own (gap check)
 Q: What are the four main types of retarders?
-A) Exhaust, driveline, wheel and compression
-B) Engine, exhaust, transmission and air
-C) Engine, hydraulic, spring and electric
+A) Exhaust, driveline, wheel-mounted and compression-release
+B) Engine, exhaust, transmission and trailer air
+C) Engine, hydraulic, spring-applied and electric
 D) Engine, exhaust, hydraulic driveline and electric driveline
 ANSWER: D
 WHY: The four main types are engine, exhaust, hydraulic driveline and electric driveline retarders.
 LEVEL: standard
-[C02-016b] Chapter 2 | Guide p.22 | variant of C02-016
+[C02-028] Chapter 2 | Guide p.22 | own (was C02-016b)
 Q: A town has posted signs restricting the use of engine brakes. What do you do?
-A) Use it only if your muffler is in good shape
-B) Use it only on steep downgrades in town
+A) Use it if your muffler is in good shape
+B) Use it on steep downgrades in town
 C) Obey the signs and don't use the engine brake
-D) Use it only during daytime hours
+D) Use it during daytime hours
 ANSWER: C
 WHY: Many municipalities post signs restricting engine retarders or engine brakes. Obey these signs.
 LEVEL: basic
-[C02-016c] Chapter 2 | Guide p.22 | variant of C02-016
+[C02-029] Chapter 2 | Guide p.22 | own (was C02-016c)
 Q: An engine retarder works best at:
 A) Higher engine r.p.m. and lower vehicle speed
 B) Lower engine r.p.m. and lower vehicle speed
@@ -172,7 +172,7 @@ D) Higher engine r.p.m. and higher vehicle speed
 ANSWER: A
 WHY: A retarder is more efficient at a higher engine r.p.m. and a lower vehicle speed, so pick your gear before you start down the hill.
 LEVEL: hard
-[C02-016d] Chapter 2 | Guide p.22 | variant of C02-016
+[C02-030] Chapter 2 | Guide p.22 | own (was C02-016d)
 Q: Why be cautious using an engine retarder on slippery roads?
 A) It can overheat the service brakes
 B) It stops working when the road is wet
@@ -213,7 +213,7 @@ Q: What are runaway lanes for?
 A) Letting slow trucks move aside on a climb
 B) Pulling over to chain up out of traffic
 C) Pulling over to check your brakes before a hill
-D) Slowing and stopping a vehicle whose brakes fail downhill
+D) Stopping a vehicle whose brakes fail on a downgrade
 ANSWER: D
 WHY: Runaway lanes help slow and stop vehicles whose brakes fail on a downgrade. Use them only for that.
 LEVEL: basic
@@ -230,7 +230,7 @@ LEVEL: standard
 Q: Which statement about ABS is TRUE?
 A) ABS lets you stop sooner on every surface
 B) ABS lets you drive faster safely on slippery roads
-C) On some surfaces, like gravel, ABS can take longer to stop
+C) On gravel, ABS can take longer to stop
 D) ABS means you can follow more closely safely
 ANSWER: C
 WHY: ABS doesn't let you drive faster or stop sooner. On gravel, braking distance may be longer. It helps you keep steering control.
@@ -271,3 +271,21 @@ D) 3/4 of a second
 ANSWER: C
 WHY: Air takes about 4/10 of a second to reach the brakes, adding to your stopping distance. 3/4 of a second is a driver's reaction time.
 LEVEL: hard
+[C02-031] Chapter 2 | Guide p.25 | own (gap check)
+Q: In Canada, ABS is mandatory on which vehicles?
+A) All commercial vehicles built since 1990, including all trailers
+B) Trucks and buses over 4,560 kg built since April 2000, and air-braked trailers
+C) Only tractor-trailers over 28,000 kg built since 2005
+D) Trucks and buses over 5,500 kg built since 2010, but not any trailers
+ANSWER: B
+WHY: ABS is mandatory on trucks and buses over 4,560 kg manufactured since April 1, 2000, and on all commercial trailers equipped with air brakes.
+LEVEL: hard
+[C02-032] Chapter 2 | Guide p.24 | own (gap check)
+Q: On a long downgrade, your speed creeps above the safe speed you chose. What do you do?
+A) Pump the brakes lightly all the way down
+B) Shift up a gear so the engine isn't over-revving
+C) Brake hard enough to drop 10 to 15 km/h, then downshift
+D) Hold light, steady brake pressure until the bottom
+ANSWER: C
+WHY: Brake firmly to reduce speed by 10 to 15 km/h while the brakes are cold, then downshift to a lower main gear. Repeat if speed builds again. Keep the vehicle in gear.
+LEVEL: standard

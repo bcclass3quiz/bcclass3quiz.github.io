@@ -60,7 +60,7 @@ footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 0 30px}
 <footer>Unofficial practice quiz. Not produced or endorsed by ICBC. Always study the official guide.<br><span id="ver"></span></footer>
 <script>
 "use strict";
-const VERSION = "v0.9";
+const VERSION = "v1.0";
 const DATA = /*__DATA__*/null;
 // Built-in pictures (SVG), keyed by the IMG: name in the question file.
 const PICS = DATA.pics || {};
@@ -81,6 +81,16 @@ let run = null, phase = "";
 let stats = store.get("stats", {});            // per question: { r: times right, w: times wrong, last: 1 right / 0 wrong }
 let flags = new Set(store.get("flags", []));   // questions flagged to revisit
 let hist = store.get("hist", []);              // recent quiz scores, newest last
+// Renamed questions: copy saved history and flags from the old ID to the new one.
+// The old entries are kept, so an older version of the quiz still finds them.
+(function migrateRenamed() {
+  let changed = false;
+  for (const [oldId, newId] of Object.entries(DATA.renamed || {})) {
+    if (stats[oldId] && !stats[newId]) { stats[newId] = stats[oldId]; changed = true; }
+    if (flags.has(oldId) && !flags.has(newId)) { flags.add(newId); changed = true; }
+  }
+  if (changed) { store.set("stats", stats); store.set("flags", [...flags]); }
+})();
 const byId = {}; DATA.questions.forEach(q => byId[q.id] = q);
 const weakQs = () => DATA.questions.filter(q => stats[q.id] && stats[q.id].last === 0);
 const flaggedQs = () => DATA.questions.filter(q => flags.has(q.id));

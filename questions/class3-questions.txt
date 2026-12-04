@@ -2408,7 +2408,7 @@ D) 16 hours
 ANSWER: C
 WHY: 13 hours driving, no driving after 14 hours on duty, and no driving after 16 hours have passed in a work shift. (11 hours is the U.S. rule.)
 [C07-003] Chapter 7 | Guide p.134 | guide review Q5
-Q: How much off-duty time must a driver take each day?
+Q: In total, how much off-duty time must a driver take each day?
 A) At least 24 hours every 7 days only
 B) At least 12 hours
 C) At least 10 hours
@@ -2499,7 +2499,7 @@ WHY: Daily limits: at least 10 hours off, no more than 13 hours driving, no driv
 Q: The 10 daily off-duty hours include 8 consecutive hours. How may the other off-duty time be taken?
 A) Only in the sleeper berth
 B) In blocks of 30 minutes or more
-C) In one block of at least 2 hours
+C) Only in one block, directly before the 8 hours
 D) In blocks of 15 minutes or more
 ANSWER: B
 WHY: Off-duty time beyond the 8 consecutive hours may be taken in blocks of 30 minutes or more, and at least 2 hours must be outside the 8-hour block.

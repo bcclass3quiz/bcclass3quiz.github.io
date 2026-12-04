@@ -4,6 +4,12 @@
 
 **https://jverhaegh-debug.github.io/bc-class3-knowledge-test/** (works on any phone, no account needed)
 
+## Use it
+
+- **Offline:** download `docs/index.html` and open it in Safari, Chrome or Firefox. (Email and file-preview apps may show the page without running it; open it in the browser instead.)
+
+Pick chapters, pick how many questions, and go. At the end you can review and retry the ones you missed. With "New topics first" on, each quiz draws topics you haven't seen yet; once you've seen them all, the cycle starts over (the page remembers this in your browser).
+
 **Study notes:** [Quick cheat sheet](https://jverhaegh-debug.github.io/bc-class3-knowledge-test/cheat-sheet.html) for experienced drivers · [Study guide](https://jverhaegh-debug.github.io/bc-class3-knowledge-test/study-guide.html) for newcomers
 
 **More resources:** [official ICBC guide and forms, other practice tests, safety links](#other-study-resources)
@@ -58,13 +64,6 @@ These are resources we found useful while building this project. None of them ar
 - [Road Safety at Work: vehicle inspections](https://roadsafetyatwork.ca/resource/tool-kit/vehicle-inspections-and-maintenance): a pre-trip video and checklist (the checklist is for light vehicles).
 
 Know a good resource? Open an issue or a pull request.
-
-## Use it
-
-- **Online:** [jverhaegh-debug.github.io/bc-class3-knowledge-test](https://jverhaegh-debug.github.io/bc-class3-knowledge-test/)
-- **Offline:** download `docs/index.html` and open it in Safari, Chrome or Firefox. (Email and file-preview apps may show the page without running it; open it in the browser instead.)
-
-Pick chapters, pick how many questions, and go. At the end you can review and retry the ones you missed. With "New topics first" on, each quiz draws topics you haven't seen yet; once you've seen them all, the cycle starts over (the page remembers this in your browser).
 
 ## Repository layout
 

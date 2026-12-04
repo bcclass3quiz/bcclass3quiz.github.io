@@ -7,7 +7,7 @@ Practice quiz for the **BC Class 3 learner's knowledge test**, built from ICBC's
 ```
 pip install markdown playwright && python3 -m playwright install chromium   # once
 python3 tools/build.py        # checks questions, writes docs/index.html, study-guide.html, cheat-sheet.html
-python3 tools/test_quiz.py    # 37 browser tests of the built page; all must pass
+python3 tools/test_quiz.py    # 40 browser tests of the built page; all must pass
 python3 tools/test_quiz.py report_by_email -v   # one test, full error
 ```
 
@@ -47,7 +47,7 @@ CSS uses variables (`--acc`, `--ink`, `--card`, `--line`, `--mute`, `--ok`, `--b
 - **Accuracy first.** Every question and answer must match the guide (`drive_commercial_veh_full.pdf`, kept in the Claude project, not the repo). Write in our own words; never copy guide text or other practice tests.
 - **Propose before changing.** Tell the owner (Jan) the finding and the planned change, and wait for approval. Merge only when he says so.
 - **Question IDs are saved progress.** Never reuse an ID; a rename needs an entry in `tools/renamed.json`. Questions sharing a number (`C05-012`, `C05-012b`) are one topic group.
-- **Mock test:** no review aids (topic, report, study guide links) while it runs.
+- **Mock test:** no review aids (topic, study guide links, right/wrong) while it runs. The small red "Report a problem" link is allowed, but its popup and email must not reveal the topic or the answer.
 - **Versions:** raise `VERSION` in the template for every app change, in the `1.1.x` range. Docs-only changes don't need a new version.
 - **Releases:** one squash commit per release on `main`, titled `v1.1.x: ... (#PR)`. Open PRs with `gh api repos/jverhaegh-debug/bc-class3-knowledge-test/pulls` (`gh pr create` doesn't work in Claude sessions).
 - Reports arrive by email (to `MAIL`) or as GitHub issues; the quiz has no GitHub sending.

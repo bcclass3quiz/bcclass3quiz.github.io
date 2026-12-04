@@ -31,6 +31,14 @@ input[type=checkbox]{width:20px;height:20px}
 .big{font-size:2.2rem;font-weight:700}
 .links{display:flex;gap:8px}.links button,.links .btn{flex:1}
 .btn{display:block;text-align:center;text-decoration:none;color:var(--acc);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.95rem}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.flag{padding:5px 10px;font-size:.85rem}.flag.on{border-color:var(--acc);color:var(--acc);font-weight:600}
+.prow{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line)}
+.prow:last-child{border-bottom:0}
+.spark{display:flex;gap:3px;justify-content:flex-start;align-items:flex-end;height:48px;margin:8px 0 4px}
+.spark span{flex:1;max-width:28px;background:var(--acc);border-radius:2px 2px 0 0;opacity:.85}
+.keys{margin:10px 0 0;text-align:center}
+.stack{display:flex;flex-direction:column;gap:8px;margin-top:10px}
 footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 0 30px}
 </style>
 </head>
@@ -39,7 +47,7 @@ footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 0 30px}
 <footer>Unofficial practice quiz. Not produced or endorsed by ICBC. Always study the official guide.<br><span id="ver"></span></footer>
 <script>
 "use strict";
-const VERSION = "v1.3";
+const VERSION = "v1.4";
 const DATA = /*__DATA__*/null;
 // Built-in pictures (SVG), keyed by the IMG: name in the question file.
 const PICS = DATA.pics || {};
@@ -56,15 +64,67 @@ const chKeys = Object.keys(DATA.chapters);
 let settings = Object.assign({ chapters: chKeys.slice(), count: 25, oneVariant: true, fresh: true }, store.get("settings", {}));
 if (!store.get("abOn", false)) { if (!settings.chapters.includes("8-9")) settings.chapters.push("8-9"); store.set("abOn", true); }
 let seen = new Set(store.get("seen", []));   // topic groups already asked in earlier quizzes
-let run = null;
+let run = null, phase = "";
+let stats = store.get("stats", {});            // per question: { r: times right, w: times wrong, last: 1 right / 0 wrong }
+let flags = new Set(store.get("flags", []));   // questions flagged to revisit
+let hist = store.get("hist", []);              // recent quiz scores, newest last
+const byId = {}; DATA.questions.forEach(q => byId[q.id] = q);
+const weakQs = () => DATA.questions.filter(q => stats[q.id] && stats[q.id].last === 0);
+const flaggedQs = () => DATA.questions.filter(q => flags.has(q.id));
+const finePointer = window.matchMedia && matchMedia("(hover:hover) and (pointer:fine)").matches;
+
+// ---- saved quiz in progress (resume)
+function persist(i) {
+  store.set("run", { ids: run.list.map(q => q.id), i: i === undefined ? run.i : i, right: run.right,
+                     missed: run.missed.map(m => ({ id: m.q.id, picked: m.picked })) });
+}
+function savedRun() {
+  const s = store.get("run", null);
+  if (!s || !Array.isArray(s.ids) || !s.ids.length) return null;
+  const list = s.ids.map(id => byId[id]);
+  const missed = (s.missed || []).map(m => ({ q: byId[m.id], picked: m.picked }));
+  if (list.some(q => !q) || missed.some(m => !m.q) || !(s.i >= 0 && s.i < list.length)) return null;
+  return { list, i: s.i, right: s.right | 0, missed, total: list.length };
+}
+function recordRun() {
+  if (run.recorded) return; run.recorded = true;
+  store.set("run", null);
+  const done = run.right + run.missed.length; if (!done) return;
+  hist.push({ t: Date.now(), p: Math.round(run.right / done * 100), r: run.right, d: done });
+  hist = hist.slice(-20); store.set("hist", hist);
+}
 
 function start() {
+  phase = "";
   const qs = DATA.questions;
   const counts = {}; qs.forEach(q => counts[q.ch] = (counts[q.ch] || 0) + 1);
+  const saved = savedRun();
+  const wk = weakQs(), fl = flaggedQs();
+  const hasProgress = qs.some(q => stats[q.id]) || hist.length || fl.length;
+  const chRows = chKeys.map(c => {
+    const a = qs.filter(q => q.ch === c && stats[q.id]); if (!a.length) return "";
+    const good = a.filter(q => stats[q.id].last === 1).length;
+    return `<div class="prow"><span>${c === "8-9" ? "Ch 8–9" : "Ch " + c}: ${esc(DATA.chapters[c])}</span><span><b>${Math.round(good / a.length * 100)}%</b> <span class="mute">of ${a.length} tried</span></span></div>`;
+  }).join("");
+  const avg = hist.length ? Math.round(hist.reduce((t, h) => t + h.p, 0) / hist.length) : 0;
   app.innerHTML = `
   <div class="card"><h1>BC Class 3 Knowledge Test Practice</h1>
    <div class="mute">Multiple-choice practice written from ICBC's <i>Driving Commercial Vehicles</i> guide. Every answer shows the guide page to read.</div>
    <div class="links" style="margin-top:12px"><a class="btn" href="cheat-sheet.html">Quick cheat sheet</a><a class="btn" href="study-guide.html">Study guide</a></div></div>
+  ${saved ? `<div class="card"><h2>Quiz in progress</h2>
+   <div class="mute">You stopped at question ${saved.right + saved.missed.length + 1} of ${saved.total} (${saved.right} right so far).</div>
+   <div class="links" style="margin-top:10px"><button class="primary" id="resume">Resume quiz</button><button id="discard">Discard</button></div></div>` : ""}
+  ${hasProgress ? `<div class="card"><h2>Your progress</h2>
+   <div class="stack">
+    ${wk.length ? `<button id="pweak">Practise weak spots (${wk.length}${wk.length > 25 ? ", 25 at a time" : ""})</button>` : `<div class="mute">No weak spots right now.</div>`}
+    ${fl.length ? `<button id="pflag">Practise flagged questions (${fl.length})</button>` : ""}
+   </div>
+   ${chRows ? `<h2 style="margin-top:16px">By chapter</h2><div class="mute" style="margin-bottom:4px">Share of questions you got right the last time you saw them</div>${chRows}` : ""}
+   ${hist.length ? `<h2 style="margin-top:16px">Recent quizzes</h2>
+    <div class="spark">${hist.map(h => `<span title="${h.p}% · ${h.r} of ${h.d} · ${new Date(h.t).toLocaleDateString()}" style="height:${Math.max(h.p, 4)}%"></span>`).join("")}</div>
+    <div class="mute">Average ${avg}% over the last ${hist.length} quiz${hist.length > 1 ? "zes" : ""} · latest ${hist[hist.length - 1].p}%</div>` : ""}
+   <div class="mute" style="margin-top:12px">Saved only in this browser. Nothing is sent anywhere.</div>
+   <div class="links" style="margin-top:8px"><button id="clear">Clear my data</button></div></div>` : ""}
   <div class="card"><h2>Chapters</h2>
    ${chKeys.map(c => `<label class="row"><input type="checkbox" value="${c}" ${settings.chapters.includes(c) ? "checked" : ""}>
      <span>${c === "8-9" ? "Ch 8–9" : "Ch " + c}: ${esc(DATA.chapters[c])}</span><span class="n mute">${counts[c] || 0}</span></label>`).join("")}
@@ -75,14 +135,27 @@ function start() {
    <label class="row"><input type="checkbox" id="fresh" ${settings.fresh ? "checked" : ""}><span>New topics first<br><span class="mute">Topics you haven't had come up before repeats. Seen so far: <span id="seenn"></span></span></span></label>
    <div class="links" style="margin-top:8px"><button id="reset">Start the cycle over</button></div></div>
   <button class="primary" id="go">Start</button>`;
+  const boxes = () => [...app.querySelectorAll('input[type=checkbox][value]')];
   const groupsIn = () => new Set(DATA.questions.filter(q => boxes().filter(b => b.checked).map(b => b.value).includes(q.ch)).map(q => q.group));
   const showSeen = () => { const g = groupsIn(); $("#seenn").textContent = [...g].filter(x => seen.has(x)).length + " of " + g.size + " topics"; };
   $("#reset").onclick = () => { seen = new Set(); store.set("seen", []); showSeen(); };
-  app.querySelectorAll('input[type=checkbox][value]').forEach(b => b.addEventListener("change", () => showSeen()));
-  const boxes = () => [...app.querySelectorAll('input[type=checkbox][value]')];
+  boxes().forEach(b => b.addEventListener("change", () => showSeen()));
   $("#all").onclick = () => { boxes().forEach(b => b.checked = true); showSeen(); };
   $("#none").onclick = () => { boxes().forEach(b => b.checked = false); showSeen(); };
   showSeen();
+  if (saved) {
+    $("#resume").onclick = () => { run = Object.assign(saved, { recorded: false }); ask(); window.scrollTo(0, 0); };
+    $("#discard").onclick = () => { store.set("run", null); start(); };
+  }
+  if ($("#pweak")) $("#pweak").onclick = () => begin(shuffle(wk).slice(0, 25));
+  if ($("#pflag")) $("#pflag").onclick = () => begin(shuffle(fl));
+  if ($("#clear")) $("#clear").onclick = () => {
+    const b = $("#clear");
+    if (!b.dataset.sure) { b.dataset.sure = "1"; b.textContent = "Tap again to erase scores, flags and progress"; return; }
+    stats = {}; flags = new Set(); hist = []; seen = new Set();
+    ["stats", "flags", "hist", "seen", "run"].forEach(k => store.set(k, k === "run" ? null : (k === "stats" ? {} : [])));
+    start();
+  };
   app.querySelectorAll(".seg button").forEach(b => b.onclick = () => {
     app.querySelectorAll(".seg button").forEach(x => x.classList.remove("on")); b.classList.add("on"); });
   $("#go").onclick = () => {
@@ -110,56 +183,109 @@ function alertBox(msg) {
   el.innerHTML = `<b>${esc(msg)}</b>`; window.scrollTo(0, 0);
 }
 
-function begin(list) { run = { list, i: 0, right: 0, missed: [] }; ask(); }
+function begin(list) { run = { list: list.slice(), i: 0, right: 0, missed: [], total: list.length, recorded: false }; persist(); ask(); window.scrollTo(0, 0); }
 function markSeen(q) { seen.add(q.group); store.set("seen", [...seen]); }
 
 function ask() {
-  const q = run.list[run.i], n = run.list.length;
+  phase = "ask";
+  const q = run.list[run.i], n = run.total, done = run.right + run.missed.length;
   const order = shuffle([0, 1, 2, 3]);
   app.innerHTML = `
-  <div class="mute">Question ${run.i + 1} of ${n} · ${run.right} right</div>
-  <div class="bar"><div style="width:${run.i / n * 100}%"></div></div>
-  <div class="card"><div class="mute">Chapter ${q.ch} · ${esc(DATA.chapters[q.ch])}</div>
+  <div class="mute">Question ${done + 1} of ${n} · ${run.right} right</div>
+  <div class="bar"><div style="width:${done / n * 100}%"></div></div>
+  <div class="card"><div class="top"><span class="mute">Chapter ${q.ch} · ${esc(DATA.chapters[q.ch])}</span>
+    <button class="flag ${flags.has(q.id) ? "on" : ""}" id="flag">${flags.has(q.id) ? "⚑ Flagged" : "⚑ Flag"}</button></div>
    ${q.img && PICS[q.img] ? `<div class="pic">${PICS[q.img]}</div>` : ""}
    <h2>${esc(q.q)}</h2>
    ${order.map((o, k) => `<button class="opt" data-o="${o}">${"ABCD"[k]})&nbsp; ${esc(q.opts[o])}</button>`).join("")}
    <div id="fb"></div></div>
-  <div class="links"><button id="quit">Quit</button></div>`;
+  <div class="links">${run.list.length - run.i > 1 ? `<button id="skip">Skip for now</button>` : ""}<button id="quit">Quit</button></div>
+  ${finePointer ? `<div class="mute keys">Keys: A–D answer · Enter next · F flag · S skip</div>` : ""}`;
   $("#quit").onclick = finish;
+  $("#flag").onclick = toggleFlag;
+  if ($("#skip")) $("#skip").onclick = skip;
   app.querySelectorAll(".opt").forEach(b => b.onclick = () => answer(q, +b.dataset.o));
 }
 
+function toggleFlag() {
+  const q = run.list[run.i], b = $("#flag"); if (!b) return;
+  if (flags.has(q.id)) flags.delete(q.id); else flags.add(q.id);
+  store.set("flags", [...flags]);
+  b.classList.toggle("on", flags.has(q.id)); b.textContent = flags.has(q.id) ? "⚑ Flagged" : "⚑ Flag";
+}
+
+function skip() {
+  if (phase !== "ask" || run.list.length - run.i < 2) return;
+  run.list.push(run.list.splice(run.i, 1)[0]);
+  persist(); ask(); window.scrollTo(0, 0);
+}
+
 function answer(q, picked) {
+  if (phase !== "ask") return;
+  phase = "fb";
   const ok = picked === q.ans;
   markSeen(q);
+  const st = stats[q.id] || { r: 0, w: 0, last: 1 };
+  if (ok) st.r++; else st.w++; st.last = ok ? 1 : 0; stats[q.id] = st; store.set("stats", stats);
   if (ok) run.right++; else run.missed.push({ q, picked });
+  const last = run.i === run.list.length - 1;
+  if (last) recordRun(); else persist(run.i + 1);
   app.querySelectorAll(".opt").forEach(b => {
     b.disabled = true; const o = +b.dataset.o;
     if (o === q.ans) b.classList.add("ok"); else if (o === picked) b.classList.add("bad"); });
-  const last = run.i === run.list.length - 1;
+  if ($("#skip")) $("#skip").remove();
   $("#fb").innerHTML = `<div class="why"><span class="verdict ${ok ? "ok" : "bad"}">${ok ? "Correct." : "Not quite."}</span> ${esc(q.why)}
     <div class="mute" style="margin-top:6px">Guide page ${q.page} · ${esc(q.id)}</div></div>
     <button class="primary" id="next" style="margin-top:12px">${last ? "See results" : "Next"}</button>`;
-  $("#next").onclick = () => { if (last) finish(); else { run.i++; ask(); window.scrollTo(0, 0); } };
+  $("#next").onclick = next;
   $("#next").scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
 
+function next() {
+  if (phase !== "fb") return;
+  if (run.i === run.list.length - 1) finish(); else { run.i++; ask(); window.scrollTo(0, 0); }
+}
+
 function finish() {
-  const done = run.right + run.missed.length;
+  phase = "";
+  recordRun();
+  const done = run.right + run.missed.length, skipped = run.total - done;
   const pct = done ? Math.round(run.right / done * 100) : 0;
+  const flaggedHere = run.list.filter(q => flags.has(q.id));
   app.innerHTML = `
   <div class="card" style="text-align:center"><div class="big">${pct}%</div>
-   <div>${run.right} of ${done} right</div></div>
+   <div>${run.right} of ${done} right</div>
+   ${skipped ? `<div class="mute">${skipped} not answered (not counted)</div>` : ""}</div>
   ${run.missed.length ? `<div class="card"><h2>Review what you missed</h2>
    ${run.missed.map(m => `<div class="miss"><b>${esc(m.q.q)}</b><br>
      <span class="verdict bad">You said:</span> ${esc(m.q.opts[m.picked])}<br>
      <span class="verdict ok">Answer:</span> ${esc(m.q.opts[m.q.ans])}<br>
      <span class="mute">${esc(m.q.why)} (Guide p.${m.q.page})</span></div>`).join("")}</div>` : ""}
-  <div class="links">${run.missed.length ? `<button id="retry">Retry missed</button>` : ""}<button id="home">New quiz</button></div>`;
+  ${flaggedHere.length ? `<div class="card"><h2>Flagged in this quiz</h2>
+   ${flaggedHere.map(q => `<div class="miss"><b>${esc(q.q)}</b><br>
+     <span class="verdict ok">Answer:</span> ${esc(q.opts[q.ans])}<br>
+     <span class="mute">${esc(q.why)} (Guide p.${q.page})</span></div>`).join("")}</div>` : ""}
+  <div class="links">${run.missed.length ? `<button id="retry">Retry missed</button>` : ""}${flags.size ? `<button id="pflag">Practise flagged (${flags.size})</button>` : ""}<button id="home">New quiz</button></div>`;
   if ($("#retry")) $("#retry").onclick = () => begin(shuffle(run.missed.map(m => m.q)));
+  if ($("#pflag")) $("#pflag").onclick = () => begin(shuffle(flaggedQs()));
   $("#home").onclick = start;
   window.scrollTo(0, 0);
 }
+
+// keyboard: A-D or 1-4 answer, Enter/Space next, F flag, S skip
+document.addEventListener("keydown", e => {
+  if (e.ctrlKey || e.metaKey || e.altKey || !run) return;
+  const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+  if (phase === "ask") {
+    let i = k.length === 1 ? "abcd".indexOf(k) : -1; if (i < 0 && k.length === 1) i = "1234".indexOf(k);
+    if (i >= 0) { const b = app.querySelectorAll(".opt")[i]; if (b) { e.preventDefault(); b.click(); } }
+    else if (k === "f") toggleFlag();
+    else if (k === "s") skip();
+  } else if (phase === "fb") {
+    if (k === "Enter" || k === " ") { e.preventDefault(); next(); }
+    else if (k === "f") toggleFlag();
+  }
+});
 
 start();
 </script>

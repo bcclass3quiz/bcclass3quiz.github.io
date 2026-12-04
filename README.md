@@ -14,6 +14,7 @@ Free, open-source practice quiz for the **British Columbia Class 3 learner's kno
 - Every answer explains why, and gives the guide page to read
 - Signs, traffic lights, lane signals and road lines shown as pictures
 - No near-duplicates in one quiz, and topics you haven't had yet come up first, so repeated quizzes work through the whole bank
+- Weak-spot practice, flag or skip a question, keyboard shortcuts (A–D, Enter), score history and resume where you left off. All saved only in your browser
 - One small HTML file: works on a phone, works offline, no account, no tracking
 
 ## About this project and its quality

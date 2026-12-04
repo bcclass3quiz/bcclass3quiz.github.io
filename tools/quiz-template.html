@@ -93,6 +93,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--acc);flex:none}
 #rep{position:fixed;inset:0;background:rgba(10,14,20,.62);display:flex;align-items:flex-end;justify-content:center;overflow:auto;z-index:20}
 .repcard{background:var(--card);border:2px solid var(--ink);border-bottom:0;border-radius:20px 20px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.35);padding:10px 18px 22px;max-width:560px;width:100%;max-height:100%;overflow:auto}
 @media (min-width:600px){#rep{align-items:center;padding:20px}.repcard{border-bottom:2px solid var(--ink);border-radius:20px}}
+#ftype{display:grid;grid-template-columns:1fr 1fr;gap:8px}#ftype button{min-width:0}
 .handle{width:44px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 10px}
 .rephead{display:flex;align-items:center;gap:8px}.rephead h2{flex:1;margin:0;font-size:1.15rem}
 .repcard label{display:block;margin:14px 0 6px;font-weight:600;font-size:.92rem}
@@ -111,6 +112,7 @@ footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 16px 24p
 <header class="appbar"><div class="in">
  <div class="logo" aria-hidden="true">C3</div>
  <div class="t"><b>Class 3 Practice</b><span id="ver"></span></div>
+ <button class="icon" id="fbbtn" aria-label="Send feedback: bug, suggestion or question" title="Send feedback"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></button>
  <a class="icon" id="guidebtn" href="study-guide.html" aria-label="Study guide" title="Study guide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg></a>
 </div></header>
 <main id="app"></main>
@@ -123,14 +125,14 @@ footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 16px 24p
 </div></nav>
 <script>
 "use strict";
-const VERSION = "v1.1.1";
+const VERSION = "v1.1.2";
 const DATA = /*__DATA__*/null;
 // Built-in pictures (SVG), keyed by the IMG: name in the question file.
 const PICS = DATA.pics || {};
 
 const $ = s => document.querySelector(s);
 const app = $("#app");
-$("#ver").textContent = "Knowledge test · " + VERSION + " · " + DATA.questions.length + " questions";
+$("#ver").textContent = VERSION + " · " + DATA.questions.length + " questions";
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const store = { get(k, d) { try { const v = localStorage.getItem("c3q." + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
@@ -209,6 +211,61 @@ function openReport(q) {
   el.addEventListener("click", e => { if (e.target === el) close(); });
   $("#rcopy").onclick = async () => { const b = $("#rcopy"); try { await navigator.clipboard.writeText(text()); b.textContent = "Copied"; } catch (e) { $("#rwhat").select(); b.textContent = "Select and copy the text"; } };
   $("#rwhat").focus();
+}
+// General feedback (bugs, suggestions, questions), not tied to one question.
+const FB_TYPES = { "Bug": { label: "bug", what: "What happened?", ph: "What did you do, and what went wrong?" },
+                   "Suggestion": { label: "enhancement", what: "What's your idea?", ph: "What would make the quiz or study pages better?" },
+                   "Question": { label: "question", what: "What's your question?", ph: "Ask anything about the quiz or the project" },
+                   "Something else": { label: "", what: "What would you like to tell us?", ph: "" } };
+function browserName() {
+  const u = navigator.userAgent, os = /Android/.test(u) ? "Android" : /iPhone|iPad/.test(u) ? "iOS" : /Mac OS/.test(u) ? "macOS" : /Windows/.test(u) ? "Windows" : /Linux/.test(u) ? "Linux" : "other";
+  const br = /Edg\//.test(u) ? "Edge" : /Firefox\//.test(u) ? "Firefox" : /Chrome\//.test(u) ? "Chrome" : /Safari\//.test(u) ? "Safari" : "browser";
+  return br + " on " + os;
+}
+function openFeedback(from) {
+  if ($("#rep")) return;
+  const where = from || (phase ? "a quiz" : tab + " screen");
+  const info = `Quiz ${VERSION} · ${browserName()} · ${innerWidth}×${innerHeight}${matchMedia("(prefers-color-scheme:dark)").matches ? " · dark mode" : ""} · from the ${where}`;
+  const el = document.createElement("div"); el.id = "rep";
+  el.innerHTML = `<div class="repcard" role="dialog" aria-modal="true" aria-labelledby="fh">
+   <div class="handle" aria-hidden="true"></div>
+   <div class="rephead"><h2 id="fh">Send feedback</h2><button class="icon" id="rclose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+   <div class="mute" style="margin-top:4px">For a problem with one question, use the Report button on that question instead.</div>
+   <label id="ftl">What is it?</label>
+   <div class="seg" id="ftype" role="group" aria-labelledby="ftl">${Object.keys(FB_TYPES).map((t, i) => `<button type="button" data-t="${t}" class="${i ? "" : "on"}" aria-pressed="${!i}">${t}</button>`).join("")}</div>
+   <label for="fwhat" id="fwhatl"></label>
+   <textarea id="fwhat" rows="4"></textarea>
+   <div id="fstepsw"><label for="fsteps">Steps to make it happen again <span class="mute" style="font-weight:400">(optional)</span></label>
+   <textarea id="fsteps" rows="3" placeholder="1. Open the quiz&#10;2. Tap …&#10;3. …"></textarea></div>
+   <div class="qline" style="margin-top:14px"><span class="eyebrow">Added for you</span><br>${esc(info)}</div>
+   <a class="go" id="rsend" target="_blank" rel="noopener">Send on GitHub</a>
+   <div class="mute" style="margin-top:6px;text-align:center;font-size:.82rem">Opens GitHub with your feedback filled in. You press the green "Submit new issue" button there. Posts are public, so leave out personal details.</div>
+   <div class="links" style="margin-top:12px"><a class="btn plain" id="rmail" href="#">Send by email</a><button class="btn plain" id="rcopy">Copy the text</button></div></div>`;
+  document.body.appendChild(el);
+  let type = "Bug";
+  const text = () => `Type: ${type}\n\n${FB_TYPES[type].what}\n${$("#fwhat").value.trim() || "(not filled in)"}\n` +
+    (type === "Bug" ? `\nSteps to make it happen again:\n${$("#fsteps").value.trim() || "(none)"}\n` : "") + `\n${info}`;
+  const title = () => `[${type}] ` + ($("#fwhat").value.trim().split("\n")[0].slice(0, 60) || "");
+  const upd = () => {
+    const lab = FB_TYPES[type].label;
+    $("#rsend").href = `${REPO}/issues/new?${lab ? "labels=" + lab + "&" : ""}title=${encodeURIComponent(title())}&body=${encodeURIComponent(text())}`;
+    $("#rmail").href = `mailto:${MAIL}?subject=${encodeURIComponent("Quiz feedback: " + title())}&body=${encodeURIComponent(text())}`;
+  };
+  const setType = t => {
+    type = t;
+    el.querySelectorAll("#ftype button").forEach(b => { b.classList.toggle("on", b.dataset.t === t); b.setAttribute("aria-pressed", b.dataset.t === t); });
+    $("#fwhatl").textContent = FB_TYPES[t].what; $("#fwhat").placeholder = FB_TYPES[t].ph;
+    $("#fstepsw").style.display = t === "Bug" ? "" : "none"; upd();
+  };
+  el.querySelectorAll("#ftype button").forEach(b => b.onclick = () => setType(b.dataset.t));
+  ["input", "change"].forEach(ev => el.addEventListener(ev, upd)); setType("Bug");
+  const close = () => el.remove();
+  $("#rclose").onclick = close;
+  el.addEventListener("click", e => { if (e.target === el) close(); });
+  $("#rsend").addEventListener("click", () => setTimeout(() => { close(); toast("Your feedback opened on GitHub. Press the green Submit new issue button there to send it."); }, 150));
+  $("#rmail").addEventListener("click", () => setTimeout(() => { close(); toast("Your feedback opened in your email app. Press Send there to send it."); }, 150));
+  $("#rcopy").onclick = async () => { const b = $("#rcopy"); try { await navigator.clipboard.writeText(text()); b.textContent = "Copied"; } catch (e) { $("#fwhat").select(); b.textContent = "Select and copy the text"; } };
+  $("#fwhat").focus();
 }
 const weakQs = () => DATA.questions.filter(q => stats[q.id] && stats[q.id].last === 0);
 const flaggedQs = () => DATA.questions.filter(q => flags.has(q.id));
@@ -585,7 +642,14 @@ document.addEventListener("keydown", e => {
   }
 });
 
+$("#fbbtn").onclick = () => openFeedback();
 start();
+// Opened from a study page's "Report a bug or suggest something" link: index.html#feedback-<page>
+if (/^#feedback/.test(location.hash)) {
+  const from = { "#feedback-studyguide": "study guide", "#feedback-cheatsheet": "cheat sheet" }[location.hash];
+  history.replaceState(null, "", location.pathname + location.search);
+  openFeedback(from);
+}
 </script>
 </body>
 </html>

@@ -186,6 +186,7 @@ th{background:var(--acc-soft);font-weight:650}tr:last-child td{border-bottom:0}
 @keyframes pulse{0%{outline-color:transparent;outline-offset:16px}100%{outline-color:#e0a419;outline-offset:6px}}
 @media (prefers-reduced-motion:reduce){.sub:target{animation:none}}
 @media (prefers-color-scheme:dark){.sub:target::before{color:#ffe6a3;background:#5a4510}}
+.fbk{max-width:1180px;margin:-30px auto 0;padding:0 20px 40px;text-align:center;color:var(--mute);font-size:.92rem}
 .totop{display:inline-block;margin-top:10px;font-size:.85rem;color:var(--mute);text-decoration:none}
 @media (max-width:860px){.wrap{grid-template-columns:1fr}.toc{position:static;max-height:none}
  .hero h1{font-size:1.55rem}.intro,section.ch{padding:18px 18px;border-radius:12px}body{font-size:16px}}
@@ -237,7 +238,8 @@ def build_notes():
                 f'<div class="top"><div class="in"><b>BC Class 3 Knowledge Test</b>{nav}</div></div>'
                 f'<header class="hero"><div class="in"><h1>{sub or heading}</h1><p>{heading}. Chapter by chapter, with page references to ICBC&rsquo;s <i>Driving Commercial Vehicles</i> guide.</p></div></header>'
                 f'<div class="wrap"><nav class="toc"><h4>Chapters</h4><ul>{"".join(toc)}</ul></nav>'
-                f'<article><div class="intro">{fix(intro)}</div>{fix("".join(secs))}</article></div></body></html>')
+                f'<article><div class="intro">{fix(intro)}</div>{fix("".join(secs))}</article></div>'
+                f'<footer class="fbk">Found a bug, or have an idea or a question? <a href="index.html#feedback-{dest.split(".")[0].replace("-", "")}">Report a bug or suggest something</a></footer></body></html>')
         (OUT.parent / dest).write_text(html, encoding="utf-8")
         print(f"Built docs/{dest}")
 

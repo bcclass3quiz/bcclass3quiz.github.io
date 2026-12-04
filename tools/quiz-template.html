@@ -19,7 +19,7 @@ a{color:var(--acc)}
 .icon{width:44px;height:44px;flex:none;display:flex;align-items:center;justify-content:center;border:1px solid var(--line2);border-radius:10px;background:var(--card);color:var(--ink);padding:0}
 .icon svg{width:20px;height:20px}.icon.on{border-color:var(--acc);color:var(--acc);background:var(--accsoft)}
 #tabs{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--card);border-top:1px solid var(--line2);padding:6px 4px calc(10px + env(safe-area-inset-bottom))}
-#tabs .in{max-width:680px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr)}
+#tabs .in{max-width:680px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr)}
 #tabs button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;color:var(--mute);font-size:.72rem;font-weight:600;border-radius:10px}
 #tabs button svg{width:22px;height:22px}#tabs button.on{color:var(--acc);font-weight:700}
 body.inquiz #tabs,body.inquiz .appbar{display:none}
@@ -75,6 +75,9 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--acc);flex:none}
 .resume button{background:var(--onacc);color:var(--acc);border:0;font-weight:700;flex:none}
 .quick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
 .quick button{text-align:left;border-radius:14px;padding:12px 10px}.quick b{display:block;font-size:1.3rem}.quick span{font-size:.82rem;color:var(--mute)}
+.studyrow{display:flex;gap:10px;margin-bottom:12px}.studyrow .study{margin:0;flex:1}
+.gear{flex:none;width:60px;border-radius:14px;background:var(--line2);border:1px solid var(--line);color:var(--mute);display:flex;align-items:center;justify-content:center;padding:0}
+@media (hover:hover){.gear:hover{color:var(--ink)}}
 .study{display:flex;align-items:center;gap:12px;text-align:left;border-radius:14px;padding:14px 16px;margin-bottom:12px}.study b{display:block;font-size:1.05rem}.study span span{display:block;font-size:.85rem;font-weight:500;opacity:.9;margin-top:2px}
 .qtile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 10px}.qtile b{display:block;font-size:1.3rem}.qtile small{font-size:.8rem;color:var(--mute);font-weight:500}.qtile span{font-size:.82rem;color:var(--mute)}.qtile .bar{margin-top:6px;height:5px}
 .lockcard{display:flex;align-items:center;gap:12px;background:var(--bg);border:2px dashed var(--field);color:var(--mute)}.lockcard div div:first-child{color:var(--ink)}
@@ -93,18 +96,20 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--acc);flex:none}
 .tl{display:inline-block;margin-top:8px;font-size:.92rem;color:var(--acc)}
 .rb{padding:5px 10px;font-size:.85rem}
 .sect{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line2)}
-#rep{position:fixed;inset:0;background:rgba(10,14,20,.62);display:flex;align-items:flex-end;justify-content:center;overflow:auto;z-index:20}
+#rep{position:fixed;inset:0;background:rgba(10,14,20,.62);display:flex;align-items:flex-end;justify-content:center;overflow:auto;z-index:20;padding-top:56px}
 .repcard{background:var(--card);border:2px solid var(--ink);border-bottom:0;border-radius:20px 20px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.35);padding:10px 18px 22px;max-width:560px;width:100%;max-height:100%;overflow:auto}
 @media (min-width:600px){#rep{align-items:center;padding:20px}.repcard{border-bottom:2px solid var(--ink);border-radius:20px}}
 #ftype{display:grid;grid-template-columns:1fr 1fr;gap:8px}#ftype button{min-width:0}
 .handle{width:44px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 10px}
 .rephead{display:flex;align-items:center;gap:8px}.rephead h2{flex:1;margin:0;font-size:1.15rem}
 .repcard label{display:block;margin:14px 0 6px;font-weight:600;font-size:.92rem}
+.repcard label.row{display:flex;margin:0;padding:6px 0;font-weight:400;font-size:.95rem}.repcard label.row input{width:20px;height:20px;flex:none}
 .repcard select,.repcard textarea{width:100%;font:inherit;padding:10px;border:1.5px solid var(--field);border-radius:10px;background:var(--card);color:var(--ink)}
 .repcard select{min-height:46px}
 .repcard .go{display:flex;align-items:center;justify-content:center;text-decoration:none;background:var(--acc);color:var(--onacc);font-weight:700;border-radius:12px;min-height:50px;margin-top:16px}
 .repcard details{margin:12px 0 4px;border:1px solid var(--line);border-radius:10px;padding:8px 12px}
 .repcard summary{cursor:pointer;font-weight:600}.repcard ol{padding-left:1.2em;margin:8px 0}.repcard li{margin:6px 0}
+.copybox{width:100%;margin-top:10px;font:inherit;font-size:.85rem;padding:10px;border:1.5px solid var(--field);border-radius:10px;background:var(--bg);color:var(--ink)}
 .qline{margin:10px 0 0;padding:10px 12px;background:var(--bg);border:1px solid var(--line2);border-radius:10px;font-size:.92rem}
 #toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);width:max-content;max-width:min(520px,calc(100% - 28px));background:var(--ink);color:var(--card);padding:12px 16px;border-radius:12px;font-size:.95rem;z-index:30;box-shadow:0 4px 18px rgba(0,0,0,.25)}
 body.inquiz #toast{bottom:18px}
@@ -122,13 +127,12 @@ footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 16px 24p
 <footer>Unofficial practice quiz. Not produced or endorsed by ICBC. Always study the official guide.</footer>
 <nav id="tabs" aria-label="Menu"><div class="in">
  <button data-tab="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"/></svg>Home</button>
- <button data-tab="practice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg>Practice</button>
  <button data-tab="mock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>Mock test</button>
  <button data-tab="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Progress</button>
 </div></nav>
 <script>
 "use strict";
-const VERSION = "v1.1.3";
+const VERSION = "v1.1.4";
 const DATA = /*__DATA__*/null;
 // Built-in pictures (SVG), keyed by the IMG: name in the question file.
 const PICS = DATA.pics || {};
@@ -142,9 +146,16 @@ const store = { get(k, d) { try { const v = localStorage.getItem("c3q." + k); re
                 set(k, v) { try { localStorage.setItem("c3q." + k, JSON.stringify(v)); } catch (e) {} } };
 
 const chKeys = Object.keys(DATA.chapters);
-let settings = Object.assign({ chapters: chKeys.slice(), count: 25, oneVariant: true, fresh: true }, store.get("settings", {}));
+// Study session settings: which chapters, and how many questions per session.
+const COUNTS = [10, 25, 50, 100];
+function loadSettings() {
+  const s = store.get("settings", {}) || {};
+  let chapters = Array.isArray(s.chapters) ? s.chapters.filter(c => chKeys.includes(c)) : chKeys.slice();
+  if (!chapters.length) chapters = chKeys.slice();
+  return { chapters, count: COUNTS.includes(s.count) ? s.count : 25 };
+}
+let settings = loadSettings();
 if (!store.get("abOn", false)) { if (!settings.chapters.includes("8-9")) settings.chapters.push("8-9"); store.set("abOn", true); }
-let seen = new Set(store.get("seen", []));   // topic groups already asked in earlier quizzes
 let run = null, phase = "";
 let stats = store.get("stats", {});            // per question: { r: times right, w: times wrong, last: 1 right / 0 wrong }
 let flags = new Set(store.get("flags", []));   // questions flagged to revisit
@@ -161,15 +172,23 @@ let hist = store.get("hist", []);              // recent quiz scores, newest las
 })();
 const byId = {}; DATA.questions.forEach(q => byId[q.id] = q);
 const SITE = "https://jverhaegh-debug.github.io/bc-class3-knowledge-test/";
-const REPO = "https://github.com/jverhaegh-debug/bc-class3-knowledge-test";
 // Links into the study guide page; a downloaded copy of this file has no guide next to it, so it uses the website.
 const guideUrl = tid => (/^https?:$/.test(location.protocol) ? "" : SITE) + "study-guide.html#" + tid;
 const guideLink = q => `<a class="tl" href="${guideUrl(q.tid)}" target="_blank" rel="noopener">Read about "${esc(q.topic)}" in the study guide ↗</a>`;
-const MAIL = "jverhaegh+debug@gmail.com";   // email reports: the fallback for people without GitHub
+const MAIL = "jverhaegh+debug@gmail.com";   // where reports and feedback are emailed
 function toast(msg) {
   const old = $("#toast"); if (old) old.remove();
   const t = document.createElement("div"); t.id = "toast"; t.setAttribute("role", "status"); t.textContent = msg;
   document.body.appendChild(t); setTimeout(() => t.remove(), 6000);
+}
+// Copy a report to the clipboard; if the browser won't allow it, show the whole text selected so it can be copied by hand.
+async function copyReport(text, btn) {
+  try { await navigator.clipboard.writeText(text); btn.textContent = "Copied"; }
+  catch (e) {
+    let ta = btn.parentNode.parentNode.querySelector("textarea.copybox");
+    if (!ta) { ta = document.createElement("textarea"); ta.className = "copybox"; ta.readOnly = true; ta.rows = 8; ta.setAttribute("aria-label", "Report text to copy"); btn.parentNode.after(ta); }
+    ta.value = text; ta.focus(); ta.select(); btn.textContent = "Select all and copy the text below";
+  }
 }
 const PROBLEMS = ["The answer looks wrong", "The question is unclear or vague", "Two answers could be right", "Wrong guide page", "A picture is wrong or missing", "Something else"];
 function openReport(q) {
@@ -186,15 +205,9 @@ function openReport(q) {
    <textarea id="rwhat" rows="3" placeholder="Tell us what you noticed"></textarea>
    <label for="rfix">Suggested fix <span class="mute" style="font-weight:400">(optional)</span></label>
    <textarea id="rfix" rows="2" placeholder="How should it read, or what should the answer be? Which guide page says so?"></textarea>
-   <a class="go" id="rsend" target="_blank" rel="noopener">Send on GitHub</a>
-   <div class="mute" style="margin-top:6px;text-align:center;font-size:.82rem">Opens GitHub with your report filled in. You press the green "Submit new issue" button there. Reports are public, so leave out personal details.</div>
-   <div class="links" style="margin-top:12px"><a class="btn plain" id="rmail" href="#">Send by email</a><button class="btn plain" id="rcopy">Copy the text</button></div>
-   <details><summary>I don't have a GitHub account</summary>
-    <ol><li>Tap <a href="https://github.com/signup" target="_blank" rel="noopener"><b>Create a free GitHub account</b></a>. It opens in a new tab.</li>
-     <li>Enter your email, choose a password and a username, and follow the steps. GitHub emails you a code to confirm. It takes about 2 minutes.</li>
-     <li>Come back to this page and tap <b>Send on GitHub</b> again. Sign in if it asks.</li>
-     <li>Your report is already filled in. Scroll down and press the green <b>Submit new issue</b> button.</li></ol>
-    <div class="mute">Rather not make an account? Use <b>Send by email</b> instead. It opens your email app with the report filled in.</div></details></div>`;
+   <a class="go" id="rmail" href="#">Send by email</a>
+   <div class="mute" style="margin-top:6px;text-align:center;font-size:.82rem">Opens your email app with everything filled in. Press Send there. No email app? Use Copy the text and email it to <b>${MAIL}</b>.</div>
+   <div class="links" style="margin-top:12px"><button class="btn plain" id="rcopy">Copy the text</button></div></div>`;
   document.body.appendChild(el);
   const text = () => {
     const opts = q.opts.map((o, i) => `${"ABCD"[i]}) ${o}${i === q.ans ? "  <- answer in the quiz" : ""}`).join("\n");
@@ -202,17 +215,15 @@ function openReport(q) {
   };
   const title = () => "Question " + q.id + ": " + $("#rtype").value;
   const upd = () => {
-    $("#rsend").href = `${REPO}/issues/new?title=${encodeURIComponent(title())}&body=${encodeURIComponent(text())}`;
     $("#rmail").href = `mailto:${MAIL}?subject=${encodeURIComponent("Quiz report: " + title())}&body=${encodeURIComponent(text())}`;
   };
   ["input", "change"].forEach(ev => el.addEventListener(ev, upd)); upd();
   const close = () => el.remove();
   // After sending, close the popup (a short delay lets the link open first) and say what happens next.
-  $("#rsend").addEventListener("click", () => setTimeout(() => { close(); toast("Your report opened on GitHub. Press the green Submit new issue button there to send it."); }, 150));
   $("#rmail").addEventListener("click", () => setTimeout(() => { close(); toast("Your report opened in your email app. Press Send there to send it."); }, 150));
   $("#rclose").onclick = close;
   el.addEventListener("click", e => { if (e.target === el) close(); });
-  $("#rcopy").onclick = async () => { const b = $("#rcopy"); try { await navigator.clipboard.writeText(text()); b.textContent = "Copied"; } catch (e) { $("#rwhat").select(); b.textContent = "Select and copy the text"; } };
+  $("#rcopy").onclick = () => copyReport(text(), $("#rcopy"));
   $("#rwhat").focus();
 }
 // General feedback (bugs, suggestions, questions), not tied to one question.
@@ -233,7 +244,7 @@ function openFeedback(from) {
   el.innerHTML = `<div class="repcard" role="dialog" aria-modal="true" aria-labelledby="fh">
    <div class="handle" aria-hidden="true"></div>
    <div class="rephead"><h2 id="fh">Send feedback</h2><button class="icon" id="rclose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-   <div class="mute" style="margin-top:4px">For a problem with one question, use the Report button on that question instead.</div>
+   <div class="mute" style="margin-top:4px">For a problem with one question, use the Report button on that question instead. Your email address is only used to reply to you.</div>
    <label id="ftl">What is it?</label>
    <div class="seg" id="ftype" role="group" aria-labelledby="ftl">${Object.keys(FB_TYPES).map((t, i) => `<button type="button" data-t="${t}" class="${i ? "" : "on"}" aria-pressed="${!i}">${t}</button>`).join("")}</div>
    <label for="fwhat" id="fwhatl"></label>
@@ -241,17 +252,15 @@ function openFeedback(from) {
    <div id="fstepsw"><label for="fsteps">Steps to make it happen again <span class="mute" style="font-weight:400">(optional)</span></label>
    <textarea id="fsteps" rows="3" placeholder="1. Open the quiz&#10;2. Tap …&#10;3. …"></textarea></div>
    <div class="qline" style="margin-top:14px"><span class="eyebrow">Added for you</span><br>${esc(info)}</div>
-   <a class="go" id="rsend" target="_blank" rel="noopener">Send on GitHub</a>
-   <div class="mute" style="margin-top:6px;text-align:center;font-size:.82rem">Opens GitHub with your feedback filled in. You press the green "Submit new issue" button there. Posts are public, so leave out personal details.</div>
-   <div class="links" style="margin-top:12px"><a class="btn plain" id="rmail" href="#">Send by email</a><button class="btn plain" id="rcopy">Copy the text</button></div></div>`;
+   <a class="go" id="rmail" href="#">Send by email</a>
+   <div class="mute" style="margin-top:6px;text-align:center;font-size:.82rem">Opens your email app with everything filled in. Press Send there. No email app? Use Copy the text and email it to <b>${MAIL}</b>.</div>
+   <div class="links" style="margin-top:12px"><button class="btn plain" id="rcopy">Copy the text</button></div></div>`;
   document.body.appendChild(el);
   let type = "Bug";
   const text = () => `Type: ${type}\n\n${FB_TYPES[type].what}\n${$("#fwhat").value.trim() || "(not filled in)"}\n` +
     (type === "Bug" ? `\nSteps to make it happen again:\n${$("#fsteps").value.trim() || "(none)"}\n` : "") + `\n${info}`;
   const title = () => `[${type}] ` + ($("#fwhat").value.trim().split("\n")[0].slice(0, 60) || "");
   const upd = () => {
-    const lab = FB_TYPES[type].label;
-    $("#rsend").href = `${REPO}/issues/new?${lab ? "labels=" + lab + "&" : ""}title=${encodeURIComponent(title())}&body=${encodeURIComponent(text())}`;
     $("#rmail").href = `mailto:${MAIL}?subject=${encodeURIComponent("Quiz feedback: " + title())}&body=${encodeURIComponent(text())}`;
   };
   const setType = t => {
@@ -265,9 +274,8 @@ function openFeedback(from) {
   const close = () => el.remove();
   $("#rclose").onclick = close;
   el.addEventListener("click", e => { if (e.target === el) close(); });
-  $("#rsend").addEventListener("click", () => setTimeout(() => { close(); toast("Your feedback opened on GitHub. Press the green Submit new issue button there to send it."); }, 150));
   $("#rmail").addEventListener("click", () => setTimeout(() => { close(); toast("Your feedback opened in your email app. Press Send there to send it."); }, 150));
-  $("#rcopy").onclick = async () => { const b = $("#rcopy"); try { await navigator.clipboard.writeText(text()); b.textContent = "Copied"; } catch (e) { $("#fwhat").select(); b.textContent = "Select and copy the text"; } };
+  $("#rcopy").onclick = () => copyReport(text(), $("#rcopy"));
   $("#fwhat").focus();
 }
 const weakQs = () => DATA.questions.filter(q => stats[q.id] && stats[q.id].last === 0);
@@ -303,13 +311,13 @@ const toneVar = p => "var(--" + (p >= 80 ? "ok" : p >= 60 ? "warn" : "bad") + ")
 document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => { start(b.dataset.tab); window.scrollTo(0, 0); });
 $("#guidebtn").href = guideUrl("").replace(/#$/, "");
 
-// The menu screens: home, practice (set up a quiz), mock test, progress.
+// The menu screens: home, mock test, progress.
 function start(t) {
   if (typeof t === "string") tab = t;
   phase = "";
   document.body.classList.remove("inquiz");
   document.querySelectorAll("#tabs button").forEach(b => { b.classList.toggle("on", b.dataset.tab === tab); b.setAttribute("aria-current", b.dataset.tab === tab ? "page" : "false"); });
-  ({ home, practice, mock: mockTab, progress })[tab]();
+  ({ home, mock: mockTab, progress })[tab] ? ({ home, mock: mockTab, progress })[tab]() : (tab = "home", home());
 }
 
 const chRowsHtml = () => chKeys.map(c => {
@@ -349,17 +357,57 @@ const lockedMockCard = r => `<div class="card lockcard"><svg viewBox="0 0 24 24"
   <div style="flex:1"><div style="font-weight:700">Mock test locked</div><div class="mute">Opens when all 3 steps are done. ${r.doneCount} of 3 done.</div></div></div>`;
 function startMock() { if (!readiness().ready) { start("mock"); window.scrollTo(0, 0); return; } begin(buildMockPool(), true); }
 
-// ---- Study session: 25 questions, new topics first with up to 5 weak spots mixed in, one per topic group.
+// ---- Study session: settings.count questions from settings.chapters, one per topic group.
+// New topics first, with about one weak spot in five mixed in; once every topic in those chapters
+// has been tried: weak spots, then the questions missed most often.
 function studySession() {
-  const N = 25, used = new Set(), out = [];
+  const N = settings.count, inCh = q => settings.chapters.includes(q.ch), used = new Set(), out = [];
   const take = (list, max) => { for (const q of list) { if (out.length >= max) break; if (used.has(q.group)) continue; used.add(q.group); out.push(q); } };
-  const triedGroups = new Set(DATA.questions.filter(q => stats[q.id]).map(q => q.group));
-  const weak = shuffle(weakQs()), fresh = shuffle(DATA.questions.filter(q => !triedGroups.has(q.group)));
-  take(weak, fresh.length ? 5 : N);          // a few weak spots; all weak spots once every topic is seen
+  const pool = DATA.questions.filter(inCh);
+  const triedGroups = new Set(pool.filter(q => stats[q.id]).map(q => q.group));
+  const weak = shuffle(weakQs().filter(inCh)), fresh = shuffle(pool.filter(q => !triedGroups.has(q.group)));
+  take(weak, fresh.length ? Math.round(N / 5) : N);
   take(fresh, N);
   take(weak, N);
-  take(shuffle(DATA.questions).sort((a, b) => ((stats[b.id] || {}).w || 0) - ((stats[a.id] || {}).w || 0)), N);   // then most-missed first
+  take(shuffle(pool).sort((a, b) => ((stats[b.id] || {}).w || 0) - ((stats[a.id] || {}).w || 0)), N);
   return shuffle(out);
+}
+const sessionLabel = () => `${settings.count} questions · ${settings.chapters.length === chKeys.length ? "all chapters" : settings.chapters.length === 1 ? chLabel(settings.chapters[0]) : settings.chapters.length + " chapters"}`;
+
+// ---- Settings popup (gear button): chapters and questions per session for the study session.
+function openSettings() {
+  if ($("#rep")) return;
+  const counts = {}; DATA.questions.forEach(q => counts[q.ch] = (counts[q.ch] || 0) + 1);
+  const el = document.createElement("div"); el.id = "rep";
+  el.innerHTML = `<div class="repcard" role="dialog" aria-modal="true" aria-labelledby="sh">
+   <div class="handle" aria-hidden="true"></div>
+   <div class="rephead"><h2 id="sh">Study session settings</h2><button class="icon" id="rclose" aria-label="Close without saving"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+   <div class="mute" style="margin-top:4px">Every chapter counts towards unlocking the mock test. Pick fewer to focus on weak chapters.</div>
+   <label id="scl">Chapters</label>
+   <div role="group" aria-labelledby="scl">${chKeys.map(c => `<label class="row"><input type="checkbox" value="${c}" ${settings.chapters.includes(c) ? "checked" : ""}>
+     <span><b>${chLabel(c)}</b> · ${esc(DATA.chapters[c])}</span><span class="n mute">${counts[c] || 0}</span></label>`).join("")}</div>
+   <div class="links" style="margin-top:8px"><button id="sall">All</button><button id="snone">None</button></div>
+   <label id="sql">Questions per session</label>
+   <div class="seg" id="scount" role="group" aria-labelledby="sql">${COUNTS.map(n => `<button type="button" data-n="${n}" class="${settings.count === n ? "on" : ""}" aria-pressed="${settings.count === n}">${n}</button>`).join("")}</div>
+   <div id="serr" role="alert" style="color:var(--bad);font-weight:600;margin-top:10px"></div>
+   <div class="links" style="margin-top:14px"><button id="ssave">Save</button><button class="primary" id="sstart" style="flex:1.4">Start session</button></div></div>`;
+  document.body.appendChild(el);
+  const boxes = () => [...el.querySelectorAll("input[type=checkbox][value]")];
+  let count = settings.count;
+  el.querySelectorAll("#scount button").forEach(b => b.onclick = () => {
+    count = +b.dataset.n; el.querySelectorAll("#scount button").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); }); });
+  $("#sall").onclick = () => boxes().forEach(b => b.checked = true);
+  $("#snone").onclick = () => boxes().forEach(b => b.checked = false);
+  const close = () => el.remove();
+  const save = () => {
+    const chapters = boxes().filter(b => b.checked).map(b => b.value);
+    if (!chapters.length) { $("#serr").textContent = "Pick at least one chapter."; return false; }
+    settings = { chapters, count }; store.set("settings", settings); close(); return true;
+  };
+  $("#rclose").onclick = close;
+  el.addEventListener("click", e => { if (e.target === el) close(); });
+  $("#ssave").onclick = () => { if (save()) start(); };
+  $("#sstart").onclick = () => { if (save()) begin(studySession()); };
 }
 
 // ---- Daily goal and streak (days on which the goal was reached)
@@ -391,60 +439,28 @@ function home() {
     <button id="resume">Resume</button></div>
     <div style="text-align:right;margin:-8px 0 12px"><button id="discard" class="rb" style="border:0;background:none;color:var(--mute);min-height:36px">Discard ${saved.mock ? "test" : "quiz"}</button></div>` : ""}
   ${pathCard(r)}
-  <button class="primary study" id="study"><span style="flex:1"><b>Study session · 25 questions</b><span>New topics first, with your weak spots mixed in</span></span>
+  <div class="studyrow"><button class="primary study" id="study"><span style="flex:1"><b>Study session</b><span id="slabel">${sessionLabel()}</span></span>
    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+   <button class="gear" id="gear" aria-label="Study session settings" title="Settings"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></div>
   <div class="quick">
    <div class="qtile"><b>${t}<small> / ${GOAL}</small></b><span>Today</span><div class="bar"><div style="width:${Math.min(100, t / GOAL * 100)}%;background:var(--${t >= GOAL ? "ok" : "acc"})"></div></div></div>
    <button id="pweak" ${wk.length ? "" : "disabled"}><b style="color:${wk.length ? "var(--bad)" : "var(--mute)"}">${wk.length}</b><span>Weak spots</span></button>
    <button id="pflag" ${fl.length ? "" : "disabled"}><b style="color:${fl.length ? "var(--warn)" : "var(--mute)"}">${fl.length}</b><span>Flagged</span></button></div>
   <div class="mute" style="text-align:center;margin:-6px 0 14px">${s ? `${s}-day streak · ` : ""}${t >= GOAL ? "Today's goal reached. Every extra question still helps." : `${GOAL - t} more question${GOAL - t > 1 ? "s" : ""} to reach today's goal`}</div>
-  ${r.ready ? `<div class="card mockcard"><div style="flex:1"><div style="font-weight:700">Mock test</div><div class="mute">35 questions · 28 to pass · answers at the end</div></div><button class="dark" id="mock">Start</button></div>` : lockedMockCard(r)}
-  <div class="card"><div style="display:flex;justify-content:space-between;align-items:baseline"><h2>Chapters</h2><a href="#" id="toPractice" style="font-size:.88rem;font-weight:600;text-decoration:none">Choose for a quiz</a></div>
+  <div class="card"><div style="display:flex;justify-content:space-between;align-items:baseline"><h2>Chapters</h2><a href="#" id="toSettings" style="font-size:.88rem;font-weight:600;text-decoration:none">Choose chapters</a></div>
    ${chRows || `<div class="mute">Your score per chapter shows here after your first session.</div>`}</div>
+  ${r.ready ? `<div class="card mockcard"><div style="flex:1"><div style="font-weight:700">Mock test</div><div class="mute">35 questions · 28 to pass · answers at the end</div></div><button class="dark" id="mock">Start</button></div>` : lockedMockCard(r)}
   <div class="card"><h2>Study</h2><div class="links"><a class="btn" href="cheat-sheet.html">Quick cheat sheet</a><a class="btn" href="${$("#guidebtn").href}">Study guide</a></div></div>`;
   $("#study").onclick = () => begin(studySession());
+  $("#gear").onclick = openSettings;
   if (wk.length) $("#pweak").onclick = () => begin(shuffle(wk).slice(0, 25));
   if (fl.length) $("#pflag").onclick = () => begin(shuffle(fl));
   if ($("#mock")) $("#mock").onclick = startMock;
-  $("#toPractice").onclick = e => { e.preventDefault(); start("practice"); window.scrollTo(0, 0); };
+  $("#toSettings").onclick = e => { e.preventDefault(); openSettings(); };
   if (saved) {
     $("#resume").onclick = () => { run = Object.assign(saved, { recorded: false }); ask(); window.scrollTo(0, 0); };
     $("#discard").onclick = () => { store.set("run", null); start(); };
   }
-}
-
-function practice() {
-  const qs = DATA.questions, counts = {}; qs.forEach(q => counts[q.ch] = (counts[q.ch] || 0) + 1);
-  app.innerHTML = `
-  <div class="card"><h2>Chapters</h2>
-   ${chKeys.map(c => `<label class="row"><input type="checkbox" value="${c}" ${settings.chapters.includes(c) ? "checked" : ""}>
-     <span><b>${chLabel(c)}</b> · ${esc(DATA.chapters[c])}</span><span class="n mute">${counts[c] || 0}</span></label>`).join("")}
-   <div class="links" style="margin-top:10px"><button id="all">All</button><button id="none">None</button></div></div>
-  <div class="card"><h2>How many questions</h2>
-   <div class="seg">${[10, 25, 50, 100, 0].map(n => `<button data-n="${n}" class="${settings.count === n ? "on" : ""}">${n || "All"}</button>`).join("")}</div>
-   <label class="row" style="margin-top:10px"><input type="checkbox" id="onev" ${settings.oneVariant ? "checked" : ""}><span>No near-duplicates in one quiz<br><span class="mute">Questions on the same fact never appear together</span></span></label>
-   <label class="row"><input type="checkbox" id="fresh" ${settings.fresh ? "checked" : ""}><span>New topics first<br><span class="mute">Topics you haven't had come up before repeats. Seen so far: <span id="seenn"></span></span></span></label>
-   <div class="links" style="margin-top:8px"><button id="reset">Start the cycle over</button></div></div>
-  <button class="primary" id="go">Start quiz</button>`;
-  const boxes = () => [...app.querySelectorAll('input[type=checkbox][value]')];
-  const groupsIn = () => new Set(DATA.questions.filter(q => boxes().filter(b => b.checked).map(b => b.value).includes(q.ch)).map(q => q.group));
-  const showSeen = () => { const g = groupsIn(); $("#seenn").textContent = [...g].filter(x => seen.has(x)).length + " of " + g.size + " topics"; };
-  $("#reset").onclick = () => { seen = new Set(); store.set("seen", []); showSeen(); };
-  boxes().forEach(b => b.addEventListener("change", () => showSeen()));
-  $("#all").onclick = () => { boxes().forEach(b => b.checked = true); showSeen(); };
-  $("#none").onclick = () => { boxes().forEach(b => b.checked = false); showSeen(); };
-  showSeen();
-  app.querySelectorAll(".seg button").forEach(b => b.onclick = () => {
-    app.querySelectorAll(".seg button").forEach(x => x.classList.remove("on")); b.classList.add("on"); });
-  $("#go").onclick = () => {
-    settings.chapters = boxes().filter(b => b.checked).map(b => b.value);
-    settings.count = +app.querySelector(".seg button.on").dataset.n;
-    settings.oneVariant = $("#onev").checked;
-    settings.fresh = $("#fresh").checked;
-    if (!settings.chapters.length) { alertBox("Pick at least one chapter."); return; }
-    store.set("settings", settings);
-    begin(buildPool());
-  };
 }
 
 function mockTab() {
@@ -454,7 +470,7 @@ function mockTab() {
    <div class="mute">35 questions from all chapters, mixed the way the real test is. No answers are shown until the end, and you need 28 right (80%) to pass, as on the real test.</div>
    ${mocks.length ? `<div class="mute" style="margin-top:10px">Taken ${mocks.length} · best ${Math.max(...mocks.map(h => h.r))} of ${mocks[0].d} · passed ${mocks.filter(h => h.r >= Math.ceil(PASS / 100 * h.d)).length}</div>` : ""}
    ${r.ready ? `<button class="primary" id="mock" style="margin-top:14px">Start a mock test</button>` : ""}</div>
-  ${r.ready ? pathCard(r) : lockedMockCard(r) + pathCard(r) + `<button class="primary" id="study">Study session · 25 questions</button>`}`;
+  ${r.ready ? pathCard(r) : lockedMockCard(r) + pathCard(r) + `<button class="primary" id="study">Study session · ${sessionLabel()}</button>`}`;
   if ($("#mock")) $("#mock").onclick = startMock;
   if ($("#study")) $("#study").onclick = () => begin(studySession());
 }
@@ -480,25 +496,10 @@ function progress() {
   $("#clear").onclick = () => {
     const b = $("#clear");
     if (!b.dataset.sure) { b.dataset.sure = "1"; b.textContent = "Tap again to erase scores, flags and progress"; return; }
-    stats = {}; flags = new Set(); hist = []; seen = new Set();
-    ["stats", "flags", "hist", "seen", "run"].forEach(k => store.set(k, k === "run" ? null : (k === "stats" ? {} : [])));
+    stats = {}; flags = new Set(); hist = []; daily = {};
+    ["stats", "flags", "hist", "seen", "run", "daily"].forEach(k => store.set(k, k === "run" ? null : (k === "stats" || k === "daily" ? {} : [])));
     start("home");
   };
-}
-
-// Pick the questions for a new quiz from the saved settings.
-function buildPool(count) {
-  let pool = shuffle(DATA.questions.filter(q => settings.chapters.includes(q.ch)));
-  if (settings.fresh) {
-    // unseen topics first; once every topic in the chosen chapters is seen, start a new cycle
-    const groups = new Set(pool.map(q => q.group));
-    if ([...groups].every(g => seen.has(g))) { groups.forEach(g => seen.delete(g)); store.set("seen", [...seen]); }
-    pool.sort((a, b) => seen.has(a.group) - seen.has(b.group));
-  }
-  if (settings.oneVariant) { const used = new Set(); pool = pool.filter(q => !used.has(q.group) && used.add(q.group)); }
-  const n = count === undefined ? settings.count : count;
-  if (n) pool = pool.slice(0, n);
-  return pool;
 }
 
 // A mock test: 35 questions from every chapter in proportion to its size, one per topic group.
@@ -521,7 +522,6 @@ function alertBox(msg) {
 }
 
 function begin(list, mock) { run = { list: list.slice(), i: 0, right: 0, ok: [], missed: [], total: list.length, mock: !!mock, recorded: false }; persist(); ask(); window.scrollTo(0, 0); }
-function markSeen(q) { seen.add(q.group); store.set("seen", [...seen]); }
 
 function ask() {
   phase = "ask";
@@ -572,7 +572,6 @@ function answer(q, picked) {
   if (phase !== "ask") return;
   phase = "fb";
   const ok = picked === q.ans;
-  markSeen(q);
   const st = stats[q.id] || { r: 0, w: 0, last: 1 };
   if (ok) st.r++; else st.w++; st.last = ok ? 1 : 0; stats[q.id] = st; store.set("stats", stats); countToday();
   if (ok) { run.right++; run.ok.push(q); } else run.missed.push({ q, picked });
@@ -681,10 +680,10 @@ function finish() {
      <span class="verdict ok">Answer:</span> ${esc(q.opts[q.ans])}<br>
      <span class="mute">${esc(q.why)} (Guide p.${q.page})</span></div>` : `<div class="miss"><b>${esc(q.q)}</b><br><span class="mute">Not answered yet, so the answer is hidden.</span></div>`).join("")}
    <div class="links" style="margin-top:10px"><button id="pflag">Practise all flagged (${flags.size})</button></div></div>` : ""}
-  <div class="links"><button id="retry">${retryQs.length ? "Retry missed (" + retryQs.length + ")" : run.mock ? "Retry test" : "Retry quiz"}</button><button class="primary" id="again">${run.mock ? (readiness().ready ? "New mock test" : "Mock test locked") : "New quiz"}</button><button id="quit">Quit</button></div>`;
+  <div class="links"><button id="retry">${retryQs.length ? "Retry missed (" + retryQs.length + ")" : run.mock ? "Retry test" : "Retry quiz"}</button><button class="primary" id="again">${run.mock ? (readiness().ready ? "New mock test" : "Mock test locked") : "New session"}</button><button id="quit">Quit</button></div>`;
   const arc = $("#arc"); if (arc) requestAnimationFrame(() => requestAnimationFrame(() => arc.setAttribute("stroke-dasharray", `${C * pct / 100} ${C}`)));
   $("#retry").onclick = () => retryQs.length ? begin(shuffle(retryQs)) : run.mock && !readiness().ready ? startMock() : begin(shuffle(run.list), run.mock);
-  $("#again").onclick = () => run.mock ? startMock() : begin(buildPool());
+  $("#again").onclick = () => run.mock ? startMock() : begin(studySession());
   $("#quit").onclick = start;
   if ($("#pflag")) $("#pflag").onclick = () => begin(shuffle(flaggedQs()));
   app.querySelectorAll("[data-rep]").forEach(b => b.onclick = () => openReport(byId[b.dataset.rep]));

@@ -10,9 +10,10 @@ In the repository on GitHub: **Settings → Pages → Build and deployment**, ch
 
 1. Edit the source files (questions, template, study notes).
 2. Run `python3 tools/build.py`.
-3. Check the result in a browser.
-4. Commit the source files **and** the files in `docs/`, then push to `main`.
-5. Pages updates a minute or two after the push.
+3. Run the tests: `python3 tools/test_quiz.py` (see [The quiz page](The-quiz-page.md#tests)). All must pass.
+4. Check the result in a browser.
+5. Commit the source files **and** the files in `docs/`, then push to `main`.
+6. Pages updates a minute or two after the push.
 
 ## Licences
 
@@ -26,4 +27,4 @@ Each release is one squash commit on `main` with the version in its title (for e
 - **A question:** the Report button on the question (ID filled in), or an issue using the *Problem with a question* template.
 - **Bugs, suggestions and questions about the quiz:** the feedback button in the quiz's top bar, the link at the bottom of the study pages, or an issue using the *Bug, suggestion or question* template.
 
-Reports from the quiz can be sent as a GitHub issue or by email (to the address in `MAIL` in the template). Pull requests are welcome.
+Reports from the quiz are sent by email, to the address in `MAIL` in the template. Issues and pull requests on GitHub are welcome too.

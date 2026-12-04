@@ -17,7 +17,7 @@ The build also checks the files automatically: missing answers, the wrong number
 ## What it can't promise
 
 - It isn't official and ICBC hasn't reviewed it. The real test may word things differently, and rules and numbers change, so always check the current guide.
-- Mistakes can still slip through. If you find one, open an issue with the question ID (like `C05-012`) and the guide page, and we'll fix it.
+- Mistakes can still slip through. If you find one, press **Report** on the question (it sends the question ID for you, by GitHub or email), or open an issue with the question ID (like `C05-012`) and the guide page, and we'll fix it.
 
 ## Rollback
 

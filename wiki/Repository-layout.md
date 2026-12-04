@@ -4,6 +4,7 @@
 |---|---|
 | `questions/ch01.txt` ... `ch11.txt` | The question bank, plain text, one file per chapter (see `questions/README.md`). These are the files to edit. |
 | `study-notes/` | Quick cheat sheet and newcomer study guide (Markdown; built into pages in `docs/`) |
+| `CLAUDE.md` | Short map of the repo, build and test commands, and the rules, for Claude sessions and new contributors |
 | `tools/quiz-template.html` | The quiz page (HTML, CSS, JavaScript) without data |
 | `tools/build.py` | Checks the question files and builds the quiz page |
 | `tools/mock-test.json` | The chapter mix for the 35-question mock test |

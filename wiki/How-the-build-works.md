@@ -25,6 +25,7 @@ The build stops and lists the problems instead of producing a broken quiz. It re
 - a header chapter that doesn't match the question ID
 - a missing question text, answer or explanation
 - a number of options other than four
+- a missing or invalid `LEVEL:` (must be basic, standard or hard)
 - duplicate options in one question
 - a `LINK:` to an ID that doesn't exist
 - a picture name with no matching file

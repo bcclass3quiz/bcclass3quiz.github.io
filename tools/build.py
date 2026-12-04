@@ -24,6 +24,7 @@ CHAPTERS = {
 # which file each chapter's questions live in
 CH_FILE = {"1": "ch01.txt", "2": "ch02.txt", "3": "ch03.txt", "4": "ch04.txt", "5": "ch05.txt",
            "7": "ch07.txt", "8-9": "ch08-09.txt", "10": "ch10.txt", "11": "ch11.txt"}
+LEVELS = ("basic", "standard", "hard")   # difficulty, see questions/README.md
 HEAD = re.compile(r"^\[(C(\d\d)-(\d+)([a-z]*))\]\s*Chapter ([\d-]+)\s*\|\s*Guide p\.(\d+)\s*\|\s*(.*)$")
 
 def parse(files):
@@ -51,12 +52,14 @@ def parse(files):
             elif line.startswith("ANSWER:"): cur["ans"] = "ABCD".index(line.split(":")[1].strip())
             elif line.startswith("WHY:"): cur["why"] = line[4:].strip()
             elif line.startswith("IMG:"): cur["img"] = line[4:].strip()
+            elif line.startswith("LEVEL:"): cur["level"] = line[6:].strip()
             elif line.startswith("LINK:"): cur.setdefault("links", []).append(line[5:].strip())
             elif line.startswith("="): qs.append(cur); cur = None
         if cur: qs.append(cur); cur = None
     for q in qs:
         for k in ("q", "ans", "why"):
             if k not in q: errors.append(f"{q['id']} ({q['line']}): missing {k}")
+        if q.get("level") not in LEVELS: errors.append(f"{q['id']} ({q['line']}): LEVEL must be one of {', '.join(LEVELS)}, not {q.get('level')!r}")
         if len(q["opts"]) != 4: errors.append(f"{q['id']} ({q['line']}): has {len(q['opts'])} options")
         if len(set(q["opts"])) != len(q["opts"]): errors.append(f"{q['id']} ({q['line']}): duplicate options")
         del q["line"], q["file"]

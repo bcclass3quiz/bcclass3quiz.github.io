@@ -10,6 +10,7 @@ C) Advance left turn; oncoming traffic is stopped for you
 D) Pedestrian-controlled light; go only if the intersection is clear
 ANSWER: D
 WHY: In B.C. a flashing green is a pedestrian-controlled light: go only if the intersection is clear. Advance left turns use arrows, not a flashing green ball.
+LEVEL: standard
 [C11-002] Chapter 11 | Guide p.245 | guide review Q2
 Q: What must you do at a flashing red light?
 IMG: light-flash-red
@@ -19,6 +20,7 @@ C) Stop, then continue only when it's safe
 D) Yield to cross traffic; a full stop isn't needed
 ANSWER: C
 WHY: Treat a flashing red like a stop sign: stop, then continue only when it's safe. It won't turn green. Slowing down with caution is the flashing yellow rule.
+LEVEL: basic
 [C11-003] Chapter 11 | Guide p.245 | guide review Q2
 Q: What does a flashing yellow light mean?
 IMG: light-flash-yellow
@@ -28,6 +30,7 @@ C) Slow down and proceed with caution
 D) Go only if the intersection is clear
 ANSWER: C
 WHY: Flashing yellow: slow down and proceed with caution. Stop-then-go is flashing red, stop-unless-you-can't is steady yellow, and go-only-if-clear is flashing green.
+LEVEL: basic
 [C11-004] Chapter 11 | Guide p.245 | guide review Q2
 Q: The light turns steady yellow as you approach. What should you do?
 IMG: light-steady-yellow
@@ -37,6 +40,7 @@ C) Come to a full stop, then continue when it's safe
 D) Stop before the intersection unless you can't stop safely in time
 ANSWER: D
 WHY: Steady yellow: slow down and stop before the intersection unless you can't safely stop in time. With a heavy truck, judge this early: you need much more distance to stop.
+LEVEL: standard
 [C11-005] Chapter 11 | Guide p.245 | guide review Q3
 Q: You see a flashing green arrow with a steady red light. What does it mean?
 IMG: light-red-flash-green-arrow
@@ -46,6 +50,7 @@ C) Left turn allowed; through traffic must stop for the red
 D) Turn left only after coming to a full stop
 ANSWER: C
 WHY: With a steady red, the flashing green arrow allows only the turn; through traffic must stop for the red. With a steady GREEN, you may turn or go straight.
+LEVEL: standard
 [C11-006] Chapter 11 | Guide p.237 | guide review Q1
 Q: What colour are school zone signs?
 A) Fluorescent orange
@@ -54,6 +59,7 @@ C) Yellow, like other warning signs
 D) Fluorescent yellow-green
 ANSWER: D
 WHY: School zone and school crosswalk signs are fluorescent yellow-green. Orange is for construction, yellow for general warnings, white for regulatory signs.
+LEVEL: standard
 [C11-007] Chapter 11 | Guide p.240 | guide review Q5
 Q: Where are turn-control signs mounted?
 A) Above or beside the lane, before the intersection
@@ -62,6 +68,7 @@ C) Directly above the intersection
 D) On the right side, just past the intersection
 ANSWER: C
 WHY: Turn-control signs hang directly above the intersection. Lane-use signs are mounted above or beside the lane before the intersection. You must obey both.
+LEVEL: hard
 [C11-008] Chapter 11 | Guide p.246 | guide review Q7
 Q: The centre of the road is marked with a single solid yellow line. According to the guide, may you pass?
 IMG: line-single-yellow
@@ -71,6 +78,7 @@ C) Only if a broken line is on your side
 D) No, a solid yellow line means no passing
 ANSWER: B
 WHY: A single yellow line allows passing with extra caution. It's the DOUBLE solid yellow line that means no passing.
+LEVEL: standard
 [C11-008b] Chapter 11 | Guide p.246 | variant of C11-008
 Q: There's a broken line and a solid line in the centre of the road. When may you pass?
 IMG: line-broken-solid-yellow
@@ -80,6 +88,7 @@ C) When it's safe, whichever line is on your side
 D) When it's safe and the solid line is on your side
 ANSWER: B
 WHY: You may pass only when it's safe and the broken line is on your side. The solid line stops traffic on its side from passing.
+LEVEL: standard
 [C11-009] Chapter 11 | Guide p.247 | guide review Q8/Q9
 Q: What colour are the lines that separate lanes moving in the SAME direction?
 A) Yellow on highways, white in cities
@@ -88,6 +97,7 @@ C) White
 D) Yellow
 ANSWER: C
 WHY: White lines separate lanes going the same way. Yellow lines divide traffic going in opposite directions: a yellow line on your left means oncoming traffic beyond it.
+LEVEL: basic
 [C11-010] Chapter 11 | Guide p.247 | own
 Q: What does a solid white line between two lanes going the same way mean?
 IMG: line-solid-white
@@ -97,6 +107,7 @@ C) Change lanes only when it's safe
 D) The lane is reserved for buses and HOVs
 ANSWER: B
 WHY: Solid white: don't change lanes. Broken white: you may change lanes when it's safe. Reserved lanes are marked with a white diamond.
+LEVEL: basic
 [C11-011] Chapter 11 | Guide p.237 | own (gap check)
 Q: The guide says there are three ways to read a sign. What are they?
 A) Shape, colour and message
@@ -105,6 +116,7 @@ C) Colour, size and location
 D) Shape, size and colour
 ANSWER: A
 WHY: Shape, colour and the message printed on it. Knowing these helps you work out signs you haven't seen before.
+LEVEL: basic
 [C11-012b] Chapter 11 | Guide p.238 | variant of C11-012
 Q: What does a posted maximum speed limit sign mean?
 IMG: sign-max-50
@@ -114,6 +126,7 @@ C) The legal maximum in all road and weather conditions
 D) The legal maximum for cars; trucks must go 10 km/h slower
 ANSWER: A
 WHY: The maximum is for bare, dry roads with good visibility. When conditions are worse, you must slow down below it.
+LEVEL: standard
 [C11-013b] Chapter 11 | Guide p.239 | own (gap check)
 Q: When is a playground zone's 30 km/h limit in effect?
 A) 8 a.m. to 5 p.m. on school days
@@ -122,6 +135,7 @@ C) Every day from dawn to dusk
 D) Only when children are on the road or shoulder
 ANSWER: C
 WHY: Playground zones: every day, dawn to dusk. A school zone with only a speed tab: 8 a.m. to 5 p.m. on school days.
+LEVEL: hard
 [C11-014] Chapter 11 | Guide p.240 | own (gap check)
 Q: How are reserved lanes marked on the road surface?
 A) A white diamond
@@ -130,6 +144,7 @@ C) A double broken yellow line
 D) A white X
 ANSWER: A
 WHY: A white diamond marks reserved lanes, such as bus or HOV lanes. Signs over or beside the lane say who may use it. A double broken yellow line marks a reversible lane.
+LEVEL: basic
 [C11-015] Chapter 11 | Guide p.241 | own (gap check)
 Q: What colour and shape are most warning signs?
 A) Yellow-green pentagon
@@ -138,6 +153,7 @@ C) Orange diamond
 D) Yellow diamond
 ANSWER: D
 WHY: Most warning signs are yellow diamonds. Orange diamonds warn of construction, white rectangles are regulatory, and yellow-green pentagons are school signs.
+LEVEL: basic
 [C11-016] Chapter 11 | Guide p.242 | own (gap check)
 Q: Where are object markers mounted?
 IMG: sign-object-marker
@@ -147,6 +163,7 @@ C) Before a sharp curve
 D) At the end of a dead-end road
 ANSWER: B
 WHY: Object markers are mounted on obstructions. Pay special attention to them, especially with a wide or long vehicle.
+LEVEL: basic
 [C11-016b] Chapter 11 | Guide p.242 | variant of C11-016
 Q: What does a recommended exit speed sign mean?
 IMG: sign-exit-speed
@@ -156,6 +173,7 @@ C) The legal maximum speed on the exit ramp
 D) The legal maximum for trucks; cars may go faster
 ANSWER: B
 WHY: It's a recommended speed, not a legal limit. In poor conditions, drive slower. Loaded trucks often need to go well below it.
+LEVEL: standard
 [C11-018] Chapter 11 | Guide p.244 | own (gap check)
 Q: At a railway crossing with a gate, when may you proceed after a train passes?
 A) Only when the gate is fully raised
@@ -164,6 +182,7 @@ C) Once the train has cleared and you can see both ways
 D) As soon as the lights stop flashing
 ANSWER: A
 WHY: Stay stopped until the gate is fully raised. A second train may be coming. You must always yield to trains.
+LEVEL: basic
 [C11-019] Chapter 11 | Guide p.244 | own (gap check)
 Q: The lane control signals over ALL lanes are flashing yellow. What should you do?
 IMG: lane-all-yellow-x
@@ -173,6 +192,7 @@ C) Stop; all the lanes ahead are closed
 D) Stop, then continue when it's safe
 ANSWER: B
 WHY: A flashing yellow X over one lane means move out of it into a lane with a green arrow. If all lanes are flashing yellow, slow down and proceed with caution.
+LEVEL: standard
 [C11-019b] Chapter 11 | Guide p.244 | variant of C11-019
 Q: A red X is lit over your lane. What does it mean?
 IMG: lane-red-x
@@ -182,6 +202,7 @@ C) Move out of this lane when it's safe
 D) Do not drive in this lane
 ANSWER: D
 WHY: Red X: do not drive in this lane. Flashing yellow X: move out of this lane into one with a green arrow. Green arrow: drive in this lane.
+LEVEL: basic
 [C11-020] Chapter 11 | Guide p.245 | own (gap check)
 Q: At a steady red light, after a full stop, what may you do unless a sign forbids it?
 IMG: light-steady-red
@@ -191,6 +212,7 @@ C) Turn right, or turn left onto a one-way street
 D) Turn right or left, if no one is coming
 ANSWER: C
 WHY: After a full stop on a steady red, you may turn right, or turn left onto a one-way street, unless a sign forbids it.
+LEVEL: standard
 [C11-020b] Chapter 11 | Guide p.245 | variant of C11-020
 Q: A steady yellow arrow comes on at an advance left-turn signal. What does it mean?
 IMG: light-yellow-arrow
@@ -200,6 +222,7 @@ C) The turn signal is ending; stop if you safely can
 D) Pedestrian signal; turn only when it's clear
 ANSWER: C
 WHY: The advance left-turn signal is about to change: slow down and stop before the intersection unless you can't safely stop in time.
+LEVEL: standard
 [C11-020c] Chapter 11 | Guide p.245 | variant of C11-020
 Q: What does a steady white rectangular light at an intersection mean?
 IMG: light-transit-white
@@ -209,6 +232,7 @@ C) Only buses may go on this signal
 D) Emergency vehicle coming; pull over and stop
 ANSWER: C
 WHY: It's a transit priority signal: only buses may go.
+LEVEL: standard
 [C11-020d] Chapter 11 | Guide p.245 | variant of C11-020
 Q: A flashing green arrow shows with a steady GREEN light. What may you do?
 IMG: light-green-flash-green-arrow
@@ -218,6 +242,7 @@ C) Turn only after oncoming traffic has stopped
 D) Turn in the direction of the arrow only
 ANSWER: A
 WHY: With a steady green, you may turn in the arrow's direction or proceed. With a steady RED, only the turn is allowed.
+LEVEL: hard
 [C11-021] Chapter 11 | Guide p.246 | own (gap check)
 Q: Is it legal to drive over freshly painted, wet pavement markings?
 A) Yes, if no cones or signs are posted
@@ -226,6 +251,7 @@ C) Yes, but it's poor driving practice
 D) No, it's illegal
 ANSWER: D
 WHY: It's illegal to drive over freshly painted, wet pavement markings.
+LEVEL: basic
 [C11-021b] Chapter 11 | Guide p.246 | own (gap check)
 Q: What does a double broken yellow line mean?
 IMG: line-double-broken-yellow
@@ -235,6 +261,7 @@ C) A two-way left-turn lane shared by both directions
 D) A reversible lane; a lane control signal shows if you may use it
 ANSWER: D
 WHY: Double broken yellow lines mark a reversible lane. Lane control signals show whether you may use it.
+LEVEL: standard
 [C11-021c] Chapter 11 | Guide p.246 | variant of C11-021b
 Q: What is a two-way left-turn lane?
 IMG: line-two-way-left-turn
@@ -244,6 +271,7 @@ C) A centre lane for passing in both directions
 D) A centre lane both directions share for left turns
 ANSWER: D
 WHY: Drivers travelling in opposite directions share it for left turns. A lane whose direction changes is a reversible lane (double broken yellow lines).
+LEVEL: standard
 [C11-021d] Chapter 11 | Guide p.246 | own (gap check)
 Q: What does a double solid yellow line mean?
 IMG: line-double-solid-yellow
@@ -253,6 +281,7 @@ C) Passing allowed with extra caution
 D) A reversible lane controlled by signals
 ANSWER: A
 WHY: Double solid yellow: no passing. A SINGLE yellow line allows passing with extra caution.
+LEVEL: basic
 [C11-022b] Chapter 11 | Guide p.248 | variant of C11-022
 Q: In a bicycle lane, which way must cyclists travel?
 A) Either direction, if the lane has a diamond
@@ -261,6 +290,7 @@ C) Facing traffic, so they can see vehicles coming
 D) Either direction, keeping to the right
 ANSWER: B
 WHY: Bike lanes are for cyclists only, travelling in the same direction as the traffic beside them.
+LEVEL: basic
 [C11-033] Chapter 11 | Guide p.238 | own (picture)
 Q: You see this sign at a cross street. What does it tell you?
 IMG: sign-one-way
@@ -270,6 +300,7 @@ C) You must turn in the direction of the arrow
 D) Right lane ends; merge the arrow's way
 ANSWER: A
 WHY: A one-way sign gives the direction of traffic on the cross street. It doesn't order you to turn.
+LEVEL: standard
 [C11-034] Chapter 11 | Guide p.238 | own (picture)
 Q: What does this sign mean?
 IMG: sign-keep-right
@@ -279,6 +310,7 @@ C) Right lane ends ahead; merge left
 D) Move right if slower than traffic
 ANSWER: B
 WHY: Keep right of the divider or island ahead. It's a regulatory sign (white), so it must be obeyed.
+LEVEL: standard
 [C11-035] Chapter 11 | Guide p.241 | own (picture)
 Q: What does this sign warn of?
 IMG: sign-curve-right
@@ -288,6 +320,7 @@ C) A winding road ahead
 D) A curve ahead; slow down
 ANSWER: D
 WHY: A single bend means a curve ahead: slow down. A winding road sign shows a snaking line with several bends.
+LEVEL: basic
 [C11-038] Chapter 11 | Guide p.241 | own (picture)
 Q: What does this sign warn of?
 IMG: sign-road-narrows
@@ -297,6 +330,7 @@ C) A divided highway ends ahead
 D) The right lane ends ahead
 ANSWER: B
 WHY: Both edges come in: the road narrows ahead. With a wide truck, check your position and watch for oncoming traffic. Right lane ends shows only one side coming in.
+LEVEL: basic
 [C11-039] Chapter 11 | Guide p.241 | own (picture)
 Q: What does this sign warn of?
 IMG: sign-steep-hill
@@ -306,6 +340,7 @@ C) Road may be slippery ahead
 D) A runaway lane ahead
 ANSWER: A
 WHY: Steep hill ahead: slow down, and select the right gear before the downgrade.
+LEVEL: basic
 [C11-040] Chapter 11 | Guide p.244 | own (picture)
 Q: What does this sign mark?
 IMG: sign-railway-crossbuck
@@ -315,6 +350,7 @@ C) A railway crossing; always yield to trains
 D) A railway crossing on a side road ahead
 ANSWER: C
 WHY: The crossbuck marks a public railway crossing. Always yield to trains. A railway crossing on a side road ahead uses a yellow warning sign.
+LEVEL: standard
 [C11-041] Chapter 11 | Guide p.111 | own (picture)
 Q: What does this sign mean?
 IMG: sign-no-trucks
@@ -324,6 +360,7 @@ C) No commercial vehicles allowed on this road
 D) No truck parking on this road
 ANSWER: C
 WHY: A truck in a red circle with a slash means commercial vehicles aren't permitted on this road.
+LEVEL: standard
 [C11-042] Chapter 11 | Guide p.243 | own (picture)
 Q: What does this orange sign warn of?
 IMG: sign-flagger-ahead
@@ -333,6 +370,7 @@ C) A survey crew ahead
 D) A crew working; obey the posted speed
 ANSWER: A
 WHY: Orange signs warn of construction. The person holding a sign or flag is a traffic-control person: obey their directions and the posted speed.
+LEVEL: standard
 [C11-043] Chapter 11 | Guide p.239 | own (picture)
 Q: You see this sign with no tab underneath. What should you do?
 IMG: sign-school-zone
@@ -342,6 +380,7 @@ C) Yield to children crossing at the crosswalk
 D) Watch for a school bus stop ahead
 ANSWER: B
 WHY: This school zone sign with no tab means reduce speed when children are present. The 30 km/h school-day limit applies only when a speed tab is underneath.
+LEVEL: standard
 [C11-044] Chapter 11 | Guide p.246 | own (picture)
 Q: The centre line is a single broken yellow line. May you pass?
 IMG: line-broken-yellow
@@ -352,3 +391,4 @@ C) Yes, when it's safe
 D) Only where a passing lane sign is posted
 ANSWER: C
 WHY: A broken yellow line means passing is allowed when it's safe.
+LEVEL: basic

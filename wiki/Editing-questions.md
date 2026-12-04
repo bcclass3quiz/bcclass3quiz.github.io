@@ -13,11 +13,22 @@ C) choice
 D) choice
 ANSWER: B
 WHY: Short explanation shown after answering.
+LEVEL: standard
 ```
 
 - `C05-012` is chapter 5, question 12. The number just has to be unique within the chapter.
 - The quiz shuffles the order of the four choices every time, so `ANSWER` is the letter in the file, not on screen.
 - The third header field says where the question came from: `guide review Qn`, `variant of ...`, `own`, `own (gap check)` or `own (picture)`.
+
+## Difficulty (`LEVEL:`)
+
+Every question needs a `LEVEL:` line right after `WHY:`. It is one of `basic`, `standard` or `hard`:
+
+- **basic**: one well-known fact or plain common sense, with clearly wrong options.
+- **standard**: a specific rule or term from the guide that you would know after reading it once.
+- **hard**: an exact number or limit, an answer with several steps, or wrong options close to the right one.
+
+The labels are the author's judgment, not measured difficulty. Variants (`b`, `c`, `d`) are rated separately. The build stops if a `LEVEL:` is missing or has any other value.
 
 ## Optional lines
 

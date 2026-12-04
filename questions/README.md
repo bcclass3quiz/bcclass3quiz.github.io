@@ -14,7 +14,7 @@ One file per chapter. Edit the file for the chapter you are changing, then run `
 | `ch10.txt` | 10: Pre-trip inspections |
 | `ch11.txt` | 11: Signs, signals and road markings |
 
-The build stops with an error if a question is in the wrong file, the chapter in its header doesn't match its ID, or it has a missing answer or explanation, a number of options other than four, or duplicate options.
+The build stops with an error if a question is in the wrong file, the chapter in its header doesn't match its ID, or it has a missing answer or explanation, a number of options other than four, or duplicate options. Every question also needs a `LEVEL: basic|standard|hard` line after `WHY:` (see `wiki/Editing-questions.md` for what the three levels mean).
 
 ## IDs
 

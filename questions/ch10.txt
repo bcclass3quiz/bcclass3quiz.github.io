@@ -133,7 +133,7 @@ WHY: Set the parking brakes, shut off the engine and block the wheels before you
 LEVEL: standard
 TOPIC: Doing the pre-trip
 [C10-013] Chapter 10 | Guide p.199 | own (gap check)
-Q: You're taking a road test for a commercial licence or heavy trailer endorsement. What's part of it?
+Q: You're taking a road test for a commercial licence. What's part of it?
 LINK: C01-009
 A) A pre-trip and an air brake pre-trip, in every case
 B) A pre-trip, plus an air brake pre-trip if it has air brakes
@@ -272,16 +272,6 @@ D) 60 minutes
 ANSWER: C
 WHY: Class 3: under 30 minutes. Class 1: under 45 minutes. With air brakes and manual slack adjusters, you also demonstrate a brake adjustment.
 LEVEL: hard
-TOPIC: Doing the pre-trip
-[C10-038] Chapter 10 | Guide p.204 | own (was C10-019b)
-Q: For a heavy trailer endorsement (code 20) road test, which pre-trip do you follow?
-A) The Class 3 pre-trip, plus a trailer walk-around
-B) The Class 1 pre-trip, including the air brake steps
-C) The Class 3 pre-trip, without the air brake steps
-D) The Class 1 pre-trip, without the air brake steps
-ANSWER: D
-WHY: Code 20 follows the Class 1 pre-trip without the air brake inspection steps.
-LEVEL: standard
 TOPIC: Doing the pre-trip
 [C10-039] Chapter 10 | Guide p.204 | own (was C10-019c)
 Q: During the pre-trip on your road test, what should you do as you check each item?

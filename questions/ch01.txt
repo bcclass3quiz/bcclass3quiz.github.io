@@ -10,6 +10,7 @@ D) A two-axle tow truck pulling a small car
 ANSWER: A
 WHY: Class 3 covers trucks with more than two axles, such as dump trucks and large tow trucks. Two-axle tow trucks, motorhomes (even with more than two axles) and construction vehicles like graders are Class 5.
 LEVEL: standard
+TOPIC: What a Class 3 licence lets you drive
 [C01-013] Chapter 1 | Guide p.3 | own (was C01-001b)
 Q: With a Class 3 licence, how heavy may a towed trailer be?
 A) Up to 10,000 kg if the truck has air brakes
@@ -19,6 +20,7 @@ D) Up to 4,600 kg; more only if neither unit has air brakes
 ANSWER: D
 WHY: Class 3 trailers may not exceed 4,600 kg, unless neither the truck nor the trailer has air brakes.
 LEVEL: hard
+TOPIC: What a Class 3 licence lets you drive
 [C01-014] Chapter 1 | Guide p.3 | own (was C01-001c)
 Q: Which of these may a Class 3 driver also operate?
 A) A taxi carrying paying passengers
@@ -28,6 +30,7 @@ D) A three-axle bus carrying passengers
 ANSWER: C
 WHY: Class 3 includes tow cars towing any weight, mobile truck cranes, and anything in Class 5. Semi-trailers need Class 1, taxis need Class 4, and a bus carrying passengers needs Class 2 or 4, even if it has three axles.
 LEVEL: standard
+TOPIC: What a Class 3 licence lets you drive
 [C01-002] Chapter 1 | Guide p.3 | own
 Q: What is the minimum age for a Class 3 licence?
 A) 18
@@ -37,6 +40,7 @@ D) 19
 ANSWER: A
 WHY: The licence class table lists 18 for Class 3. Classes 1, 2 and 4 are 19; Class 5 is 16.
 LEVEL: standard
+TOPIC: Getting there
 [C01-003] Chapter 1 | Guide p.3 | own
 Q: Before you can apply for a heavy trailer endorsement (code 20), you must hold:
 A) a Class 5 or equivalent licence
@@ -46,6 +50,7 @@ D) an air brake endorsement alone
 ANSWER: A
 WHY: You must hold a Class 5 or equivalent licence before you can apply for a commercial licence, a heavy trailer endorsement or a house trailer endorsement. Code 20 is for units WITHOUT air brakes, so no air brake endorsement is needed.
 LEVEL: standard
+TOPIC: What a Class 3 licence lets you drive
 [C01-004] Chapter 1 | Guide p.9 | own
 Q: While you practise on a heavy trailer learner's licence, your supervisor must be:
 A) at least 19, with a full Class 5 licence
@@ -55,6 +60,7 @@ D) at least 19, with a Class 1, 2 or 3 licence
 ANSWER: D
 WHY: The supervisor must be at least 19, hold a Class 1, 2 or 3 licence, and sit beside you (or immediately behind and to the right if there's no seat beside you).
 LEVEL: hard
+TOPIC: Learning and testing
 [C01-005] Chapter 1 | Guide p.7 | own
 Q: How long is the learner's licence valid?
 A) 1 year
@@ -64,6 +70,7 @@ D) 2 years
 ANSWER: A
 WHY: The learner's licence is valid for one year and lets you practise with a supervisor.
 LEVEL: basic
+TOPIC: Learning and testing
 [C01-006] Chapter 1 | Guide p.7 | own
 Q: In what language is the licensing process for a heavy trailer endorsement done?
 A) English or French, without help
@@ -73,6 +80,7 @@ D) English only, spoken and written, without help
 ANSWER: D
 WHY: The process is conducted entirely in English. You must communicate in spoken and written English without assistance.
 LEVEL: basic
+TOPIC: Getting there
 [C01-007] Chapter 1 | Guide p.5 | own
 Q: When you apply for a commercial licence or heavy trailer endorsement, what medical step is part of the process?
 A) A doctor's medical is needed only if you're over 45
@@ -82,6 +90,7 @@ D) Declare medical conditions only; no doctor's report is needed
 ANSWER: B
 WHY: You declare medical conditions at the office. After you pass your tests, you're given a Driver's Medical Examination Report for a doctor to complete and send to RoadSafetyBC.
 LEVEL: basic
+TOPIC: Getting there
 [C01-008] Chapter 1 | Guide p.10 | own (gap check)
 Q: How long does a Class 3 or heavy trailer endorsement road test take?
 A) About three hours
@@ -91,6 +100,7 @@ D) Less than two hours
 ANSWER: D
 WHY: Class 2, 3, 4 and heavy trailer endorsement road tests take less than two hours. A Class 1 road test takes about two hours.
 LEVEL: standard
+TOPIC: Learning and testing
 [C01-009] Chapter 1 | Guide p.7 | own (gap check)
 Q: What does the Class 3 road test include?
 A) A pre-trip, a drive and an air brake pre-trip, even without air brakes
@@ -100,6 +110,7 @@ D) A pre-trip and a drive, plus an air brake pre-trip if the truck has air brake
 ANSWER: D
 WHY: The road test includes a pre-trip inspection test, and an air brake pre-trip inspection test only if your vehicle has air brakes.
 LEVEL: standard
+TOPIC: Learning and testing
 [C01-010] Chapter 1 | Guide p.6 | own (gap check)
 Q: How often must a carrier you work for check your driving record?
 A) Only before hiring you
@@ -109,6 +120,7 @@ D) Before hiring you and once a year after that
 ANSWER: D
 WHY: Every carrier you work for must check your driving record before hiring you and once a year after that.
 LEVEL: standard
+TOPIC: After you're licensed
 [C01-011] Chapter 1 | Guide p.15 | own (gap check)
 Q: You want to downgrade from a commercial licence to a non-commercial licence, such as Class 5. What must you do?
 A) Have your doctor notify RoadSafetyBC
@@ -118,6 +130,7 @@ D) Apply for a new licence at a driver licensing office
 ANSWER: D
 WHY: To downgrade to a non-commercial class, visit a driver licensing office to apply for a new licence. Failing to send in a medical report does NOT downgrade your licence; it can get it cancelled.
 LEVEL: standard
+TOPIC: After you're licensed
 [C01-012] Chapter 1 | Guide p.6 | own (gap check)
 Q: To apply for a commercial licence without an ICBC-approved GLP course, how much non-learner driving experience do you need?
 A) 12 months
@@ -127,6 +140,7 @@ D) 18 months
 ANSWER: B
 WHY: At least 24 months of non-learner experience, or 18 months if you took an ICBC-approved GLP course in the Class 7 learner stage.
 LEVEL: hard
+TOPIC: Getting there
 [C01-015] Chapter 1 | Guide p.6 | own (gap check)
 Q: For a commercial licence, an acceptable driving record shows fewer than four penalty-point offences in the previous two years, and:
 A) No motor-vehicle-related Criminal Code convictions in the previous three years
@@ -136,6 +150,7 @@ D) No more than one Criminal Code conviction in the previous three years
 ANSWER: A
 WHY: Fewer than four offences carrying penalty points in the previous 2 years, and zero motor-vehicle-related Criminal Code convictions in the previous 3 years.
 LEVEL: hard
+TOPIC: After you're licensed
 [C01-016] Chapter 1 | Guide p.12 | own (gap check)
 Q: What vehicle do you need for a heavy trailer endorsement (code 20) road test?
 A) A truck and trailer without air brakes; loaded trailer at least 4,600 kg
@@ -145,6 +160,7 @@ D) A loaded truck and trailer with a combined weight of at least 28,000 kg
 ANSWER: A
 WHY: Code 20 test: a loaded truck and trailer combination without air brakes, and the trailer with its load must weigh at least 4,600 kg. 28,000 kg is the Class 1 test vehicle.
 LEVEL: standard
+TOPIC: Learning and testing
 [C01-017] Chapter 1 | Guide p.11 | own (gap check)
 Q: You take your Class 3 road test in a truck with an automatic transmission. What happens?
 A) Nothing; the licence covers both types
@@ -154,3 +170,4 @@ D) You must add an air brake endorsement
 ANSWER: B
 WHY: A Class 1, 2 or 3 road test in an automatic restricts that licence to automatic transmissions only.
 LEVEL: standard
+TOPIC: Learning and testing

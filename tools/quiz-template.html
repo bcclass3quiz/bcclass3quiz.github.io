@@ -52,6 +52,20 @@ input[type=checkbox]{width:20px;height:20px}
 .chrow{margin:10px 0}.prow2{display:flex;justify-content:space-between;gap:8px;font-size:.95rem;margin-bottom:4px}
 .cbar{height:10px;background:var(--line);border-radius:5px;overflow:hidden}.cbar i{display:block;height:100%;border-radius:5px}
 .focus{margin-top:12px;padding:8px 12px;border-left:4px solid var(--warn);background:var(--card)}
+.tid{font-variant-numeric:tabular-nums;font-weight:600}
+.topic{margin:-2px 0 10px;font-size:.9rem;color:var(--mute)}
+.tl{display:inline-block;margin-top:8px;font-size:.92rem;color:var(--acc)}
+.rb{padding:5px 10px;font-size:.85rem}
+.sect{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+#rep{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:14px;z-index:20}
+.repcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;max-width:560px;width:100%}
+.repcard label{display:block;margin:12px 0 4px;font-weight:600;font-size:.95rem}
+.repcard select,.repcard textarea{width:100%;font:inherit;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.repcard .go{display:block;text-align:center;text-decoration:none;background:var(--acc);color:#fff;font-weight:600;border-radius:10px;padding:12px 14px;margin-top:14px}
+@media (prefers-color-scheme:dark){.repcard .go{color:#0b1520}}
+.repcard details{margin:14px 0 4px;border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+.repcard summary{cursor:pointer;font-weight:600}.repcard ol{padding-left:1.2em;margin:8px 0}.repcard li{margin:6px 0}
+.qline{margin:6px 0;padding:8px 10px;background:var(--bg);border-radius:8px;font-size:.92rem}
 footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 0 30px}
 </style>
 </head>
@@ -60,7 +74,7 @@ footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 0 30px}
 <footer>Unofficial practice quiz. Not produced or endorsed by ICBC. Always study the official guide.<br><span id="ver"></span></footer>
 <script>
 "use strict";
-const VERSION = "v1.0";
+const VERSION = "v1.1";
 const DATA = /*__DATA__*/null;
 // Built-in pictures (SVG), keyed by the IMG: name in the question file.
 const PICS = DATA.pics || {};
@@ -92,6 +106,46 @@ let hist = store.get("hist", []);              // recent quiz scores, newest las
   if (changed) { store.set("stats", stats); store.set("flags", [...flags]); }
 })();
 const byId = {}; DATA.questions.forEach(q => byId[q.id] = q);
+const SITE = "https://jverhaegh-debug.github.io/bc-class3-knowledge-test/";
+const REPO = "https://github.com/jverhaegh-debug/bc-class3-knowledge-test";
+// Links into the study guide page; a downloaded copy of this file has no guide next to it, so it uses the website.
+const guideUrl = tid => (/^https?:$/.test(location.protocol) ? "" : SITE) + "study-guide.html#" + tid;
+const guideLink = q => `<a class="tl" href="${guideUrl(q.tid)}" target="_blank" rel="noopener">Read about "${esc(q.topic)}" in the study guide ↗</a>`;
+const PROBLEMS = ["The answer looks wrong", "The question is unclear or vague", "Two answers could be right", "Wrong guide page", "A picture is wrong or missing", "Something else"];
+function openReport(q) {
+  if ($("#rep")) return;
+  const el = document.createElement("div"); el.id = "rep";
+  el.innerHTML = `<div class="repcard" role="dialog" aria-modal="true" aria-label="Report a problem">
+   <h2>Report a problem with <span class="tid">${esc(q.id)}</span></h2>
+   <div class="qline">${esc(q.q)}</div>
+   <label for="rtype">What kind of problem?</label>
+   <select id="rtype">${PROBLEMS.map(p => `<option>${esc(p)}</option>`).join("")}</select>
+   <label for="rwhat">What's wrong?</label>
+   <textarea id="rwhat" rows="4" placeholder="Tell us what you noticed"></textarea>
+   <label for="rfix">Your suggested fix (optional)</label>
+   <textarea id="rfix" rows="3" placeholder="How should it read, or what should the answer be? Which guide page says so?"></textarea>
+   <a class="go" id="rsend" target="_blank" rel="noopener">Send it on GitHub</a>
+   <div class="mute" style="margin-top:6px">This opens GitHub with your report already filled in. You press the green "Submit new issue" button there. Nothing is sent until you do. Reports are public, so please leave out personal details.</div>
+   <details><summary>I don't have a GitHub account</summary>
+    <ol><li>Tap <a href="https://github.com/signup" target="_blank" rel="noopener"><b>Create a free GitHub account</b></a>. It opens in a new tab.</li>
+     <li>Enter your email, choose a password and a username, and follow the steps. GitHub emails you a code to confirm. It takes about 2 minutes.</li>
+     <li>Come back to this page and tap <b>Send it on GitHub</b> again. Sign in if it asks.</li>
+     <li>Your report is already filled in. Scroll down and press the green <b>Submit new issue</b> button.</li></ol>
+    <div class="mute">Rather not make an account? Use <b>Copy the report</b> and send the text to the person who shared this quiz with you.</div></details>
+   <div class="links" style="margin-top:12px"><button id="rcopy">Copy the report</button><button id="rclose">Close</button></div></div>`;
+  document.body.appendChild(el);
+  const text = () => {
+    const opts = q.opts.map((o, i) => `${"ABCD"[i]}) ${o}${i === q.ans ? "  <- answer in the quiz" : ""}`).join("\n");
+    return `Question ID: ${q.id}\nGuide page: ${q.page}\nTopic: ${q.topic}\nProblem: ${$("#rtype").value}\n\nWhat's wrong:\n${$("#rwhat").value.trim() || "(not filled in)"}\n\nSuggested fix:\n${$("#rfix").value.trim() || "(none)"}\n\nThe question as shown:\n${q.q}\n${opts}\n\nQuiz ${VERSION}`;
+  };
+  const upd = () => { $("#rsend").href = `${REPO}/issues/new?title=${encodeURIComponent("Question " + q.id + ": " + $("#rtype").value)}&body=${encodeURIComponent(text())}`; };
+  ["input", "change"].forEach(ev => el.addEventListener(ev, upd)); upd();
+  const close = () => el.remove();
+  $("#rclose").onclick = close;
+  el.addEventListener("click", e => { if (e.target === el) close(); });
+  $("#rcopy").onclick = async () => { const b = $("#rcopy"); try { await navigator.clipboard.writeText(text()); b.textContent = "Copied"; } catch (e) { $("#rwhat").select(); b.textContent = "Select and copy the text above"; } };
+  $("#rwhat").focus();
+}
 const weakQs = () => DATA.questions.filter(q => stats[q.id] && stats[q.id].last === 0);
 const flaggedQs = () => DATA.questions.filter(q => flags.has(q.id));
 const finePointer = window.matchMedia && matchMedia("(hover:hover) and (pointer:fine)").matches;
@@ -242,8 +296,9 @@ function ask() {
   app.innerHTML = `
   <div class="mute">${run.mock ? "Mock test · " : ""}Question ${done + 1} of ${n}${run.mock ? "" : " · " + run.right + " right"}</div>
   <div class="bar"><div style="width:${done / n * 100}%"></div></div>
-  <div class="card"><div class="top"><span class="mute">Chapter ${q.ch} · ${esc(DATA.chapters[q.ch])}</span>
-    <button class="flag ${flags.has(q.id) ? "on" : ""}" id="flag">${flags.has(q.id) ? "⚑ Flagged" : "⚑ Flag"}</button></div>
+  <div class="card"><div class="top"><span class="mute"><span class="tid">${esc(q.id)}</span> · Chapter ${q.ch} · ${esc(DATA.chapters[q.ch])}</span>
+    <span style="display:flex;gap:6px"><button class="flag ${flags.has(q.id) ? "on" : ""}" id="flag">${flags.has(q.id) ? "⚑ Flagged" : "⚑ Flag"}</button>${run.mock ? "" : `<button class="flag" id="report">Report</button>`}</span></div>
+   ${run.mock ? "" : `<div class="topic">Topic: ${esc(q.topic)}</div>`}
    ${q.img && PICS[q.img] ? `<div class="pic">${PICS[q.img]}</div>` : ""}
    <h2>${esc(q.q)}</h2>
    ${order.map((o, k) => `<button class="opt" data-o="${o}">${"ABCD"[k]})&nbsp; ${esc(q.opts[o])}</button>`).join("")}
@@ -258,6 +313,7 @@ function ask() {
     finish();
   };
   $("#flag").onclick = toggleFlag;
+  if ($("#report")) $("#report").onclick = () => openReport(q);
   if ($("#skip")) $("#skip").onclick = skip;
   app.querySelectorAll(".opt").forEach(b => b.onclick = () => answer(q, +b.dataset.o));
 }
@@ -298,7 +354,7 @@ function answer(q, picked) {
     if (o === q.ans) b.classList.add("ok"); else if (o === picked) b.classList.add("bad"); });
   if ($("#skip")) $("#skip").remove();
   $("#fb").innerHTML = `<div class="why"><span class="verdict ${ok ? "ok" : "bad"}">${ok ? "Correct." : "Not quite."}</span> ${esc(q.why)}
-    <div class="mute" style="margin-top:6px">Guide page ${q.page} · ${esc(q.id)}</div></div>
+    <div class="mute" style="margin-top:6px">Guide page ${q.page} · ${esc(q.id)}</div>${guideLink(q)}</div>
     <button class="primary" id="next" style="margin-top:12px">${last ? "See results" : "Next"}</button>`;
   $("#next").onclick = next;
   $("#next").scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -351,6 +407,9 @@ function finish() {
   const rows = run.ok.length === run.right ? chKeys.filter(c => byCh[c]).map(c => ({ c, r: byCh[c].r, t: byCh[c].t, p: Math.round(byCh[c].r / byCh[c].t * 100) })) : [];
   const weak = rows.length >= 2 ? rows.filter(x => x.p < PASS).sort((x, y) => x.p - y.p || (y.t - y.r) - (x.t - x.r))[0] : null;
 
+  const secMap = {};   // study guide sections to read, most misses first (not for the mock test)
+  if (!run.mock) run.missed.forEach(m => { const s = secMap[m.q.tid] = secMap[m.q.tid] || { tid: m.q.tid, topic: m.q.topic, ch: m.q.ch, n: 0 }; s.n++; });
+  const sections = Object.values(secMap).sort((a, b) => b.n - a.n || a.topic.localeCompare(b.topic));
   const retryQs = [...run.missed.map(m => m.q), ...unanswered];   // retried as ordinary practice, with feedback
   app.innerHTML = `
   <div class="card hero">${ring}
@@ -365,11 +424,15 @@ function finish() {
    ${rows.map(x => `<div class="chrow"><div class="prow2"><span>${x.c === "8-9" ? "Ch 8–9" : "Ch " + x.c} · ${esc(DATA.chapters[x.c])}</span><b>${x.r} of ${x.t}</b></div>
      <div class="cbar"><i style="width:${x.p}%;background:var(--${tone(x.p)})"></i></div></div>`).join("")}
    ${weak ? `<div class="focus"><b>Focus next:</b> ${weak.c === "8-9" ? "Ch 8–9" : "Ch " + weak.c} · ${esc(DATA.chapters[weak.c])}</div>` : ""}</div>` : ""}
+  ${sections.length ? `<div class="card"><h2>Study these sections</h2>
+   <div class="mute">Read these parts of the study guide, then retry the questions you missed.</div>
+   ${sections.map(s => `<div class="sect"><span>${esc(s.topic)}<br><span class="mute">Ch ${s.ch === "8-9" ? "8–9" : s.ch} · ${s.n} missed</span></span><a class="btn" style="flex:none;padding:8px 12px" href="${guideUrl(s.tid)}" target="_blank" rel="noopener">Open ↗</a></div>`).join("")}</div>` : ""}
   ${run.missed.length ? `<div class="card"><h2>Review what you missed</h2>
-   ${run.missed.map(m => `<div class="miss"><b>${esc(m.q.q)}</b><br>
+   ${run.missed.map(m => `<div class="miss"><div class="mute"><span class="tid">${esc(m.q.id)}</span>${run.mock ? "" : " · " + esc(m.q.topic)}</div><b>${esc(m.q.q)}</b><br>
      <span class="verdict bad">You said:</span> ${esc(m.q.opts[m.picked])}<br>
      <span class="verdict ok">Answer:</span> ${esc(m.q.opts[m.q.ans])}<br>
-     <span class="mute">${esc(m.q.why)} (Guide p.${m.q.page})</span></div>`).join("")}</div>` : ""}
+     <span class="mute">${esc(m.q.why)} (Guide p.${m.q.page})</span>
+     ${run.mock ? "" : `<div>${guideLink(m.q)}<br><button class="rb" data-rep="${esc(m.q.id)}" style="margin-top:8px">Report a problem</button></div>`}</div>`).join("")}</div>` : ""}
   ${unanswered.length ? `<div class="card"><h2>Not answered</h2>
    <div class="mute">Answers stay hidden until you have been through every question. Use "Retry missed" to practise these with feedback.</div>
    ${unanswered.map(q => `<div class="miss"><b>${esc(q.q)}</b></div>`).join("")}</div>` : ""}
@@ -384,12 +447,14 @@ function finish() {
   $("#again").onclick = () => run.mock ? begin(buildMockPool(), true) : begin(buildPool());
   $("#quit").onclick = start;
   if ($("#pflag")) $("#pflag").onclick = () => begin(shuffle(flaggedQs()));
+  app.querySelectorAll("[data-rep]").forEach(b => b.onclick = () => openReport(byId[b.dataset.rep]));
   window.scrollTo(0, 0);
 }
 
 // keyboard: A-D or 1-4 answer, Enter/Space next, F flag, S skip
 document.addEventListener("keydown", e => {
   if (e.ctrlKey || e.metaKey || e.altKey || !run) return;
+  if ($("#rep") || /^(TEXTAREA|SELECT|INPUT)$/.test((e.target || {}).tagName)) return;   // typing a report
   const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
   if (phase === "ask") {
     let i = k.length === 1 ? "abcd".indexOf(k) : -1; if (i < 0 && k.length === 1) i = "1234".indexOf(k);

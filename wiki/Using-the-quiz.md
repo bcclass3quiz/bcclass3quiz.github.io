@@ -11,7 +11,8 @@ Pick chapters, pick how many questions, and go. At the end you can review and re
 ## What's in it
 
 - 489 multiple-choice questions covering the Class 3 study chapters of ICBC's *Driving Commercial Vehicles* guide: 1, 2, 3, 4, 5, 7, 8, 9, 10 and 11, including air brakes
-- Every answer explains why, and gives the guide page to read
+- Every answer explains why, and gives the guide page to read. Every question shows its ID and study guide topic, and has a Report button for problems
+- After a quiz, links to the study guide sections for the questions you missed
 - Signs, traffic lights, lane signals and road lines shown as pictures
 - No near-duplicates in one quiz, and topics you haven't had yet come up first, so repeated quizzes work through the whole bank
 - A 35-question mock test with a weighted chapter mix (editable in `tools/mock-test.json`) and easier air brake questions. There is no feedback until the end, and it is scored against the 80% pass mark

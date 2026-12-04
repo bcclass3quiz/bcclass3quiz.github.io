@@ -31,6 +31,9 @@ Everything is in the browser's local storage, under keys starting `c3q.`. Nothin
 - **Weak spots:** questions whose last answer was wrong. They drop off once you answer them correctly.
 - **Flag and skip:** a skipped question moves to the end of the quiz and doesn't count until you answer it.
 - **Resume:** the quiz saves after every answer. Quit counts as finishing and clears the saved place.
+- **Question ID and topic:** the question ID (for example `C05-012`) and its study guide topic show on every question. The topic is hidden in the mock test.
+- **Report a problem:** the Report button opens a short form (kind of problem, what's wrong, suggested fix). "Send it on GitHub" opens a new GitHub issue with the question ID, text and the reporter's notes already filled in. The page sends nothing itself. The form explains how to make a free GitHub account, and has a "Copy the report" button for people who would rather not. Not shown in the mock test.
+- **Study guide review:** after a practice quiz, "Study these sections" lists the study guide sections you missed most, and each missed question links to its section. Links open the study guide page on the website (a downloaded copy of the quiz needs a connection for this). Not shown in the mock test.
 - **Keyboard:** A–D or 1–4 to answer, Enter or Space for Next, F to flag, S to skip.
 
 ## Mock test

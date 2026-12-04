@@ -14,11 +14,16 @@ D) choice
 ANSWER: B
 WHY: Short explanation shown after answering.
 LEVEL: standard
+TOPIC: Spring parking brakes
 ```
 
 - `C05-012` is chapter 5, question 12. The number just has to be unique within the chapter.
 - The quiz shuffles the order of the four choices every time, so `ANSWER` is the letter in the file, not on screen.
 - The third header field says where the question came from: `guide review Qn`, `variant of ...`, `own`, `own (gap check)` or `own (picture)`.
+
+## Topic (`TOPIC:`)
+
+Every question needs a `TOPIC:` line right after `LEVEL:`. It is the exact name of a `###` section in `study-notes/study-guide.md` for that chapter (without the page note, so `Daily limits`, not `Daily limits (p.134)`). The quiz shows it on the question, and links the section from the review after a quiz. The build stops if the section doesn't exist. If a question is about something the study guide doesn't cover yet, add a short section or bullet to the study guide first. Chapters 8 and 9 share one file, so the section can be from either chapter.
 
 ## Difficulty (`LEVEL:`)
 

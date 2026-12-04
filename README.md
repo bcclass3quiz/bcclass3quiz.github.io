@@ -16,6 +16,19 @@ Free, open-source practice quiz for the **British Columbia Class 3 learner's kno
 - No near-duplicates in one quiz, and topics you haven't had yet come up first, so repeated quizzes work through the whole bank
 - One small HTML file: works on a phone, works offline, no account, no tracking
 
+## About this project and its quality
+
+This is a free study aid for people preparing for the B.C. Class 3 learner's knowledge test. It was created together with Claude, an AI assistant from Anthropic (using the Opus and Sonnet models). It supports your studying and is not the real test. The aim is that anyone who works through it understands the material and doesn't just memorise answers.
+
+**How the questions were checked**
+- Every question is written from ICBC's *Driving Commercial Vehicles* guide and cites the guide page to read.
+- All 475 questions were rewritten to standard multiple-choice rules. The right answer is not the longest one. Wrong options are plausible but clearly wrong. There are no "all of the above" options and no trick wording.
+- Every chapter was then reviewed a second time against the guide text. We checked that each answer key is correct, that numbers match the guide, and that no question has two defensible answers. Where a wrong option was partly true, we replaced it.
+
+**What it can't promise**
+- It isn't official and ICBC hasn't reviewed it. The real test may word things differently, and rules and numbers change, so always check the current guide.
+- Mistakes can still slip through. If you find one, open an issue with the question ID (like `C05-012`) and the guide page, and we'll fix it.
+
 > **Unofficial.** This project is not produced or endorsed by ICBC. Always study the current official guide; rules and numbers change.
 
 ## Other study resources

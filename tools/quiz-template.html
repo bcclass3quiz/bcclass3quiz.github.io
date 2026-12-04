@@ -60,7 +60,7 @@ footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 0 30px}
 <footer>Unofficial practice quiz. Not produced or endorsed by ICBC. Always study the official guide.<br><span id="ver"></span></footer>
 <script>
 "use strict";
-const VERSION = "v0.7";
+const VERSION = "v0.8";
 const DATA = /*__DATA__*/null;
 // Built-in pictures (SVG), keyed by the IMG: name in the question file.
 const PICS = DATA.pics || {};
@@ -240,7 +240,13 @@ function ask() {
    <div id="fb"></div></div>
   <div class="links">${run.list.length - run.i > 1 ? `<button id="skip">Skip for now</button>` : ""}<button id="quit">${run.mock ? "End test" : "Quit"}</button></div>
   ${finePointer ? `<div class="mute keys">Keys: A–D answer · Enter next · F flag · S skip</div>` : ""}`;
-  $("#quit").onclick = finish;
+  $("#quit").onclick = () => {
+    const left = run.total - (run.right + run.missed.length), b = $("#quit");
+    if (run.mock && left > 0 && !b.dataset.sure) {   // two taps to end a mock test early
+      b.dataset.sure = "1"; b.textContent = `End now? ${left} unanswered count as wrong. Tap again`; return;
+    }
+    finish();
+  };
   $("#flag").onclick = toggleFlag;
   if ($("#skip")) $("#skip").onclick = skip;
   app.querySelectorAll(".opt").forEach(b => b.onclick = () => answer(q, +b.dataset.o));
@@ -355,13 +361,12 @@ function finish() {
      <span class="verdict ok">Answer:</span> ${esc(m.q.opts[m.q.ans])}<br>
      <span class="mute">${esc(m.q.why)} (Guide p.${m.q.page})</span></div>`).join("")}</div>` : ""}
   ${unanswered.length ? `<div class="card"><h2>Not answered</h2>
-   ${unanswered.map(q => `<div class="miss"><b>${esc(q.q)}</b><br>
-     <span class="verdict ok">Answer:</span> ${esc(q.opts[q.ans])}<br>
-     <span class="mute">${esc(q.why)} (Guide p.${q.page})</span></div>`).join("")}</div>` : ""}
+   <div class="mute">Answers stay hidden until you have been through every question. Use "Retry missed" to practise these with feedback.</div>
+   ${unanswered.map(q => `<div class="miss"><b>${esc(q.q)}</b></div>`).join("")}</div>` : ""}
   ${flaggedHere.length ? `<div class="card"><h2>Flagged in this quiz</h2>
-   ${flaggedHere.map(q => `<div class="miss"><b>${esc(q.q)}</b><br>
+   ${flaggedHere.map(q => answeredIds.has(q.id) ? `<div class="miss"><b>${esc(q.q)}</b><br>
      <span class="verdict ok">Answer:</span> ${esc(q.opts[q.ans])}<br>
-     <span class="mute">${esc(q.why)} (Guide p.${q.page})</span></div>`).join("")}
+     <span class="mute">${esc(q.why)} (Guide p.${q.page})</span></div>` : `<div class="miss"><b>${esc(q.q)}</b><br><span class="mute">Not answered yet, so the answer is hidden.</span></div>`).join("")}
    <div class="links" style="margin-top:10px"><button id="pflag">Practise all flagged (${flags.size})</button></div></div>` : ""}
   <div class="links"><button id="retry">${retryQs.length ? "Retry missed (" + retryQs.length + ")" : run.mock ? "Retry test" : "Retry quiz"}</button><button class="primary" id="again">${run.mock ? "New mock test" : "New quiz"}</button><button id="quit">Quit</button></div>`;
   const arc = $("#arc"); if (arc) requestAnimationFrame(() => requestAnimationFrame(() => arc.setAttribute("stroke-dasharray", `${C * pct / 100} ${C}`)));

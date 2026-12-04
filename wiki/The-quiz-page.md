@@ -40,7 +40,8 @@ The "Mock test" card on the start page builds a 35-question test:
 - The number of questions from each chapter is set in `tools/mock-test.json`, with one question per topic group. The real test's chapter mix isn't published, so these weights are the author's estimate; change them and rebuild. A chapter can also be limited to certain difficulty levels: air brakes (chapters 8-9) currently gets 4 questions, all `basic`, to keep the mock test light on them.
 - No right or wrong feedback and no running score until the end. You pick an answer and press Next. Skip, flag and the keyboard shortcuts still work, and skipped questions come back at the end.
 - It is scored out of 35, so a question you never answer counts as wrong. You need 28 (80%) to pass, like the real test.
-- The results page shows Pass or Not yet, with a review of every missed or unanswered question. "Retry missed" then re-asks those as ordinary practice, with feedback.
+- "End test" asks for a second tap if questions are still unanswered. If you end early, the results page lists the unanswered questions without their answers (and flagged questions you never answered stay hidden too), so a test can't be used to read the answer key. Answers for questions you did answer are always shown.
+- The results page shows Pass or Not yet, with a review of every question you missed. "Retry missed" then re-asks those as ordinary practice, with feedback.
 - Mock tests are saved in your history with a flag, shown as dark bars on the start page, and the progress card counts how many you have taken, your best score and how many passed. A mock test in progress can be resumed like any quiz.
 - There is no timer.
 
@@ -56,6 +57,6 @@ The pass mark comes from ICBC's [knowledge test tip sheet](https://www.icbc.com/
 
 ## Where to change things
 
-The code is in the `<script>` at the bottom of the template. The main functions are `start()` (home page), `ask()` (a question), `answer()`, `next()` and `finish()` (results). The version label (`VERSION`) is near the top. The project is pre-release, so versions are `0.x` (currently `0.7`). Raise the number when you release a change.
+The code is in the `<script>` at the bottom of the template. The main functions are `start()` (home page), `ask()` (a question), `answer()`, `next()` and `finish()` (results). The version label (`VERSION`) is near the top. The project is pre-release, so versions are `0.x` (currently `0.8`). Raise the number when you release a change.
 
 After any change, rebuild (`python3 tools/build.py`) and try the page in a browser at desktop and phone width.

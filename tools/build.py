@@ -179,6 +179,13 @@ a{color:var(--acc)}hr{display:none}
 table{border-collapse:separate;border-spacing:0;width:100%;margin:1em 0;font-size:.95rem;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 th{background:var(--acc-soft);font-weight:650}tr:last-child td{border-bottom:0}
+.sub{border-radius:12px;scroll-margin-top:76px}
+.sub:target{background:var(--hl);outline:2px solid #e0a419;outline-offset:6px;margin:1em 0;padding:4px 14px 8px;animation:pulse 1.6s ease-out 1}
+.sub:target::before{content:"Linked from your quiz";display:inline-block;margin-top:10px;font-size:.78rem;font-weight:650;letter-spacing:.04em;text-transform:uppercase;color:#9a6b00;background:#ffe6a3;border-radius:6px;padding:2px 8px}
+.sub:target h3{margin-top:.5em}
+@keyframes pulse{0%{outline-color:transparent;outline-offset:16px}100%{outline-color:#e0a419;outline-offset:6px}}
+@media (prefers-reduced-motion:reduce){.sub:target{animation:none}}
+@media (prefers-color-scheme:dark){.sub:target::before{color:#ffe6a3;background:#5a4510}}
 .totop{display:inline-block;margin-top:10px;font-size:.85rem;color:var(--mute);text-decoration:none}
 @media (max-width:860px){.wrap{grid-template-columns:1fr}.toc{position:static;max-height:none}
  .hero h1{font-size:1.55rem}.intro,section.ch{padding:18px 18px;border-radius:12px}body{font-size:16px}}
@@ -214,7 +221,11 @@ def build_notes():
             inner = markdown.markdown(parts[i + 1], extensions=["tables"])
             cm = re.match(r"Chapter (\d+)", h)
             if cm and dest == "study-guide.html":   # anchors so the quiz can link to a section
-                inner = re.sub(r"<h3>(.*?)</h3>", lambda m: f'<h3 id="s-{cm.group(1)}-{_slug(_plain(m.group(1)))}">{m.group(1)}</h3>', inner)
+                # each ### section becomes a block with the anchor id, so the linked one can be highlighted (:target)
+                bits = re.split(r"<h3>(.*?)</h3>", inner)
+                inner = bits[0] + "".join(
+                    f'<div class="sub" id="s-{cm.group(1)}-{_slug(_plain(bits[j]))}"><h3>{bits[j]}</h3>{bits[j + 1]}</div>'
+                    for j in range(1, len(bits), 2))
             secs.append(f'<section class="ch" id="{sid}"><h2>{h}</h2>{inner}<a class="totop" href="#">&uarr; Back to top</a></section>')
         def fix(x):
             return x.replace('href="quick-cheat-sheet.md"', 'href="cheat-sheet.html"').replace('href="study-guide.md"', 'href="study-guide.html"')

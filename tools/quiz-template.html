@@ -5,83 +5,132 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BC Class 3 Knowledge Test Practice</title>
 <style>
-:root{--warn:#b7791f;--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--mute:#5d6878;--line:#dde2e8;--acc:#0a5fb0;--ok:#1d7a3e;--okbg:#e6f4ea;--bad:#b3261e;--badbg:#fbe9e7}
-@media (prefers-color-scheme:dark){:root{--warn:#e3b34c;--bg:#12161c;--card:#1b2129;--ink:#e7ebf0;--mute:#9aa5b3;--line:#2c3541;--acc:#6cb0f5;--ok:#6fd08f;--okbg:#18301f;--bad:#f28b82;--badbg:#3a1e1c}}
+:root{--warn:#a35c00;--bg:#f3f5f8;--card:#fff;--ink:#17212c;--mute:#5b6776;--line:#d3dae3;--line2:#e4e8ee;--acc:#0b63c4;--accink:#0b4a91;--accsoft:#eaf2fc;--ok:#1d7a3e;--okbg:#e7f4ea;--bad:#b3261e;--badbg:#fdecea;--field:#8a95a3;--onacc:#fff}
+@media (prefers-color-scheme:dark){:root{--warn:#e3b34c;--bg:#11151a;--card:#1a2029;--ink:#e7ebf0;--mute:#9aa5b3;--line:#323c49;--line2:#283039;--acc:#6cb0f5;--accink:#9ccaf8;--accsoft:#1b2a3c;--ok:#6fd08f;--okbg:#17301f;--bad:#f28b82;--badbg:#3a1e1c;--field:#6b7684;--onacc:#0b1520}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:84px}
+body.inquiz{padding-bottom:0}
 main{max-width:680px;margin:0 auto;padding:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:14px}
-h1{font-size:1.35rem;margin:0 0 6px}h2{font-size:1.1rem;margin:0 0 10px}
+a{color:var(--acc)}
+.appbar{position:sticky;top:0;z-index:10;background:var(--card);border-bottom:1px solid var(--line2)}
+.appbar .in{max-width:680px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px}
+.logo{width:34px;height:34px;border-radius:9px;background:var(--acc);color:var(--onacc);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;flex:none}
+.appbar .t{flex:1;min-width:0}.appbar .t b{display:block;font-size:1rem}.appbar .t span{font-size:.78rem;color:var(--mute)}
+.icon{width:44px;height:44px;flex:none;display:flex;align-items:center;justify-content:center;border:1px solid var(--line2);border-radius:10px;background:var(--card);color:var(--ink);padding:0}
+.icon svg{width:20px;height:20px}.icon.on{border-color:var(--acc);color:var(--acc);background:var(--accsoft)}
+#tabs{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--card);border-top:1px solid var(--line2);padding:6px 4px calc(10px + env(safe-area-inset-bottom))}
+#tabs .in{max-width:680px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr)}
+#tabs button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;color:var(--mute);font-size:.72rem;font-weight:600;border-radius:10px}
+#tabs button svg{width:22px;height:22px}#tabs button.on{color:var(--acc);font-weight:700}
+body.inquiz #tabs,body.inquiz .appbar{display:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+h1{font-size:1.3rem;margin:0 0 6px}h2{font-size:1.05rem;margin:0 0 10px}
 .mute{color:var(--mute);font-size:.9rem}
-button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:12px 14px}
-.primary{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600;width:100%}
-@media (prefers-color-scheme:dark){.primary{color:#0b1520}}
-.opt{display:block;width:100%;text-align:left;margin:8px 0}
-.opt.ok{background:var(--okbg);border-color:var(--ok)}.opt.bad{background:var(--badbg);border-color:var(--bad)}
-.opt:disabled{cursor:default;color:var(--ink)}
-label.row{display:flex;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:12px 14px;min-height:44px}
+button:disabled{cursor:default}
+.primary{background:var(--acc);border-color:var(--acc);color:var(--onacc);font-weight:700;width:100%}
+.dark{background:var(--ink);border-color:var(--ink);color:var(--card);font-weight:700}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;margin:8px 0;padding:11px 12px;border-radius:12px}
+.opt .k{width:28px;height:28px;flex:none;border-radius:8px;background:var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.82rem}
+.opt .tx{flex:1}.opt .tag{font-size:.75rem;font-weight:700;flex:none}
+.opt.ok{background:var(--okbg);border:2px solid var(--ok);padding:10px 11px}.opt.ok .k{background:var(--ok);color:var(--card)}.opt.ok .tag{color:var(--ok)}
+.opt.bad{background:var(--badbg);border:2px solid var(--bad);padding:10px 11px}.opt.bad .k{background:var(--bad);color:var(--card)}.opt.bad .tag{color:var(--bad)}
+.opt:disabled{color:var(--ink)}
+.opt.pick{border:2px solid var(--acc);padding:10px 11px}.opt.pick .k{background:var(--acc);color:var(--onacc)}
+@media (hover:hover){.opt:not(:disabled):hover{border-color:var(--acc)}}
+label.row{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line2)}
 label.row:last-child{border-bottom:0}label.row span.n{margin-left:auto}
-input[type=checkbox]{width:20px;height:20px}
-.seg{display:flex;gap:6px;flex-wrap:wrap}.seg button{flex:1;min-width:60px}.seg button.on{border-color:var(--acc);color:var(--acc);font-weight:600}
-.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:6px 0 14px}.bar div{height:100%;background:var(--acc)}
-.why{border-left:4px solid var(--acc);padding:8px 12px;margin-top:12px}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--acc);flex:none}
+.seg{display:flex;gap:6px;flex-wrap:wrap}.seg button{flex:1;min-width:56px}.seg button.on{border:2px solid var(--acc);color:var(--acc);font-weight:700;background:var(--accsoft)}
+.bar{height:6px;background:var(--line2);border-radius:3px;overflow:hidden;margin-top:8px}.bar div{height:100%;background:var(--acc);border-radius:3px}
+.qtop{display:flex;align-items:center;gap:8px}.qtop .c{flex:1;font-weight:600}
+.qhead{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.chip{background:var(--acc);color:var(--onacc);font-weight:700;font-size:.8rem;padding:5px 10px;border-radius:999px}
+.chname{font-weight:600;font-size:.85rem;color:var(--accink)}
+.tid{font-variant-numeric:tabular-nums;font-weight:600}.qhead .tid{margin-left:auto;font-size:.78rem;color:var(--mute);font-weight:500}
+.topicbox{margin-top:12px;padding:10px 12px;background:var(--accsoft);border-radius:10px}
+.topicbox .eyebrow{color:var(--accink)}.topicbox b{display:block;font-size:1.02rem;margin-top:2px}
+.qtext{margin:14px 0 4px;font-size:1.15rem;line-height:1.35}
+.why{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:12px}
 .verdict{font-weight:700}.verdict.ok{color:var(--ok)}.verdict.bad{color:var(--bad)}
-.pic{display:flex;justify-content:center;margin:6px 0 12px}.pic svg{max-width:220px;height:auto}
-.miss{border-top:1px solid var(--line);padding:10px 0}
-.big{font-size:2.2rem;font-weight:700}
-.links{display:flex;gap:8px}.links button,.links .btn{flex:1}
-.btn{display:block;text-align:center;text-decoration:none;color:var(--acc);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.95rem}
-.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.flag{padding:5px 10px;font-size:.85rem}.flag.on{border-color:var(--acc);color:var(--acc);font-weight:600}
-.prow{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line)}
+.fbact{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}.fbact .btn{flex:1}
+.pic{display:flex;justify-content:center;margin:12px 0 4px}.pic svg{max-width:220px;height:auto}
+.miss{border-top:1px solid var(--line2);padding:12px 0}
+.links{display:flex;gap:8px;flex-wrap:wrap}.links button,.links .btn{flex:1}
+.btn{display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;color:var(--acc);border:1px solid var(--acc);border-radius:10px;padding:10px 12px;font-size:.92rem;font-weight:600;min-height:44px}
+.btn.plain{border-color:var(--line);color:var(--ink)}
+.prow{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line2)}
 .prow:last-child{border-bottom:0}
-.spark{display:flex;gap:3px;justify-content:flex-start;align-items:flex-end;height:48px;margin:8px 0 4px}
+.spark{display:flex;gap:3px;align-items:flex-end;height:48px;margin:8px 0 4px}
 .spark span{flex:1;max-width:28px;background:var(--acc);border-radius:2px 2px 0 0;opacity:.85}
+.spark span.m{background:var(--ink);opacity:.55}
 .keys{margin:10px 0 0;text-align:center}
 .stack{display:flex;flex-direction:column;gap:8px;margin-top:10px}
-.opt.pick{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
-.spark span.m{background:var(--ink);opacity:.55}
+.ready{display:flex;gap:16px;align-items:center}
+.dial{width:76px;height:76px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center}
+.dial span{width:60px;height:60px;border-radius:50%;background:var(--card);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.15rem}
+.resume{background:var(--acc);border-color:var(--acc);color:var(--onacc);display:flex;align-items:center;gap:12px}
+.resume .eyebrow{color:inherit;opacity:.85}.resume .bar{background:rgba(255,255,255,.3)}.resume .bar div{background:var(--onacc)}
+.resume button{background:var(--onacc);color:var(--acc);border:0;font-weight:700;flex:none}
+.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
+.quick button{text-align:left;border-radius:14px;padding:12px 10px}.quick b{display:block;font-size:1.3rem}.quick span{font-size:.82rem;color:var(--mute)}
+.mockcard{border:2px solid var(--ink);display:flex;align-items:center;gap:12px}
 .hero{text-align:center}.ring{width:176px;height:176px;display:block;margin:2px auto 6px}
 #arc{transition:stroke-dasharray .9s ease}
 @media (prefers-reduced-motion:reduce){#arc{transition:none}}
 .verdict-line{font-weight:700;font-size:1.05rem}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
-.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 8px;text-align:center}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 8px;text-align:center}
 .tile b{display:block;font-size:1.9rem;line-height:1.1}.tile span{font-size:.85rem;color:var(--mute)}
 .tile.zero{opacity:.5}
-.chrow{margin:10px 0}.prow2{display:flex;justify-content:space-between;gap:8px;font-size:.95rem;margin-bottom:4px}
-.cbar{height:10px;background:var(--line);border-radius:5px;overflow:hidden}.cbar i{display:block;height:100%;border-radius:5px}
-.focus{margin-top:12px;padding:8px 12px;border-left:4px solid var(--warn);background:var(--card)}
-.tid{font-variant-numeric:tabular-nums;font-weight:600}
-.topic{margin:-2px 0 10px;font-size:.9rem;color:var(--mute)}
+.chrow{margin:10px 0}.prow2{display:flex;justify-content:space-between;gap:8px;font-size:.92rem;margin-bottom:4px}
+.cbar{height:8px;background:var(--line2);border-radius:4px;overflow:hidden}.cbar i{display:block;height:100%;border-radius:4px}
+.focus{margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--accsoft)}
 .tl{display:inline-block;margin-top:8px;font-size:.92rem;color:var(--acc)}
 .rb{padding:5px 10px;font-size:.85rem}
-.sect{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
-#rep{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:14px;z-index:20}
-.repcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;max-width:560px;width:100%}
-.repcard label{display:block;margin:12px 0 4px;font-weight:600;font-size:.95rem}
-.repcard select,.repcard textarea{width:100%;font:inherit;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
-.repcard .go{display:block;text-align:center;text-decoration:none;background:var(--acc);color:#fff;font-weight:600;border-radius:10px;padding:12px 14px;margin-top:14px}
-@media (prefers-color-scheme:dark){.repcard .go{color:#0b1520}}
-.repcard details{margin:14px 0 4px;border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+.sect{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line2)}
+#rep{position:fixed;inset:0;background:rgba(10,14,20,.62);display:flex;align-items:flex-end;justify-content:center;overflow:auto;z-index:20}
+.repcard{background:var(--card);border:2px solid var(--ink);border-bottom:0;border-radius:20px 20px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.35);padding:10px 18px 22px;max-width:560px;width:100%;max-height:100%;overflow:auto}
+@media (min-width:600px){#rep{align-items:center;padding:20px}.repcard{border-bottom:2px solid var(--ink);border-radius:20px}}
+.handle{width:44px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 10px}
+.rephead{display:flex;align-items:center;gap:8px}.rephead h2{flex:1;margin:0;font-size:1.15rem}
+.repcard label{display:block;margin:14px 0 6px;font-weight:600;font-size:.92rem}
+.repcard select,.repcard textarea{width:100%;font:inherit;padding:10px;border:1.5px solid var(--field);border-radius:10px;background:var(--card);color:var(--ink)}
+.repcard select{min-height:46px}
+.repcard .go{display:flex;align-items:center;justify-content:center;text-decoration:none;background:var(--acc);color:var(--onacc);font-weight:700;border-radius:12px;min-height:50px;margin-top:16px}
+.repcard details{margin:12px 0 4px;border:1px solid var(--line);border-radius:10px;padding:8px 12px}
 .repcard summary{cursor:pointer;font-weight:600}.repcard ol{padding-left:1.2em;margin:8px 0}.repcard li{margin:6px 0}
-.qline{margin:6px 0;padding:8px 10px;background:var(--bg);border-radius:8px;font-size:.92rem}
-footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 0 30px}
+.qline{margin:10px 0 0;padding:10px 12px;background:var(--bg);border:1px solid var(--line2);border-radius:10px;font-size:.92rem}
+#toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);width:max-content;max-width:min(520px,calc(100% - 28px));background:var(--ink);color:var(--card);padding:12px 16px;border-radius:12px;font-size:.95rem;z-index:30;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+body.inquiz #toast{bottom:18px}
+footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 16px 24px}
 </style>
 </head>
 <body>
+<header class="appbar"><div class="in">
+ <div class="logo" aria-hidden="true">C3</div>
+ <div class="t"><b>Class 3 Practice</b><span id="ver"></span></div>
+ <a class="icon" id="guidebtn" href="study-guide.html" aria-label="Study guide" title="Study guide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg></a>
+</div></header>
 <main id="app"></main>
-<footer>Unofficial practice quiz. Not produced or endorsed by ICBC. Always study the official guide.<br><span id="ver"></span></footer>
+<footer>Unofficial practice quiz. Not produced or endorsed by ICBC. Always study the official guide.</footer>
+<nav id="tabs" aria-label="Menu"><div class="in">
+ <button data-tab="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"/></svg>Home</button>
+ <button data-tab="practice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></svg>Practice</button>
+ <button data-tab="mock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>Mock test</button>
+ <button data-tab="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Progress</button>
+</div></nav>
 <script>
 "use strict";
-const VERSION = "v1.1";
+const VERSION = "v1.1.1";
 const DATA = /*__DATA__*/null;
 // Built-in pictures (SVG), keyed by the IMG: name in the question file.
 const PICS = DATA.pics || {};
 
 const $ = s => document.querySelector(s);
 const app = $("#app");
-$("#ver").textContent = VERSION + " · " + DATA.questions.length + " questions";
+$("#ver").textContent = "Knowledge test · " + VERSION + " · " + DATA.questions.length + " questions";
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const store = { get(k, d) { try { const v = localStorage.getItem("c3q." + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
@@ -111,39 +160,54 @@ const REPO = "https://github.com/jverhaegh-debug/bc-class3-knowledge-test";
 // Links into the study guide page; a downloaded copy of this file has no guide next to it, so it uses the website.
 const guideUrl = tid => (/^https?:$/.test(location.protocol) ? "" : SITE) + "study-guide.html#" + tid;
 const guideLink = q => `<a class="tl" href="${guideUrl(q.tid)}" target="_blank" rel="noopener">Read about "${esc(q.topic)}" in the study guide ↗</a>`;
+const MAIL = "jverhaegh+debug@gmail.com";   // email reports: the fallback for people without GitHub
+function toast(msg) {
+  const old = $("#toast"); if (old) old.remove();
+  const t = document.createElement("div"); t.id = "toast"; t.setAttribute("role", "status"); t.textContent = msg;
+  document.body.appendChild(t); setTimeout(() => t.remove(), 6000);
+}
 const PROBLEMS = ["The answer looks wrong", "The question is unclear or vague", "Two answers could be right", "Wrong guide page", "A picture is wrong or missing", "Something else"];
 function openReport(q) {
   if ($("#rep")) return;
   const el = document.createElement("div"); el.id = "rep";
-  el.innerHTML = `<div class="repcard" role="dialog" aria-modal="true" aria-label="Report a problem">
-   <h2>Report a problem with <span class="tid">${esc(q.id)}</span></h2>
+  el.innerHTML = `<div class="repcard" role="dialog" aria-modal="true" aria-labelledby="rh">
+   <div class="handle" aria-hidden="true"></div>
+   <div class="rephead"><h2 id="rh">Report a problem</h2><button class="icon" id="rclose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+   <div class="qhead" style="margin-top:8px"><span class="chip">Chapter ${q.ch === "8-9" ? "8–9" : q.ch}</span><span class="chname">${esc(q.topic)}</span><span class="tid">${esc(q.id)}</span></div>
    <div class="qline">${esc(q.q)}</div>
    <label for="rtype">What kind of problem?</label>
    <select id="rtype">${PROBLEMS.map(p => `<option>${esc(p)}</option>`).join("")}</select>
    <label for="rwhat">What's wrong?</label>
-   <textarea id="rwhat" rows="4" placeholder="Tell us what you noticed"></textarea>
-   <label for="rfix">Your suggested fix (optional)</label>
-   <textarea id="rfix" rows="3" placeholder="How should it read, or what should the answer be? Which guide page says so?"></textarea>
-   <a class="go" id="rsend" target="_blank" rel="noopener">Send it on GitHub</a>
-   <div class="mute" style="margin-top:6px">This opens GitHub with your report already filled in. You press the green "Submit new issue" button there. Nothing is sent until you do. Reports are public, so please leave out personal details.</div>
+   <textarea id="rwhat" rows="3" placeholder="Tell us what you noticed"></textarea>
+   <label for="rfix">Suggested fix <span class="mute" style="font-weight:400">(optional)</span></label>
+   <textarea id="rfix" rows="2" placeholder="How should it read, or what should the answer be? Which guide page says so?"></textarea>
+   <a class="go" id="rsend" target="_blank" rel="noopener">Send on GitHub</a>
+   <div class="mute" style="margin-top:6px;text-align:center;font-size:.82rem">Opens GitHub with your report filled in. You press the green "Submit new issue" button there. Reports are public, so leave out personal details.</div>
+   <div class="links" style="margin-top:12px"><a class="btn plain" id="rmail" href="#">Send by email</a><button class="btn plain" id="rcopy">Copy the text</button></div>
    <details><summary>I don't have a GitHub account</summary>
     <ol><li>Tap <a href="https://github.com/signup" target="_blank" rel="noopener"><b>Create a free GitHub account</b></a>. It opens in a new tab.</li>
      <li>Enter your email, choose a password and a username, and follow the steps. GitHub emails you a code to confirm. It takes about 2 minutes.</li>
-     <li>Come back to this page and tap <b>Send it on GitHub</b> again. Sign in if it asks.</li>
+     <li>Come back to this page and tap <b>Send on GitHub</b> again. Sign in if it asks.</li>
      <li>Your report is already filled in. Scroll down and press the green <b>Submit new issue</b> button.</li></ol>
-    <div class="mute">Rather not make an account? Use <b>Copy the report</b> and send the text to the person who shared this quiz with you.</div></details>
-   <div class="links" style="margin-top:12px"><button id="rcopy">Copy the report</button><button id="rclose">Close</button></div></div>`;
+    <div class="mute">Rather not make an account? Use <b>Send by email</b> instead. It opens your email app with the report filled in.</div></details></div>`;
   document.body.appendChild(el);
   const text = () => {
     const opts = q.opts.map((o, i) => `${"ABCD"[i]}) ${o}${i === q.ans ? "  <- answer in the quiz" : ""}`).join("\n");
     return `Question ID: ${q.id}\nGuide page: ${q.page}\nTopic: ${q.topic}\nProblem: ${$("#rtype").value}\n\nWhat's wrong:\n${$("#rwhat").value.trim() || "(not filled in)"}\n\nSuggested fix:\n${$("#rfix").value.trim() || "(none)"}\n\nThe question as shown:\n${q.q}\n${opts}\n\nQuiz ${VERSION}`;
   };
-  const upd = () => { $("#rsend").href = `${REPO}/issues/new?title=${encodeURIComponent("Question " + q.id + ": " + $("#rtype").value)}&body=${encodeURIComponent(text())}`; };
+  const title = () => "Question " + q.id + ": " + $("#rtype").value;
+  const upd = () => {
+    $("#rsend").href = `${REPO}/issues/new?title=${encodeURIComponent(title())}&body=${encodeURIComponent(text())}`;
+    $("#rmail").href = `mailto:${MAIL}?subject=${encodeURIComponent("Quiz report: " + title())}&body=${encodeURIComponent(text())}`;
+  };
   ["input", "change"].forEach(ev => el.addEventListener(ev, upd)); upd();
   const close = () => el.remove();
+  // After sending, close the popup (a short delay lets the link open first) and say what happens next.
+  $("#rsend").addEventListener("click", () => setTimeout(() => { close(); toast("Your report opened on GitHub. Press the green Submit new issue button there to send it."); }, 150));
+  $("#rmail").addEventListener("click", () => setTimeout(() => { close(); toast("Your report opened in your email app. Press Send there to send it."); }, 150));
   $("#rclose").onclick = close;
   el.addEventListener("click", e => { if (e.target === el) close(); });
-  $("#rcopy").onclick = async () => { const b = $("#rcopy"); try { await navigator.clipboard.writeText(text()); b.textContent = "Copied"; } catch (e) { $("#rwhat").select(); b.textContent = "Select and copy the text above"; } };
+  $("#rcopy").onclick = async () => { const b = $("#rcopy"); try { await navigator.clipboard.writeText(text()); b.textContent = "Copied"; } catch (e) { $("#rwhat").select(); b.textContent = "Select and copy the text"; } };
   $("#rwhat").focus();
 }
 const weakQs = () => DATA.questions.filter(q => stats[q.id] && stats[q.id].last === 0);
@@ -173,51 +237,76 @@ function recordRun() {
   hist = hist.slice(-20); store.set("hist", hist);
 }
 
-function start() {
+let tab = "home";
+const chLabel = c => c === "8-9" ? "Ch 8–9" : "Ch " + c;
+const toneVar = p => "var(--" + (p >= 80 ? "ok" : p >= 60 ? "warn" : "bad") + ")";
+document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => { start(b.dataset.tab); window.scrollTo(0, 0); });
+$("#guidebtn").href = guideUrl("").replace(/#$/, "");
+
+// The menu screens: home, practice (set up a quiz), mock test, progress.
+function start(t) {
+  if (typeof t === "string") tab = t;
   phase = "";
-  const qs = DATA.questions;
-  const counts = {}; qs.forEach(q => counts[q.ch] = (counts[q.ch] || 0) + 1);
-  const saved = savedRun();
-  const wk = weakQs(), fl = flaggedQs();
-  const hasProgress = qs.some(q => stats[q.id]) || hist.length || fl.length;
-  const chRows = chKeys.map(c => {
-    const a = qs.filter(q => q.ch === c && stats[q.id]); if (!a.length) return "";
-    const good = a.filter(q => stats[q.id].last === 1).length;
-    return `<div class="prow"><span>${c === "8-9" ? "Ch 8–9" : "Ch " + c}: ${esc(DATA.chapters[c])}</span><span><b>${Math.round(good / a.length * 100)}%</b> <span class="mute">of ${a.length} tried</span></span></div>`;
-  }).join("");
-  const avg = hist.length ? Math.round(hist.reduce((t, h) => t + h.p, 0) / hist.length) : 0;
+  document.body.classList.remove("inquiz");
+  document.querySelectorAll("#tabs button").forEach(b => { b.classList.toggle("on", b.dataset.tab === tab); b.setAttribute("aria-current", b.dataset.tab === tab ? "page" : "false"); });
+  ({ home, practice, mock: mockTab, progress })[tab]();
+}
+
+const chRowsHtml = () => chKeys.map(c => {
+  const a = DATA.questions.filter(q => q.ch === c && stats[q.id]); if (!a.length) return "";
+  const p = Math.round(a.filter(q => stats[q.id].last === 1).length / a.length * 100);
+  return `<div class="chrow"><div class="prow2"><span><b>${chLabel(c)}</b> · ${esc(DATA.chapters[c])}</span><span><b>${p}%</b> <span class="mute">of ${a.length}</span></span></div>
+    <div class="cbar"><i style="width:${p}%;background:${toneVar(p)}"></i></div></div>`;
+}).join("");
+
+function home() {
+  const saved = savedRun(), wk = weakQs(), fl = flaggedQs();
+  const last5 = hist.slice(-5), avg = last5.length ? Math.round(last5.reduce((t, h) => t + h.p, 0) / last5.length) : 0;
+  const mocks = hist.filter(h => h.m), passed = mocks.filter(h => h.r >= Math.ceil(PASS / 100 * h.d)).length;
+  const chRows = chRowsHtml();
   app.innerHTML = `
-  <div class="card"><h1>BC Class 3 Knowledge Test Practice</h1>
-   <div class="mute">Multiple-choice practice written from ICBC's <i>Driving Commercial Vehicles</i> guide. Every answer shows the guide page to read.</div>
-   <div class="links" style="margin-top:12px"><a class="btn" href="cheat-sheet.html">Quick cheat sheet</a><a class="btn" href="study-guide.html">Study guide</a></div></div>
-  ${saved ? `<div class="card"><h2>${saved.mock ? "Mock test in progress" : "Quiz in progress"}</h2>
-   <div class="mute">You stopped at question ${saved.right + saved.missed.length + 1} of ${saved.total}${saved.mock ? "" : " (" + saved.right + " right so far)"}.</div>
-   <div class="links" style="margin-top:10px"><button class="primary" id="resume">${saved.mock ? "Resume test" : "Resume quiz"}</button><button id="discard">Discard</button></div></div>` : ""}
-  ${hasProgress ? `<div class="card"><h2>Your progress</h2>
-   <div class="stack">
-    ${wk.length ? `<button id="pweak">Practise weak spots (${wk.length}${wk.length > 25 ? ", 25 at a time" : ""})</button>` : `<div class="mute">No weak spots right now.</div>`}
-    ${fl.length ? `<button id="pflag">Practise flagged questions (${fl.length})</button>` : ""}
-   </div>
-   ${chRows ? `<h2 style="margin-top:16px">By chapter</h2><div class="mute" style="margin-bottom:4px">Share of questions you got right the last time you saw them</div>${chRows}` : ""}
-   ${hist.length ? `<h2 style="margin-top:16px">Recent quizzes</h2>
-    <div class="spark">${hist.map(h => `<span class="${h.m ? "m" : ""}" title="${h.m ? "Mock test · " : ""}${h.p}% · ${h.r} of ${h.d} · ${new Date(h.t).toLocaleDateString()}" style="height:${Math.max(h.p, 4)}%"></span>`).join("")}</div>
-    <div class="mute">Average ${avg}% over the last ${hist.length} quiz${hist.length > 1 ? "zes" : ""} · latest ${hist[hist.length - 1].p}%</div>` : ""}
-   ${hist.some(h => h.m) ? `<div class="mute" style="margin-top:6px">Dark bars are mock tests. Mock tests: ${hist.filter(h => h.m).length} taken · best ${Math.max(...hist.filter(h => h.m).map(h => h.r))} of ${hist.find(h => h.m).d} · passed ${hist.filter(h => h.m && h.r >= Math.ceil(PASS / 100 * h.d)).length}</div>` : ""}
-   <div class="mute" style="margin-top:12px">Saved only in this browser. Nothing is sent anywhere.</div>
-   <div class="links" style="margin-top:8px"><button id="clear">Clear my data</button></div></div>` : ""}
+  ${hist.length ? `<div class="card ready"><div class="dial" style="background:conic-gradient(${toneVar(avg)} ${avg * 3.6}deg,var(--line2) 0)"><span>${avg}%</span></div>
+    <div><div class="eyebrow">Your readiness</div><div style="font-weight:700;font-size:1.05rem;margin-top:2px">${avg >= PASS ? "Above" : "Below"} the ${PASS}% pass mark</div>
+    <div class="mute">Average of your last ${last5.length} quiz${last5.length > 1 ? "zes" : ""}${mocks.length ? ` · ${passed} of ${mocks.length} mock test${mocks.length > 1 ? "s" : ""} passed` : ""}</div></div></div>`
+   : `<div class="card"><h1>BC Class 3 Knowledge Test Practice</h1>
+    <div class="mute">Multiple-choice practice written from ICBC's <i>Driving Commercial Vehicles</i> guide. Every answer shows the guide page to read. Start with a quick quiz below.</div></div>`}
+  ${saved ? `<div class="card resume"><div style="flex:1"><div class="eyebrow">${saved.mock ? "Mock test in progress" : "Quiz in progress"}</div>
+    <div style="font-weight:700;margin-top:2px">Question ${saved.right + saved.missed.length + 1} of ${saved.total}</div>
+    <div class="bar"><div style="width:${(saved.right + saved.missed.length) / saved.total * 100}%"></div></div></div>
+    <button id="resume">Resume</button></div>
+    <div style="text-align:right;margin:-8px 0 12px"><button id="discard" class="rb" style="border:0;background:none;color:var(--mute);min-height:36px">Discard ${saved.mock ? "test" : "quiz"}</button></div>` : ""}
+  <div class="quick">
+   <button id="q10"><b>10</b><span>Quick quiz</span></button>
+   <button id="pweak" ${wk.length ? "" : "disabled"}><b style="color:${wk.length ? "var(--bad)" : "var(--mute)"}">${wk.length}</b><span>Weak spots</span></button>
+   <button id="pflag" ${fl.length ? "" : "disabled"}><b style="color:${fl.length ? "var(--warn)" : "var(--mute)"}">${fl.length}</b><span>Flagged</span></button></div>
+  <div class="card mockcard"><div style="flex:1"><div style="font-weight:700">Mock test</div><div class="mute">35 questions · 28 to pass · answers at the end</div></div><button class="dark" id="mock">Start</button></div>
+  <div class="card"><div style="display:flex;justify-content:space-between;align-items:baseline"><h2>Chapters</h2><a href="#" id="toPractice" style="font-size:.88rem;font-weight:600;text-decoration:none">Choose for a quiz</a></div>
+   ${chRows || `<div class="mute">Your score per chapter shows here after your first quiz.</div>`}</div>
+  <div class="card"><h2>Study</h2><div class="links"><a class="btn" href="cheat-sheet.html">Quick cheat sheet</a><a class="btn" href="${$("#guidebtn").href}">Study guide</a></div></div>`;
+  $("#q10").onclick = () => begin(buildPool(10));
+  if (wk.length) $("#pweak").onclick = () => begin(shuffle(wk).slice(0, 25));
+  if (fl.length) $("#pflag").onclick = () => begin(shuffle(fl));
+  $("#mock").onclick = () => begin(buildMockPool(), true);
+  $("#toPractice").onclick = e => { e.preventDefault(); start("practice"); window.scrollTo(0, 0); };
+  if (saved) {
+    $("#resume").onclick = () => { run = Object.assign(saved, { recorded: false }); ask(); window.scrollTo(0, 0); };
+    $("#discard").onclick = () => { store.set("run", null); start(); };
+  }
+}
+
+function practice() {
+  const qs = DATA.questions, counts = {}; qs.forEach(q => counts[q.ch] = (counts[q.ch] || 0) + 1);
+  app.innerHTML = `
   <div class="card"><h2>Chapters</h2>
    ${chKeys.map(c => `<label class="row"><input type="checkbox" value="${c}" ${settings.chapters.includes(c) ? "checked" : ""}>
-     <span>${c === "8-9" ? "Ch 8–9" : "Ch " + c}: ${esc(DATA.chapters[c])}</span><span class="n mute">${counts[c] || 0}</span></label>`).join("")}
+     <span><b>${chLabel(c)}</b> · ${esc(DATA.chapters[c])}</span><span class="n mute">${counts[c] || 0}</span></label>`).join("")}
    <div class="links" style="margin-top:10px"><button id="all">All</button><button id="none">None</button></div></div>
   <div class="card"><h2>How many questions</h2>
    <div class="seg">${[10, 25, 50, 100, 0].map(n => `<button data-n="${n}" class="${settings.count === n ? "on" : ""}">${n || "All"}</button>`).join("")}</div>
    <label class="row" style="margin-top:10px"><input type="checkbox" id="onev" ${settings.oneVariant ? "checked" : ""}><span>No near-duplicates in one quiz<br><span class="mute">Questions on the same fact never appear together</span></span></label>
    <label class="row"><input type="checkbox" id="fresh" ${settings.fresh ? "checked" : ""}><span>New topics first<br><span class="mute">Topics you haven't had come up before repeats. Seen so far: <span id="seenn"></span></span></span></label>
    <div class="links" style="margin-top:8px"><button id="reset">Start the cycle over</button></div></div>
-  <button class="primary" id="go">Start</button>
-  <div class="card" style="margin-top:16px"><h2>Mock test</h2>
-   <div class="mute">35 questions from all chapters. No answers are shown until the end, and you need 28 right (80%) to pass, as on the real test.</div>
-   <div class="links" style="margin-top:10px"><button class="primary" id="mock">Start a mock test</button></div></div>`;
+  <button class="primary" id="go">Start quiz</button>`;
   const boxes = () => [...app.querySelectorAll('input[type=checkbox][value]')];
   const groupsIn = () => new Set(DATA.questions.filter(q => boxes().filter(b => b.checked).map(b => b.value).includes(q.ch)).map(q => q.group));
   const showSeen = () => { const g = groupsIn(); $("#seenn").textContent = [...g].filter(x => seen.has(x)).length + " of " + g.size + " topics"; };
@@ -226,20 +315,6 @@ function start() {
   $("#all").onclick = () => { boxes().forEach(b => b.checked = true); showSeen(); };
   $("#none").onclick = () => { boxes().forEach(b => b.checked = false); showSeen(); };
   showSeen();
-  $("#mock").onclick = () => begin(buildMockPool(), true);
-  if (saved) {
-    $("#resume").onclick = () => { run = Object.assign(saved, { recorded: false }); ask(); window.scrollTo(0, 0); };
-    $("#discard").onclick = () => { store.set("run", null); start(); };
-  }
-  if ($("#pweak")) $("#pweak").onclick = () => begin(shuffle(wk).slice(0, 25));
-  if ($("#pflag")) $("#pflag").onclick = () => begin(shuffle(fl));
-  if ($("#clear")) $("#clear").onclick = () => {
-    const b = $("#clear");
-    if (!b.dataset.sure) { b.dataset.sure = "1"; b.textContent = "Tap again to erase scores, flags and progress"; return; }
-    stats = {}; flags = new Set(); hist = []; seen = new Set();
-    ["stats", "flags", "hist", "seen", "run"].forEach(k => store.set(k, k === "run" ? null : (k === "stats" ? {} : [])));
-    start();
-  };
   app.querySelectorAll(".seg button").forEach(b => b.onclick = () => {
     app.querySelectorAll(".seg button").forEach(x => x.classList.remove("on")); b.classList.add("on"); });
   $("#go").onclick = () => {
@@ -253,8 +328,44 @@ function start() {
   };
 }
 
+function mockTab() {
+  const mocks = hist.filter(h => h.m);
+  app.innerHTML = `
+  <div class="card"><h1>Mock test</h1>
+   <div class="mute">35 questions from all chapters, mixed the way the real test is. No answers are shown until the end, and you need 28 right (80%) to pass, as on the real test.</div>
+   ${mocks.length ? `<div class="mute" style="margin-top:10px">Taken ${mocks.length} · best ${Math.max(...mocks.map(h => h.r))} of ${mocks[0].d} · passed ${mocks.filter(h => h.r >= Math.ceil(PASS / 100 * h.d)).length}</div>` : ""}
+   <button class="primary" id="mock" style="margin-top:14px">Start a mock test</button></div>`;
+  $("#mock").onclick = () => begin(buildMockPool(), true);
+}
+
+function progress() {
+  const wk = weakQs(), fl = flaggedQs(), chRows = chRowsHtml();
+  const avg = hist.length ? Math.round(hist.reduce((t, h) => t + h.p, 0) / hist.length) : 0;
+  const has = DATA.questions.some(q => stats[q.id]) || hist.length || fl.length;
+  if (!has) { app.innerHTML = `<div class="card"><h2>Your progress</h2><div class="mute">Nothing yet. Your scores, weak spots and flagged questions show here after your first quiz.</div></div>`; return; }
+  app.innerHTML = `
+  <div class="card"><h2>Practise</h2><div class="stack">
+    ${wk.length ? `<button id="pweak">Weak spots (${wk.length}${wk.length > 25 ? ", 25 at a time" : ""})</button>` : `<div class="mute">No weak spots right now.</div>`}
+    ${fl.length ? `<button id="pflag">Flagged questions (${fl.length})</button>` : ""}</div></div>
+  ${chRows ? `<div class="card"><h2>By chapter</h2><div class="mute">Share you got right the last time you saw each question</div>${chRows}</div>` : ""}
+  ${hist.length ? `<div class="card"><h2>Recent quizzes</h2>
+    <div class="spark">${hist.map(h => `<span class="${h.m ? "m" : ""}" title="${h.m ? "Mock test · " : ""}${h.p}% · ${h.r} of ${h.d} · ${new Date(h.t).toLocaleDateString()}" style="height:${Math.max(h.p, 4)}%"></span>`).join("")}</div>
+    <div class="mute">Average ${avg}% over the last ${hist.length} quiz${hist.length > 1 ? "zes" : ""} · latest ${hist[hist.length - 1].p}%${hist.some(h => h.m) ? " · dark bars are mock tests" : ""}</div></div>` : ""}
+  <div class="card"><div class="mute">Saved only in this browser. Nothing is sent anywhere.</div>
+   <div class="links" style="margin-top:8px"><button id="clear">Clear my data</button></div></div>`;
+  if ($("#pweak")) $("#pweak").onclick = () => begin(shuffle(wk).slice(0, 25));
+  if ($("#pflag")) $("#pflag").onclick = () => begin(shuffle(fl));
+  $("#clear").onclick = () => {
+    const b = $("#clear");
+    if (!b.dataset.sure) { b.dataset.sure = "1"; b.textContent = "Tap again to erase scores, flags and progress"; return; }
+    stats = {}; flags = new Set(); hist = []; seen = new Set();
+    ["stats", "flags", "hist", "seen", "run"].forEach(k => store.set(k, k === "run" ? null : (k === "stats" ? {} : [])));
+    start("home");
+  };
+}
+
 // Pick the questions for a new quiz from the saved settings.
-function buildPool() {
+function buildPool(count) {
   let pool = shuffle(DATA.questions.filter(q => settings.chapters.includes(q.ch)));
   if (settings.fresh) {
     // unseen topics first; once every topic in the chosen chapters is seen, start a new cycle
@@ -263,7 +374,8 @@ function buildPool() {
     pool.sort((a, b) => seen.has(a.group) - seen.has(b.group));
   }
   if (settings.oneVariant) { const used = new Set(); pool = pool.filter(q => !used.has(q.group) && used.add(q.group)); }
-  if (settings.count) pool = pool.slice(0, settings.count);
+  const n = count === undefined ? settings.count : count;
+  if (n) pool = pool.slice(0, n);
   return pool;
 }
 
@@ -293,27 +405,30 @@ function ask() {
   phase = "ask";
   const q = run.list[run.i], n = run.total, done = run.right + run.missed.length;
   const order = shuffle([0, 1, 2, 3]);
+  document.body.classList.add("inquiz");
   app.innerHTML = `
-  <div class="mute">${run.mock ? "Mock test · " : ""}Question ${done + 1} of ${n}${run.mock ? "" : " · " + run.right + " right"}</div>
-  <div class="bar"><div style="width:${done / n * 100}%"></div></div>
-  <div class="card"><div class="top"><span class="mute"><span class="tid">${esc(q.id)}</span> · Chapter ${q.ch} · ${esc(DATA.chapters[q.ch])}</span>
-    <span style="display:flex;gap:6px"><button class="flag ${flags.has(q.id) ? "on" : ""}" id="flag">${flags.has(q.id) ? "⚑ Flagged" : "⚑ Flag"}</button>${run.mock ? "" : `<button class="flag" id="report">Report</button>`}</span></div>
-   ${run.mock ? "" : `<div class="topic">Topic: ${esc(q.topic)}</div>`}
+  <div class="qtop"><button class="icon" id="quit" aria-label="${run.mock ? "End test" : "Quit"}" title="${run.mock ? "End test" : "Quit"}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+   <div class="c">${run.mock ? "Mock test · " : ""}Question ${done + 1} of ${n}</div>
+   ${run.mock ? "" : `<b style="color:var(--ok);font-size:.88rem">${run.right} right</b>`}
+   <button class="icon ${flags.has(q.id) ? "on" : ""}" id="flag" aria-label="Flag this question" aria-pressed="${flags.has(q.id)}" title="Flag (F)"><svg viewBox="0 0 24 24" fill="${flags.has(q.id) ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 21V4h11l-2 4 2 4H5"/></svg></button></div>
+  <div class="bar" style="margin-bottom:14px"><div style="width:${done / n * 100}%"></div></div>
+  <div id="endmsg"></div>
+  <div class="card"><div class="qhead"><span class="chip">Chapter ${q.ch === "8-9" ? "8–9" : q.ch}</span><span class="chname">${esc(DATA.chapters[q.ch])}</span><span class="tid">${esc(q.id)}</span></div>
+   ${run.mock ? "" : `<div class="topicbox"><div class="eyebrow">Topic</div><b>${esc(q.topic)}</b></div>`}
    ${q.img && PICS[q.img] ? `<div class="pic">${PICS[q.img]}</div>` : ""}
-   <h2>${esc(q.q)}</h2>
-   ${order.map((o, k) => `<button class="opt" data-o="${o}">${"ABCD"[k]})&nbsp; ${esc(q.opts[o])}</button>`).join("")}
-   <div id="fb"></div></div>
-  <div class="links">${run.list.length - run.i > 1 ? `<button id="skip">Skip for now</button>` : ""}<button id="quit">${run.mock ? "End test" : "Quit"}</button></div>
+   <h2 class="qtext">${esc(q.q)}</h2></div>
+  ${order.map((o, k) => `<button class="opt" data-o="${o}"><span class="k">${"ABCD"[k]}</span><span class="tx">${esc(q.opts[o])}</span></button>`).join("")}
+  <div id="fb"></div>
+  <div class="links" style="margin-top:12px">${run.list.length - run.i > 1 ? `<button id="skip">Skip for now</button>` : ""}</div>
   ${finePointer ? `<div class="mute keys">Keys: A–D answer · Enter next · F flag · S skip</div>` : ""}`;
   $("#quit").onclick = () => {
     const left = run.total - (run.right + run.missed.length), b = $("#quit");
     if (run.mock && left > 0 && !b.dataset.sure) {   // two taps to end a mock test early
-      b.dataset.sure = "1"; b.textContent = `End now? ${left} unanswered count as wrong. Tap again`; return;
+      b.dataset.sure = "1"; $("#endmsg").innerHTML = `<div class="card" style="border:2px solid var(--warn)"><b>End the test now?</b> ${left} unanswered count as wrong. Tap ✕ again to end.</div>`; return;
     }
     finish();
   };
   $("#flag").onclick = toggleFlag;
-  if ($("#report")) $("#report").onclick = () => openReport(q);
   if ($("#skip")) $("#skip").onclick = skip;
   app.querySelectorAll(".opt").forEach(b => b.onclick = () => answer(q, +b.dataset.o));
 }
@@ -322,7 +437,7 @@ function toggleFlag() {
   const q = run.list[run.i], b = $("#flag"); if (!b) return;
   if (flags.has(q.id)) flags.delete(q.id); else flags.add(q.id);
   store.set("flags", [...flags]);
-  b.classList.toggle("on", flags.has(q.id)); b.textContent = flags.has(q.id) ? "⚑ Flagged" : "⚑ Flag";
+  b.classList.toggle("on", flags.has(q.id)); b.setAttribute("aria-pressed", flags.has(q.id)); b.querySelector("svg").setAttribute("fill", flags.has(q.id) ? "currentColor" : "none");
 }
 
 function skip() {
@@ -351,11 +466,14 @@ function answer(q, picked) {
   }
   app.querySelectorAll(".opt").forEach(b => {
     b.disabled = true; const o = +b.dataset.o;
-    if (o === q.ans) b.classList.add("ok"); else if (o === picked) b.classList.add("bad"); });
+    if (o === q.ans) { b.classList.add("ok"); b.insertAdjacentHTML("beforeend", `<span class="tag">${ok ? "Your answer ✓" : "Correct"}</span>`); }
+    else if (o === picked) { b.classList.add("bad"); b.insertAdjacentHTML("beforeend", `<span class="tag">Your answer</span>`); } });
   if ($("#skip")) $("#skip").remove();
   $("#fb").innerHTML = `<div class="why"><span class="verdict ${ok ? "ok" : "bad"}">${ok ? "Correct." : "Not quite."}</span> ${esc(q.why)}
-    <div class="mute" style="margin-top:6px">Guide page ${q.page} · ${esc(q.id)}</div>${guideLink(q)}</div>
-    <button class="primary" id="next" style="margin-top:12px">${last ? "See results" : "Next"}</button>`;
+    <div class="mute" style="margin-top:6px">Guide page ${q.page}</div>
+    <div class="fbact"><a class="btn" href="${guideUrl(q.tid)}" target="_blank" rel="noopener">Read in the study guide ↗</a><button class="btn plain" id="report" style="flex:none">Report</button></div></div>
+    <button class="primary" id="next" style="margin-top:12px">${last ? "See results" : "Next question"}</button>`;
+  $("#report").onclick = () => openReport(q);
   $("#next").onclick = next;
   $("#next").scrollIntoView({ behavior: "smooth", block: "nearest" });
 }

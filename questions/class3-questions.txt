@@ -407,862 +407,854 @@ WHY: Going downhill you need a longer stopping distance because of gravity. Goin
 CHAPTER 3: BASIC DRIVING SKILLS
 ======================================================================
 [C03-001] Chapter 3 | Guide p.30 | guide review Q1
-Q: What following distance should you keep when driving a bus, truck or other heavy vehicle?
-A) At least 8 seconds
-B) At least 2 seconds
-C) At least 5 seconds
+Q: What following distance should you keep when driving a bus, truck or other heavy vehicle in ideal conditions?
+A) At least 6 seconds
+B) At least 5 seconds
+C) At least 4 seconds
 D) At least 3 seconds
-ANSWER: C
-WHY: Keep at least five seconds in ideal conditions; increase it when conditions are less than ideal. Cars, vans and taxis use at least two seconds.
-[C03-001b] Chapter 3 | Guide p.29 | variant of C03-001
-Q: Which of these is a reason to INCREASE your following distance?
-A) Light traffic
-B) Poor weather, road or lighting conditions
-C) Driving an empty trailer on dry pavement
-D) A dry, straight highway
 ANSWER: B
+WHY: Keep at least five seconds in ideal conditions, and more when conditions are less than ideal. Cars, vans and taxis use at least two seconds.
+[C03-001b] Chapter 3 | Guide p.29 | variant of C03-001
+Q: In which situation should you increase your following distance beyond the basic rule?
+A) Driving in rain at dusk
+B) Following a car on an empty, dry road
+C) Light traffic on a clear afternoon
+D) Driving on a dry, well-lit highway
+ANSWER: A
 WHY: The following distance rules are for ideal conditions. Road, vehicle, driver, traffic, lighting and weather conditions can all call for more space.
 [C03-002] Chapter 3 | Guide p.31 | guide review Q2
 Q: When must you drive in the right lane?
-A) Only when towing a trailer
-B) Only on two-lane roads
-C) Only at night
-D) When you can't keep up with the traffic flow
-ANSWER: D
-WHY: If you can't keep up with traffic, travel in the right lane, and use the right lane on hills where a passing lane is provided.
+A) Whenever your vehicle is over 4,600 kg
+B) When you can't keep up with the flow of traffic
+C) On any road with two or more lanes each way
+D) Whenever you're towing a trailer
+ANSWER: B
+WHY: If you can't keep up with traffic, travel in the right lane. Use the right lane on hills where a passing lane is provided.
 [C03-003] Chapter 3 | Guide p.31 | own
 Q: On a highway, how much space should you leave between your vehicle and other large commercial vehicles?
-A) At least 40 m
-B) At least 60 m (200 ft)
-C) At least 20 m
-D) At least 100 m
-ANSWER: B
+A) At least 30 m (100 ft)
+B) At least 100 m (330 ft)
+C) At least 60 m (200 ft)
+D) At least 150 m (500 ft)
+ANSWER: C
 WHY: Leave at least 60 m (200 ft) between you and other large commercial vehicles on a highway.
 [C03-004] Chapter 3 | Guide p.31 | own
 Q: A vehicle or combination travelling under 40 km/h should display:
-A) a red triangle slow moving vehicle sign
-B) four-way flashers only
-C) an orange flag on the left mirror
-D) a Wide Load sign
-ANSWER: A
-WHY: Vehicles under 40 km/h should show a slow moving vehicle sign. Don't put it on anything stationary or going faster than 40 km/h.
+A) four-way flashers and an orange flag
+B) a red triangle slow moving vehicle sign
+C) a Wide Load sign at the front and back
+D) an amber flashing light on the cab
+ANSWER: B
+WHY: Vehicles under 40 km/h should show a slow moving vehicle sign. Don't put it on anything stationary or going faster than 40 km/h. Amber lights need a permit.
 [C03-005] Chapter 3 | Guide p.32 | guide review Q3
 Q: What is a vehicle's "danger zone"?
-A) The blind spot behind the trailer
-B) The area beside the cab
-C) The stretch of road the vehicle travels through before it can stop
-D) A posted construction zone
-ANSWER: C
-WHY: Inside the danger zone it is physically impossible to stop in time. It gets longer with speed and with poor road conditions.
+A) The distance you travel before you can stop
+B) The area your trailer sweeps in a turn
+C) The blind area beside the passenger side
+D) The space a following vehicle needs to stop
+ANSWER: A
+WHY: Inside the danger zone it's physically impossible to stop in time. It gets longer with speed and with poor road conditions.
 [C03-005b] Chapter 3 | Guide p.32 | variant of C03-005
 Q: How can you shorten your danger zone?
-A) Slow down and cover the brake when you see a possible hazard
-B) Drive closer to the centre line
-C) Shift into a higher gear
-D) Use high beams
-ANSWER: A
-WHY: Lower speed shortens the danger zone. Covering the brake pedal near hazards like intersections saves reaction time.
+A) Shift up a gear so the engine isn't working as hard
+B) Slow down and cover the brake near possible hazards
+C) Drive closer to the centre line
+D) Use your high beams so you can see farther
+ANSWER: B
+WHY: Lower speed shortens the danger zone. Covering the brake pedal near hazards like intersections saves reaction time. Seeing farther helps, but doesn't shorten the distance you need to stop.
 [C03-006] Chapter 3 | Guide p.34 | guide review Q4
 Q: What is "off-tracking"?
-A) The trailer swaying from side to side
-B) Drifting out of your lane on a straight road
-C) The rear wheels following a shorter path than the front wheels in a turn
-D) Wheels that are out of alignment
-ANSWER: C
-WHY: In a curve the rear wheels follow a different, tighter path than the front wheels. That difference is off track.
+A) The rear wheels taking a shorter path than the front wheels in a turn
+B) The rear wheels drifting off the pavement on a straight road
+C) The trailer swaying from side to side at highway speed
+D) The front wheels turning at different angles in a turn
+ANSWER: A
+WHY: In a turn the rear wheels follow a different, tighter path than the front wheels. That difference is off track.
 [C03-006b] Chapter 3 | Guide p.34 | variant of C03-006
-Q: Which has the MOST off-tracking?
-A) A pickup with a short wheelbase
-B) A single-unit truck
-C) A truck towing a long trailer
-D) A car
-ANSWER: C
-WHY: The longer the distance between front and rear wheels, the more off track. Combinations usually have more than single units.
+Q: Which of these usually has the MOST off-tracking?
+A) A truck towing a long trailer
+B) A single-unit truck with a long box
+C) A short-wheelbase dump truck
+D) A pickup with a long box
+ANSWER: A
+WHY: The longer the distance between the front and rear wheels, the more off track. Combinations usually have more than single units.
 [C03-007] Chapter 3 | Guide p.37 | guide review Q6/Q7
 Q: When turning right with a combination vehicle, what can happen if you turn too sharply?
-A) The trailer will swing wide into oncoming traffic
-B) The trailer wheels can ride up on the curb or hit poles, signs or cyclists on your right
-C) Nothing, trailers follow the truck exactly
-D) The hitch will uncouple
-ANSWER: B
-WHY: Off-tracking pulls the trailer wheels inside your path. Too small a turning arc puts them over the curb or into anyone on your right.
+A) The trailer wheels ride over the curb or hit things on your right
+B) The trailer swings wide into the oncoming lane
+C) The front wheels ride up onto the curb at the corner
+D) The trailer wheels track exactly in the truck's path
+ANSWER: A
+WHY: Off-tracking pulls the trailer wheels inside your path. Too small a turning arc puts them over the curb or into poles, signs or anyone on your right.
 [C03-008] Chapter 3 | Guide p.40 | own
 Q: There are two left-turn lanes. Which one should you use with a combination vehicle?
-A) The left one, closest to the median
+A) The left one, so you can swing wide
 B) The right one
-C) Either; it makes no difference
-D) Neither; go around the block
+C) Either one, as long as you signal early
+D) The left one, closest to the median
 ANSWER: B
 WHY: The right-hand turn lane better accommodates your off-tracking.
 [C03-009] Chapter 3 | Guide p.37 | guide review Q9
-Q: You're approaching a narrow bridge with a curved approach. What matters most?
-A) Speeding up to get across quickly
-B) Staying in the centre of the road
-C) Sounding your horn before entering
-D) Knowing your off-track and adjusting your speed and approach
-ANSWER: D
+Q: You're approaching a narrow bridge with a curved approach. What should you base your speed and line on?
+A) Your vehicle's off-track
+B) Staying centred on the road
+C) Getting across before oncoming traffic
+D) The posted speed limit
+ANSWER: A
 WHY: Use what you know about your vehicle's off-track to set your speed and line so you enter the bridge safely.
 [C03-010] Chapter 3 | Guide p.42 | guide review Q10
-Q: If you must back up and no guide is available, what should you do?
-A) Turn on your four-way flashers and go
-B) Back up quickly to limit the time in traffic
-C) Get out and walk around the vehicle first, and repeat every vehicle length
-D) Back up slowly using only your mirrors
-ANSWER: C
+Q: You must back up and no guide is available. What should you do?
+A) Turn on your four-way flashers and back up slowly
+B) Back up slowly, sounding the horn once before you start
+C) Walk around once, then back up using your mirrors
+D) Walk around the vehicle first, and again every vehicle length
+ANSWER: D
 WHY: Without a guide, walk completely around the vehicle before backing, and repeat this every vehicle length.
 [C03-010b] Chapter 3 | Guide p.42 | variant of C03-010
 Q: How often should you sound your horn while backing?
-A) Only if pedestrians are present
-B) Once before you start
-C) Never; it startles people
-D) At least once every vehicle length
-ANSWER: D
-WHY: Sound the horn at least once every vehicle length to warn others you're moving.
+A) Only when you see someone behind
+B) At least once every vehicle length
+C) Continuously the whole time
+D) Once, just before you start
+ANSWER: B
+WHY: Sound the horn at least once every vehicle length to warn others that you're moving.
 [C03-010c] Chapter 3 | Guide p.42 | variant of C03-010
 Q: Which is the safer way to use a loading dock?
-A) Back in from across the road
-B) Either; both are equal
-C) Back in out of traffic, then drive forward onto the road
-D) Drive in forward and back out into traffic
-ANSWER: C
+A) Drive in forward, then turn around in the yard
+B) Either way; the risk is the same
+C) Drive in forward, then back out onto the road
+D) Back in off the road, then drive out forward
+ANSWER: D
 WHY: It's easier and safer to back out of traffic than into it.
 [C03-010d] Chapter 3 | Guide p.41 | variant of C03-010
 Q: Who is usually responsible for a crash that happens while you are backing up?
-A) You, the driver backing up, with few exceptions
-B) It's always shared 50/50
-C) The other driver
-D) Your guide
+A) You, with few exceptions
+B) Both drivers, shared equally
+C) The other driver, if they were moving
+D) Your guide, if you were using one
 ANSWER: A
 WHY: With a few exceptions you'll be responsible for any crash while backing.
 [C03-011] Chapter 3 | Guide p.49 | guide review Q13
-Q: Where is air turbulence from your vehicle most dangerous to smaller road users?
-A) Turbulence only affects other trucks
-B) In front of the truck, beside the cab, by the back of the trailer and right behind it
-C) Only behind the trailer
-D) Only beside the cab
-ANSWER: B
-WHY: Turbulence can pull cyclists and small vehicles toward you or push them off the road. Slow down until they're clear.
+Q: Where is air turbulence from your vehicle most dangerous to cyclists and small vehicles?
+A) Directly behind, out to about 30 m
+B) Beside the trailer, and up to 30 m behind it
+C) In front, beside the cab, at the rear and right behind
+D) Beside the cab and trailer, and directly in front
+ANSWER: C
+WHY: Turbulence in front, beside the cab, at the back of the trailer and right behind can pull cyclists and small vehicles toward you or push them off the road. Slow down until they're clear.
 [C03-012] Chapter 3 | Guide p.50 | guide review Q14
 Q: Another driver signals that they want to pass you. What should you do?
-A) Move into the left lane
-B) Wave them past
-C) Speed up so they don't have to
-D) Reduce your speed and give them room
-ANSWER: D
+A) Move onto the shoulder to let them by
+B) Slow down and give them room
+C) Wave them by when it looks clear
+D) Hold a steady speed so they can judge it
+ANSWER: B
 WHY: Help them pass safely by slowing and giving room. Don't wave them by; you may encourage an unsafe pass.
 [C03-013] Chapter 3 | Guide p.53 | guide review Q15
 Q: Which of these vehicles must stop at ALL uncontrolled main railway crossings?
-A) Trucks towing heavy trailers
-B) Every commercial vehicle
-C) Vehicles hauling explosive, poisonous or flammable cargo
-D) Vehicles over 4,600 kg
-ANSWER: C
+A) Every commercial vehicle over 4,600 kg
+B) Vehicles hauling explosive or flammable cargo
+C) Trucks towing a trailer that has air brakes
+D) Any truck or truck combination with more than two axles
+ANSWER: B
 WHY: School buses carrying children, buses carrying passengers, and vehicles hauling explosive, poisonous, flammable, combustible or corrosive cargo or LPG must stop. A loaded equipment trailer isn't on the list.
 [C03-013b] Chapter 3 | Guide p.53 | variant of C03-013
 Q: When you stop for a railway crossing, how far from the crossing should you stop?
-A) 5 to 15 m
-B) 20 to 30 m
-C) As close as possible
-D) 1 to 3 m
-ANSWER: A
+A) 2 to 5 m
+B) 15 to 30 m
+C) 30 to 50 m
+D) 5 to 15 m
+ANSWER: D
 WHY: Stop 5 to 15 m from the crossing, look and listen, and don't shift gears while crossing.
 [C03-013c] Chapter 3 | Guide p.53 | variant of C03-013
 Q: While driving across a railway track, you should:
-A) shift to neutral and coast
-B) not shift gears
-C) shift to a lower gear halfway across
-D) stop on the tracks to check for trains
-ANSWER: B
-WHY: Don't shift gears while crossing; a missed shift could leave you stuck on the tracks.
+A) shift to neutral and coast across
+B) shift down for more power as you cross
+C) not shift gears
+D) shift up to clear the tracks sooner
+ANSWER: C
+WHY: Don't shift gears while crossing. A missed shift could leave you stuck on the tracks.
 [C03-014] Chapter 3 | Guide p.57 | guide review Q16
 Q: What happens to a tire that is underinflated?
-A) It improves traction in the wet
-B) It runs cooler and lasts longer
-C) It wears mostly in the centre of the tread
-D) It flexes more, builds heat, and can burst
-ANSWER: D
+A) It bounces and loses contact with the road
+B) It flexes more, builds heat, and can blow out
+C) It grips the road better and runs cooler
+D) It wears mostly in the centre of the tread
+ANSWER: B
 WHY: More flexing means more heat. Underinflation wears the outer edges; overinflation wears the centre.
 [C03-014b] Chapter 3 | Guide p.57 | variant of C03-014
 Q: When should you check and adjust tire pressure?
-A) When the tires are cool, using a gauge
-B) By kicking the tire
-C) Right after a long highway run
-D) Only when a tire looks low
-ANSWER: A
+A) When the tires are warm, using a gauge
+B) After a run, letting air out if it reads high
+C) When the tires are cool, using a gauge
+D) Any time, by thumping the tire with a billy
+ANSWER: C
 WHY: Check and adjust pressure when the tires are cool, with a tire pressure gauge.
 [C03-015] Chapter 3 | Guide p.58 | guide review Q17
 Q: A tire on your TRAILER is defective if it has less than how much tread?
-A) 1.6 mm (1/16 in)
-B) 3.5 mm (3/16 in)
-C) 0.8 mm (1/32 in)
-D) 3 mm (1/8 in)
-ANSWER: A
+A) 3 mm (1/8 in)
+B) 0.8 mm (1/32 in)
+C) 1.6 mm (1/16 in)
+D) 3.5 mm (3/16 in)
+ANSWER: C
 WHY: Trailer tires need at least 1.6 mm. Front tires on a vehicle of 5,500 kg GVW or more need 3 mm; winter tires need 3.5 mm.
 [C03-015b] Chapter 3 | Guide p.58 | variant of C03-015
-Q: A tire is also defective if it has a cut or snag longer than \_\_\_ that is deep enough to expose the ply cords.
-A) 2.5 cm (1 in)
-B) 10 cm
-C) 1 cm
-D) 5 cm
-ANSWER: A
+Q: A tire is also defective if it has a cut or snag longer than ___ that is deep enough to expose the ply cords.
+A) 1 cm (3/8 in)
+B) 10 cm (4 in)
+C) 2.5 cm (1 in)
+D) 5 cm (2 in)
+ANSWER: C
 WHY: Tread damage longer than 2.5 cm that exposes the cords makes the tire defective.
 [C03-015c] Chapter 3 | Guide p.58 | variant of C03-015
 Q: Radial and bias-ply tires may be:
-A) mixed only on trailers
-B) mixed on the same axle
-C) never used on the same vehicle
-D) mixed on the same vehicle, but not on the same axle
-ANSWER: D
+A) never used on the same vehicle
+B) on the same vehicle, but not on the same axle
+C) used only on trailers, never on the power unit
+D) on the same axle, if they're the same size
+ANSWER: B
 WHY: They may be on the same vehicle but not on the same axle (and mixing isn't recommended).
 [C03-015d] Chapter 3 | Guide p.58 | own
 Q: After changing a wheel, what should you do?
-A) Nothing more if the nuts were tight
-B) Loosen the nuts slightly to let them seat
-C) Stop after a short while and recheck the wheel nuts with a torque wrench
-D) Drive at least 500 km before checking
-ANSWER: C
+A) Recheck the nuts with a torque wrench after a short drive
+B) Retorque the nuts only if you later see rust streaks
+C) Recheck the nuts by hand after a short drive
+D) Recheck the nuts at the next scheduled service
+ANSWER: A
 WHY: Recheck wheel nuts after a short drive, always with a torque wrench. Wheel separations are a real danger.
 [C03-016] Chapter 3 | Guide p.60 | guide review Q18
 Q: Your vehicle breaks down on the highway. Where should you place your warning devices?
-A) About 30 m ahead and 30 m behind
-B) Right beside the vehicle
-C) 100 m behind only
-D) 10 m behind only
-ANSWER: A
+A) About 30 m behind only
+B) About 100 m behind only
+C) About 10 m ahead and 10 m behind
+D) About 30 m ahead and 30 m behind
+ANSWER: D
 WHY: Move as far off the road as possible and place devices about 30 m ahead and behind. More, farther out, is good practice.
 [C03-016b] Chapter 3 | Guide p.60 | variant of C03-016
 Q: In daylight, what is the minimum warning equipment for a disabled commercial vehicle that must carry it?
-A) Four-way flashers only
-B) Two red flags at least 30 cm by 30 cm, or two approved daylight devices
-C) A single flare
-D) One orange cone
-ANSWER: B
-WHY: In daylight: two red flags at least 30 × 30 cm, or two approved daylight devices.
+A) One red flag at least 30 x 30 cm, placed 30 m behind
+B) Four-way flashers, plus one red flag at least 30 x 30 cm
+C) Two red lanterns, one 30 m ahead and one 30 m behind
+D) Two red flags at least 30 x 30 cm, or two approved daylight devices
+ANSWER: D
+WHY: In daylight: two red flags at least 30 x 30 cm, or two devices approved for daylight use (such as flares, fuses and reflectors). Red lanterns are for night.
 [C03-017] Chapter 3 | Guide p.66 | guide review Q19
 Q: Your vehicle catches fire under the hood. What should you do?
-A) Open the hood and spray the flames
-B) Pour water on the engine
-C) Aim the extinguisher from underneath the vehicle or through the radiator; don't open the hood
-D) Drive to the nearest gas station
-ANSWER: C
-WHY: Opening the hood feeds the fire air. Fight it from underneath or through the radiator, with the wind at your back.
-[C03-017b] Chapter 3 | Guide p.66 | variant of C03-017
-Q: If your fire extinguisher is required or carried, how often should you check it?
-A) Daily
-B) Only after you use it
-C) Yearly
-D) Monthly
+A) Keep the hood shut; aim from underneath or through the radiator
+B) Keep the hood shut; spray water in through the grille
+C) Open the hood just slightly; aim at the base of the flames
+D) Open the hood fully; aim at the base of the flames
 ANSWER: A
+WHY: Opening the hood feeds the fire air. Fight it from underneath or through the radiator, with the wind at your back. Don't use water on fuel or oil fires.
+[C03-017b] Chapter 3 | Guide p.66 | variant of C03-017
+Q: If your vehicle carries a fire extinguisher, how often should you check it?
+A) Monthly
+B) Yearly
+C) Weekly
+D) Daily
+ANSWER: D
 WHY: If your vehicle carries firefighting equipment, check it daily, and know how to use it.
 [C03-018] Chapter 3 | Guide p.50 | own
-Q: When parking a truck and trailer on a downhill slope with a manual transmission, which gear should you leave it in?
-A) The highest gear
-B) Neutral
-C) Reverse
+Q: You park a truck and trailer facing downhill. It has a manual transmission. Which gear do you leave it in?
+A) The highest forward gear
+B) Reverse
+C) Neutral, with all brakes set
 D) The lowest forward gear
-ANSWER: C
-WHY: Facing uphill use the lowest forward gear; facing downhill use reverse; automatic in park. Set all parking brakes too.
+ANSWER: B
+WHY: Facing downhill, use reverse; facing uphill, the lowest forward gear; an automatic goes in park. Set all parking brakes too.
 [C03-019] Chapter 3 | Guide p.31 | own
 Q: What's a good practice when driving slowly up or down a hill?
-A) Use your four-way flashers
-B) Drive on the shoulder
-C) Turn off your headlights
-D) Sound the horn regularly
-ANSWER: A
-WHY: Four-way flashers warn others you're slow (some companies require it).
+A) Turn on an amber flashing light
+B) Use your four-way flashers
+C) Drive partly on the shoulder
+D) Flash your high beams at followers
+ANSWER: B
+WHY: Four-way flashers warn others that you're slow (some companies require it). Amber flashing lights need a permit.
 [C03-020] Chapter 3 | Guide p.33 | own (gap check)
 Q: In a turn, how does the front wheel on the inside of the curve move compared with the outside wheel?
-A) It turns more sharply, on a shorter turning radius
-B) It turns less sharply
-C) Both turn exactly the same
-D) It travels a longer path
-ANSWER: A
+A) Less sharply, on a longer turning radius
+B) At the same angle as the outside wheel
+C) More sharply, on a shorter turning radius
+D) More sharply, on a longer turning radius
+ANSWER: C
 WHY: The inside wheel pivots more sharply and has a shorter turning radius than the outside wheel.
 [C03-020b] Chapter 3 | Guide p.33 | variant of C03-020
 Q: Which two factors decide how sharply your vehicle turns?
-A) Speed and weight
-B) Tire pressure and load
-C) Turning radius and off track
-D) Engine power and gear
-ANSWER: C
-WHY: Turning radius and off track are the two factors that determine the sharpness of the turn.
+A) Wheelbase and tire size
+B) Steering angle and road speed
+C) Speed and gross vehicle weight
+D) Turning radius and off-track
+ANSWER: D
+WHY: Turning radius and off-track are the two factors that determine the sharpness of the turn.
 [C03-021] Chapter 3 | Guide p.35 | own (gap check)
-Q: Which of these INCREASES the amount of off track?
-A) A shorter wheelbase
-B) A longer drawbar, or a fifth wheel mounted farther back
-C) A lower vehicle
-D) Wider tires
+Q: Which of these INCREASES the amount of off-track?
+A) A taller vehicle, or a load stacked higher
+B) A longer drawbar, or a fifth wheel farther back
+C) Moving the fifth wheel farther forward on the frame
+D) A shorter wheelbase on the power unit
 ANSWER: B
-WHY: The longer the wheelbase and the drawbar, or the farther back the fifth wheel, the greater the off track. Vehicle height doesn't affect it.
+WHY: The longer the wheelbase and the drawbar, or the farther back the fifth wheel, the greater the off-track. Vehicle height doesn't affect it.
 [C03-021b] Chapter 3 | Guide p.34 | variant of C03-021
 Q: What is the wheelbase of a vehicle?
-A) The width between the left and right wheels
-B) The distance from the bumper to the rear axle
-C) The distance between the front wheels and the rear wheels
-D) The tire size
+A) The distance from the front bumper to the rear axle
+B) The distance from the rear axle to the back of the body
+C) The distance between the front and rear wheels
+D) The width between the left and right wheels
 ANSWER: C
-WHY: Wheelbase is the distance between the front and rear wheels. Longer wheelbases have more off tracking.
+WHY: Wheelbase is the distance between the front and rear wheels. Longer wheelbases have more off-tracking.
 [C03-022] Chapter 3 | Guide p.36 | own (gap check)
 Q: You take a curve too fast. What does inertia try to do?
-A) Pull the vehicle into the curve
-B) Keep the vehicle moving in a straight line, off the curve
-C) Slow the vehicle down
-D) Lift the front wheels
-ANSWER: B
+A) Push the rear of the trailer toward the inside
+B) Slow the vehicle down through the curve
+C) Keep the vehicle going straight, off the curve
+D) Pull the vehicle toward the inside of the curve
+ANSWER: C
 WHY: Inertia is the tendency of a moving object to keep moving in a straight line. In a curve it pushes you away from the curve's path.
 [C03-022b] Chapter 3 | Guide p.36 | variant of C03-022
 Q: What is traction?
-A) The engine's ability to move the vehicle
-B) The tendency to keep moving in a straight line
-C) The grip between the tires and the road
-D) The weight on the drive axle
-ANSWER: C
-WHY: Traction is the grip created between the tires and the road. It decides how much control you have.
+A) The tendency to keep moving in a straight line
+B) The weight carried on the drive axles
+C) The engine's ability to move the vehicle
+D) The grip between the tires and the road
+ANSWER: D
+WHY: Traction is the grip between the tires and the road. It decides how much control you have. The tendency to keep going straight is inertia; the engine's ability to move the vehicle is torque.
 [C03-023] Chapter 3 | Guide p.36 | own (gap check)
 Q: In a curve to the RIGHT, where should you keep your front wheels?
-A) Close to the right edge of the road
-B) In the middle of the lane
-C) Close to the centre line
-D) On the shoulder
-ANSWER: C
+A) Close to the centre line
+B) Close to the right edge of the road
+C) Halfway between the middle and the right edge
+D) In the middle of the lane
+ANSWER: A
 WHY: Keep the front wheels close to the centre line so the rear wheels don't drop off the pavement or onto the shoulder.
 [C03-023b] Chapter 3 | Guide p.37 | variant of C03-023
 Q: In a curve to the LEFT, where should you keep your front wheels?
-A) Close to the centre line
-B) Close to the right edge of the lane
-C) Over the centre line
-D) In the left lane
-ANSWER: B
-WHY: Keep the front wheels close to the right edge of the lane, so the driver's side rear wheels stay out of the next lane.
+A) In the middle of the lane
+B) Close to the centre line
+C) Halfway between the middle and the centre line
+D) Close to the right edge of the lane
+ANSWER: D
+WHY: Keep the front wheels close to the right edge of the lane, so the rear wheels on the driver's side stay out of the next lane.
 [C03-024] Chapter 3 | Guide p.36 | own (gap check)
 Q: How should you enter a curve?
-A) At a speed that needs no braking in the curve, applying gradual power through it
-B) Fast, then brake in the curve
-C) In neutral
-D) At the posted limit, whatever the suggested curve speed
-ANSWER: A
+A) Slowing down gradually as you go through the curve
+B) At a speed that needs no braking, with gradual power through it
+C) At the posted limit, braking lightly in the curve if needed
+D) Fast, then brake firmly at the tightest point
+ANSWER: B
 WHY: Slow down before the curve. Braking in a curve can cause a skid, rollover or jackknife. Obey suggested curve speed signs.
 [C03-024b] Chapter 3 | Guide p.49 | variant of C03-024
 Q: Before entering a curve, which gear should you select?
-A) The highest gear
-B) Neutral, to coast through
-C) A gear that lets you use engine power all through the curve
-D) The gear you'll use after the curve
+A) A higher gear, so you can coast through
+B) The gear you'll want after the curve
+C) One that lets you use engine power all through it
+D) Any gear; shift partway through once you see the exit
 ANSWER: C
 WHY: Slow to a safe speed and downshift to a gear that lets you use engine power all through the curve. This keeps the vehicle stable.
 [C03-025] Chapter 3 | Guide p.40 | own (gap check)
 Q: You're driving a large truck through a traffic circle. Is it okay to drive onto the median?
-A) No, never
-B) Only if a police officer waves you through
-C) Yes, encroaching onto the median is okay to get through
-D) Only at night
+A) Only if a flag person directs you to
+B) No, never; turn at the next intersection instead
+C) Yes, a large truck may encroach on the median
+D) Only if no other traffic is in the circle
 ANSWER: C
 WHY: Traffic circles are built for residential streets. A large truck or bus may encroach onto the median to get through.
 [C03-025b] Chapter 3 | Guide p.40 | variant of C03-025
 Q: You and another vehicle arrive at a traffic circle at the same time. Who goes first?
 A) The larger vehicle
-B) The vehicle on the right
-C) The vehicle on the left
-D) Whoever is faster
+B) The vehicle on your right
+C) The vehicle on your left
+D) The vehicle going straight through
 ANSWER: B
 WHY: Yield to vehicles already in the circle. If you arrive at the same time, yield to the vehicle on your right.
 [C03-026] Chapter 3 | Guide p.41 | own (gap check)
-Q: In a multi-lane roundabout, what may a large commercial vehicle need to do because of off track?
-A) Drive the wrong way around
-B) Take up more than one lane, after checking the lane beside it is clear
-C) Stop in the roundabout
-D) Reverse out
-ANSWER: B
-WHY: Due to off track, you may need more than one lane. Make sure no vehicles are in the lane beside you.
+Q: In a multi-lane roundabout, what may a large commercial vehicle need to do because of off-track?
+A) Use more than one lane, once the lane beside it is clear
+B) Stop in the roundabout until the other lane clears
+C) Stay in its lane and swing wide at the exit
+D) Enter only from the left lane, whatever its exit
+ANSWER: A
+WHY: Because of off-track, you may need more than one lane. Make sure no vehicles are in the lane beside you.
 [C03-027] Chapter 3 | Guide p.43 | own (gap check)
 Q: When backing with a guide, where should the guide stand?
-A) Directly behind the vehicle, out of your sight
-B) In the cab with you
-C) Where they have a clear, continuous view of the backing path and you can see them the whole time
-D) At the front of the vehicle
-ANSWER: C
-WHY: The guide needs a clear, continuous view of the backing path, and you must be able to see the guide throughout.
+A) Where they can see the whole path and you can see them
+B) At the rear corner on your blind side
+C) Directly behind the vehicle, in the backing path
+D) In the cab, watching the mirror on their side
+ANSWER: A
+WHY: The guide needs a clear, continuous view of the backing path, and you must be able to see the guide the whole time.
 [C03-027b] Chapter 3 | Guide p.42 | variant of C03-027
 Q: When backing into a space, which side should you back toward?
-A) The blind side
-B) The view side, whenever possible
-C) It doesn't matter
-D) Always the right side
-ANSWER: B
+A) The right side, using the passenger mirror
+B) Whichever side is closer to the space
+C) The blind side, using the mirror on that side
+D) The view side, whenever possible
+ANSWER: D
 WHY: Don't back into the blind side when you can back into the view side. Plan your approach so you can see the area first.
 [C03-028] Chapter 3 | Guide p.44 | own (gap check)
 Q: Where are the blind spots on a large vehicle?
-A) Only directly behind
-B) Only on the driver's side
-C) Directly in front, alongside (especially the passenger side) and directly behind
-D) There are none if the mirrors are adjusted
-ANSWER: C
-WHY: There's a blind area right in front (longer hood, longer blind spot), alongside the vehicle, especially on the passenger side, and directly behind.
+A) In front, alongside (mainly the passenger side) and behind
+B) In front, and alongside (mainly the driver's side)
+C) Directly behind only, if the mirrors are set right
+D) Alongside (mainly the driver's side), and directly behind
+ANSWER: A
+WHY: There's a blind area right in front (the longer the hood, the longer the blind spot), alongside the vehicle, especially on the passenger side, and directly behind.
 [C03-029] Chapter 3 | Guide p.45 | own (gap check)
 Q: How do convex (spot) mirrors make objects look?
-A) Larger and closer than they are
-B) Smaller and farther away than they are
-C) Exactly as they are
-D) Upside down
-ANSWER: B
+A) Smaller and farther away than they are
+B) Larger but farther away than they are
+C) Larger and closer than they are
+D) Smaller but closer than they are
+ANSWER: A
 WHY: Convex or spot mirrors make things look smaller and farther away than they actually are.
 [C03-030] Chapter 3 | Guide p.45 | own (gap check)
 Q: What is a "stale" green light?
-A) A light that's burned out
-B) A green light that has been green for some time and could change before you reach it
-C) A flashing green light
-D) A green arrow
-ANSWER: B
+A) A flashing green controlled by pedestrians
+B) A green arrow that has just ended
+C) One that's been green a while and may change before you get there
+D) One that just turned green; cross traffic may still be clearing
+ANSWER: C
 WHY: A light that's been the same colour for some time is stale. Expect it to change and be ready to stop.
 [C03-031] Chapter 3 | Guide p.45 | own (gap check)
 Q: On a freeway with three or more lanes each way, which lane should a truck use?
-A) The left lane
-B) Any lane
-C) The far right or centre lane
-D) The shoulder
-ANSWER: C
+A) The centre or left lane
+B) The left lane, away from merging traffic
+C) Any lane, as long as you keep up
+D) The far right or centre lane
+ANSWER: D
 WHY: Drive in the far right or centre lane and leave the left lane for higher-speed traffic and passing.
 [C03-032] Chapter 3 | Guide p.46 | own (gap check)
 Q: An emergency vehicle with flashing lights and siren approaches. What must you do?
-A) Speed up to get out of its way
-B) Stop where you are, even in an intersection
-C) Pull to the nearest edge or curb, stop clear of any intersection and stay stopped until it passes
-D) Keep driving at the same speed
-ANSWER: C
+A) Stop right where you are, even in an intersection
+B) Pull to the right edge, then go once it's level with you
+C) Slow down and keep moving in the right lane
+D) Pull to the nearest edge, clear of intersections, and stop
+ANSWER: D
 WHY: Move as close as possible to the nearest edge or curb, stop clear of any intersection, and stay stopped until it has passed. Watch for more than one.
 [C03-033] Chapter 3 | Guide p.46 | own (gap check)
 Q: You're passing a stopped tow truck with flashing lights where the speed limit is 90 km/h. What's your maximum speed?
-A) 90 km/h
-B) 70 km/h
-C) 50 km/h
-D) 40 km/h
-ANSWER: B
-WHY: No faster than 70 km/h where the limit is 80 km/h or more, and no faster than 40 km/h where it's under 80 km/h. Change lanes away if safe.
+A) 80 km/h
+B) 40 km/h
+C) 60 km/h
+D) 70 km/h
+ANSWER: D
+WHY: No faster than 70 km/h where the limit is 80 km/h or more, and no faster than 40 km/h where it's under 80 km/h. Change lanes away if it's safe.
 [C03-033b] Chapter 3 | Guide p.46 | variant of C03-033
 Q: You're passing a stopped vehicle with flashing lights where the speed limit is 60 km/h. What's your maximum speed?
-A) 60 km/h
-B) 50 km/h
+A) 30 km/h
+B) 70 km/h
 C) 40 km/h
-D) 30 km/h
+D) 50 km/h
 ANSWER: C
-WHY: Where the limit is under 80 km/h, slow to no more than 40 km/h.
+WHY: Where the limit is under 80 km/h, slow to no more than 40 km/h. The 70 km/h rule applies where the limit is 80 km/h or more.
 [C03-034] Chapter 3 | Guide p.47 | own (gap check)
 Q: What is double-clutching?
-A) Using two clutches at once
-B) Depressing the clutch pedal twice when moving from one gear to another
-C) Shifting two gears at a time
-D) Riding the clutch on hills
-ANSWER: B
-WHY: Most heavy manual transmissions have no synchromesh, so you depress the clutch twice for each gear change.
+A) Pressing the clutch twice for each gear change
+B) Skipping a gear on each upshift
+C) Shifting without using the clutch at all
+D) Holding the clutch halfway to ease the shift
+ANSWER: A
+WHY: Most heavy manual transmissions have no synchromesh, so you press the clutch twice for each gear change.
 [C03-035] Chapter 3 | Guide p.47 | own (gap check)
-Q: In which range should you operate the engine?
-A) Below peak torque
-B) Above peak horsepower
-C) Between peak torque and peak horsepower
-D) At idle as much as possible
-ANSWER: C
+Q: In which r.p.m. range should you operate the engine?
+A) Above peak horsepower, for full power
+B) Right at peak horsepower at all times
+C) Below peak torque, to save fuel
+D) Between peak torque and peak horsepower
+ANSWER: D
 WHY: The normal operating r.p.m. range is between peak torque and peak horsepower. Peak torque comes at a lower engine speed than peak horsepower.
 [C03-035b] Chapter 3 | Guide p.47 | variant of C03-035
 Q: What's the difference between torque and horsepower?
-A) Torque is the ability to move the vehicle; horsepower is used to develop speed
-B) Torque is for speed; horsepower is for moving the vehicle
-C) They are the same thing
-D) Torque is only for braking
-ANSWER: A
+A) Horsepower moves the vehicle; torque builds speed
+B) Torque is engine speed; horsepower is pulling power
+C) Torque is used for braking; horsepower for climbing
+D) Torque moves the vehicle; horsepower builds speed
+ANSWER: D
 WHY: Torque is the engine's ability to move the vehicle. Horsepower is used to develop speed.
 [C03-036] Chapter 3 | Guide p.47 | own (gap check)
 Q: What is lugging?
-A) Running the engine above peak horsepower
-B) Operating the engine below peak torque for any length of time
-C) Skipping gears
-D) Idling too long
-ANSWER: B
+A) Skipping gears to build up speed more quickly
+B) Running the engine above peak horsepower for long
+C) Letting the engine idle for long periods of time
+D) Running the engine below peak torque for any time
+ANSWER: D
 WHY: Lugging is when the engine is operated below peak torque for any length of time.
 [C03-037] Chapter 3 | Guide p.47 | own (gap check)
 Q: What is progressive shifting?
-A) Shifting at the same r.p.m. in every gear
-B) Using only enough torque to get the vehicle moving, then shifting to the next higher gear
-C) Skipping every second gear
-D) Revving to peak horsepower before every shift
+A) Shifting up at the same r.p.m. in every gear
+B) Using just enough torque to get moving, then shifting up
+C) Revving to peak horsepower before every upshift
+D) Skipping gears to reach top road speed faster
 ANSWER: B
 WHY: Use only enough torque to get moving, then shift up. The shift r.p.m. rises as you go into higher gears.
 [C03-037b] Chapter 3 | Guide p.48 | variant of C03-037
 Q: Which gauge helps you decide when to shift?
-A) Speedometer
-B) Oil pressure gauge
-C) Tachometer
-D) Fuel gauge
-ANSWER: C
+A) Tachometer
+B) Air pressure gauge
+C) Speedometer
+D) Oil pressure gauge
+ANSWER: A
 WHY: A tachometer shows engine speed (r.p.m.) and helps you decide when to shift.
 [C03-037c] Chapter 3 | Guide p.48 | own (gap check)
 Q: With a diesel engine, you need throttle to move off with a loaded vehicle. What does that tell you?
-A) The engine needs a tune-up
-B) You should be using a lower gear
-C) You should be using a higher gear
-D) The parking brake is on
-ANSWER: B
+A) The engine needs more warm-up time
+B) Nothing; that's normal for a loaded diesel
+C) You should be in a higher gear
+D) You should be in a lower gear
+ANSWER: D
 WHY: If you need the throttle to move off loaded with a diesel, you should be in a lower gear.
 [C03-038] Chapter 3 | Guide p.50 | own (gap check)
-Q: On a highway with a speed limit over 50 km/h, how close may you pass a cyclist?
-A) No closer than 0.5 m
-B) No closer than 1 m
-C) No closer than 1.5 m
-D) No closer than 3 m
-ANSWER: C
+Q: Where the speed limit is over 50 km/h, how close may you pass a cyclist?
+A) No closer than 1 m
+B) No closer than 2 m
+C) No closer than 3 m
+D) No closer than 1.5 m
+ANSWER: D
 WHY: Pass vulnerable road users no closer than 1 m where the limit is 50 km/h or less, and 1.5 m where it's above 50 km/h.
 [C03-038b] Chapter 3 | Guide p.50 | variant of C03-038
 Q: To give a cyclist room, may you cross a single or double yellow centre line?
-A) Never
-B) Yes, if it's safe, after signalling
-C) Only a single line
-D) Only in a school zone
-ANSWER: B
-WHY: If safe, you may cross a single or double yellow line to give a vulnerable road user as much space as possible. Signal first.
+A) No, never across a double line
+B) Only a single line, never a double
+C) Yes, if it's safe; signal first
+D) Only if the cyclist waves you by
+ANSWER: C
+WHY: If it's safe, you may cross a single or double yellow line to give a vulnerable road user as much space as possible. Signal first.
 [C03-039] Chapter 3 | Guide p.51 | own (gap check)
-Q: You park a truck and trailer combination facing uphill, with or without a curb. Which way do you turn the front wheels?
-A) Left, toward the centre of the road
-B) Right, toward the edge of the road
-C) Straight
-D) It doesn't matter if the brakes are set
-ANSWER: A
-WHY: A tractor-trailer parked uphill, with or without a curb, always has its wheels turned left toward the centre of the road.
+Q: You park a truck and trailer combination facing uphill. Which way do you turn the front wheels?
+A) Left with a curb; right with no curb
+B) Right, toward the edge, with or without a curb
+C) Left, toward the centre, with or without a curb
+D) Straight ahead, with all brakes set
+ANSWER: C
+WHY: A tractor-trailer parked uphill, with or without a curb, always has its wheels turned left toward the centre of the road. Left-with-curb, right-without is the rule for a single unit.
 [C03-039b] Chapter 3 | Guide p.51 | variant of C03-039
 Q: You park ANY vehicle facing downhill. Which way do you turn the front wheels?
-A) Left, toward the centre of the road
-B) Right, toward the edge of the road
-C) Straight
-D) Depends on the curb
-ANSWER: B
+A) Right, toward the edge of the road
+B) Left, toward the centre of the road
+C) Right with a curb; left with no curb
+D) Straight ahead, with all brakes set
+ANSWER: A
 WHY: On a downgrade, always turn the wheels to the right toward the edge of the roadway.
 [C03-039c] Chapter 3 | Guide p.51 | variant of C03-039
 Q: You park a single-unit truck facing uphill where there's NO curb. Which way do you turn the front wheels?
-A) Left, toward the centre of the road
-B) Right, toward the edge of the road
-C) Straight
-D) Either way
-ANSWER: B
+A) Either way, if the brakes are set
+B) Left, toward the centre of the road
+C) Right, toward the edge of the road
+D) Straight ahead, with the brakes set
+ANSWER: C
 WHY: Single unit uphill with no curb: wheels to the right, toward the edge. Uphill with a curb: wheels to the left.
 [C03-039d] Chapter 3 | Guide p.51 | variant of C03-039
 Q: Your parked vehicle has a two-speed axle. Which range should the axle be in?
-A) High range
-B) Neutral
-C) Low range
-D) It doesn't matter
-ANSWER: C
+A) Low range
+B) The range you were driving in
+C) Between ranges
+D) High range
+ANSWER: A
 WHY: When parking, a two-speed axle must be in low range.
 [C03-040] Chapter 3 | Guide p.53 | own (gap check)
 Q: You drive out of an alley onto a highway. What must you do?
-A) Slow down and merge
-B) Stop before crossing the sidewalk, and yield to pedestrians and vehicles on the highway
-C) Sound your horn and go
-D) Stop only if there's a stop sign
+A) Slow down at the sidewalk, then merge with the traffic
+B) Stop before the sidewalk, then yield to pedestrians and traffic
+C) Stop at the edge of the road, just past the sidewalk
+D) Stop only if there's a stop sign at the exit
 ANSWER: B
 WHY: Stop before you cross the sidewalk area, then yield to pedestrians and to vehicles on the highway.
 [C03-040b] Chapter 3 | Guide p.53 | variant of C03-040
 Q: Unless posted otherwise, what's the maximum speed in a lane or alley?
-A) 10 km/h
-B) 20 km/h
-C) 30 km/h
-D) 50 km/h
-ANSWER: B
+A) 30 km/h
+B) 10 km/h
+C) 50 km/h
+D) 20 km/h
+ANSWER: D
 WHY: The maximum speed in a lane or alley is 20 km/h unless otherwise posted.
 [C03-041] Chapter 3 | Guide p.54 | own (gap check)
 Q: How close to the nearest rail of a railway crossing may you park?
 LINK: C03-013
 A) No closer than 5 m
-B) No closer than 15 m
-C) No closer than 30 m
-D) There's no rule
-ANSWER: B
+B) No closer than 30 m
+C) No closer than 15 m
+D) No closer than 50 m
+ANSWER: C
 WHY: Don't park any vehicle within 15 m of the nearest rail of a railway crossing.
 [C03-041b] Chapter 3 | Guide p.54 | variant of C03-041
-Q: Before crossing a railway line, how clear should the track be?
-A) Clear enough to give you at least 10 seconds to cross
-B) Clear enough for 3 seconds
-C) Only clear directly at the crossing
-D) No train in sight at all for 5 km
-ANSWER: A
-WHY: Check that the track is clear far enough to give you at least 10 seconds to cross, more for multiple tracks or a long vehicle.
+Q: Before crossing a railway line, the track should be clear far enough to give you at least:
+A) 5 seconds to cross
+B) 10 seconds to cross
+C) 3 seconds to cross
+D) 20 seconds to cross
+ANSWER: B
+WHY: Make sure the track is clear far enough to give you at least 10 seconds to cross, more for multiple tracks or a long vehicle.
 [C03-042] Chapter 3 | Guide p.55 | own (gap check)
 Q: Why are humpback railway crossings dangerous?
-A) They make trains slow down
-B) Low-bed trailers or low-hanging equipment can hang up or catch on the rails
-C) They are always uncontrolled
-D) They are only found in cities
+A) They're always uncontrolled crossings
+B) Low-bed trailers or low-hanging gear can hang up on the rails
+C) Tall loads can hit the crossing signals
+D) Trains slow down for them, so their speed is hard to judge
 ANSWER: B
 WHY: Humps at crossings can catch low-bed trailers and low-hanging items like dolly wheels and tool boxes.
 [C03-043] Chapter 3 | Guide p.56 | own (gap check)
 Q: A large animal is in front of you and you can't stop in time. What should you do?
-A) Swerve hard into the ditch
-B) Brake firmly, steer to hit it at an angle, and let up on the brake just before impact
-C) Speed up
-D) Lock up the brakes and hold them
+A) Brake hard and keep the brake on through the impact
+B) Brake firmly, then ease off just before impact
+C) Speed up so it hits the bumper, not the windshield
+D) Swerve hard to avoid it, even off the road
 ANSWER: B
-WHY: Letting up just before impact makes the front rise, which reduces the chance of the animal coming through the windshield.
+WHY: Brake firmly and steer to hit it at an angle. Letting up on the brake just before impact makes the front rise, which reduces the chance of the animal coming through the windshield.
 [C03-043b] Chapter 3 | Guide p.56 | variant of C03-043
 Q: When are you most likely to see wildlife on the road?
-A) At noon
-B) At dusk or dawn
-C) In summer only
-D) In heavy traffic
-ANSWER: B
+A) In the middle of the night
+B) Around midday
+C) At dusk and dawn
+D) Early afternoon
+ANSWER: C
 WHY: Be alert especially at dusk and dawn, and take extra care in spring and fall. If you see one animal, there may be more.
 [C03-044] Chapter 3 | Guide p.57 | own (gap check)
-Q: How far ahead of an oncoming or followed vehicle must you switch to low beams?
-A) 50 m
-B) 100 m
-C) At least 150 m
-D) 300 m
-ANSWER: C
+Q: How far from an oncoming or followed vehicle must you switch to low beams?
+A) At least 100 m
+B) At least 50 m
+C) At least 300 m
+D) At least 150 m
+ANSWER: D
 WHY: Switch from high to low beam at least 150 m from any vehicle you're approaching or following.
 [C03-044b] Chapter 3 | Guide p.57 | variant of C03-044
 Q: An oncoming driver doesn't dim their high beams. What should you do?
-A) Flash your high beams at them
-B) Slow down and look toward the right edge of the road
-C) Turn on your high beams too
-D) Look straight into their lights
-ANSWER: B
+A) Switch on your high beams until they dim theirs
+B) Look straight at their lights to judge the distance
+C) Slow down and look toward the right edge of the road
+D) Flash your high beams once to remind them
+ANSWER: C
 WHY: Don't flash your lights. Slow down and focus on the right edge of the road to watch for pedestrians and obstacles.
 [C03-044c] Chapter 3 | Guide p.57 | variant of C03-044
 Q: At night, what speed should you drive?
-A) Always the posted limit
+A) The same speed you'd drive in daylight
 B) A speed that lets you stop within the distance you can see
-C) 10 km/h over the limit to stay awake
-D) Same as daytime
+C) 10 km/h under the limit, whatever you can see
+D) The posted limit, as long as you use your high beams
 ANSWER: B
 WHY: Most high beams only light about 100 m, and a loaded truck at 80 km/h can take more than 100 m to stop. Don't overdrive your lights.
 [C03-045] Chapter 3 | Guide p.58 | own (gap check)
 Q: What does overinflating a tire do?
-A) Wears the outer edges and improves traction
-B) Wears the centre of the tread and puts less tread on the road, so less traction
-C) Has no effect
-D) Makes it squeeze water out better
-ANSWER: B
-WHY: Overinflation wears the centre of the tread and reduces road contact. Underinflation wears the outer edges and raises the risk of hydroplaning.
+A) Wears the outer edges and raises the risk of hydroplaning
+B) Wears the outer edges and reduces traction
+C) Wears the centre of the tread and reduces traction
+D) Stiffens the tread and improves traction
+ANSWER: C
+WHY: Overinflation wears the centre of the tread and puts less tread on the road. Underinflation wears the outer edges and raises the risk of hydroplaning.
 [C03-046] Chapter 3 | Guide p.58 | own (gap check)
 Q: What can happen if you keep driving on a flat tire?
-A) Nothing, if you drive slowly
-B) More damage, including a tire fire
-C) Better fuel economy
-D) The tire reinflates
-ANSWER: B
+A) Nothing, if its dual partner is in good shape
+B) Faster tread wear on that tire only
+C) More damage, including a tire fire
+D) Damage to the rim only
+ANSWER: C
 WHY: Driving on a flat can cause a tire fire, which can spread to the truck or trailer.
 [C03-047] Chapter 3 | Guide p.59 | own (gap check)
 Q: On a vehicle with a GVW of 5,500 kg or more, a FRONT tire is defective with less than how much tread?
-A) 1.6 mm (1/16 in)
-B) 3 mm (1/8 in)
+A) 5 mm (1/5 in)
+B) 1.6 mm (1/16 in)
 C) 3.5 mm (3/16 in)
-D) 5 mm
-ANSWER: B
+D) 3 mm (1/8 in)
+ANSWER: D
 WHY: Less than 3 mm on a front tire or 1.6 mm on a rear tire (GVW 5,500 kg or more). Winter tires need at least 3.5 mm.
 [C03-047b] Chapter 3 | Guide p.59 | variant of C03-047
 Q: A winter tire is defective if it has less than how much tread?
-A) 1.6 mm
-B) 3 mm
+A) 3 mm (1/8 in)
+B) 6 mm (1/4 in)
 C) 3.5 mm (3/16 in)
-D) 6 mm
+D) 1.6 mm (1/16 in)
 ANSWER: C
 WHY: A winter tire needs at least 3.5 mm (3/16 in) of tread.
 [C03-048] Chapter 3 | Guide p.60 | own (gap check)
 Q: You see oil or grease leaking from a hub. What should you check?
-A) The engine oil level
-B) The brake drum area, for oil or grease on the brake pad
-C) The tire pressure
-D) Nothing; it's normal
-ANSWER: B
-WHY: Oil or grease from the hub can reach the brakes. Check the drum area for oil or grease on the pad.
+A) The tire sidewall, for oil damage
+B) The engine oil level and the oil filter seal
+C) The axle housing breather, for a blockage
+D) The brake drum area, for oil on the linings
+ANSWER: D
+WHY: Oil or grease from the hub can reach the brakes. Check the drum area for oil or grease on the pad or lining.
 [C03-048b] Chapter 3 | Guide p.60 | variant of C03-048
 Q: What may rust streaks on a wheel rim indicate?
-A) Normal weathering
-B) A loose lug nut or a cracked rim
-C) Low tire pressure
-D) Worn brakes
-ANSWER: B
+A) Brakes that are running too hot
+B) A leaking wheel seal
+C) Normal weathering on steel wheels
+D) A loose wheel nut or a cracked rim
+ANSWER: D
 WHY: Rust streaks can mean a loose lug nut or cracks in the rim. Wheel separations are usually from loose fasteners, broken wheels or bearing failure.
 [C03-048c] Chapter 3 | Guide p.60 | variant of C03-048
 Q: Checking disk wheels before a trip, which of these means you must NOT drive?
-A) Paint flakes around the nuts
-B) A little dirt on the rim
-C) Loose or missing lug nuts, stripped studs or cracks in the rim
-D) A slightly worn valve cap
-ANSWER: C
-WHY: Loose or missing lug nuts, stripped studs or rim cracks mean don't drive. Paint flakes around nuts mean investigate.
+A) Light surface rust on the outer face of the rim
+B) Loose or missing nuts, stripped studs, or rim cracks
+C) Mud or road dirt caked on the rim
+D) Paint flaking off around some of the wheel nuts
+ANSWER: B
+WHY: Loose or missing lug nuts, stripped studs or rim cracks mean don't drive. Paint flakes around nuts mean investigate further.
 [C03-049] Chapter 3 | Guide p.60 | own (gap check)
 Q: How many separate braking systems must every motor vehicle have?
-A) One
-B) At least two, one of them mechanical
-C) Three
-D) Two, both hydraulic
-ANSWER: B
-WHY: Every motor vehicle needs at least two separate braking systems, and one must be mechanical (for example spring brakes).
+A) At least two, both using air or hydraulics
+B) One, if it has two separate air circuits
+C) At least two, one of them mechanical
+D) At least three, one for each axle group
+ANSWER: C
+WHY: Every motor vehicle needs at least two separate braking systems, and one must be mechanical (for example, spring brakes).
 [C03-050] Chapter 3 | Guide p.61 | own (gap check)
 Q: Which flashing lights does a police vehicle have?
-A) Amber only
-B) Red only
-C) Both red and blue
-D) Blue and amber
-ANSWER: C
-WHY: Red flashing lights are for emergency vehicles, blue only for police. A police vehicle has both red and blue.
+A) Blue only
+B) Red and amber
+C) Red only
+D) Red and blue
+ANSWER: D
+WHY: Red flashing lights are for emergency vehicles; blue only for police. A police vehicle has both red and blue.
 [C03-050b] Chapter 3 | Guide p.61 | variant of C03-050
 Q: What do you need before mounting amber flashing lights on a vehicle?
-A) Nothing
-B) A permit from Commercial Vehicle Safety and Enforcement
-C) A letter from your employer
-D) A Class 1 licence
-ANSWER: B
+A) Written approval from your employer or carrier
+B) A permit from ICBC, added to your vehicle registration
+C) A permit from CVSE (Commercial Vehicle Safety and Enforcement)
+D) Written approval from the local police or RCMP detachment
+ANSWER: C
 WHY: You need a CVSE permit. Amber lights are for construction, towing, snow-removal and sanding equipment, pilot cars and permitted oversize loads.
 [C03-051] Chapter 3 | Guide p.61 | own (gap check)
 Q: Which commercial vehicles must carry approved warning devices?
-A) Only buses
-B) Commercial vehicles wider than 2.3 m (or with a load wider than 2.3 m), and vehicles seating more than 10
-C) All pickups
-D) Only vehicles hauling dangerous goods
-ANSWER: B
+A) Only vehicles hauling dangerous goods of any kind
+B) All commercial vehicles over 4,600 kg gross weight
+C) All trucks with more than two axles, loaded or empty
+D) Those seating over 10, or over 2.3 m wide (vehicle or load)
+ANSWER: D
 WHY: Vehicles seating more than 10, and commercial vehicles with an overall or load width over 2.3 m, must carry approved warning devices.
 [C03-052] Chapter 3 | Guide p.62 | own (gap check)
 Q: You feel dizzy or drowsy while driving and suspect carbon monoxide. What do you do?
-A) Open a window and keep going
-B) Turn up the heat
-C) Pull over, stop, get out and get plenty of fresh air
-D) Drink coffee
-ANSWER: C
-WHY: Carbon monoxide is odourless and colourless. Pull over, stop, get out and get fresh air, and check your exhaust system.
+A) Turn up the fan and continue slowly
+B) Pull over, stop, get out and get fresh air
+C) Stop and rest in the cab until it passes
+D) Open the windows and drive on to a garage
+ANSWER: B
+WHY: Carbon monoxide is odourless and colourless. Pull over, stop, get out and get fresh air, and have the exhaust system checked.
 [C03-053] Chapter 3 | Guide p.62 | own (gap check)
 Q: Which drivers may be exempt from wearing a seatbelt?
-A) Anyone in a vehicle over 5,500 kg
-B) Drivers who get in and out often for work, while driving at 40 km/h or less
-C) Drivers on gravel roads
-D) No one, ever
-ANSWER: B
-WHY: Drivers who get in and out frequently (such as inner-city delivery) may be exempt at 40 km/h or less. Wearing one always makes sense.
+A) Those who often get in and out for work, at 40 km/h or less
+B) Drivers of vehicles over 5,500 kg on the highway
+C) Drivers on gravel or resource roads
+D) Those who often get in and out for work, at 60 km/h or less
+ANSWER: A
+WHY: Drivers who get in and out frequently (such as inner-city delivery, bus and emergency vehicle drivers) may be exempt at 40 km/h or less. Wearing one always makes sense.
 [C03-053b] Chapter 3 | Guide p.62 | variant of C03-053
 Q: Correct use of a lap and shoulder belt reduces the likelihood of death in a crash by about:
-A) 10 per cent
+A) 50 per cent
 B) 25 per cent
-C) 50 per cent
-D) 90 per cent
-ANSWER: C
+C) 90 per cent
+D) 75 per cent
+ANSWER: A
 WHY: It's estimated to reduce the likelihood of death by 50 per cent.
 [C03-054] Chapter 3 | Guide p.63 | own (gap check)
 Q: How should a head restraint be adjusted?
-A) Top at neck level
-B) Top at least as high as the top of your head, and less than 10 cm from the back of your head
-C) As low as possible
-D) It doesn't matter
-ANSWER: B
-WHY: This helps prevent neck injuries (whiplash) in a rear-end crash.
+A) Top as high as your head, less than 10 cm behind it
+B) Top as high as your head, 15 to 20 cm behind it
+C) Top level with your ears, less than 20 cm behind it
+D) Top level with your neck, less than 10 cm behind it
+ANSWER: A
+WHY: Top at least as high as the top of your head, and less than 10 cm from the back of your head. This helps prevent whiplash in a rear-end crash.
 [C03-054b] Chapter 3 | Guide p.63 | variant of C03-054
 Q: How much space should you leave between your breastbone and the steering wheel airbag?
-A) At least 5 cm
+A) At least 40 cm (16 in)
 B) At least 25 cm (10 in)
-C) At least 50 cm
-D) None; sit close for control
+C) At least 60 cm (24 in)
+D) At least 10 cm (4 in)
 ANSWER: B
 WHY: Allow at least 25 cm to minimize injury if the airbag deploys. You must still wear your seatbelt.
 [C03-055] Chapter 3 | Guide p.63 | own (gap check)
 Q: When may a commercial driver in B.C. use a hand-held cellphone while driving?
-A) At red lights
-B) Under 30 km/h
+A) For short dispatch calls under 30 km/h
+B) When you're stopped in a traffic jam
 C) Only to call 9-1-1 to report an emergency
-D) To read dispatch texts
+D) When stopped at a red light
 ANSWER: C
-WHY: Hand-held devices are prohibited while driving. The exception is calling 9-1-1 to report an emergency.
+WHY: Hand-held devices are prohibited while driving, including at red lights and in stopped traffic. The exception is calling 9-1-1 to report an emergency.
 [C03-056] Chapter 3 | Guide p.65 | own (gap check)
 Q: Police can impound the vehicle you're driving for excessive speeding. How fast is excessive?
-A) 10 km/h over the limit
-B) 20 km/h over the limit
-C) 40 km/h or more over the posted limit
-D) 60 km/h over the limit
-ANSWER: C
-WHY: Impoundment applies for 40 km/h or more over the limit, unlicensed or prohibited driving, and street racing. First impound is seven days.
+A) 20 km/h or more over the limit
+B) 60 km/h or more over the limit
+C) 30 km/h or more over the limit
+D) 40 km/h or more over the limit
+ANSWER: D
+WHY: Impoundment applies for 40 km/h or more over the limit, unlicensed or prohibited driving, and street racing. A first impound is seven days.
 [C03-057] Chapter 3 | Guide p.66 | own (gap check)
 Q: While refuelling, what should you do with the fuel nozzle?
-A) Hold it slightly away from the filler pipe
-B) Keep it in contact with the filler pipe at all times, to ground the connection
-C) Lock it on and walk away
-D) Leave the engine running
-ANSWER: B
-WHY: Keep the nozzle touching the filler pipe to ground it, and shut off the engine when refuelling.
+A) Hold it just clear of the filler pipe
+B) Lock it open so you can check the vehicle
+C) Touch it to the pipe only before you start
+D) Keep it touching the filler pipe the whole time
+ANSWER: D
+WHY: Keep the nozzle in contact with the filler pipe at all times to ground the connection, and shut off the engine when refuelling.
 [C03-058] Chapter 3 | Guide p.67 | own (gap check)
 Q: Why must all brakes be fully released while the vehicle is moving?
-A) To save fuel only
-B) Dragging brakes make heat that can ignite grease in the hubs
-C) To keep the tires cool
-D) It makes steering easier
-ANSWER: B
+A) Dragging brakes overload the engine and transmission
+B) Dragging brakes make the trailer pull and sway
+C) Dragging brakes make heat that can ignite hub grease
+D) Dragging brakes slowly drain the air reservoirs
+ANSWER: C
 WHY: Dragging brakes generate heat that can ignite hub grease when the vehicle stops. Check hubs and drums for overheating.
 [C03-058b] Chapter 3 | Guide p.67 | variant of C03-058
 Q: What should you NOT use on a gasoline or oil fire?
-A) Sand
-B) Dirt
+A) Dirt
+B) Sand
 C) Water
 D) A BC dry chemical extinguisher
 ANSWER: C
 WHY: Water spreads gasoline and oil fires. Use the right extinguisher, sand or dirt. Fight the fire with the wind at your back.
 [C03-059] Chapter 3 | Guide p.67 | own (gap check)
 Q: A dry chemical extinguisher marked ABC can put out:
-A) Only electrical fires
-B) Grease, oil, gasoline and electrical fires, plus paper and cloth fires
-C) Only paper and wood
-D) Only metal fires
+A) Grease, oil, gas and electrical fires, but not paper or cloth
+B) Paper and cloth fires, plus grease, oil, gas and electrical fires
+C) Paper, wood and cloth fires, but not electrical fires
+D) Electrical and metal fires only
 ANSWER: B
-WHY: BC handles grease, oil, gasoline and electrical fires. ABC also handles Class A fires such as paper and cloth.
+WHY: A BC extinguisher handles grease, oil, gasoline and electrical fires. An ABC extinguisher also handles Class A fires such as paper and cloth.
 [C03-059b] Chapter 3 | Guide p.67 | variant of C03-059
 Q: Where should you never use a CO2 fire extinguisher?
-A) Outdoors
-B) On an electrical fire
-C) In an enclosed space
-D) On a truck
-ANSWER: C
+A) On a burning tire
+B) In an enclosed space
+C) On an electrical fire
+D) Outdoors in the wind
+ANSWER: B
 WHY: CO2 extinguishers are very effective, but in a confined space you could smother yourself.
 [C03-060] Chapter 3 | Guide p.68 | own (gap check)
 Q: How many fire extinguishers must a vehicle transporting explosives carry?
-A) None
-B) One
-C) Two
+A) Two
+B) Three
+C) One
 D) Four
-ANSWER: C
+ANSWER: A
 WHY: Vehicles transporting explosives must carry two fire extinguishers.
 [C03-061] Chapter 3 | Guide p.53 | own (gap check)
 Q: Which is a safe practice at intersections?
-A) Pass slower vehicles as you approach
-B) Use your size to take the right-of-way
-C) Don't change lanes, pass or overtake as you approach or go through an intersection
-D) Assume the cross traffic will stop
-ANSWER: C
-WHY: Don't change lanes or pass approaching or in an intersection. Give the right-of-way; don't take it.
+A) Don't change lanes or pass as you approach or go through
+B) Swing left before a right turn so the trailer clears
+C) Pass slower vehicles before you reach the intersection
+D) Speed up to clear it before the light changes
+ANSWER: A
+WHY: Don't change lanes, pass or overtake as you approach or go through an intersection. Give the right-of-way; don't take it.
 [C03-062] Chapter 3 | Guide p.56 | own (gap check)
 Q: Starting out on ice, sleet or snow, what should you do first?
-A) Drive at the posted speed
-B) At a slow speed, test the steering and brakes to get the feel of the road
-C) Brake hard to test traction
-D) Turn off ABS
+A) Drive at the limit until you feel a slip
+B) Test the steering and brakes at a slow speed
+C) Brake hard once to test the traction
+D) Turn off the ABS for better control
 ANSWER: B
-WHY: Get the feel of the road when you start: test steering and brakes for control at a slow speed.
+WHY: Get the feel of the road when you start: test the steering and brakes for control at a slow speed.
 [C03-063] Chapter 3 | Guide p.30 | own (gap check)
-Q: What's a main risk of driving faster than the traffic flow?
-A) You save fuel
-B) You can't keep a safe following distance and won't be able to stop quickly and safely
-C) Other drivers follow too closely
-D) Nothing, if you are within the limit
-ANSWER: B
+Q: What's the main risk of driving faster than the traffic flow?
+A) Other drivers will start to tailgate and pass you
+B) Your brakes cool down too much between your stops
+C) You can't keep a safe following distance or stop safely
+D) None, as long as you stay under the limit
+ANSWER: C
 WHY: Driving faster than the flow means less following distance, more lane changes and decisions, and more fatigue.
 [C03-064] Chapter 3 | Guide p.31 | own (gap check)
 Q: A tailgater is following you. What's the best thing to do?
-A) Brake suddenly to warn them
-B) Speed up
-C) Allow them to pass when it's safe
-D) Move to the left lane
-ANSWER: C
+A) Speed up to open the gap
+B) Move left so they can pass on the right
+C) Tap your brakes to warn them off
+D) Let them pass when it's safe
+ANSWER: D
 WHY: Tailgaters are easiest to deal with in front of you. Let them pass, and make gradual stops.
-[C03-065] Chapter 3 | Guide p.29 | own (gap check)
-Q: About how much of Canada's greenhouse gas emissions come from road transportation?
-A) Under 5 per cent
-B) About 10 per cent
-C) More than 27 per cent
-D) Over 75 per cent
-ANSWER: C
-WHY: More than 27 per cent, and heavy-duty vehicles account for 19 per cent of that total.
 
 ======================================================================
 CHAPTER 4: FUEL-EFFICIENT DRIVING

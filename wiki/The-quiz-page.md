@@ -4,26 +4,19 @@ The whole quiz is one file, `tools/quiz-template.html`: the layout (CSS), the qu
 
 ## Screens
 
-A bottom menu switches between **Home**, **Practice**, **Mock test** and **Progress**. The top bar has the feedback button and a link to the study guide. Both bars are hidden during a quiz so the question gets the whole screen. Colours follow the device's light or dark mode.
+A bottom menu switches between **Home**, **Mock test** and **Progress**. The top bar has the feedback button and a link to the study guide. Both bars are hidden during a quiz so the question gets the whole screen. Colours follow the device's light or dark mode.
 
 ## How a study session is chosen
 
-**Study session** (on Home) builds 25 questions from all chapters, one per topic group:
+**Study session** (on Home) builds a session from the saved settings: the chapters ticked (default all) and the number of questions (10, 25, 50 or 100; default 25). It takes one question per topic group:
 
-1. Up to 5 weak spots (questions whose last answer was wrong).
-2. Then topics you have never answered, in random order.
+1. Weak spots (questions whose last answer was wrong) for about a fifth of the session.
+2. Then topics in those chapters you have never answered, in random order.
 3. If there aren't enough new topics, more weak spots, then the questions you have missed most often.
 
-The result is shuffled.
+The result is shuffled. If the chosen chapters have fewer topic groups than the number picked, the session is shorter.
 
-## How a Practice quiz is chosen
-
-When you press Start quiz on the Practice screen, the page:
-
-1. Takes the questions from the chapters you ticked and shuffles them.
-2. If "New topics first" is on, puts topics you haven't seen yet at the front. When you've seen every topic in the chosen chapters, the cycle starts over.
-3. If "No near-duplicates" is on, keeps one question per group.
-4. Cuts the list to the number you picked.
+The settings popup (`openSettings()`, the gear button next to Study session, or **Choose chapters** on the Chapters card) has chapter ticks with All and None, the question count, **Save** and **Start session**. At least one chapter must be ticked. ✕ or a tap outside closes it without saving. Older saved settings are cleaned up on load: unknown chapters are dropped, and a count other than 10/25/50/100 (such as the old "All") becomes 25.
 
 ## What it saves in your browser
 
@@ -31,15 +24,14 @@ Everything is in the browser's local storage, under keys starting `c3q.`. Nothin
 
 | Key | What |
 |---|---|
-| `settings` | Your chapter ticks, question count and the two options |
-| `seen` | Topic groups you have already been asked |
+| `settings` | Study session settings: chapters ticked and questions per session |
 | `stats` | For each question, times right, times wrong, and whether the last try was right (used for weak spots) |
 | `flags` | Questions you flagged |
 | `hist` | Your last 20 quiz scores |
 | `run` | The quiz in progress, so you can resume |
 | `daily` | Questions answered per day, for the daily goal and streak (last 60 days) |
 
-"Clear my data" on the Progress screen erases `stats`, `flags`, `hist`, `seen` and `run`.
+"Clear my data" on the Progress screen erases `stats`, `flags`, `hist`, `run` and `daily` (and `seen`, left over from older versions). Your study session settings stay.
 
 ## Features
 
@@ -48,9 +40,9 @@ Everything is in the browser's local storage, under keys starting `c3q.`. Nothin
 - **Resume:** the quiz saves after every answer. Quit counts as finishing and clears the saved place.
 - **Question ID and topic:** the question ID (for example `C05-012`) and its study guide topic show on every question. The topic is hidden in the mock test.
 - **Daily goal and streak:** every answer counts towards a goal of 50 a day (`GOAL` in the template). The streak counts consecutive days on which the goal was reached; today joins it once today's goal is met.
-- **Report a problem:** the Report button under an answer's explanation opens a popup (kind of problem, what's wrong, suggested fix). "Send on GitHub" opens a new GitHub issue with the question ID, text and the reporter's notes already filled in. "Send by email" opens the reporter's email app with the same text, addressed to `MAIL` in the template. "Copy the text" copies it. The page sends nothing itself, and the popup closes once GitHub or the email app opens. A "no GitHub account" section explains how to make one. Not shown in the mock test.
-- **Feedback:** the speech-bubble button in the top bar (and `index.html#feedback-studyguide` / `#feedback-cheatsheet`, linked from the study pages) opens a form for a Bug, Suggestion, Question or Something else, with steps to reproduce for bugs. The quiz version, browser, screen size and screen are added automatically. It is sent the same three ways; GitHub issue titles start with `[Bug]`, `[Suggestion]` or `[Question]`, and the `bug`, `enhancement` or `question` label is added when the sender can set labels.
-- **Study guide review:** each answer links to its study guide section, and after a practice quiz, "Study these sections" lists the sections you missed most. The section a link opens is highlighted. Links open the study guide page on the website (a downloaded copy of the quiz needs a connection for this). Not shown in the mock test.
+- **Report a problem:** the Report button under an answer's explanation opens a popup (kind of problem, what's wrong, suggested fix). "Send by email" opens the reporter's email app with the question ID, text and notes filled in, addressed to `MAIL` in the template. "Copy the text" copies it (if the browser blocks copying, the text appears in a box to copy by hand). The page sends nothing itself, and the popup closes once the email app opens. Not shown in the mock test.
+- **Feedback:** the speech-bubble button in the top bar (and `index.html#feedback-studyguide` / `#feedback-cheatsheet`, linked from the study pages) opens a form for a Bug, Suggestion, Question or Something else, with steps to reproduce for bugs. The quiz version, browser, screen size and screen are added automatically. It is sent the same way, with a subject starting `[Bug]`, `[Suggestion]`, `[Question]` or `[Something else]`.
+- **Study guide review:** each answer links to its study guide section, and after a study session, "Study these sections" lists the sections you missed most. The section a link opens is highlighted. Links open the study guide page on the website (a downloaded copy of the quiz needs a connection for this). Not shown in the mock test.
 - **Keyboard:** A–D or 1–4 to answer, Enter or Space for Next, F to flag, S to skip.
 
 ## Mock test
@@ -83,14 +75,26 @@ Once unlocked, the Start button (on Home or the Mock test screen) builds a 35-qu
 - **Tiles** for right, missed and not answered.
 - **By chapter** bars for this quiz, coloured green (80% or more), amber (60–79%) or red, with a "Focus next" line for the weakest chapter when two or more chapters were asked.
 - **Review** cards for what you missed and what you flagged.
-- **Buttons:** Retry (the missed questions, or the whole quiz again after a perfect score), New quiz (starts at once with your last Practice settings) or New mock test, and Quit (back to Home).
+- **Buttons:** Retry (the missed questions, or the whole quiz again after a perfect score), New session (starts another study session at once with your settings) or New mock test, and Quit (back to Home).
 
 The pass mark comes from ICBC's [knowledge test tip sheet](https://www.icbc.com/assets/en/4zwylo9j9OaOX2I7Q8Epat/knowledge-test-tip-sheet.pdf): the Class 2/3/4 test has 35 questions and needs 28 right (80%). The sheet also lists a 45-minute maximum, which this quiz doesn't time.
 
 ## Where to change things
 
-The code is in the `<script>` at the bottom of the template. The main functions are `start(tab)` (shows a menu screen: `home()`, `practice()`, `mockTab()`, `progress()`), `ask()` (a question), `answer()`, `next()` and `finish()` (results). Also: `readiness()` and `READY` (mock test unlock), `studySession()`, `GOAL` and `streak()` (daily goal), `openReport()` and `openFeedback()` (the popups), `MAIL` (the email address for reports).
+The code is in the `<script>` at the bottom of the template. The main functions are `start(tab)` (shows a menu screen: `home()`, `mockTab()`, `progress()`), `ask()` (a question), `answer()`, `next()` and `finish()` (results). Also: `readiness()` and `READY` (mock test unlock), `studySession()` and `openSettings()` (study sessions), `GOAL` and `streak()` (daily goal), `openReport()` and `openFeedback()` (the popups), `MAIL` (the email address for reports).
 
-The version label (`VERSION`) is near the top of the script. Versions continue in the `1.1.x` range (currently `1.1.3`). Raise the number when you release a change.
+The version label (`VERSION`) is near the top of the script. Versions continue in the `1.1.x` range (currently `1.1.4`). Raise the number when you release a change.
 
 After any change, rebuild (`python3 tools/build.py`) and try the page in a browser at desktop and phone width.
+
+## Tests
+
+`tools/test_quiz.py` runs the built page in a headless Chromium browser and checks it: the question data, study guide links, the menu and home layout, the settings popup, how study sessions are picked, answering, results, resume, skip and flag, keyboard shortcuts, the unlock rules and their edges, the mock test mix and flow, the daily goal and streak, the email reports, and that no screen scrolls sideways on a phone or computer, in light and dark mode. It also fails on any JavaScript error.
+
+```
+pip install playwright && python3 -m playwright install chromium   # once
+python3 tools/build.py && python3 tools/test_quiz.py
+```
+
+It prints `ok` or `FAIL` per test and exits with an error if any fail. Run one test by name: `python3 tools/test_quiz.py report_by_email` (add `-v` for the full error). Run it before every release.
+

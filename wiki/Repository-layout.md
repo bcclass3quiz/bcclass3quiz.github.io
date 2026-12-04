@@ -8,6 +8,7 @@
 | `tools/build.py` | Checks the question files and builds the quiz page |
 | `tools/mock-test.json` | The chapter mix for the 35-question mock test |
 | `tools/renamed.json` | Old question IDs and their new IDs, so saved progress carries over (see [Editing questions](Editing-questions.md)) |
+| `tools/test_quiz.py` | Automated tests for the built quiz page (see [The quiz page](The-quiz-page.md#tests)) |
 | `tools/make_pics.py` | Draws the pictures (SVG) into `tools/pics/` |
 | `tools/pics/` | The pictures used by questions (signs, signals, road lines) |
 | `docs/` | The built quiz (`index.html`), cheat sheet and study guide, served by GitHub Pages. Never edit by hand. |

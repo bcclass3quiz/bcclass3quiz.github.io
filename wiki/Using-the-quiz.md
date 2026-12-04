@@ -8,14 +8,15 @@
 
 ## How to study with it
 
-The menu at the bottom has four screens:
+The menu at the bottom has three screens:
 
-- **Home:** your path to the mock test, the **Study session** button, today's goal, weak spots, flagged questions and your score per chapter.
-- **Practice:** pick chapters and how many questions (10, 25, 50, 100 or all) for a quiz of your own.
+- **Home:** your path to the mock test, the **Study session** button and its settings (the grey gear), today's goal, weak spots, flagged questions and your score per chapter.
 - **Mock test:** the 35-question practice test, once it is unlocked.
 - **Progress:** weak spots, flagged questions, scores per chapter and your recent quizzes.
 
-The easiest way to study is to press **Study session** every time. Each session is 25 questions: topics you haven't had yet come first, with up to 5 of your weak spots mixed in. Once you have seen every topic, sessions focus on the questions you have missed most.
+The easiest way to study is to press **Study session** every time. A session is 25 questions from all chapters unless you change it: topics you haven't had yet come first, with about one weak spot in five mixed in. Once you have seen every topic, sessions focus on the questions you have missed most.
+
+**Settings:** the grey gear next to Study session (or **Choose chapters** on the Chapters card) lets you pick the chapters and how many questions a session has (10, 25, 50 or 100). **Save** keeps them for every session; **Start session** saves and starts one. The button shows what you picked, for example "25 questions · 3 chapters". Close the popup with ✕ or by tapping outside it to leave the settings as they were.
 
 **Daily goal:** answer 50 questions a day. The home screen shows today's count, and the streak counts the days in a row you reached the goal.
 
@@ -35,7 +36,7 @@ The home, Mock test and Progress screens show each step and which chapters are h
 - Every question shows its chapter, study guide topic and ID. Every answer explains why, gives the guide page, and links to the study guide section, which is highlighted when it opens
 - After a quiz, links to the study guide sections for the questions you missed
 - Signs, traffic lights, lane signals and road lines shown as pictures
-- No near-duplicates in one quiz, and topics you haven't had yet come up first, so repeated quizzes work through the whole bank
+- No near-duplicates in one session, and topics you haven't had yet come up first, so repeated sessions work through the whole bank
 - A 35-question mock test with a weighted chapter mix (editable in `tools/mock-test.json`) and easier air brake questions. There is no feedback until the end, and it is scored against the 80% pass mark
 - A results screen with a by-chapter breakdown and what to focus on next
 - Weak-spot practice, flag or skip a question, keyboard shortcuts (A–D, Enter, F, S), score history and resume where you left off. All of it is saved only in your browser
@@ -49,6 +50,6 @@ Feedback is very welcome, and it is what keeps the questions accurate.
 - **Report** (under each answer's explanation): for a problem with that question. Pick what kind of problem, say what's wrong and, if you can, how it should read. The question ID and text are filled in for you.
 - **Feedback** (the speech bubble at the top, or the link at the bottom of the study pages): for bugs, suggestions, questions or anything else. The quiz version, your browser and screen size are added for you.
 
-Both can be sent as a GitHub issue (you press Submit there; nothing is sent until you do) or by email, or copied as text. The popup closes once it has opened GitHub or your email app.
+**Send by email** opens your email app with everything filled in, addressed to jverhaegh+debug@gmail.com; nothing is sent until you press Send there. The popup closes once your email app opens. No email app on that device? **Copy the text** and send it from anywhere.
 
 See [The quiz page](The-quiz-page.md) for how it works inside.

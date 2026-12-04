@@ -10,6 +10,7 @@ D) 2 times
 ANSWER: D
 WHY: Double the weight needs double the stopping power. Double the speed needs 4 times. Double both needs 8 times.
 LEVEL: basic
+TOPIC: Why trucks need so much room to stop
 [C02-001b] Chapter 2 | Guide p.20 | variant of C02-001
 Q: If you double your speed, how many times must your stopping power increase?
 A) 2 times
@@ -19,6 +20,7 @@ D) 3 times
 ANSWER: C
 WHY: Stopping power goes up with the square of speed: double the speed needs 4 times the stopping power.
 LEVEL: standard
+TOPIC: Why trucks need so much room to stop
 [C02-001c] Chapter 2 | Guide p.20 | variant of C02-001
 Q: You double both the weight and the speed of a vehicle. How many times must its stopping power increase?
 A) 8 times
@@ -28,6 +30,7 @@ D) 2 times
 ANSWER: A
 WHY: Doubling weight needs 2 times the stopping power and doubling speed needs 4 times, so doubling both needs 2 × 4 = 8 times.
 LEVEL: standard
+TOPIC: Why trucks need so much room to stop
 [C02-002] Chapter 2 | Guide p.17 | guide review Q2
 Q: How is the heat produced by braking got rid of?
 A) Through the brake drums or rotors into the air
@@ -37,6 +40,7 @@ D) Through the tires into the road surface
 ANSWER: A
 WHY: Braking turns motion into heat. The drums (or rotors) absorb it and pass it to the surrounding air.
 LEVEL: basic
+TOPIC: How brakes work
 [C02-003] Chapter 2 | Guide p.21 | guide review Q4
 Q: What is brake fade?
 A) The delay before air brakes start to apply
@@ -46,6 +50,7 @@ D) Loss of braking power when air pressure drops
 ANSWER: C
 WHY: Overheated drums expand away from the linings, so the brakes lose effectiveness. Avoid it by using a lower gear on downgrades instead of riding the brakes. The delay before air brakes apply is brake lag.
 LEVEL: basic
+TOPIC: Brake heat and hills
 [C02-004] Chapter 2 | Guide p.25 | guide review Q5
 Q: Which of these can cause a combination vehicle to jackknife?
 A) Braking too hard, or with only the trailer brakes, on a slippery road
@@ -55,6 +60,7 @@ D) Riding the brakes on a long downgrade
 ANSWER: A
 WHY: Poor braking, too much brake force, misuse of retarders, or braking with only the trailer brakes on slippery roads can lock wheels and cause a jackknife. Riding the brakes causes brake fade; water causes wet, weak brakes.
 LEVEL: standard
+TOPIC: Jackknifes and other situations
 [C02-005] Chapter 2 | Guide p.25 | guide review Q6
 Q: What does an anti-lock braking system (ABS) do?
 A) Stops the drive wheels spinning when you accelerate
@@ -64,6 +70,7 @@ D) Keeps the wheels from locking so you can still steer
 ANSWER: D
 WHY: ABS prevents wheel lock-up so you keep steering control. It doesn't always stop you faster; on gravel it can take longer. Limiting wheel spin under power is traction control (ATC).
 LEVEL: basic
+TOPIC: ABS and traction control
 [C02-026] Chapter 2 | Guide p.26 | own (was C02-005b)
 Q: How should you brake in an emergency in a vehicle with ABS?
 A) Firm, continuous pressure; don't pump the pedal
@@ -73,6 +80,7 @@ D) Light, steady pressure so the ABS doesn't kick in
 ANSWER: A
 WHY: Apply firm, hard, continuous pressure until you stop. Pumping turns the system on and off. Noise, pedal movement and shudder are normal; keep the pressure on.
 LEVEL: standard
+TOPIC: ABS and traction control
 [C02-006] Chapter 2 | Guide p.27 | guide review Q6 (ATC part)
 Q: What does automatic traction control (ATC) do?
 A) Reduces drive-wheel spin when accelerating on slippery roads
@@ -82,6 +90,7 @@ D) Keeps the vehicle from rolling back on a hill
 ANSWER: A
 WHY: ATC uses the ABS wheel sensors to detect a spinning drive wheel. It brakes that wheel or cuts engine power. ABS is about braking; ATC is about accelerating.
 LEVEL: standard
+TOPIC: ABS and traction control
 [C02-007] Chapter 2 | Guide p.24 | own
 Q: On a long downgrade, which gear should you use?
 A) The same gear you'd use to climb the same hill
@@ -91,6 +100,7 @@ D) A higher gear, using the brakes to hold your speed
 ANSWER: B
 WHY: Choose a gear lower than the one you'd climb with, before you start down, so the engine holds you back and the brakes stay cool. You're more likely to miss a shift once you're on the grade.
 LEVEL: basic
+TOPIC: Brake heat and hills
 [C02-008] Chapter 2 | Guide p.25 | own
 Q: You can't avoid driving through a large pool of water on the road. What should you do?
 A) Slow down first, then pump the brakes while you're in the water
@@ -100,6 +110,7 @@ D) Slow down first, then keep a slight drag on the brakes through it
 ANSWER: D
 WHY: Reduce speed before the water. A slight constant drag on the brakes while you drive through keeps water out of the drums and shoes.
 LEVEL: standard
+TOPIC: Jackknifes and other situations
 [C02-012] Chapter 2 | Guide p.17 | guide review Q1
 Q: According to the guide, what's the final factor that decides whether a vehicle will move or stop?
 A) The engine's power and gearing
@@ -109,6 +120,7 @@ D) The air pressure in the reservoirs
 ANSWER: C
 WHY: A vehicle won't go or stop without traction. The final factor is the contact between the vehicle and the road through the tires.
 LEVEL: standard
+TOPIC: How brakes work
 [C02-013] Chapter 2 | Guide p.19 | own (gap check)
 Q: Total stopping distance in a vehicle with air brakes is made up of:
 A) Perception, reaction, braking and recovery time
@@ -118,6 +130,7 @@ D) Perception, brake lag, braking and coasting time
 ANSWER: C
 WHY: Perception time + reaction time + brake lag time + braking time = total stopping time. Brake lag is what air brakes add compared with a car.
 LEVEL: standard
+TOPIC: Why trucks need so much room to stop
 [C02-027] Chapter 2 | Guide p.19 | own (was C02-013b)
 Q: About how long is an average driver's reaction time?
 A) 4/10 of a second
@@ -127,6 +140,7 @@ D) 1 second
 ANSWER: C
 WHY: About 3/4 of a second to perceive the hazard, and another 3/4 of a second to react. 4/10 of a second is the air brake lag.
 LEVEL: hard
+TOPIC: Why trucks need so much room to stop
 [C02-014] Chapter 2 | Guide p.21 | own (gap check)
 Q: At about what temperature do most brake components work best?
 A) 50 °C
@@ -136,6 +150,7 @@ D) 500 °C
 ANSWER: C
 WHY: Most brake components work best around 120 °C and should not go over 250 °C.
 LEVEL: hard
+TOPIC: Brake heat and hills
 [C02-015] Chapter 2 | Guide p.20 | own (gap check)
 Q: According to the guide's B.C. collision statistics, what are the top two factors for commercial drivers in police-reported casualty crashes?
 A) Driving without due care and attention, and unsafe speed
@@ -145,6 +160,7 @@ D) Driver fatigue, and following too closely
 ANSWER: A
 WHY: Driving without due care and attention and unsafe speed are the top two factors.
 LEVEL: hard
+TOPIC: Why trucks need so much room to stop
 [C02-016] Chapter 2 | Guide p.22 | own (gap check)
 Q: What are the four main types of retarders?
 A) Exhaust, driveline, wheel-mounted and compression-release
@@ -154,6 +170,7 @@ D) Engine, exhaust, hydraulic driveline and electric driveline
 ANSWER: D
 WHY: The four main types are engine, exhaust, hydraulic driveline and electric driveline retarders.
 LEVEL: standard
+TOPIC: Retarders (engine brakes)
 [C02-028] Chapter 2 | Guide p.22 | own (was C02-016b)
 Q: A town has posted signs restricting the use of engine brakes. What do you do?
 A) Use it if your muffler is in good shape
@@ -163,6 +180,7 @@ D) Use it during daytime hours
 ANSWER: C
 WHY: Many municipalities post signs restricting engine retarders or engine brakes. Obey these signs.
 LEVEL: basic
+TOPIC: Retarders (engine brakes)
 [C02-029] Chapter 2 | Guide p.22 | own (was C02-016c)
 Q: An engine retarder works best at:
 A) Higher engine r.p.m. and lower vehicle speed
@@ -172,6 +190,7 @@ D) Higher engine r.p.m. and higher vehicle speed
 ANSWER: A
 WHY: A retarder is more efficient at a higher engine r.p.m. and a lower vehicle speed, so pick your gear before you start down the hill.
 LEVEL: hard
+TOPIC: Retarders (engine brakes)
 [C02-030] Chapter 2 | Guide p.22 | own (was C02-016d)
 Q: Why be cautious using an engine retarder on slippery roads?
 A) It can overheat the service brakes
@@ -181,6 +200,7 @@ D) It can lock the drive wheels and cause a jackknife
 ANSWER: D
 WHY: Some retarders can lock up the drive wheels on slippery surfaces, stall the engine and cause loss of control or a jackknife.
 LEVEL: standard
+TOPIC: Retarders (engine brakes)
 [C02-017] Chapter 2 | Guide p.23 | own (gap check)
 Q: How do you stop on an icy road in a vehicle without ABS?
 A) Extremely light pressure, so the wheels don't lock
@@ -190,6 +210,7 @@ D) Firm, steady pressure until you stop
 ANSWER: A
 WHY: Use extremely light pressure. A slowly turning wheel on ice works better than a locked, skidding wheel.
 LEVEL: standard
+TOPIC: Slippery roads
 [C02-018] Chapter 2 | Guide p.23 | own (gap check)
 Q: How do you keep the vehicle from jerking back as it comes to a stop?
 A) Shift to neutral just before you stop
@@ -199,6 +220,7 @@ D) Press harder on the pedal just before you stop
 ANSWER: B
 WHY: Reduce pressure on the brake pedal just before the full stop to keep the vehicle from jerking back.
 LEVEL: basic
+TOPIC: Slippery roads
 [C02-019] Chapter 2 | Guide p.25 | own (gap check)
 Q: After driving through water, how do you dry out your brakes?
 A) Apply light pressure for a short distance
@@ -208,6 +230,7 @@ D) Pump the brakes hard a few times
 ANSWER: A
 WHY: Test the brakes with slight pressure and keep it on for a short distance to dry them.
 LEVEL: standard
+TOPIC: Jackknifes and other situations
 [C02-020] Chapter 2 | Guide p.25 | own (gap check)
 Q: What are runaway lanes for?
 A) Letting slow trucks move aside on a climb
@@ -217,6 +240,7 @@ D) Stopping a vehicle whose brakes fail on a downgrade
 ANSWER: D
 WHY: Runaway lanes help slow and stop vehicles whose brakes fail on a downgrade. Use them only for that.
 LEVEL: basic
+TOPIC: Jackknifes and other situations
 [C02-021] Chapter 2 | Guide p.25 | own (gap check)
 Q: When do the brakes, tires and suspension of a combination vehicle work best?
 A) Legally loaded, with the load spread properly among the axles
@@ -226,6 +250,7 @@ D) Empty, so there's less weight to stop
 ANSWER: A
 WHY: They work best when legally loaded with the load properly distributed among the axles. Empty, without ABS, the wheels may bounce and lock up, which makes braking harder.
 LEVEL: standard
+TOPIC: Jackknifes and other situations
 [C02-022] Chapter 2 | Guide p.26 | own (gap check)
 Q: Which statement about ABS is TRUE?
 A) ABS lets you stop sooner on every surface
@@ -235,6 +260,7 @@ D) ABS means you can follow more closely safely
 ANSWER: C
 WHY: ABS doesn't let you drive faster or stop sooner. On gravel, braking distance may be longer. It helps you keep steering control.
 LEVEL: standard
+TOPIC: ABS and traction control
 [C02-023] Chapter 2 | Guide p.26 | own (gap check)
 Q: A full jackknife is when the truck and trailer form an angle to each other of:
 A) 90 degrees or less
@@ -244,6 +270,7 @@ D) 160 to 170 degrees
 ANSWER: A
 WHY: A full jackknife is when the tractor and trailer form an angle of 90 degrees or less. It can happen even at very low speeds.
 LEVEL: hard
+TOPIC: Jackknifes and other situations
 [C02-024] Chapter 2 | Guide p.23 | own (gap check)
 Q: Where should you put on tire chains?
 A) On the shoulder once the drive wheels start to spin
@@ -253,6 +280,7 @@ D) At a chain-up area before the steep hill
 ANSWER: D
 WHY: Use a designated chain-up area before the hill. It's very hard to mount chains on a hill, and you should never deflate tires to install chains.
 LEVEL: basic
+TOPIC: Slippery roads
 [C02-025] Chapter 2 | Guide p.21 | own (gap check)
 Q: Compared with a level road, how does a downgrade affect your stopping distance?
 A) It shortens it, because the load presses on the tires
@@ -262,6 +290,7 @@ D) It has no effect if your brakes are adjusted
 ANSWER: C
 WHY: Going downhill you need a longer stopping distance because of gravity. Going uphill you stop in a shorter distance.
 LEVEL: basic
+TOPIC: Brake heat and hills
 [C02-011] Chapter 2 | Guide p.19 | guide review ch2 Q9 (air brakes)
 Q: About how long is brake lag in an air brake system?
 A) 1 1/2 seconds
@@ -271,6 +300,7 @@ D) 3/4 of a second
 ANSWER: C
 WHY: Air takes about 4/10 of a second to reach the brakes, adding to your stopping distance. 3/4 of a second is a driver's reaction time.
 LEVEL: hard
+TOPIC: Why trucks need so much room to stop
 [C02-031] Chapter 2 | Guide p.25 | own (gap check)
 Q: In Canada, ABS is mandatory on which vehicles?
 A) All commercial vehicles built since 1990, including all trailers
@@ -280,6 +310,7 @@ D) Trucks and buses over 5,500 kg built since 2010, but not any trailers
 ANSWER: B
 WHY: ABS is mandatory on trucks and buses over 4,560 kg manufactured since April 1, 2000, and on all commercial trailers equipped with air brakes.
 LEVEL: hard
+TOPIC: ABS and traction control
 [C02-032] Chapter 2 | Guide p.24 | own (gap check)
 Q: On a long downgrade, your speed creeps above the safe speed you chose. What do you do?
 A) Pump the brakes lightly all the way down
@@ -289,3 +320,4 @@ D) Hold light, steady brake pressure until the bottom
 ANSWER: C
 WHY: Brake firmly to reduce speed by 10 to 15 km/h while the brakes are cold, then downshift to a lower main gear. Repeat if speed builds again. Keep the vehicle in gear.
 LEVEL: standard
+TOPIC: Brake heat and hills

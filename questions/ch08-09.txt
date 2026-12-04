@@ -11,6 +11,7 @@ D) Below 60 psi (414 kPa)
 ANSWER: D
 WHY: The warning must come on before pressure drops below 60 psi. If it comes on, pull over and stop; don't go on until the system is safe. (80 psi is the latest cut-in; 20 to 45 psi is where spring brakes fully apply.)
 LEVEL: hard
+TOPIC: Gauges and the low-air warning
 [C08-002] Chapter 8 | Guide p.168 | own
 Q: On air brake glad hands, which colour usually marks the control (service) line?
 A) Red
@@ -20,6 +21,7 @@ D) Yellow
 ANSWER: C
 WHY: Blue is the control (service) line; red is the supply (emergency) line.
 LEVEL: standard
+TOPIC: Tractor-trailer air systems
 [C08-003] Chapter 8 | Guide p.145 | own
 Q: Why do heavy commercial vehicles use air brakes instead of hydraulic brakes?
 A) They keep working with the engine shut off for hours
@@ -29,6 +31,7 @@ D) They need no adjustment as the linings wear
 ANSWER: B
 WHY: Air brakes give far more braking force for heavy loads, and a small leak won't cause failure because the compressor keeps supplying air. They do have brake lag and need adjustment.
 LEVEL: basic
+TOPIC: Why trucks use air
 [C08-004] Chapter 8 | Guide p.146 | own
 Q: Which of these is NOT one of the five basic parts of a simple air brake system?
 A) Foundation brakes
@@ -38,6 +41,7 @@ D) Hydraulic master cylinder
 ANSWER: D
 WHY: The five parts are the compressor (with governor), reservoir, foot valve, air lines and foundation brakes.
 LEVEL: standard
+TOPIC: The five basic parts
 [C08-005] Chapter 8 | Guide p.149 | own
 Q: A typical Type 30 brake chamber applied at 100 psi develops a pushrod force of about:
 A) 3,000 lb
@@ -47,6 +51,7 @@ D) 300 lb
 ANSWER: A
 WHY: Air chambers are very powerful: a Type 30 chamber at 100 psi (690 kPa) produces about 3,000 lb of pushrod force.
 LEVEL: hard
+TOPIC: Brake chambers and the S-cam brake
 [C08-006] Chapter 8 | Guide p.149 | own
 Q: How much application pressure is usually used for a normal stop?
 A) About 40 psi
@@ -56,6 +61,7 @@ D) About 90 psi
 ANSWER: C
 WHY: System pressure is 100 psi and up, but normal stops usually take less than 20 psi (138 kPa).
 LEVEL: hard
+TOPIC: Brake chambers and the S-cam brake
 [C08-007] Chapter 8 | Guide p.148 | own
 Q: How can you identify a long stroke brake chamber?
 A) Square inlet ports and/or a trapezoid-shaped tag
@@ -65,6 +71,7 @@ D) A longer slack adjuster than a standard chamber
 ANSWER: A
 WHY: Long stroke chambers have a longer pushrod stroke and are identified by square inlet ports and/or a trapezoid-shaped tag on a clamp bolt.
 LEVEL: standard
+TOPIC: Brake chambers and the S-cam brake
 [C08-008] Chapter 8 | Guide p.149 | own
 Q: In an s-cam foundation brake, what does the slack adjuster do?
 A) Levers the s-cam, and adjusts for lining wear
@@ -74,6 +81,7 @@ D) Pushes the linings straight against the drum
 ANSWER: A
 WHY: The pushrod pushes the slack adjuster, which rotates the s-cam to force the linings against the drum. It's also how brakes are adjusted for wear.
 LEVEL: standard
+TOPIC: Brake chambers and the S-cam brake
 [C08-009] Chapter 8 | Guide p.150 | own
 Q: When does the air compressor run?
 A) Always, whenever the engine is running
@@ -83,6 +91,7 @@ D) Only when you press the brake pedal
 ANSWER: A
 WHY: The compressor is driven by the engine (by gears or a belt), so it turns whenever the engine runs. The governor controls when it actually pumps air into the system.
 LEVEL: standard
+TOPIC: Compressor and governor
 [C08-010] Chapter 8 | Guide p.152 | own
 Q: On most current air brake systems, the governor stops the compressor (cut-out) at about:
 A) 150 psi
@@ -92,6 +101,7 @@ D) 125 psi
 ANSWER: D
 WHY: Most systems cut out at about 125 psi (862 kPa). Maximum pressure can range from 105 to 135 psi. 150 psi is the safety valve.
 LEVEL: hard
+TOPIC: Compressor and governor
 [C08-011] Chapter 8 | Guide p.152 | own
 Q: By safety standard, the governor must make the compressor start pumping again (cut-in) before pressure drops below:
 A) 80 psi
@@ -101,6 +111,7 @@ D) 60 psi
 ANSWER: A
 WHY: Cut-in is usually about 20 psi below cut-out, but in all cases it must happen before pressure falls below 80 psi (552 kPa).
 LEVEL: hard
+TOPIC: Compressor and governor
 [C08-012] Chapter 8 | Guide p.152 | own
 Q: How fast must the compressor build reservoir pressure at fast idle (1,000 to 1,200 r.p.m.)?
 A) From 0 to 125 psi within 2 minutes
@@ -110,6 +121,7 @@ D) From 50 to 90 psi within 3 minutes
 ANSWER: D
 WHY: The compressor must build pressure from 50 to 90 psi (345 to 620 kPa) within three minutes at fast idle.
 LEVEL: hard
+TOPIC: Compressor and governor
 [C08-013] Chapter 8 | Guide p.153 | own
 Q: The safety (pop-off) valve on the first reservoir normally releases air at about:
 A) 125 psi
@@ -119,6 +131,7 @@ D) 150 psi
 ANSWER: D
 WHY: It vents at about 150 psi (1,034 kPa) so the tanks can't burst if the governor fails. If it pops, the governor or compressor needs repair by a qualified mechanic.
 LEVEL: hard
+TOPIC: Reservoirs (tanks)
 [C08-014] Chapter 8 | Guide p.153 | own
 Q: Why is the supply reservoir often called the "wet tank"?
 A) Water, oil and carbon from the compressor collect there
@@ -128,6 +141,7 @@ D) It holds alcohol to stop the air lines freezing
 ANSWER: A
 WHY: Water condenses from the compressed air and mixes with oil and carbon into a grey sludge, which settles in the supply reservoir. All reservoirs should still be drained.
 LEVEL: basic
+TOPIC: Reservoirs (tanks)
 [C08-015] Chapter 8 | Guide p.153 | own
 Q: How often do most manufacturers recommend draining the air reservoirs?
 A) Daily
@@ -137,6 +151,7 @@ D) At each scheduled service
 ANSWER: A
 WHY: Drain daily so sludge doesn't reach the valves; water in the system can also freeze in winter. Stay out of the blast of air and let them drain completely.
 LEVEL: basic
+TOPIC: Reservoirs (tanks)
 [C08-016] Chapter 8 | Guide p.154 | own
 Q: How is applying an air brake foot valve different from a car's hydraulic brake pedal?
 A) You press it farther, not harder, for more braking
@@ -146,6 +161,7 @@ D) It needs much more foot force than a car pedal
 ANSWER: A
 WHY: The foot valve is a foot-controlled pressure regulator: press it farther for more braking. Held still, it keeps a steady pressure even with small leaks.
 LEVEL: standard
+TOPIC: The foot valve
 [C08-017] Chapter 8 | Guide p.154 | own
 Q: Reservoir pressure is 80 psi. What's the most brake application pressure you can make?
 A) 125 psi
@@ -155,6 +171,7 @@ D) 100 psi
 ANSWER: B
 WHY: The maximum brake application can't exceed the pressure in the reservoirs.
 LEVEL: standard
+TOPIC: The foot valve
 [C08-018] Chapter 8 | Guide p.156 | own
 Q: In a typical dual air brake system, the primary system usually operates the:
 A) Spring parking brakes
@@ -164,6 +181,7 @@ D) Steering axle brakes
 ANSWER: B
 WHY: The primary section usually works the drive (rear) axle brakes and the secondary usually works the steering (front) axle brakes.
 LEVEL: standard
+TOPIC: Dual air systems
 [C08-019] Chapter 8 | Guide p.156 | own
 Q: What's the main advantage of a dual air brake system?
 A) It keeps the spring brakes from ever applying
@@ -173,6 +191,7 @@ D) It doubles the braking force at each wheel
 ANSWER: B
 WHY: The system is split into two independent halves. If one fails, you can still stop under control, though braking force is reduced.
 LEVEL: basic
+TOPIC: Dual air systems
 [C08-020] Chapter 8 | Guide p.156 | own
 Q: What does a one-way check valve between the supply reservoir and the service reservoirs do?
 A) Sends air from whichever service tank has the higher pressure
@@ -182,6 +201,7 @@ D) Lets air flow back to the compressor when the engine stops
 ANSWER: B
 WHY: Air can only flow one way, so a failure in the compressor, discharge line or supply reservoir won't drain the primary and secondary reservoirs. Choosing the higher pressure is the two-way check valve.
 LEVEL: standard
+TOPIC: Dual air systems
 [C08-021] Chapter 8 | Guide p.160 | own
 Q: In a typical dual system, a line breaks and the primary reservoir loses all its air. What happens when you brake?
 A) No service brakes work, so the spring brakes apply
@@ -191,6 +211,7 @@ D) Only the drive axle brakes apply; stopping takes longer
 ANSWER: B
 WHY: The one-way check valve protects the secondary reservoir, so the front (secondary) brakes still work. Stop and don't go on until it's repaired.
 LEVEL: hard
+TOPIC: Dual air systems
 [C08-022] Chapter 8 | Guide p.158 | own
 Q: The low-air warning comes on while you're driving. What should you do?
 A) Keep driving gently to the next service centre
@@ -200,6 +221,7 @@ D) Pump the brake pedal to build the pressure back up
 ANSWER: B
 WHY: The air left (about 60 psi) is enough to stop if you act promptly. Don't continue until you know why it came on.
 LEVEL: basic
+TOPIC: Gauges and the low-air warning
 [C08-023] Chapter 8 | Guide p.158 | own
 Q: On some older vehicles, what is a "wig-wag"?
 A) A valve that drains water from the wet tank
@@ -209,6 +231,7 @@ D) A gauge that shows brake application pressure
 ANSWER: C
 WHY: A wig-wag is a low-air warning device near the top of the windshield that drops into view when pressure falls below about 60 psi.
 LEVEL: standard
+TOPIC: Gauges and the low-air warning
 [C08-024] Chapter 8 | Guide p.158 | own
 Q: What does a quick release valve do?
 A) Releases the spring parking brakes in an emergency
@@ -218,6 +241,7 @@ D) Vents the reservoirs if the pressure gets too high
 ANSWER: C
 WHY: Instead of travelling all the way back to the foot valve, air from the chambers exhausts at the quick release valve, so the brakes release faster. Faster application is the relay valve's job.
 LEVEL: standard
+TOPIC: Valves that speed things up
 [C08-025] Chapter 8 | Guide p.159 | own
 Q: Why is a relay valve used on the rear brakes?
 A) To keep the rear brakes from locking on ice
@@ -227,6 +251,7 @@ D) To hold the rear brakes on while the vehicle is parked
 ANSWER: B
 WHY: A relay valve is a remote-controlled valve near the chambers. It takes reservoir air directly, at the pressure the foot valve signals, so the brakes apply and release faster. Holding the vehicle parked is the spring brakes' job.
 LEVEL: standard
+TOPIC: Valves that speed things up
 [C08-026] Chapter 8 | Guide p.160 | own
 Q: Why can't you rely on the service air brakes for parking?
 A) Holding them on wears out the compressor
@@ -236,6 +261,7 @@ D) They only hold on the drive axles
 ANSWER: B
 WHY: Parking on air alone is unreliable and illegal. Any leak or failure would lose the air. Parking brakes must hold mechanically and not depend on air pressure.
 LEVEL: basic
+TOPIC: Spring parking brakes
 [C08-027] Chapter 8 | Guide p.161 | own
 Q: How does a spring parking brake work?
 A) A spring applies it; a cable from the cab releases it
@@ -245,6 +271,7 @@ D) A spring applies it; air pressure holds it released
 ANSWER: D
 WHY: A coil spring (1,500 to 2,000 lb) applies the brake through the service pushrod. Air in the spring chamber compresses the spring to release it.
 LEVEL: standard
+TOPIC: Spring parking brakes
 [C08-028] Chapter 8 | Guide p.161 | own
 Q: Where are spring parking brakes mounted on a truck?
 A) On all axles, including the steering axle
@@ -254,6 +281,7 @@ D) On the rear axles only, not the steering axle
 ANSWER: D
 WHY: Spring parking brakes are on rear axles only, never on steering axles.
 LEVEL: standard
+TOPIC: Spring parking brakes
 [C08-029] Chapter 8 | Guide p.162 | own
 Q: If air pressure keeps dropping, at about what pressure may the spring parking brakes fully apply on their own?
 A) 80 to 90 psi
@@ -263,6 +291,7 @@ D) 60 to 80 psi
 ANSWER: B
 WHY: They may start to drag below about 60 psi and fully apply at 20 to 45 psi (138 to 310 kPa). Some begin to apply at 90 psi or higher.
 LEVEL: hard
+TOPIC: Spring parking brakes
 [C08-030] Chapter 8 | Guide p.163 | own
 Q: The parking brake control valve on the dash is usually what colour?
 A) Yellow
@@ -272,6 +301,7 @@ D) Green
 ANSWER: A
 WHY: It's usually a yellow button. Pushing it in usually releases the spring brakes; pulling it out applies them. The trailer air supply valve is usually a red octagon.
 LEVEL: standard
+TOPIC: Spring parking brakes
 [C08-031] Chapter 8 | Guide p.164 | own
 Q: What is "compounding" the brakes?
 A) Using the hand valve and foot valve at the same time
@@ -281,6 +311,7 @@ D) Holding a light service application while parking
 ANSWER: B
 WHY: Spring force (up to 2,000 lb) plus a heavy air application (up to 3,000 lb) can reach 5,000 lb and damage slack adjusters, s-cams and drums. Release the spring brakes first.
 LEVEL: standard
+TOPIC: Spring parking brakes
 [C08-031b] Chapter 8 | Guide p.164 | variant of C08-031
 Q: To avoid compounding the brakes during a pre-trip, you should:
 A) Release the spring brakes before a heavy brake application
@@ -290,6 +321,7 @@ D) Apply the foot valve and the hand valve together
 ANSWER: A
 WHY: Always release the spring brakes before a heavy brake application. A light application of under 30 to 40 psi to keep the vehicle from rolling isn't harmful.
 LEVEL: standard
+TOPIC: Spring parking brakes
 [C08-032] Chapter 8 | Guide p.164 | own
 Q: When is caging (manually releasing) a spring parking brake appropriate?
 A) Before parking on a steep hill overnight, to hold the vehicle better
@@ -299,6 +331,7 @@ D) By a mechanic making a repair, or to tow a vehicle that has lost all its air
 ANSWER: D
 WHY: Caging is for mechanics making a repair, or to release the brakes when all air is lost and the vehicle must be towed. Block the wheels first; once caged, that wheel has no parking brake.
 LEVEL: basic
+TOPIC: Spring parking brakes
 [C08-033] Chapter 8 | Guide p.166 | own
 Q: In a dual system, what does the two-way check valve supplying the parking brake control do?
 A) Stops air flowing back from the service tanks to the wet tank
@@ -308,6 +341,7 @@ D) Splits air equally between the tractor and the trailer
 ANSWER: C
 WHY: It delivers "blended air" from the tank with the higher pressure, so losing one reservoir won't automatically apply the spring brakes. Stopping back-flow is the one-way check valve.
 LEVEL: hard
+TOPIC: Two-way check valve (blended air)
 [C08-034] Chapter 8 | Guide p.168 | own
 Q: Between a tractor and trailer, which air line fills the trailer reservoirs?
 A) The supply line, also called the emergency line
@@ -317,6 +351,7 @@ D) The control line, when the brakes are released
 ANSWER: A
 WHY: The supply (emergency) line carries full tractor reservoir pressure to fill the trailer tanks. The control (service) line carries the brake signal.
 LEVEL: standard
+TOPIC: Tractor-trailer air systems
 [C08-035] Chapter 8 | Guide p.170 | own
 Q: If the supply line breaks or the trailer separates, what happens to the trailer brakes?
 A) They release, and the trailer rolls free
@@ -326,6 +361,7 @@ D) Nothing, until you press the brake pedal
 ANSWER: C
 WHY: The trailer brakes apply automatically when supply pressure is lost. This also happens when you disconnect the glad hands or close the trailer supply valve.
 LEVEL: standard
+TOPIC: Tractor-trailer air systems
 [C08-036] Chapter 8 | Guide p.171 | own
 Q: After coupling, the trailer spring brakes won't release and the trailer service brakes don't work. The most likely cause is:
 A) The trailer reservoirs haven't been drained
@@ -335,6 +371,7 @@ D) The trailer hand valve is still applied
 ANSWER: B
 WHY: Reversed supply and control connections cause exactly this. Take care when coupling, and always do a tug test afterwards.
 LEVEL: standard
+TOPIC: Tractor-trailer air systems
 [C08-037] Chapter 8 | Guide p.173 | own
 Q: On most tractors, the trailer air supply valve is a:
 A) Red octagon-shaped button
@@ -344,6 +381,7 @@ D) Red round button
 ANSWER: A
 WHY: Most trailer air supply valves are red, octagon-shaped buttons. The parking brake control is usually yellow.
 LEVEL: standard
+TOPIC: Tractor-trailer air systems
 [C08-038] Chapter 8 | Guide p.172 | own
 Q: What does the tractor protection system do if the trailer breaks away?
 A) Shuts off air to the trailer, saving tractor air
@@ -353,6 +391,7 @@ D) Sends full tank pressure to the trailer brakes
 ANSWER: A
 WHY: It stops tractor air from rushing out through the broken lines, so the tractor keeps enough pressure to stop. Check that it works in every pre-trip.
 LEVEL: standard
+TOPIC: Tractor-trailer air systems
 [C08-039] Chapter 8 | Guide p.176 | own
 Q: As tractor pressure drops, the trailer air supply valve must close automatically when pressure is between:
 A) 45 and 60 psi
@@ -362,6 +401,7 @@ D) 60 and 80 psi
 ANSWER: B
 WHY: Safety standards require the automatic shutoff at 20 to 45 psi (138 to 310 kPa). If it doesn't work, the vehicle must be put out of service until repaired.
 LEVEL: hard
+TOPIC: Tractor-trailer air systems
 [C08-040] Chapter 8 | Guide p.173 | own
 Q: What is the hand valve (trailer hand control) for?
 A) Holding the trailer when you park for a short time
@@ -371,6 +411,7 @@ D) Emergency stops, together with the foot valve
 ANSWER: B
 WHY: It applies the trailer brakes independently. Never use it for parking, and use the foot valve for normal and emergency braking.
 LEVEL: standard
+TOPIC: Tractor-trailer air systems
 [C08-041] Chapter 8 | Guide p.177 | own
 Q: The control line to the trailer comes apart while you're driving. What happens?
 A) The trailer brakes apply right away, as with a supply line break
@@ -380,6 +421,7 @@ D) Nothing until you brake; then tractor protection closes off the trailer
 ANSWER: D
 WHY: Air only flows in the control line when you brake. When you do, the tractor protection system shuts it off to save tractor air.
 LEVEL: standard
+TOPIC: Tractor-trailer air systems
 [C08-042] Chapter 8 | Guide p.174 | own
 Q: Why is braking tricky when bobtailing (driving a tractor without a trailer)?
 A) With little weight on the drive axles, the rear brakes lock easily
@@ -389,6 +431,7 @@ D) With the trailer supply closed, the tractor has less air
 ANSWER: A
 WHY: With little weight on the rear, even light braking can lock the drive wheels. Some tractors have a bobtail proportioning system that cuts rear pressure by up to 75%.
 LEVEL: standard
+TOPIC: Tractor-trailer air systems
 [C08-043] Chapter 8 | Guide p.178 | own
 Q: Who should adjust wedge brakes and air disc brakes?
 A) The driver, using the manual adjusting nut
@@ -398,6 +441,7 @@ D) A qualified mechanic
 ANSWER: D
 WHY: Both usually have internal automatic adjusters that drivers can't easily check. Adjustment and repairs should be done by a qualified mechanic.
 LEVEL: standard
+TOPIC: Other brake types and parts
 [C08-044] Chapter 8 | Guide p.180 | own
 Q: Your truck has an air dryer. Do you still need to drain the reservoirs?
 A) Only if the dryer's warning light comes on
@@ -407,6 +451,7 @@ D) No; the dryer removes all the moisture
 ANSWER: B
 WHY: Even with an air dryer, drain the reservoirs regularly to check for contaminants. More than a few drops of water means the dryer or compressor needs service.
 LEVEL: standard
+TOPIC: Other brake types and parts
 [C08-045] Chapter 8 | Guide p.182 | own
 Q: What should an alcohol evaporator be filled with?
 A) Any brand of gas line antifreeze
@@ -416,6 +461,7 @@ D) Methyl hydrate made for alcohol evaporators
 ANSWER: D
 WHY: It acts as an antifreeze for moisture in the air system. Use only methyl hydrate formulated for it, and start before the first freeze.
 LEVEL: hard
+TOPIC: Other brake types and parts
 [C08-046] Chapter 8 | Guide p.184 | own
 Q: What do pressure protection valves do?
 A) Keep the spring brakes from applying when pressure drops
@@ -425,6 +471,7 @@ D) Cut air to accessories when pressure drops, saving it for the brakes
 ANSWER: D
 WHY: They shut off non-essential accessories like air seats, horns and suspension at a preset pressure (60 to 90 psi), so enough air remains to stop safely.
 LEVEL: standard
+TOPIC: Other brake types and parts
 [C08-047] Chapter 8 | Guide p.185 | own
 Q: The ABS warning lamp stays on while you're driving. What does it mean?
 A) The service brakes have failed; stop right away
@@ -434,6 +481,7 @@ D) Anti-lock isn't working, but normal braking still works
 ANSWER: D
 WHY: The lamp signals an ABS fault. Normal braking is still there; only the anti-lock function is off. The vehicle may be driven to a service depot.
 LEVEL: basic
+TOPIC: Other brake types and parts
 [C08-048] Chapter 8 | Guide p.183 | own
 Q: With a manual front wheel limiting valve, which position should normally be used?
 A) Whichever the load needs
@@ -443,6 +491,7 @@ D) "Slippery road" all winter
 ANSWER: B
 WHY: Keep it in the normal (dry road) position. Use "slippery road" (reduced front braking) only when weather and road conditions make it essential for safety.
 LEVEL: standard
+TOPIC: Other brake types and parts
 [C08-049] Chapter 8 | Guide p.183 | guide review Q18
 Q: With an automatic front wheel limiting system, you make a full emergency brake application (60 to 70 psi). What pressure goes to the steering axle brakes?
 A) About 50 per cent of the drive axle pressure
@@ -452,6 +501,7 @@ D) About 25 per cent of the drive axle pressure
 ANSWER: C
 WHY: Below 40 psi the steering axle gets about half the drive axle pressure. As pressure rises, the share rises too, and at emergency pressures (60 to 70 psi) both axles get equal pressure.
 LEVEL: hard
+TOPIC: Other brake types and parts
 [C09-001] Chapter 9 | Guide p.189 | guide review Q3
 Q: Operating a vehicle with defective brakes, including excess pushrod stroke, can bring a fine of up to:
 A) $2,000
@@ -461,6 +511,7 @@ D) $5,000
 ANSWER: A
 WHY: Up to $2,000. You must check slack adjusters, manual and automatic, daily.
 LEVEL: hard
+TOPIC: Why it's critical
 [C09-002] Chapter 9 | Guide p.189 | guide review Q2
 Q: Who is ultimately responsible for making sure the brakes are properly adjusted before the vehicle moves?
 A) Whoever last adjusted them
@@ -470,6 +521,7 @@ D) The company's maintenance crew
 ANSWER: C
 WHY: Even if your company has a maintenance crew, the driver is ultimately responsible for the brakes.
 LEVEL: basic
+TOPIC: Why it's critical
 [C09-003] Chapter 9 | Guide p.189 | own
 Q: Most air brake failures and runaways are caused by:
 A) Brakes out of adjustment and poor maintenance
@@ -479,6 +531,7 @@ D) Water freezing solid in the air lines
 ANSWER: A
 WHY: Crashes are almost never caused by the air system itself; missing maintenance and not checking brakes daily are far more common.
 LEVEL: standard
+TOPIC: Why it's critical
 [C09-004] Chapter 9 | Guide p.189 | own
 Q: How often must you check manual and automatic slack adjusters?
 A) Weekly, and before steep grades
@@ -488,6 +541,7 @@ D) Daily for manual; weekly for automatic
 ANSWER: B
 WHY: Federal and provincial laws require a daily check of both types, and also before steep grades posted with brake check signs.
 LEVEL: basic
+TOPIC: Why it's critical
 [C09-005] Chapter 9 | Guide p.190 | own
 Q: What's the maximum available stroke of a standard Type 30 brake chamber?
 A) 2 1/2 inches (65 mm)
@@ -497,6 +551,7 @@ D) 3 inches (76 mm)
 ANSWER: A
 WHY: A Type 30 has 2 1/2 inches of maximum stroke. A Type 30LS (long stroke) has 3 inches. 1 3/4 inches is the manual adjustment limit.
 LEVEL: hard
+TOPIC: Key terms
 [C09-006] Chapter 9 | Guide p.191 | guide review Q4
 Q: Why is a brake that's barely in adjustment dangerous on a long downgrade?
 A) Hot air in the chamber can lose pressure
@@ -506,6 +561,7 @@ D) Hot linings shrink, so the slack adjuster backs off
 ANSWER: B
 WHY: Cast iron drums expand when hot, so the pushrod has to travel farther. A brake that seemed fine when cool can bottom out and lose its braking power.
 LEVEL: standard
+TOPIC: Why it's critical
 [C09-007] Chapter 9 | Guide p.191 | guide review Q6
 Q: What's the first thing to do before checking brake adjustment?
 A) Drain all the air reservoirs
@@ -515,6 +571,7 @@ D) Apply the spring parking brakes
 ANSWER: B
 WHY: Block the wheels first. Then have full air pressure, spring brakes released, and the engine off so you can hear leaks.
 LEVEL: basic
+TOPIC: Before you check
 [C09-008] Chapter 9 | Guide p.192 | guide review Q7
 Q: Using the applied stroke method, how much brake application pressure should you hold?
 A) 60 to 70 psi
@@ -524,6 +581,7 @@ D) 20 to 30 psi
 ANSWER: B
 WHY: Make and hold a full application of 90 to 100 psi (620 to 690 kPa), with reservoir pressure at least 100 psi.
 LEVEL: hard
+TOPIC: Two ways to measure (Type 30 chamber)
 [C09-009] Chapter 9 | Guide p.193 | own
 Q: With a Type 30 chamber and a manual slack adjuster, the brake needs adjusting if the applied stroke is more than:
 A) 1 inch (25 mm)
@@ -533,6 +591,7 @@ D) 2 1/2 inches (65 mm)
 ANSWER: C
 WHY: A good applied stroke is 1 to 1 1/2 inches. More than 1 3/4 inches (45 mm) means adjust. (With automatic slack adjusters, more than 2 inches means repair.)
 LEVEL: hard
+TOPIC: Two ways to measure (Type 30 chamber)
 [C09-010] Chapter 9 | Guide p.193 | own
 Q: Using the pry method, the brake needs adjusting if the free stroke is more than:
 A) 3/4 inch (20 mm)
@@ -542,6 +601,7 @@ D) 1/2 inch (13 mm)
 ANSWER: A
 WHY: A good free stroke is 1/2 to 3/4 inch. More than 3/4 inch (20 mm) means the brake needs adjustment.
 LEVEL: hard
+TOPIC: Two ways to measure (Type 30 chamber)
 [C09-011] Chapter 9 | Guide p.193 | own
 Q: The red marking on a brake chamber pushrod is showing. What does it mean?
 A) The brake is badly out of adjustment
@@ -551,6 +611,7 @@ D) The chamber is a long stroke type
 ANSWER: A
 WHY: The marking shows when pushrod travel is excessive and needs immediate attention. Don't wait until it's visible before adjusting.
 LEVEL: basic
+TOPIC: Two ways to measure (Type 30 chamber)
 [C09-012] Chapter 9 | Guide p.194 | guide review Q8
 Q: While turning a manual slack adjuster's adjusting bolt, how do you know you're turning it the right way?
 A) The cam turns the way it does when the brakes release
@@ -560,6 +621,7 @@ D) The bolt always tightens in a clockwise direction
 ANSWER: B
 WHY: The cam should turn in the brake-applying direction. If the slack adjuster pulls the pushrod out, you're turning the wrong way; stop. Depending on the setup, the right way may be clockwise or counter-clockwise.
 LEVEL: standard
+TOPIC: Adjusting a manual slack adjuster
 [C09-013] Chapter 9 | Guide p.194 | own
 Q: After turning a manual slack adjuster until the linings contact the drum, you should back it off about:
 A) 1/3 of a turn
@@ -569,6 +631,7 @@ D) 1/2 of a turn
 ANSWER: A
 WHY: Backing off about 1/3 turn gives the correct running clearance. Make sure the locking sleeve re-engages, then re-measure. (Half a turn is for some automatic slack adjusters in an emergency.)
 LEVEL: hard
+TOPIC: Adjusting a manual slack adjuster
 [C09-014] Chapter 9 | Guide p.195 | own
 Q: Do automatic slack adjusters need to be checked?
 A) Yes, daily; too much stroke means the brake needs repair
@@ -578,6 +641,7 @@ D) Yes, daily; too much stroke means you adjust it yourself
 ANSWER: A
 WHY: They must still be checked daily. Too much stroke means a failed adjuster, a bad install or a foundation brake problem. Manual adjustment is an emergency measure only.
 LEVEL: standard
+TOPIC: Automatic slack adjusters
 [C09-015] Chapter 9 | Guide p.195 | own
 Q: Why is it dangerous to keep manually adjusting automatic slack adjusters?
 A) It makes the brakes grab too hard
@@ -587,6 +651,7 @@ D) It isn't dangerous; it's normal upkeep
 ANSWER: B
 WHY: Manual adjustment only shortens the stroke temporarily and gives a false sense of security. It's for emergencies only, to reach a repair shop, and must be noted on your report.
 LEVEL: standard
+TOPIC: Automatic slack adjusters
 [C09-016] Chapter 9 | Guide p.197 | own
 Q: Which of these is a reliable way to check brake adjustment?
 A) Watching for an 8 to 12 psi drop after a full application
@@ -596,6 +661,7 @@ D) Physically measuring pushrod stroke
 ANSWER: D
 WHY: The other three are myths. There's no reliable substitute for physically checking brake adjustment.
 LEVEL: standard
+TOPIC: Myths (all wrong)
 [C09-017] Chapter 9 | Guide p.198 | own
 Q: Can you replace automatic slack adjusters with manual ones in B.C.?
 A) No, it's illegal on a vehicle built with automatics
@@ -605,6 +671,7 @@ D) Yes, as long as you check and adjust them daily
 ANSWER: A
 WHY: It's illegal under CVSE rules. Vehicles with manual slack adjusters are put out of service far more often.
 LEVEL: standard
+TOPIC: Automatic slack adjusters
 [C09-018] Chapter 9 | Guide p.193 | guide review Q5
 Q: What should you carry to check and adjust slack adjusters?
 A) A flashlight, chalk and a ruler, a pry tool, and a wrench
@@ -614,3 +681,4 @@ D) Nothing; the dash gauges tell you
 ANSWER: A
 WHY: A flashlight, chalk (or another marker) and a ruler for the pushrod, a tool to pry on the pushrod for free stroke, and a wrench to adjust manual slack adjusters. Wear sturdy clothing, a hard hat and eye protection.
 LEVEL: standard
+TOPIC: Before you check

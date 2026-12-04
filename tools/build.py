@@ -17,6 +17,28 @@ PICS = ROOT / "tools" / "pics"
 # old ID -> new ID for renamed questions; the quiz copies saved history across
 RENAMED = json.loads((ROOT / "tools" / "renamed.json").read_text(encoding="utf-8"))["renamed"]
 
+GUIDE = ROOT / "study-notes" / "study-guide.md"
+
+def _slug(t):
+    return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+
+def _plain(h):
+    """A section heading without markup and without a trailing page note such as ' (p.134)'."""
+    return re.sub(r"\s*\(p\.[^)]*\)\s*$", "", re.sub(r"<.*?>", "", h)).strip()
+
+def guide_sections():
+    """{chapter number: {section heading: anchor id}} from the ### headings of study-notes/study-guide.md."""
+    out, ch = {}, None
+    for ln in GUIDE.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"^## Chapter (\d+)", ln)
+        if m: ch = m.group(1); out[ch] = {}; continue
+        m = re.match(r"^### (.+)$", ln)
+        if m and ch:
+            h = _plain(m.group(1))
+            out[ch][h] = f"s-{ch}-{_slug(h)}"
+    return out
+GUIDE_SECTIONS = guide_sections()
+
 CHAPTERS = {
     "1": "Getting your licence", "2": "Braking and stopping",
     "3": "Basic driving skills", "4": "Fuel-efficient driving",
@@ -56,6 +78,7 @@ def parse(files):
             elif line.startswith("WHY:"): cur["why"] = line[4:].strip()
             elif line.startswith("IMG:"): cur["img"] = line[4:].strip()
             elif line.startswith("LEVEL:"): cur["level"] = line[6:].strip()
+            elif line.startswith("TOPIC:"): cur["topic"] = line[6:].strip()
             elif line.startswith("LINK:"): cur.setdefault("links", []).append(line[5:].strip())
             elif line.startswith("="): qs.append(cur); cur = None
         if cur: qs.append(cur); cur = None
@@ -63,6 +86,12 @@ def parse(files):
         for k in ("q", "ans", "why"):
             if k not in q: errors.append(f"{q['id']} ({q['line']}): missing {k}")
         if q.get("level") not in LEVELS: errors.append(f"{q['id']} ({q['line']}): LEVEL must be one of {', '.join(LEVELS)}, not {q.get('level')!r}")
+        chs = ("8", "9") if q["ch"] == "8-9" else (q["ch"],)
+        hits = [(c, GUIDE_SECTIONS.get(c, {}).get(q.get("topic", ""))) for c in chs]
+        hits = [h for h in hits if h[1]]
+        if not q.get("topic"): errors.append(f"{q['id']} ({q['line']}): missing TOPIC (a section heading from study-notes/study-guide.md)")
+        elif len(hits) != 1: errors.append(f"{q['id']} ({q['line']}): TOPIC {q['topic']!r} must match exactly one ### section of study-notes/study-guide.md for chapter {q['ch']}")
+        else: q["tid"] = hits[0][1]
         if len(q["opts"]) != 4: errors.append(f"{q['id']} ({q['line']}): has {len(q['opts'])} options")
         if len(set(q["opts"])) != len(q["opts"]): errors.append(f"{q['id']} ({q['line']}): duplicate options")
         del q["line"], q["file"]
@@ -155,9 +184,6 @@ th{background:var(--acc-soft);font-weight:650}tr:last-child td{border-bottom:0}
  .hero h1{font-size:1.55rem}.intro,section.ch{padding:18px 18px;border-radius:12px}body{font-size:16px}}
 """
 
-def _slug(t):
-    return "ch-" + re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
-
 def _prep(md):
     """Make GitHub-style Markdown work in Python-Markdown: blank line before lists, 4-space nesting."""
     out, prev = [], ""
@@ -183,9 +209,12 @@ def build_notes():
         intro = markdown.markdown(parts[0], extensions=["tables"])
         secs, toc = [], []
         for i in range(1, len(parts), 2):
-            h = parts[i].strip(); sid = _slug(h)
+            h = parts[i].strip(); sid = "ch-" + _slug(h)
             toc.append(f'<li><a href="#{sid}">{h}</a></li>')
             inner = markdown.markdown(parts[i + 1], extensions=["tables"])
+            cm = re.match(r"Chapter (\d+)", h)
+            if cm and dest == "study-guide.html":   # anchors so the quiz can link to a section
+                inner = re.sub(r"<h3>(.*?)</h3>", lambda m: f'<h3 id="s-{cm.group(1)}-{_slug(_plain(m.group(1)))}">{m.group(1)}</h3>', inner)
             secs.append(f'<section class="ch" id="{sid}"><h2>{h}</h2>{inner}<a class="totop" href="#">&uarr; Back to top</a></section>')
         def fix(x):
             return x.replace('href="quick-cheat-sheet.md"', 'href="cheat-sheet.html"').replace('href="study-guide.md"', 'href="study-guide.html"')

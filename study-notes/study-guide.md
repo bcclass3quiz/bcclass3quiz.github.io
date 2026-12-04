@@ -59,6 +59,7 @@
 ### After you're licensed
 - **Your driving record:** every carrier you drive for must check it **before hiring you and once a year** after that. Your record follows you. (p.6)
 - **Going back to a non-commercial licence:** apply for a new licence at a driver licensing office. (p.15)
+- **Acceptable driving record for a commercial licence:** fewer than four offences carrying penalty points in the previous 2 years, and zero motor-vehicle-related Criminal Code convictions in the previous 3 years. (p.6)
 
 ---
 
@@ -113,6 +114,7 @@
 
 **ATC (automatic traction control)** (p.27)
 - Limits wheel spin when you **accelerate** on slippery roads.
+- ABS is mandatory on trucks and buses over 4,560 kg manufactured since April 1, 2000, and on all commercial trailers equipped with air brakes. (p.25)
 
 ### Jackknifes and other situations
 **Jackknife** (p.25, p.26)
@@ -200,6 +202,7 @@
 - Give cyclists at least **1 m** where the limit is 50 km/h or less, and **1.5 m** where it's over 50. (p.50)
 - You may cross a yellow centre line to give them room, if it's safe and you signal first. (p.50)
 - The wind from a big truck can **pull a cyclist in or push them off the road**. (p.49)
+- Turbulence in front, beside the cab, at the back of the trailer and right behind can pull cyclists and small vehicles toward you or push them off the road. Slow down until they're clear. (p.49)
 
 ### Parking on hills
 - **Facing downhill**, any vehicle: turn the wheels **right**, toward the edge. (p.51)
@@ -244,6 +247,7 @@
 - A seatbelt cuts your risk of death by about **50%**. Set the head restraint at least as high as the top of your head, and sit at least **25 cm** from the airbag. (p.62, p.63)
 - No hand-held phones while driving; the only exception is calling **9-1-1**. (p.63)
 - Driving **40 km/h or more over the limit** gets your vehicle impounded (seven days the first time). (p.65)
+- **Seatbelt exemption:** drivers who get in and out frequently (such as inner-city delivery, bus and emergency vehicle drivers) may be exempt at 40 km/h or less. Wearing one always makes sense. (p.62)
 
 ### Fires
 - **Never open the hood** on an engine fire; it feeds the fire air. Aim the extinguisher from underneath or through the grille, with the wind at your back. (p.66)
@@ -257,19 +261,34 @@
 
 ## Chapter 4: Fuel-efficient driving
 
+### Good habits
 - **Good habits** can cut fuel use by up to **30%**. (p.69)
 
-**The main habits:**
+### Idling and cold starts
 - **Don't idle.** Idling burns about 4 L an hour and can clog injectors. After a highway run, 3 to 5 minutes of cool-down is enough (7 to 10 below 0 °C). (p.50, p.70)
 - **Cold starts:** zero throttle. Use ether only if the manual allows it; it can damage the engine. (p.70)
+
+### Speed, gears and hills
 - **Speed costs fuel:** 105 km/h burns about **20%** more than 90 km/h. At highway speeds, about half your fuel goes to pushing air out of the way. (p.71, p.74)
 - **Gears:** run in the highest gear you can, at low r.p.m. Don't skip the clutch; it wears the gear teeth. (p.71)
 - **Hills:** back off the throttle at the top and pick a lower gear for the way down. (p.71)
+- A flat multi-lane highway is usually the most fuel-efficient route. It beats a flat two-lane highway (by 4 to 11%), a mountainous highway (by up to 18%) and suburban roads (by 25 to 35%). (p.70)
+
+### Easing off for red lights
 - **Traffic lights:** ease off early for a red; not having to stop fully saves fuel. (p.72)
+
+### Tires, air leaks, oil and loads
 - **Tires:** every **10 psi** of under-inflation wastes about **1%** of fuel. Rib tread is more efficient than lug tread. (p.73, p.75)
 - **Air leaks** make the compressor work harder and burn fuel. (p.73)
 - **Loads:** keep them low and tarped to cut wind drag. Aerodynamic add-ons save 15 to 20%. (p.74, p.75)
+- Low-viscosity lubricants can improve fuel economy by up to 4 per cent. (p.73)
+- **Two trucks, same payload:** the lighter one gives better fuel economy and lower operating costs. (p.74)
+- Misaligned wheels add drag. Aerodynamic features like skirts, air dams and gap reducers can improve economy 15 to 20 per cent. (p.75)
+
+### Winter and fuel
 - **Winter:** snow-covered roads raise fuel use by 15 to 20%. Fuel heaters stop diesel from gelling. Summer fuel saves a little but causes problems in the cold. (p.70, p.75)
+
+### Checking on the road
 - Check gauges, tires and cargo at least every **3 hours** on the road. (p.73)
 
 ---
@@ -315,6 +334,8 @@
 - Couple by stopping just before the hook touches the ring, setting the ring **slightly higher** than the hook, backing until it's right over the hook, lowering it on and **closing the safety latch**. (p.88, p.89)
 - If the trailer brakes won't release after you charge the air, the **air lines may be crossed**. Hang unused lines on **dummy connectors** to keep dirt out. (p.90, p.91)
 - Always **block the wheels** of a trailer you leave parked. A trailer without spring brakes loses its brakes as the air leaks away. (p.80)
+- **Never unlock the pintle hook while the dolly is still under the rear trailer:** the dolly tow bar may fly up, causing injury and making it very hard to re-couple. (p.79)
+- Coupling devices must hold the loaded vehicles together and be fastened to a structurally adequate part of each vehicle's frame. (p.87)
 
 ### Loading: where the weight goes
 - **Single truck:** load partly over or just ahead of the rear axle. Weight against the cab overloads the front tires; weight on one side overloads that side. **Never** put anything on the tailgate. (p.92, p.93)
@@ -398,6 +419,7 @@
 - At least **10 hours off duty** every day: **8 in a row**, plus 2 more that can be split into blocks of 30 minutes or more.
 - At most **13 hours driving**.
 - **No driving after 14 hours on duty.**
+- **Why the rules exist:** they limit driving and on-duty time to prevent fatigued driving. A fatigued driver is more likely to be in a crash. (p.133)
 
 ### Work shift (p.135)
 - No driving once **16 hours** have passed since your last 8-hour break.
@@ -428,6 +450,8 @@
 - Your log totals must add up to **24 hours**. Carry today's log and the **previous 14 days**. Hand logs to your carrier within **20 days**. (p.140)
 - Go over your hours and an officer can put **you** (not the truck) out of service. (p.140)
 - **Local exemption:** if you stay within **160 km** of home and return each day for 10 hours off, you don't need logs. (p.142)
+- **Certifying your RODS:** certify immediately after the last entry for a day. A driver must not use more than one ELD at the same time. (p.139)
+- You must present your RODS and supporting records, such as bills of lading, shipping documents, fuel receipts and accommodation receipts, when asked. (p.141)
 
 ### Other places
 - **North of 60 (Yukon, NWT, Nunavut):** up to 15 hours driving and 18 on duty. (p.142)
@@ -435,6 +459,7 @@
   - 11 hours driving.
   - No driving past the 14th hour on duty.
   - 60-hour or 70-hour cycles.
+- **Driving in the U.S.:** a history of epilepsy, insulin-controlled diabetes, or not meeting U.S. hearing standards bars a B.C. driver from operating a commercial vehicle in the U.S. (p.143)
 
 ---
 
@@ -636,6 +661,7 @@ Even if your truck never tows a trailer with air brakes, the knowledge test asks
 ### Checking the load on the road
 - **First check:** within the first **80 km**. (p.200)
 - **After that:** at the earliest of a change in duty status, **3 hours** of driving, or **240 km**. (p.200)
+- **En-route cargo checks:** sealed cargo you've been ordered not to inspect, or inaccessible cargo, is exempt. Record cargo securement inspections on your daily logs. (p.200)
 
 ### Doing the pre-trip
 **Before you start** (p.203, p.205)
@@ -658,6 +684,8 @@ Even if your truck never tows a trailer with air brakes, the knowledge test asks
 - Brake linings thinner than **1/4 inch (6.4 mm)** put the truck out of service. (p.206)
 - Emergency gear: flags or flares, a first aid kit, a fire extinguisher. (p.209)
 - Carry a rag to wipe lights and reflective tape. Trailers **2.05 m** or wider need reflective markings on the sides and rear. (p.209, p.235)
+- **Parts you can't inspect safely** (low ground clearance, air suspension): components you can't safely inspect should be checked by a mechanic as part of preventive maintenance. (p.202)
+- **Pre-trip order:** any order is allowed, but a consistent habit avoids missed items. (p.203)
 
 ### The air brake test (Class 3 truck with air brakes)
 This is part of the road test pre-trip. Do it in this order. (p.205, p.218, p.221)
@@ -679,6 +707,7 @@ Tractor-trailers add a step: the trailer air supply valve must close when pressu
 - **Brake check pullouts** before steep hills: commercial vehicles **must stop** when signs say so. (p.232, p.233)
 - A **wheel hub** that's smoking or too hot to touch: **stop driving**. (p.234)
 - Walk around the truck at rest stops, checking tires, hubs, coupling and load. (p.233)
+- **Pre-hill brake check:** check compressor pressure, no audible leaks, lines secure, drums and hubs not overheated, and pushrod travel, even with automatic adjusters. (p.233)
 
 ---
 
@@ -696,6 +725,12 @@ Tractor-trailers add a step: the trailer air supply valve must close when pressu
 - **School zone sign with only a speed tab:** in force **8 a.m. to 5 p.m. on school days**. (p.239)
 - **Playground zone:** in force **every day, dawn to dusk**. (p.239)
 - **Posted maximum speeds** are for **good conditions**. Drive slower when it's worse. (p.238)
+- Turn-control signs hang directly above the intersection. Lane-use signs are mounted above or beside the lane before the intersection. You must obey both. (p.240)
+- Object markers are mounted on obstructions. Pay special attention to them, especially with a wide or long vehicle. (p.242)
+- A one-way sign gives the direction of traffic on the cross street. It doesn't order you to turn. (p.238)
+- A single bend means a curve ahead: slow down. A winding road sign shows a snaking line with several bends. (p.241)
+- **Road narrows sign:** both edges come in: the road narrows ahead. With a wide truck, check your position and watch for oncoming traffic. Right lane ends shows only one side coming in. (p.241)
+- A truck in a red circle with a slash means commercial vehicles aren't permitted on this road. (p.111)
 
 ### Traffic lights (p.245)
 | Light | What to do |
@@ -728,3 +763,5 @@ Tractor-trailers add a step: the trailer air supply valve must close when pressu
 ### Railway crossings
 - Stay stopped until the gate is **fully up**.
 - Trains always have the right-of-way.
+- The crossbuck marks a public railway crossing. Always yield to trains. A railway crossing on a side road ahead uses a yellow warning sign. (p.244)
+- Flashing red lights at a crossing mean stop, then proceed only when it's safe. If there's a gate, stay stopped until it's fully raised. (p.244)

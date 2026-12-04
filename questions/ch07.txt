@@ -10,6 +10,7 @@ D) To reduce the risk of fatigue-related crashes
 ANSWER: D
 WHY: The rules limit driving and on-duty time to prevent fatigued driving. A fatigued driver is more likely to be in a crash.
 LEVEL: basic
+TOPIC: Daily limits
 [C07-002] Chapter 7 | Guide p.134 | guide review Q3
 Q: Under B.C. hours-of-service rules, what is the maximum driving time in a day?
 A) 14 hours
@@ -19,6 +20,7 @@ D) 16 hours
 ANSWER: C
 WHY: 13 hours driving, no driving after 14 hours on duty, and no driving after 16 hours have passed in a work shift. (11 hours is the U.S. rule.)
 LEVEL: hard
+TOPIC: Daily limits
 [C07-003] Chapter 7 | Guide p.134 | own
 Q: In total, how much off-duty time must a driver take each day?
 A) At least 13 hours
@@ -28,6 +30,7 @@ D) At least 8 hours
 ANSWER: C
 WHY: At least 10 hours off duty every day. That includes 8 consecutive hours, and at least 2 more hours outside that block, taken in periods of 30 minutes or more.
 LEVEL: hard
+TOPIC: Daily limits
 [C07-023] Chapter 7 | Guide p.134 | guide review Q4
 Q: Of your daily off-duty time, how many hours must be consecutive?
 A) 8
@@ -37,6 +40,7 @@ D) 12
 ANSWER: A
 WHY: At least 8 consecutive hours, as part of the 10 hours off duty every day. At least 2 more hours must be outside that block, in periods of 30 minutes or more.
 LEVEL: standard
+TOPIC: Daily limits
 [C07-004] Chapter 7 | Guide p.135 | guide review Q5
 Q: Under Cycle 1, how many on-duty hours are allowed in 7 days?
 A) 60
@@ -46,6 +50,7 @@ D) 80
 ANSWER: C
 WHY: Cycle 1 is 70 hours in 7 days. Cycle 2 is 120 hours in 14 days. (80 hours in 7 days is the rule north of 60.)
 LEVEL: hard
+TOPIC: Cycles
 [C07-005] Chapter 7 | Guide p.136 | guide review Q8
 Q: What is the off-duty period that resets Cycle 1?
 A) 34 consecutive hours
@@ -55,6 +60,7 @@ D) 72 consecutive hours
 ANSWER: C
 WHY: 36 consecutive hours off resets Cycle 1; Cycle 2 takes 72 hours. (34 hours is the U.S. restart.)
 LEVEL: hard
+TOPIC: Cycles
 [C07-006] Chapter 7 | Guide p.136 | guide review Q2
 Q: Can you count rest in a reclining passenger seat as sleeper berth time?
 A) Only if the vehicle has no sleeper berth
@@ -64,6 +70,7 @@ D) Yes, if the seat reclines fully
 ANSWER: B
 WHY: A reclining seat or a back seat is not a sleeper berth.
 LEVEL: basic
+TOPIC: Sleeper berths
 [C07-007] Chapter 7 | Guide p.140 | guide review Q12
 Q: You drive after reaching your cycle's maximum on-duty hours, and a peace officer stops you. What can happen?
 A) You and the vehicle are both put out of service
@@ -73,6 +80,7 @@ D) The vehicle is impounded until you've rested
 ANSWER: B
 WHY: A peace officer can order you out of service. Only you are out of service, not the vehicle.
 LEVEL: standard
+TOPIC: Logs and ELDs
 [C07-008] Chapter 7 | Guide p.140 | guide review Q11
 Q: Within how many days must records of duty status be submitted to the carrier?
 A) 20
@@ -82,6 +90,7 @@ D) 30
 ANSWER: A
 WHY: Submit within 20 days. Carry today's record plus the previous 14 days.
 LEVEL: hard
+TOPIC: Logs and ELDs
 [C07-009] Chapter 7 | Guide p.133 | own (gap check)
 Q: Which vehicles are included in the National Safety Code program?
 A) Commercial vehicles over 5,500 kg licensed GVW, plus buses or vans seating 25 or more
@@ -91,6 +100,7 @@ D) Over 5,000 kg licensed GVW, taxis and buses, and vehicles seating 10 or more 
 ANSWER: D
 WHY: NSC covers commercial vehicles licensed over 5,000 kg GVW, Passenger Transportation Act vehicles (taxis, buses, limousines), and vehicles seating 10 or more passengers plus the driver.
 LEVEL: hard
+TOPIC: Daily limits
 [C07-010] Chapter 7 | Guide p.134 | own (gap check)
 Q: Which of these counts as ON-duty time?
 A) Waiting at a weigh scale or customs for an inspection
@@ -100,6 +110,7 @@ D) Personal driving within the 75 km personal-use exemption
 ANSWER: A
 WHY: Waiting at customs, a scale or for a peace officer is on duty. So are inspecting, loading, servicing, repairs and waiting along the route after a crash.
 LEVEL: standard
+TOPIC: What counts as on duty?
 [C07-024] Chapter 7 | Guide p.134 | own (was C07-010b)
 Q: Is time spent on a ferry on-duty time?
 A) Yes, if you stay in the cab
@@ -109,6 +120,7 @@ D) No, unless you're working on board
 ANSWER: D
 WHY: On-duty time doesn't include time spent on a ferry unless you're working (for example, a bus driver selling tickets).
 LEVEL: standard
+TOPIC: What counts as on duty?
 [C07-025] Chapter 7 | Guide p.134 | own (was C07-010c)
 Q: You ride as a passenger to where you'll start driving. When is that on-duty time?
 A) Never; only driving and other work count as on-duty time
@@ -118,6 +130,7 @@ D) Whenever you didn't have 8 consecutive hours off just before driving
 ANSWER: C
 WHY: Both conditions must apply: the carrier requested the trip, and you didn't have eight consecutive hours off duty immediately before you began driving.
 LEVEL: hard
+TOPIC: Daily limits
 [C07-011] Chapter 7 | Guide p.134 | own (gap check)
 Q: In a day, after how many hours on duty may you no longer drive?
 A) 13
@@ -127,6 +140,7 @@ D) 16
 ANSWER: B
 WHY: Daily limits: at least 10 hours off, no more than 13 hours driving, no driving after 14 hours on duty. 16 hours is the elapsed-time limit for a work shift.
 LEVEL: hard
+TOPIC: Daily limits
 [C07-026] Chapter 7 | Guide p.134 | own (was C07-011b)
 Q: The 10 daily off-duty hours include 8 consecutive hours. How may the other off-duty time be taken?
 A) Only in the sleeper berth
@@ -136,6 +150,7 @@ D) In blocks of 15 minutes or more
 ANSWER: B
 WHY: Off-duty time beyond the 8 consecutive hours may be taken in blocks of 30 minutes or more, and at least 2 hours must be outside the 8-hour block.
 LEVEL: hard
+TOPIC: Daily limits
 [C07-027] Chapter 7 | Guide p.134 | own (was C07-011c)
 Q: Whatever cycle you're on, how often must you take 24 consecutive hours off duty?
 A) Every 14 days
@@ -145,6 +160,7 @@ D) Every 7 days
 ANSWER: A
 WHY: All drivers must take 24 consecutive hours off duty every 14 days.
 LEVEL: hard
+TOPIC: Cycles
 [C07-012] Chapter 7 | Guide p.135 | own (gap check)
 Q: What is a work shift, and what's its limit?
 A) Time between 8-hour off-duty periods; no driving after 16 hours elapsed
@@ -154,6 +170,7 @@ D) Time between 8-hour off-duty periods; no driving after 14 hours elapsed
 ANSWER: A
 WHY: A work shift is the elapsed time between two off-duty periods of at least 8 consecutive hours. No driving after 16 hours of elapsed time until you take at least 8 consecutive hours off.
 LEVEL: hard
+TOPIC: Work shift
 [C07-013] Chapter 7 | Guide p.136 | guide review Q6
 Q: What's the on-duty limit in Cycle 2?
 A) 120 hours in 14 days, with 24 hours off before reaching 70
@@ -163,6 +180,7 @@ D) 120 hours in 7 days, with 24 hours off before reaching 70
 ANSWER: A
 WHY: Cycle 2: no driving after 120 hours in 14 days, and 24 consecutive hours off duty before accumulating 70 hours.
 LEVEL: hard
+TOPIC: Cycles
 [C07-028] Chapter 7 | Guide p.136 | guide review Q9 (was C07-013b)
 Q: How many consecutive hours off duty reset Cycle 2?
 A) 24
@@ -172,6 +190,7 @@ D) 72
 ANSWER: D
 WHY: 36 consecutive hours off resets Cycle 1; 72 consecutive hours off resets Cycle 2.
 LEVEL: hard
+TOPIC: Cycles
 [C07-014] Chapter 7 | Guide p.136 | own (gap check)
 Q: You may defer up to how many hours of your daily off-duty time to the next day?
 A) 1 hour
@@ -181,6 +200,7 @@ D) 2 hours
 ANSWER: D
 WHY: Up to 2 hours, if they're not part of the 8 consecutive hours, can be added to the next day's 8-hour rest. Mark 'Day 1' and 'Day 2' on your RODS.
 LEVEL: hard
+TOPIC: Sleeper berths
 [C07-015] Chapter 7 | Guide p.137 | own (gap check)
 Q: A SINGLE driver using a sleeper berth splits off-duty time into two periods. What are the rules?
 A) Neither period under 2 hours; at least 10 hours off in total
@@ -190,6 +210,7 @@ D) Neither period under 2 hours; at least 8 hours off in total
 ANSWER: A
 WHY: Single drivers: neither period less than 2 hours, and total off-duty time at least 10 hours. Team drivers: neither under 4 hours, at least 8 together, 10 in total.
 LEVEL: hard
+TOPIC: Sleeper berths
 [C07-029] Chapter 7 | Guide p.137 | own (was C07-015b)
 Q: TEAM drivers using a sleeper berth may split off-duty time into two periods if:
 A) Each at least 5 hours, together at least 10, and at least 10 off in total
@@ -199,6 +220,7 @@ D) Each at least 4 hours, together at least 8, and at least 10 off in total
 ANSWER: D
 WHY: Team drivers: each period at least 4 hours, the two at least 8 together, and 10 hours total off duty.
 LEVEL: hard
+TOPIC: Sleeper berths
 [C07-016] Chapter 7 | Guide p.138 | own (gap check)
 Q: Driving a commercial vehicle for personal use isn't on-duty time if, among other conditions, you drive no more than:
 A) 160 km a day
@@ -208,6 +230,7 @@ D) 250 km a day
 ANSWER: B
 WHY: Unloaded, no trailer, not on carrier business, max 75 km a day, odometer readings recorded in your RODS, and not under an out-of-service declaration.
 LEVEL: hard
+TOPIC: What counts as on duty?
 [C07-017] Chapter 7 | Guide p.138 | own (gap check)
 Q: As of August 1, 2023, what must most carriers equip their commercial vehicles with?
 A) A forward-facing dash camera
@@ -217,6 +240,7 @@ D) A speed limiter set to 105 km/h
 ANSWER: B
 WHY: ELDs are required as of August 1, 2023, unless exempted (for example, local driving). It must be mounted in a fixed position visible to the driver.
 LEVEL: standard
+TOPIC: Logs and ELDs
 [C07-030] Chapter 7 | Guide p.139 | own (was C07-017b)
 Q: Your ELD malfunctions. What happens?
 A) Tell the carrier at the end of the trip; no records are needed meanwhile
@@ -226,6 +250,7 @@ D) Stop driving where you are until the carrier can fix or replace it
 ANSWER: B
 WHY: Notify the carrier as soon as the vehicle is parked. It must be repaired or replaced within 14 days (or at the end of a longer trip). Use an alternate RODS meanwhile.
 LEVEL: hard
+TOPIC: Logs and ELDs
 [C07-031] Chapter 7 | Guide p.139 | own (was C07-017c)
 Q: When must you certify the accuracy of your RODS?
 A) Within 20 days of the day recorded
@@ -235,6 +260,7 @@ D) Right after the last entry for the day
 ANSWER: D
 WHY: Certify immediately after the last entry for a day. A driver must not use more than one ELD at the same time.
 LEVEL: standard
+TOPIC: Logs and ELDs
 [C07-018] Chapter 7 | Guide p.140 | own (gap check)
 Q: The hours in all your duty statuses combined must add up to:
 A) Your on-duty time for the day
@@ -244,6 +270,7 @@ D) 14 hours
 ANSWER: B
 WHY: Total hours in on duty, off duty, driving and sleeper berth must equal 24.
 LEVEL: standard
+TOPIC: Logs and ELDs
 [C07-032] Chapter 7 | Guide p.140 | own (was C07-018b)
 Q: Which RODS must you keep with you?
 A) Today's and the previous 14 days, plus supporting records
@@ -253,6 +280,7 @@ D) Today's and the previous 20 days only
 ANSWER: A
 WHY: Keep RODS for the present day (updated to your last duty-status change) and the previous 14 days (24 days on oilwell service hours), plus supporting records from the trip.
 LEVEL: hard
+TOPIC: Logs and ELDs
 [C07-007b] Chapter 7 | Guide p.140 | variant of C07-007 (was C07-018c)
 Q: A peace officer orders you out of service for exceeding your cycle hours. Who is out of service?
 A) Only you, not the vehicle
@@ -262,6 +290,7 @@ D) You, the vehicle and the carrier
 ANSWER: A
 WHY: Only the driver is out of service, not the vehicle.
 LEVEL: standard
+TOPIC: Logs and ELDs
 [C07-019] Chapter 7 | Guide p.141 | own (gap check)
 Q: A peace officer asks to see your RODS. What supporting records might you also need to show?
 A) Your driver's abstract and medical report
@@ -271,6 +300,7 @@ D) Your vehicle's maintenance and repair records
 ANSWER: B
 WHY: You must present your RODS and supporting records, such as bills of lading, shipping documents, fuel receipts and accommodation receipts, when asked.
 LEVEL: standard
+TOPIC: Logs and ELDs
 [C07-020] Chapter 7 | Guide p.142 | own (gap check)
 Q: You're exempt from RODS and an ELD if, among other conditions, you stay within what radius of your home terminal?
 A) 50 km
@@ -280,6 +310,7 @@ D) 75 km
 ANSWER: C
 WHY: Within 160 km, taking 10 hours off a day, returning to the home terminal daily for at least 10 consecutive hours off, with no deferral. The carrier keeps time records for at least 6 months.
 LEVEL: hard
+TOPIC: Logs and ELDs
 [C07-021] Chapter 7 | Guide p.142 | own (gap check)
 Q: North of the 60th parallel (Yukon, NWT, Nunavut), what are the daily limits?
 A) 13 hours driving; no driving after 14 hours on duty
@@ -289,6 +320,7 @@ D) 15 hours driving; no driving after 16 hours on duty
 ANSWER: C
 WHY: Up to 15 hours driving, no driving after 18 hours on duty, then 8 consecutive hours off. Cycle 1 there is 80 hours in 7 days.
 LEVEL: hard
+TOPIC: Other places
 [C07-022] Chapter 7 | Guide p.143 | own (gap check)
 Q: Driving in the U.S., how many hours may you drive after 10 hours off duty?
 A) 10
@@ -298,6 +330,7 @@ D) 15
 ANSWER: B
 WHY: U.S.: 11 hours driving after 10 off; no driving beyond the 14th hour after coming on duty; 60 h/7 days or 70 h/8 days; restart after 34 hours off.
 LEVEL: hard
+TOPIC: Other places
 [C07-033] Chapter 7 | Guide p.143 | own (was C07-022b)
 Q: A B.C. driver may NOT operate a commercial vehicle in the U.S. if they:
 A) Are over 65 years old, or have high blood pressure
@@ -307,3 +340,4 @@ D) Have a history of epilepsy, or insulin-controlled diabetes
 ANSWER: D
 WHY: A history of epilepsy, insulin-controlled diabetes, or not meeting U.S. hearing standards bars a B.C. driver from operating a commercial vehicle in the U.S.
 LEVEL: standard
+TOPIC: Other places

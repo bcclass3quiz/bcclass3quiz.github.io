@@ -26,6 +26,7 @@ The build stops and lists the problems instead of producing a broken quiz. It re
 - a missing question text, answer or explanation
 - a number of options other than four
 - a missing or invalid `LEVEL:` (must be basic, standard or hard)
+- a missing `TOPIC:`, or one that isn't a `###` section of the study guide for that chapter
 - duplicate options in one question
 - a `LINK:` to an ID that doesn't exist
 - a picture name with no matching file

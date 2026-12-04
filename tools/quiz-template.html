@@ -65,6 +65,8 @@ input[type=checkbox]{width:20px;height:20px}
 @media (prefers-color-scheme:dark){.repcard .go{color:#0b1520}}
 .repcard details{margin:14px 0 4px;border:1px solid var(--line);border-radius:8px;padding:8px 12px}
 .repcard summary{cursor:pointer;font-weight:600}.repcard ol{padding-left:1.2em;margin:8px 0}.repcard li{margin:6px 0}
+.repcard .alt{margin-top:10px;font-size:.9rem}.repcard .alt a{color:var(--acc)}
+#toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);max-width:min(520px,calc(100% - 28px));background:var(--ink);color:var(--card);padding:12px 16px;border-radius:10px;font-size:.95rem;z-index:30;box-shadow:0 4px 18px rgba(0,0,0,.25)}
 .qline{margin:6px 0;padding:8px 10px;background:var(--bg);border-radius:8px;font-size:.92rem}
 footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 0 30px}
 </style>
@@ -111,6 +113,12 @@ const REPO = "https://github.com/jverhaegh-debug/bc-class3-knowledge-test";
 // Links into the study guide page; a downloaded copy of this file has no guide next to it, so it uses the website.
 const guideUrl = tid => (/^https?:$/.test(location.protocol) ? "" : SITE) + "study-guide.html#" + tid;
 const guideLink = q => `<a class="tl" href="${guideUrl(q.tid)}" target="_blank" rel="noopener">Read about "${esc(q.topic)}" in the study guide ↗</a>`;
+const MAIL = "jverhaegh+debug@gmail.com";   // email reports: the fallback for people without GitHub
+function toast(msg) {
+  const old = $("#toast"); if (old) old.remove();
+  const t = document.createElement("div"); t.id = "toast"; t.setAttribute("role", "status"); t.textContent = msg;
+  document.body.appendChild(t); setTimeout(() => t.remove(), 6000);
+}
 const PROBLEMS = ["The answer looks wrong", "The question is unclear or vague", "Two answers could be right", "Wrong guide page", "A picture is wrong or missing", "Something else"];
 function openReport(q) {
   if ($("#rep")) return;
@@ -131,16 +139,24 @@ function openReport(q) {
      <li>Enter your email, choose a password and a username, and follow the steps. GitHub emails you a code to confirm. It takes about 2 minutes.</li>
      <li>Come back to this page and tap <b>Send it on GitHub</b> again. Sign in if it asks.</li>
      <li>Your report is already filled in. Scroll down and press the green <b>Submit new issue</b> button.</li></ol>
-    <div class="mute">Rather not make an account? Use <b>Copy the report</b> and send the text to the person who shared this quiz with you.</div></details>
+    <div class="mute">Rather not make an account? Use <b>Send by email instead</b> below.</div></details>
+   <div class="alt">No GitHub? <a id="rmail" href="#">Send by email instead</a><span class="mute"> · opens your email app with the report filled in</span></div>
    <div class="links" style="margin-top:12px"><button id="rcopy">Copy the report</button><button id="rclose">Close</button></div></div>`;
   document.body.appendChild(el);
   const text = () => {
     const opts = q.opts.map((o, i) => `${"ABCD"[i]}) ${o}${i === q.ans ? "  <- answer in the quiz" : ""}`).join("\n");
     return `Question ID: ${q.id}\nGuide page: ${q.page}\nTopic: ${q.topic}\nProblem: ${$("#rtype").value}\n\nWhat's wrong:\n${$("#rwhat").value.trim() || "(not filled in)"}\n\nSuggested fix:\n${$("#rfix").value.trim() || "(none)"}\n\nThe question as shown:\n${q.q}\n${opts}\n\nQuiz ${VERSION}`;
   };
-  const upd = () => { $("#rsend").href = `${REPO}/issues/new?title=${encodeURIComponent("Question " + q.id + ": " + $("#rtype").value)}&body=${encodeURIComponent(text())}`; };
+  const title = () => "Question " + q.id + ": " + $("#rtype").value;
+  const upd = () => {
+    $("#rsend").href = `${REPO}/issues/new?title=${encodeURIComponent(title())}&body=${encodeURIComponent(text())}`;
+    $("#rmail").href = `mailto:${MAIL}?subject=${encodeURIComponent("Quiz report: " + title())}&body=${encodeURIComponent(text())}`;
+  };
   ["input", "change"].forEach(ev => el.addEventListener(ev, upd)); upd();
   const close = () => el.remove();
+  // After sending, close the popup (a short delay lets the link open first) and say what happens next.
+  $("#rsend").addEventListener("click", () => setTimeout(() => { close(); toast("Your report opened on GitHub. Press the green Submit new issue button there to send it."); }, 150));
+  $("#rmail").addEventListener("click", () => setTimeout(() => { close(); toast("Your report opened in your email app. Press Send there to send it."); }, 150));
   $("#rclose").onclick = close;
   el.addEventListener("click", e => { if (e.target === el) close(); });
   $("#rcopy").onclick = async () => { const b = $("#rcopy"); try { await navigator.clipboard.writeText(text()); b.textContent = "Copied"; } catch (e) { $("#rwhat").select(); b.textContent = "Select and copy the text above"; } };

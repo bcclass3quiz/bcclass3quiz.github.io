@@ -3502,15 +3502,6 @@ D) Material, shape and size
 ANSWER: B
 WHY: Shape, colour and message. Knowing these helps you work out signs you haven't seen before.
 
-[C11-012] Chapter 11 | Guide p.238 | own (gap check)
-Q: Is it an offence to disregard a regulatory sign?
-A) No, they're advice
-B) Yes, under the B.C. Motor Vehicle Act
-C) Only for commercial vehicles
-D) Only at night
-ANSWER: B
-WHY: Regulatory signs tell you about laws. Disregarding them is an offence under the Motor Vehicle Act.
-
 [C11-012b] Chapter 11 | Guide p.238 | variant of C11-012
 Q: What does a posted maximum speed limit sign mean?
 IMG: sign-max-50
@@ -3521,25 +3512,6 @@ D) The truck speed only
 ANSWER: B
 WHY: The maximum is for bare, dry roads with good visibility. Slow down when conditions are worse.
 
-[C11-012c] Chapter 11 | Guide p.238 | variant of C11-012
-Q: A regulatory sign says slow traffic delaying 5 vehicles must use the pullout. You're the slow truck with 5 vehicles behind you. What do you do?
-A) Keep going
-B) Use the pullout
-C) Speed up
-D) Stop on the road
-ANSWER: B
-WHY: Slow vehicles delaying the stated number of vehicles must use the pullout.
-
-[C11-013] Chapter 11 | Guide p.239 | own (gap check)
-Q: You're in a lane with a lane-use sign showing "turn left only". Can you change lanes in the intersection?
-IMG: sign-turn-left-only
-A) Yes, if it's clear
-B) No, you must follow the arrow and may not move into or out of a designated lane in the intersection
-C) Only for trucks
-D) Only on a green light
-ANSWER: B
-WHY: In a designated lane, follow the arrows. You can't move into or out of it while in the intersection.
-
 [C11-013b] Chapter 11 | Guide p.239 | own (gap check)
 Q: A playground zone 30 km/h limit is in effect:
 A) 8 a.m. to 5 p.m. on school days
@@ -3548,15 +3520,6 @@ C) Only when children are visible
 D) 24 hours a day
 ANSWER: B
 WHY: Playground zones: every day, dawn to dusk. A school zone with only a speed tab: 8 a.m. to 5 p.m. on school days.
-
-[C11-013c] Chapter 11 | Guide p.239 | variant of C11-013b
-Q: A pedestrian-activated crosswalk light is flashing. What should you do?
-A) Speed up to clear it
-B) Prepare to stop
-C) Sound your horn
-D) Ignore it if no one's visible
-ANSWER: B
-WHY: Prepare to stop if the light is flashing. At a school crosswalk, follow a crossing guard's directions.
 
 [C11-014] Chapter 11 | Guide p.240 | own (gap check)
 Q: How are reserved lanes marked on the road surface?
@@ -3596,15 +3559,6 @@ D) The speed for trucks only
 ANSWER: B
 WHY: It's a recommended speed. In poor conditions, drive slower.
 
-[C11-017] Chapter 11 | Guide p.243 | own (gap check)
-Q: In a construction zone, what does the guide tell you to do?
-A) Pass equipment quickly
-B) Obey traffic-control persons, travel within the posted speed, stay well back from equipment, and pass only when safe
-C) Follow the equipment closely
-D) Use the shoulder
-ANSWER: B
-WHY: Pay attention to construction signs and obey them and the traffic-control persons.
-
 [C11-018] Chapter 11 | Guide p.244 | own (gap check)
 Q: At a railway crossing with a gate, when may you proceed after a train passes?
 A) When the lights stop flashing
@@ -3623,16 +3577,6 @@ C) Change lanes immediately
 D) Speed up
 ANSWER: B
 WHY: A flashing yellow X over a lane means move out of that lane into one with a green arrow. If all lanes are flashing yellow, slow down and proceed with caution.
-
-[C11-019b] Chapter 11 | Guide p.244 | variant of C11-019
-Q: A red X is lit over your lane. What does it mean?
-IMG: lane-red-x
-A) Drive in this lane
-B) Do not drive in this lane
-C) Lane ending in 1 km
-D) Toll lane
-ANSWER: B
-WHY: Red X: do not drive in this lane. Green arrow: drive in this lane.
 
 [C11-020] Chapter 11 | Guide p.245 | own (gap check)
 Q: At a steady red light, after a full stop, what may you do unless a sign forbids it?
@@ -3674,15 +3618,6 @@ D) Go straight only
 ANSWER: B
 WHY: With a steady green, you may turn in the arrow's direction or proceed. With a steady red, only the turn is allowed.
 
-[C11-021] Chapter 11 | Guide p.246 | own (gap check)
-Q: Is it legal to drive over freshly painted, wet pavement markings?
-A) Yes
-B) No, it's illegal
-C) Only at low speed
-D) Only if marked by cones
-ANSWER: B
-WHY: It's illegal to drive over freshly painted, wet pavement markings.
-
 [C11-021b] Chapter 11 | Guide p.246 | own (gap check)
 Q: What does a double broken yellow line mean?
 IMG: line-double-broken-yellow
@@ -3702,64 +3637,6 @@ C) A lane where U-turns are required
 D) A bus lane
 ANSWER: B
 WHY: Drivers travelling in opposite directions share it for left turns.
-
-[C11-021d] Chapter 11 | Guide p.246 | own (gap check)
-Q: What does a double solid yellow line mean?
-IMG: line-double-solid-yellow
-A) Passing allowed with caution
-B) No passing allowed
-C) Reversible lane
-D) Bike lane
-ANSWER: B
-WHY: Double solid yellow: no passing. Yellow lines divide traffic moving in opposite directions.
-
-[C11-022] Chapter 11 | Guide p.248 | own (gap check)
-Q: What must you do at a painted island?
-A) Drive over it to turn
-B) Keep to the right and don't drive on or over it
-C) Park on it
-D) Use it as a passing lane
-ANSWER: B
-WHY: Keep right and don't drive on or over a painted island.
-
-[C11-022b] Chapter 11 | Guide p.248 | variant of C11-022
-Q: In a bicycle lane, which way must cyclists travel?
-A) Either way
-B) The same direction as the traffic beside them
-C) Against traffic
-D) Only on weekdays
-ANSWER: B
-WHY: Bike lanes are for cyclists only, travelling in the same direction as the traffic beside them.
-
-[C11-030] Chapter 11 | Guide p.238 | own (picture)
-Q: What does this sign mean?
-IMG: sign-stop
-A) Slow down and proceed if clear
-B) Stop completely, then continue only when it is safe
-C) Stop only if other traffic is present
-D) Yield to pedestrians only
-ANSWER: B
-WHY: A stop sign means a complete stop. Continue only when it is safe.
-
-[C11-031] Chapter 11 | Guide p.238 | own (picture)
-Q: What does this sign mean?
-IMG: sign-yield
-A) Stop completely every time
-B) Give the right-of-way to other vehicles and crossing pedestrians
-C) Road narrows ahead
-D) No entry
-ANSWER: B
-WHY: Yield: give the right-of-way to other vehicles and pedestrians crossing.
-
-[C11-032] Chapter 11 | Guide p.238 | own (picture)
-Q: What does this sign mean?
-IMG: sign-do-not-enter
-A) No stopping
-B) Do not enter
-C) Road closed to trucks only
-D) One-lane road ahead
-ANSWER: B
-WHY: This sign means do not enter. A red circle with a white bar is a regulatory sign, so disregarding it is an offence.
 
 [C11-033] Chapter 11 | Guide p.238 | own (picture)
 Q: You see this sign at a cross street. What does it tell you?
@@ -3790,46 +3667,6 @@ C) Merging traffic
 D) Winding road for 5 km
 ANSWER: B
 WHY: Yellow diamond warning signs warn of hazards ahead. This one: a curve ahead, so slow down.
-
-[C11-036] Chapter 11 | Guide p.241 | own (picture)
-Q: What does this sign warn of?
-IMG: sign-stop-ahead
-A) A stop sign ahead
-B) A railway crossing ahead
-C) A school zone ahead
-D) A dead end
-ANSWER: A
-WHY: Stop sign ahead: be ready to stop.
-
-[C11-037] Chapter 11 | Guide p.241 | own (picture)
-Q: What does this sign warn of?
-IMG: sign-signal-ahead
-A) A pedestrian crossing
-B) Signal lights ahead
-C) A construction zone
-D) A weigh scale
-ANSWER: B
-WHY: Signal lights ahead: be prepared to stop.
-
-[C11-038] Chapter 11 | Guide p.241 | own (picture)
-Q: What does this sign warn of?
-IMG: sign-road-narrows
-A) Divided highway begins
-B) The road narrows ahead
-C) A bridge is closed
-D) Two-way traffic ends
-ANSWER: B
-WHY: The road narrows ahead. With a wide truck, check your position and oncoming traffic.
-
-[C11-039] Chapter 11 | Guide p.241 | own (picture)
-Q: What does this sign warn of?
-IMG: sign-steep-hill
-A) Runaway lane ahead
-B) A steep hill ahead: slow down
-C) Truck route
-D) Falling rock
-ANSWER: B
-WHY: Steep hill ahead: slow down, and select the right gear before the downgrade.
 
 [C11-040] Chapter 11 | Guide p.244 | own (picture)
 Q: What does this sign mark?

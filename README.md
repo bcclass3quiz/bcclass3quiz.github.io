@@ -10,7 +10,7 @@
 
 Free, open-source practice quiz for the **British Columbia Class 3 learner's knowledge test**: the quiz and study material you need to get your Class 3 learner's licence.
 
-- 487 multiple-choice questions covering all the Class 3 study chapters of ICBC's *Driving Commercial Vehicles* guide: 1, 2, 3, 4, 5, 7, 8, 9, 10 and 11, including air brakes
+- 470 multiple-choice questions covering all the Class 3 study chapters of ICBC's *Driving Commercial Vehicles* guide: 1, 2, 3, 4, 5, 7, 8, 9, 10 and 11, including air brakes
 - Every answer explains why, and gives the guide page to read
 - Signs, traffic lights, lane signals and road lines shown as pictures
 - No near-duplicates in one quiz, and topics you haven't had yet come up first, so repeated quizzes work through the whole bank

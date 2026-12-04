@@ -50,6 +50,6 @@ Feedback is very welcome, and it is what keeps the questions accurate.
 - **Report** (under each answer's explanation): for a problem with that question. Pick what kind of problem, say what's wrong and, if you can, how it should read. The question ID and text are filled in for you.
 - **Feedback** (the speech bubble at the top, or the link at the bottom of the study pages): for bugs, suggestions, questions or anything else. The quiz version, your browser and screen size are added for you.
 
-**Send by email** opens your email app with everything filled in, addressed to jverhaegh+debug@gmail.com; nothing is sent until you press Send there. The popup closes once your email app opens. No email app on that device? **Copy the text** and send it from anywhere.
+**Send by email** opens your email app with everything filled in, addressed to shoeshineman.debug@gmail.com; nothing is sent until you press Send there. The popup closes once your email app opens. No email app on that device? **Copy the text** and send it from anywhere.
 
 See [The quiz page](The-quiz-page.md) for how it works inside.

@@ -419,7 +419,7 @@ def report_by_email(b):
     qid = c.js("run.list[run.i].id")
     c.page.select_option("#rtype", index=2); c.page.fill("#rwhat", "Two options say the same thing")
     href = unquote(c.page.get_attribute("#rmail", "href"))
-    assert href.startswith("mailto:jverhaegh+debug@gmail.com?subject=Quiz report: Question " + qid), href[:100]
+    assert href.startswith("mailto:shoeshineman.debug@gmail.com?subject=Quiz report: Question " + qid), href[:100]
     assert "Two options say the same thing" in href and "<- answer in the quiz" in href and c.js("VERSION") in href
     c.page.click("#rmail"); c.page.wait_for_timeout(300)
     assert c.js("window.__mailto.length") == 1

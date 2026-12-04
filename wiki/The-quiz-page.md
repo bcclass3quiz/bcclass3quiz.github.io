@@ -83,7 +83,7 @@ The pass mark comes from ICBC's [knowledge test tip sheet](https://www.icbc.com/
 
 The code is in the `<script>` at the bottom of the template. The main functions are `start(tab)` (shows a menu screen: `home()`, `mockTab()`, `progress()`), `ask()` (a question), `answer()`, `next()` and `finish()` (results). Also: `readiness()` and `READY` (mock test unlock), `studySession()` and `openSettings()` (study sessions), `GOAL` and `streak()` (daily goal), `openReport()` and `openFeedback()` (the popups), `MAIL` (the email address for reports).
 
-The version label (`VERSION`) is near the top of the script. Versions continue in the `1.1.x` range (currently `1.1.4`). Raise the number when you release a change.
+The version label (`VERSION`) is near the top of the script. Versions continue in the `1.1.x` range (currently `1.1.6`). Raise the number when you release a change.
 
 After any change, rebuild (`python3 tools/build.py`) and try the page in a browser at desktop and phone width.
 

@@ -21,7 +21,7 @@ If you spot a mistake in a question, or something in the quiz doesn't work the w
 - **A problem with a question:** press **Report** under the question's explanation. It fills in the question ID for you.
 - **A bug, an idea or a question about the quiz:** press the feedback button (the speech bubble) at the top of the quiz, or the link at the bottom of the study guide and cheat sheet.
 
-Both open a ready-made email in your email app with everything filled in; just press Send. No account is needed. If you don't have an email app on that device, use **Copy the text** and email it to jverhaegh+debug@gmail.com.
+Both open a ready-made email in your email app with everything filled in; just press Send. No account is needed. If you don't have an email app on that device, use **Copy the text** and email it to shoeshineman.debug@gmail.com.
 
 > **Unofficial.** This project is not produced or endorsed by ICBC, and the real test may word things differently. Always study the current official guide; rules and numbers change.
 

@@ -31,9 +31,9 @@ LEVEL: standard
 [C05-002] Chapter 5 | Guide p.79 | guide review Q2
 Q: Your trailer starts to whip or swerve. What should you do?
 A) Brake hard right away to stop the swing
-B) Slow down and stop when it's safe, then find the cause
+B) Slow down, stop when safe, and find the cause
 C) Accelerate gently to pull the trailer straight
-D) Slow down, and carry on if it settles
+D) Slow down, and carry on if it settles down
 ANSWER: B
 WHY: Slow down and stop when it's safe. Even if it settles, stop and check: it may be a serious mechanical problem or a shifted load.
 LEVEL: basic
@@ -41,7 +41,7 @@ LEVEL: basic
 Q: Which of these can cause a trailer to whip or swerve?
 A) Tire chains on the drive axles
 B) A load placed slightly ahead of the trailer axles
-C) A heavier trailer coupled behind a lighter one
+C) Driving slowly in a straight line
 D) A shifting load or an improper trailer connection
 ANSWER: D
 WHY: Causes include speeding for conditions, sudden steering, improper connections, shifting loads, dragging brakes and a flat tire.
@@ -103,10 +103,10 @@ WHY: Block the wheels of a parked trailer so it can't roll. Trailer air pressure
 LEVEL: basic
 [C05-008] Chapter 5 | Guide p.94 | own
 Q: What's the most likely result of loading too much weight over one axle?
-A) Overloaded tires and axle, harder steering or braking
-B) Nothing, as long as the total weight is legal
-C) Higher fuel use, but no safety concern
-D) Better traction and shorter stopping distance
+A) Overloaded tires and axle, and harder steering or braking
+B) Only a fine; handling isn't affected
+C) Better braking, because that axle has more grip
+D) The other axles wear faster, but steering is unchanged
 ANSWER: A
 WHY: Poor weight distribution wears tires, makes the vehicle hard to steer and stop, and can cause collisions. Spread a concentrated heavy load over as many axles as possible.
 LEVEL: basic
@@ -202,10 +202,10 @@ WHY: 1.52 m or shorter and over 500 kg needs 2 tiedowns. Only if it's 500 kg or 
 LEVEL: hard
 [C05-011c] Chapter 5 | Guide p.96 | own
 Q: Cargo is butted against the front bulkhead, so it can't move forward. What's the minimum number of tiedowns?
-A) Two, whatever the length of the cargo
+A) None, as long as it's against the bulkhead
 B) The same as for cargo that isn't blocked
 C) One for every 3.04 m of length
-D) None, as long as it's against the bulkhead
+D) Half the number needed for unblocked cargo
 ANSWER: C
 WHY: When cargo is prevented from moving forward, the minimum is one tiedown for every 3.04 m of length. The tiedowns still need enough working load limit.
 LEVEL: hard
@@ -252,7 +252,7 @@ B) As the highest grade for its size
 C) As an average grade for its size
 D) By its colour, using the maker's chart
 ANSWER: A
-WHY: Assume unmarked components are the lowest grade for their size. The Standard prohibits unmarked tiedowns in some uses.
+WHY: Assume any clevis hook, binder or other component with no clear marking or tag is the lowest grade for its size.
 LEVEL: standard
 [C05-012d] Chapter 5 | Guide p.97 | variant of C05-012
 Q: A 600 kg article 3.65 m long needs three tiedowns. Your only tiedowns have a working load limit of 50 kg each. How many do you need?
@@ -340,7 +340,7 @@ LEVEL: standard
 Q: Why protect tiedowns where they touch the load?
 A) Rubbing or sharp edges can cut or weaken them
 B) To keep the load from getting marked or dirty
-C) To stop the tiedowns from freezing to the load
+C) Ice can freeze the tiedowns to the load
 D) To make the tiedowns easier to tighten
 ANSWER: A
 WHY: Protect tiedown assemblies from abrasion; use edge protectors where a tiedown could be cut or scraped.
@@ -456,8 +456,8 @@ LEVEL: standard
 [C05-020b] Chapter 5 | Guide p.113 | variant of C05-020
 Q: What is the "licensed GVW"?
 A) The actual weight of the vehicle and load today
-B) 1.5 times the vehicle's empty weight, in every case
-C) The vehicle plus the maximum load it's licensed to carry or tow
+B) 1.5 times the empty weight of the vehicle, in every case
+C) The vehicle plus the most load it's licensed for
 D) The manufacturer's rating for the vehicle and its load
 ANSWER: C
 WHY: Licensed GVW is what you're licensed for. The MINIMUM licensed GVW of most commercial vehicles is 1.5 times the vehicle's net weight.
@@ -536,9 +536,9 @@ WHY: Going over any one of the three makes it overloaded: the regulation GVW, it
 LEVEL: standard
 [C05-022f] Chapter 5 | Guide p.114 | variant of C05-022
 Q: Does the oversize permit requirement apply to an EMPTY oversize vehicle?
-A) No, only when it's loaded
+A) No, the permit covers the load, not the vehicle
 B) Yes, loaded or not
-C) Only when it's on a highway at night
+C) Yes, but just at night on highways
 D) Only on municipal roads
 ANSWER: B
 WHY: A vehicle wider, longer or higher than allowed needs a permit whether loaded or not. You may also need a city or municipal permit on local roads.
@@ -555,9 +555,9 @@ LEVEL: hard
 [C05-023b] Chapter 5 | Guide p.115 | variant of C05-023
 Q: At a scale, an inspector asks you to bring your papers into the office. What do you bring?
 A) Registration, permits, log book and trip inspection report
-B) Your licence, insurance and registration only
-C) Registration, permits, and your driver's licence only
-D) Your log book and the bill of lading for the load only
+B) Your licence, insurance and registration
+C) Registration, permits and your driver's licence
+D) Your log book and the bill of lading
 ANSWER: A
 WHY: Bring all registration and permit papers for your vehicles, plus your log book and trip inspection report.
 LEVEL: standard
@@ -774,7 +774,7 @@ Q: You charge the trailer brake system but the trailer brakes don't release. Wha
 A) The pintle latch isn't closed
 B) The air lines may be crossed
 C) The trailer is too lightly loaded
-D) The electrical cable isn't plugged in
+D) The electrical cable may not be plugged in
 ANSWER: B
 WHY: If the trailer brakes don't release when you charge the system, the air lines may be crossed.
 LEVEL: standard
@@ -861,7 +861,7 @@ WHY: Division 35 and the Standard apply to all vehicles carrying cargo on highwa
 LEVEL: standard
 [C05-035] Chapter 5 | Guide p.101 | own (gap check)
 Q: A load is supported on rollers. What must you do?
-A) Lock at least one roller, and still use adequate tiedowns
+A) Lock at least one roller and use enough tiedowns
 B) Use extra tiedowns; the rollers can stay unlocked
 C) Lock the front roller only, against the bulkhead
 D) Lock all the rollers; then no tiedowns are needed
@@ -959,7 +959,7 @@ ANSWER: B
 WHY: Light vehicles need a minimum of two tiedowns, front and rear. A winch may be used as the front tiedown.
 LEVEL: hard
 [C05-040] Chapter 5 | Guide p.109 | own (gap check)
-Q: How do you secure a large boulder on a flatbed?
+Q: A boulder over 5,000 kg is carried on a flatbed. How do you secure it?
 A) Flattest side down, on hardwood blocking or a crib, with at least two chains
 B) Flattest side down, on blocking, with webbing straps only
 C) Flattest side down, directly on the deck, with at least one chain
@@ -1015,9 +1015,9 @@ WHY: Report spills, leaks, fires, explosions or damaged containers immediately t
 LEVEL: standard
 [C05-044] Chapter 5 | Guide p.112 | own (gap check)
 Q: Which items may extend up to 10 cm beyond the side of a vehicle without counting in its overall width?
-A) Clearance lights, ladders, glad hands and load-securing devices
-B) Cargo overhang, ladders and clearance lights
-C) Cargo that is properly flagged and lit
+A) Clearance lights, ladders, glad hands and tiedown devices
+B) Cargo overhang, ladders, mirrors and clearance lights
+C) Cargo that is properly flagged, lit and tied down
 D) Anything bolted solidly to the vehicle frame
 ANSWER: A
 WHY: Anti-spray devices, load securing devices, ladders, DG placards, glad hands, connectors and clearance lights may stick out up to 10 cm. Mirrors may stick out 20 cm.

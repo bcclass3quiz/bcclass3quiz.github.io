@@ -7,7 +7,7 @@ IMG: light-flash-green
 A) The light is about to change; stop if you safely can
 B) Proceed with caution; cross traffic has a flashing red
 C) Advance left turn; oncoming traffic is stopped for you
-D) Pedestrian-controlled light; go only if the intersection is clear
+D) Pedestrian-controlled; go only if the intersection is clear
 ANSWER: D
 WHY: In B.C. a flashing green is a pedestrian-controlled light: go only if the intersection is clear. Advance left turns use arrows, not a flashing green ball.
 LEVEL: standard
@@ -117,17 +117,17 @@ D) Shape, size and colour
 ANSWER: A
 WHY: Shape, colour and the message printed on it. Knowing these helps you work out signs you haven't seen before.
 LEVEL: basic
-[C11-012b] Chapter 11 | Guide p.238 | variant of C11-012
+[C11-012b] Chapter 11 | Guide p.238 | own
 Q: What does a posted maximum speed limit sign mean?
 IMG: sign-max-50
-A) The legal maximum when the road is bare and dry and visibility is good
+A) The legal maximum in good, dry conditions
 B) A recommended speed; you may go faster when it's safe
-C) The legal maximum in all road and weather conditions
+C) The legal maximum, and safe in all road and weather conditions
 D) The legal maximum for cars; trucks must go 10 km/h slower
 ANSWER: A
 WHY: The maximum is for bare, dry roads with good visibility. When conditions are worse, you must slow down below it.
 LEVEL: standard
-[C11-013b] Chapter 11 | Guide p.239 | own (gap check)
+[C11-013b] Chapter 11 | Guide p.239 | own
 Q: When is a playground zone's 30 km/h limit in effect?
 A) 8 a.m. to 5 p.m. on school days
 B) 8 a.m. to 5 p.m., every day
@@ -258,7 +258,7 @@ IMG: line-double-broken-yellow
 A) A reserved lane for buses and HOVs
 B) Passing is allowed in both directions when safe
 C) A two-way left-turn lane shared by both directions
-D) A reversible lane; a lane control signal shows if you may use it
+D) A reversible lane; a signal shows if you may use it
 ANSWER: D
 WHY: Double broken yellow lines mark a reversible lane. Lane control signals show whether you may use it.
 LEVEL: standard
@@ -282,7 +282,7 @@ D) A reversible lane controlled by signals
 ANSWER: A
 WHY: Double solid yellow: no passing. A SINGLE yellow line allows passing with extra caution.
 LEVEL: basic
-[C11-022b] Chapter 11 | Guide p.248 | variant of C11-022
+[C11-022b] Chapter 11 | Guide p.248 | own
 Q: In a bicycle lane, which way must cyclists travel?
 A) Either direction, if the lane has a diamond
 B) The same direction as the traffic beside them

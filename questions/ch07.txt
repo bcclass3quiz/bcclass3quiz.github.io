@@ -10,7 +10,7 @@ D) To reduce the risk of fatigue-related crashes
 ANSWER: D
 WHY: The rules limit driving and on-duty time to prevent fatigued driving. A fatigued driver is more likely to be in a crash.
 LEVEL: basic
-[C07-002] Chapter 7 | Guide p.134 | guide review Q4
+[C07-002] Chapter 7 | Guide p.134 | guide review Q3
 Q: Under B.C. hours-of-service rules, what is the maximum driving time in a day?
 A) 14 hours
 B) 11 hours
@@ -19,16 +19,16 @@ D) 16 hours
 ANSWER: C
 WHY: 13 hours driving, no driving after 14 hours on duty, and no driving after 16 hours have passed in a work shift. (11 hours is the U.S. rule.)
 LEVEL: hard
-[C07-003] Chapter 7 | Guide p.134 | guide review Q5
+[C07-003] Chapter 7 | Guide p.134 | own
 Q: In total, how much off-duty time must a driver take each day?
-A) At least 24 hours every 7 days only
+A) At least 13 hours
 B) At least 12 hours
 C) At least 10 hours
 D) At least 8 hours
 ANSWER: C
-WHY: At least 10 hours off duty per day. Two of those hours can be outside the 8-hour block, in periods of 30 minutes or more.
+WHY: At least 10 hours off duty every day. That includes 8 consecutive hours, and at least 2 more hours outside that block, taken in periods of 30 minutes or more.
 LEVEL: hard
-[C07-004] Chapter 7 | Guide p.135 | guide review Q6
+[C07-004] Chapter 7 | Guide p.135 | guide review Q5
 Q: Under Cycle 1, how many on-duty hours are allowed in 7 days?
 A) 60
 B) 120
@@ -37,7 +37,7 @@ D) 80
 ANSWER: C
 WHY: Cycle 1 is 70 hours in 7 days. Cycle 2 is 120 hours in 14 days. (80 hours in 7 days is the rule north of 60.)
 LEVEL: hard
-[C07-005] Chapter 7 | Guide p.136 | guide review Q7
+[C07-005] Chapter 7 | Guide p.136 | guide review Q8
 Q: What is the off-duty period that resets Cycle 1?
 A) 34 consecutive hours
 B) 24 consecutive hours
@@ -56,11 +56,11 @@ ANSWER: B
 WHY: A reclining seat or a back seat is not a sleeper berth.
 LEVEL: basic
 [C07-007] Chapter 7 | Guide p.140 | guide review Q12
-Q: A driver exceeds the hours-of-service limits. What happens?
-A) The driver and the vehicle are both put out of service at once
-B) The driver is out of service; another driver may take the vehicle
-C) The carrier gets a warning, and the driver may carry on
-D) The vehicle is impounded until the driver has fully rested
+Q: You drive after reaching your cycle's maximum on-duty hours, and a peace officer stops you. What can happen?
+A) You and the vehicle are both put out of service
+B) You can be ordered out of service; the vehicle isn't
+C) You get a warning and may finish the trip
+D) The vehicle is impounded until you've rested
 ANSWER: B
 WHY: A peace officer can order you out of service. Only you are out of service, not the vehicle.
 LEVEL: standard
@@ -75,10 +75,10 @@ WHY: Submit within 20 days. Carry today's record plus the previous 14 days.
 LEVEL: hard
 [C07-009] Chapter 7 | Guide p.133 | own (gap check)
 Q: Which vehicles are included in the National Safety Code program?
-A) Commercial vehicles over 5,500 kg licensed GVW, and buses or vans seating 25 or more
+A) Commercial vehicles over 5,500 kg licensed GVW, plus buses or vans seating 25 or more
 B) Commercial vehicles over 4,600 kg GVW, all vehicles with air brakes, and all taxis
 C) Only commercial vehicles that regularly cross provincial or national borders
-D) Commercial vehicles over 5,000 kg licensed GVW, buses, taxis, and vehicles seating 10+ plus driver
+D) Commercial vehicles over 5,000 kg licensed GVW, taxis and buses, and vehicles seating 10 or more passengers plus the driver
 ANSWER: D
 WHY: NSC covers commercial vehicles licensed over 5,000 kg GVW, Passenger Transportation Act vehicles (taxis, buses, limousines), and vehicles seating 10 or more passengers plus the driver.
 LEVEL: hard
@@ -89,12 +89,12 @@ B) Time spent in the sleeper berth
 C) Time on a ferry when you're not working
 D) Personal driving within the 75 km personal-use exemption
 ANSWER: A
-WHY: Waiting at customs, a scale or for a peace officer is on duty. So are inspecting, loading, fuelling, repairs and waiting along the route after a crash.
+WHY: Waiting at customs, a scale or for a peace officer is on duty. So are inspecting, loading, servicing, repairs and waiting along the route after a crash.
 LEVEL: standard
 [C07-010b] Chapter 7 | Guide p.134 | variant of C07-010
 Q: Is time spent on a ferry on-duty time?
-A) Only if you stay in the cab
-B) Only on overnight sailings
+A) Yes, if you stay in the cab
+B) Yes, on overnight sailings
 C) Yes, always, because you're with the vehicle
 D) No, unless you're working on board
 ANSWER: D
@@ -104,8 +104,8 @@ LEVEL: standard
 Q: You ride as a passenger to where you'll start driving. When is that on-duty time?
 A) Never; only driving and working count as on-duty time
 B) Whenever the carrier asked you to make the trip
-C) When the carrier asked you AND you had under 8 hours off before
-D) Whenever you had under 8 hours off just before you drive
+C) When the carrier asked you AND you didn't have 8 consecutive hours off just before driving
+D) Whenever you didn't have 8 consecutive hours off just before driving
 ANSWER: C
 WHY: Both conditions must apply: the carrier requested the trip, and you didn't have eight consecutive hours off duty immediately before you began driving.
 LEVEL: hard
@@ -183,10 +183,10 @@ WHY: Single drivers: neither period less than 2 hours, and total off-duty time a
 LEVEL: hard
 [C07-015b] Chapter 7 | Guide p.137 | variant of C07-015
 Q: TEAM drivers using a sleeper berth may split off-duty time into two periods if:
-A) Each at least 5 hours, together at least 10, and 10 off in total
-B) Each at least 4 hours, together at least 10, and 12 off in total
-C) Each at least 2 hours, together at least 8, and 10 off in total
-D) Each at least 4 hours, together at least 8, and 10 off in total
+A) Each at least 5 hours, together at least 10, and at least 10 off in total
+B) Each at least 4 hours, together at least 10, and at least 12 off in total
+C) Each at least 2 hours, together at least 8, and at least 10 off in total
+D) Each at least 4 hours, together at least 8, and at least 10 off in total
 ANSWER: D
 WHY: Team drivers: each period at least 4 hours, the two at least 8 together, and 10 hours total off duty.
 LEVEL: hard
@@ -227,8 +227,8 @@ ANSWER: D
 WHY: Certify immediately after the last entry for a day. A driver must not use more than one ELD at the same time.
 LEVEL: standard
 [C07-018] Chapter 7 | Guide p.140 | own (gap check)
-Q: On your RODS, the totals for each duty status must add up to:
-A) Your on-duty time
+Q: The hours in all your duty statuses combined must add up to:
+A) Your on-duty time for the day
 B) 24 hours
 C) 16 hours
 D) 14 hours
@@ -295,7 +295,7 @@ Q: A B.C. driver may NOT operate a commercial vehicle in the U.S. if they:
 A) Are over 65 years old
 B) Hold a Class 3 licence rather than a Class 1
 C) Need glasses or contact lenses to drive
-D) Have insulin-controlled diabetes or epilepsy
+D) Have a history of epilepsy, or insulin-controlled diabetes
 ANSWER: D
 WHY: A history of epilepsy, insulin-controlled diabetes, or not meeting U.S. hearing standards bars a B.C. driver from operating a commercial vehicle in the U.S.
 LEVEL: standard

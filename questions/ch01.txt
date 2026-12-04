@@ -3,7 +3,7 @@ CHAPTER 1: GETTING YOUR LICENCE
 ======================================================================
 [C01-001] Chapter 1 | Guide p.3 | own (Class 3)
 Q: Which of these vehicles needs a Class 3 licence?
-A) A truck with more than two axles, such as a dump truck
+A) A dump truck with three axles
 B) A motorhome with three axles
 C) A three-axle grader doing road work
 D) A two-axle tow truck pulling a small car
@@ -17,7 +17,7 @@ B) Up to 4,600 kg, whatever brakes the units have
 C) Any weight, as long as the trailer has air brakes
 D) Up to 4,600 kg; more only if neither unit has air brakes
 ANSWER: D
-WHY: Class 3 trailers may not exceed 4,600 kg, unless the truck and trailer don't have air brakes. A heavier trailer with air brakes needs Class 1.
+WHY: Class 3 trailers may not exceed 4,600 kg, unless neither the truck nor the trailer has air brakes.
 LEVEL: hard
 [C01-001c] Chapter 1 | Guide p.3 | variant of C01-001
 Q: Which of these may a Class 3 driver also operate?
@@ -93,10 +93,10 @@ WHY: Class 2, 3, 4 and heavy trailer endorsement road tests take less than two h
 LEVEL: standard
 [C01-009] Chapter 1 | Guide p.7 | own (gap check)
 Q: What does the Class 3 road test include?
-A) A pre-trip and an air brake pre-trip, even without air brakes
+A) A pre-trip, a drive and an air brake pre-trip, even without air brakes
 B) A drive only; the pre-trip is a separate appointment
-C) A pre-trip and a drive; air brakes are tested separately
-D) A pre-trip, plus an air brake pre-trip if the truck has air brakes
+C) A pre-trip and a drive; the air brake pre-trip is a separate appointment
+D) A pre-trip and a drive, plus an air brake pre-trip if the truck has air brakes
 ANSWER: D
 WHY: The road test includes a pre-trip inspection test, and an air brake pre-trip inspection test only if your vehicle has air brakes.
 LEVEL: standard

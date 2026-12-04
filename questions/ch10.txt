@@ -6,7 +6,7 @@ Q: Why must drivers complete a trip inspection report?
 A) To record only the defects that were repaired that day
 B) To show the carrier how long each daily inspection took
 C) To prove the vehicle passed its annual CVIP inspection
-D) To record defects affecting safe operation, or that there are none
+D) To record safety defects, or that there are none
 ANSWER: D
 WHY: The report lists defects that may affect safe operation (or says none were found), is signed and dated, and is completed before the first trip of the day.
 LEVEL: basic
@@ -22,8 +22,8 @@ LEVEL: standard
 [C10-003] Chapter 10 | Guide p.232 | guide review Q3
 Q: When must you do a pre-hill inspection?
 A) Where signs before a steep or long downgrade tell you to
-B) Only in winter, or whenever the road is slippery
-C) Only when your vehicle is loaded over 10,000 kg GVW
+B) In winter, or whenever the road is slippery
+C) When loaded over 10,000 kg GVW
 D) Before every downgrade steeper than 6 per cent
 ANSWER: A
 WHY: At posted pullouts before steep or long downgrades, stop and inspect the brakes and load security. You can be fined for not stopping.
@@ -64,7 +64,7 @@ D) It lets you skip en route inspections that day
 ANSWER: A
 WHY: Taking time for pre-trip inspections prevents costly en route delays and crashes caused by mechanical failure.
 LEVEL: basic
-[C10-007] Chapter 10 | Guide p.233 | guide review Q7
+[C10-007] Chapter 10 | Guide p.232 | guide review Q7
 Q: A sign requires trucks to stop and check brakes. Must you stop?
 LINK: C10-003
 A) No, if you checked them at the start of the day
@@ -95,7 +95,7 @@ LEVEL: hard
 [C10-010] Chapter 10 | Guide p.201 | own
 Q: You hook up a different trailer during the day. What about its trip inspection report?
 A) Your truck's report from the morning covers it
-B) Carry that trailer's report for the day, or fill one out
+B) Carry that trailer's report, or fill one out
 C) Note the trailer number on your truck's report
 D) No report is needed for it until the next day
 ANSWER: B
@@ -214,8 +214,8 @@ LEVEL: standard
 [C10-017] Chapter 10 | Guide p.201 | own (gap check)
 Q: Which tools does the guide suggest bringing for a pre-trip inspection?
 A) Flashlight, tire gauge, chalk and ruler, pry tool, wrench, watch
-B) Tire gauge, tire billy, hammer, jack, watch
-C) Flashlight, tire gauge, torque wrench, creeper, multimeter
+B) Tire gauge, tire billy, hammer, jack, creeper and a watch
+C) Flashlight, tire gauge, torque wrench, creeper, multimeter and gloves
 D) Flashlight, wrench and watch only
 ANSWER: A
 WHY: Flashlight, tire gauge, chalk/marker and ruler for pushrod stroke, a pry tool, a wrench and a timer. Wear sturdy clothing, a hard hat and eye protection.
@@ -339,16 +339,16 @@ WHY: Wipe lenses as you check the lights and clean reflective tape so other road
 LEVEL: basic
 [C10-024] Chapter 10 | Guide p.233 | own (gap check)
 Q: At a pre-hill brake check, must you check pushrod travel if you have automatic slack adjusters?
-A) Only if the drums are hot
-B) No, automatics only need a daily check
+A) Yes, but only if the drums feel hot
+B) No, automatics adjust themselves
 C) Yes, even with automatic slack adjusters
-D) Only if the low-air warning has come on
+D) No, unless the low-air warning has come on
 ANSWER: C
 WHY: Check compressor pressure, no audible leaks, lines secure, drums and hubs not overheated, and pushrod travel, even with automatic adjusters.
 LEVEL: hard
 [C10-024b] Chapter 10 | Guide p.233 | variant of C10-024
 Q: Your vehicle has hydraulic brakes. Before going down a hill, what do you check?
-A) Pedal reserve and brake fluid level only
+A) Pushrod travel and the low-air warning
 B) Pushrod travel and drum temperature
 C) Pedal reserve, drums not overheated, no fluid leaks
 D) Nothing; pre-hill checks are for air brakes only
@@ -357,8 +357,8 @@ WHY: Hydraulic brakes: adequate pedal reserve, drums not overheated, and no hydr
 LEVEL: standard
 [C10-024c] Chapter 10 | Guide p.233 | variant of C10-024
 Q: How can you keep track of your brakes while driving (in-service checks)?
-A) Watch the air gauges and low-air warning, and feel the brakes
-B) Listen for the governor cutting in and out
+A) Watch the air gauges and warning, and feel the brakes
+B) Listen for the governor cutting in and out at each stop
 C) Stop every hour and check the pushrod travel
 D) Count how many brake applications you make per hour
 ANSWER: A

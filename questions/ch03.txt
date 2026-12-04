@@ -1,7 +1,7 @@
 ======================================================================
 CHAPTER 3: BASIC DRIVING SKILLS
 ======================================================================
-[C03-001] Chapter 3 | Guide p.30 | guide review Q1
+[C03-001] Chapter 3 | Guide p.30 | guide review Q2
 Q: What following distance should you keep when driving a bus, truck or other heavy vehicle in ideal conditions?
 A) At least 6 seconds
 B) At least 5 seconds
@@ -19,7 +19,7 @@ D) Driving on a dry, well-lit highway
 ANSWER: A
 WHY: The following distance rules are for ideal conditions. Road, vehicle, driver, traffic, lighting and weather conditions can all call for more space.
 LEVEL: basic
-[C03-002] Chapter 3 | Guide p.31 | guide review Q2
+[C03-002] Chapter 3 | Guide p.31 | guide review Q3
 Q: When must you drive in the right lane?
 A) Whenever your vehicle is over 4,600 kg
 B) When you can't keep up with the flow of traffic
@@ -46,7 +46,7 @@ D) an amber flashing light on the cab
 ANSWER: B
 WHY: Vehicles under 40 km/h should show a slow moving vehicle sign. Don't put it on anything stationary or going faster than 40 km/h. Amber lights need a permit.
 LEVEL: standard
-[C03-005] Chapter 3 | Guide p.32 | guide review Q3
+[C03-005] Chapter 3 | Guide p.32 | guide review Q4
 Q: What is a vehicle's "danger zone"?
 A) The distance you travel before you can stop
 B) The area your trailer sweeps in a turn
@@ -64,11 +64,11 @@ D) Use your high beams so you can see farther
 ANSWER: B
 WHY: Lower speed shortens the danger zone. Covering the brake pedal near hazards like intersections saves reaction time. Seeing farther helps, but doesn't shorten the distance you need to stop.
 LEVEL: standard
-[C03-006] Chapter 3 | Guide p.34 | guide review Q4
+[C03-006] Chapter 3 | Guide p.34 | guide review Q5
 Q: What is "off-tracking"?
 A) The rear wheels taking a shorter path than the front wheels in a turn
-B) The rear wheels drifting off the pavement on a straight road
-C) The trailer swaying from side to side at highway speed
+B) The rear wheels drifting onto the shoulder on a straight road at speed
+C) The trailer swaying from side to side at highway speed in a crosswind
 D) The front wheels turning at different angles in a turn
 ANSWER: A
 WHY: In a turn the rear wheels follow a different, tighter path than the front wheels. That difference is off track.
@@ -84,10 +84,10 @@ WHY: The longer the distance between the front and rear wheels, the more off tra
 LEVEL: basic
 [C03-007] Chapter 3 | Guide p.37 | guide review Q6/Q7
 Q: When turning right with a combination vehicle, what can happen if you turn too sharply?
-A) The trailer wheels ride over the curb or hit things on your right
+A) The trailer wheels hit the curb or objects on your right
 B) The trailer swings wide into the oncoming lane
 C) The front wheels ride up onto the curb at the corner
-D) The trailer wheels track exactly in the truck's path
+D) The trailer wheels follow exactly the same path as the truck's
 ANSWER: A
 WHY: Off-tracking pulls the trailer wheels inside your path. Too small a turning arc puts them over the curb or into poles, signs or anyone on your right.
 LEVEL: standard
@@ -100,7 +100,7 @@ D) The left one, closest to the median
 ANSWER: B
 WHY: The right-hand turn lane better accommodates your off-tracking.
 LEVEL: standard
-[C03-009] Chapter 3 | Guide p.37 | guide review Q9
+[C03-009] Chapter 3 | Guide p.37 | guide review Q10
 Q: You're approaching a narrow bridge with a curved approach. What should you base your speed and line on?
 A) Your vehicle's off-track
 B) Staying centred on the road
@@ -109,7 +109,7 @@ D) The posted speed limit
 ANSWER: A
 WHY: Use what you know about your vehicle's off-track to set your speed and line so you enter the bridge safely.
 LEVEL: standard
-[C03-010] Chapter 3 | Guide p.42 | guide review Q10
+[C03-010] Chapter 3 | Guide p.42 | guide review Q11
 Q: You must back up and no guide is available. What should you do?
 A) Turn on your four-way flashers and back up slowly
 B) Back up slowly, sounding the horn once before you start
@@ -163,7 +163,7 @@ D) Hold a steady speed so they can judge it
 ANSWER: B
 WHY: Help them pass safely by slowing and giving room. Don't wave them by; you may encourage an unsafe pass.
 LEVEL: basic
-[C03-013] Chapter 3 | Guide p.53 | guide review Q15
+[C03-013] Chapter 3 | Guide p.54 | guide review Q15
 Q: Which of these vehicles must stop at ALL uncontrolled main railway crossings?
 A) Every commercial vehicle over 4,600 kg
 B) Vehicles hauling explosive or flammable cargo
@@ -172,7 +172,7 @@ D) Any truck or truck combination with more than two axles
 ANSWER: B
 WHY: School buses carrying children, buses carrying passengers, and vehicles hauling explosive, poisonous, flammable, combustible or corrosive cargo or LPG must stop. A loaded equipment trailer isn't on the list.
 LEVEL: standard
-[C03-013b] Chapter 3 | Guide p.53 | variant of C03-013
+[C03-013b] Chapter 3 | Guide p.54 | variant of C03-013
 Q: When you stop for a railway crossing, how far from the crossing should you stop?
 A) 2 to 5 m
 B) 15 to 30 m
@@ -181,7 +181,7 @@ D) 5 to 15 m
 ANSWER: D
 WHY: Stop 5 to 15 m from the crossing, look and listen, and don't shift gears while crossing.
 LEVEL: hard
-[C03-013c] Chapter 3 | Guide p.53 | variant of C03-013
+[C03-013c] Chapter 3 | Guide p.54 | variant of C03-013
 Q: While driving across a railway track, you should:
 A) shift to neutral and coast across
 B) shift down for more power as you cross
@@ -190,16 +190,16 @@ D) shift up to clear the tracks sooner
 ANSWER: C
 WHY: Don't shift gears while crossing. A missed shift could leave you stuck on the tracks.
 LEVEL: basic
-[C03-014] Chapter 3 | Guide p.57 | guide review Q16
+[C03-014] Chapter 3 | Guide p.58 | guide review Q16
 Q: What happens to a tire that is underinflated?
-A) It bounces and loses contact with the road
+A) It can bounce and lose contact with the road
 B) It flexes more, builds heat, and can blow out
 C) It grips the road better and runs cooler
 D) It wears mostly in the centre of the tread
 ANSWER: B
 WHY: More flexing means more heat. Underinflation wears the outer edges; overinflation wears the centre.
 LEVEL: basic
-[C03-014b] Chapter 3 | Guide p.57 | variant of C03-014
+[C03-014b] Chapter 3 | Guide p.58 | variant of C03-014
 Q: When should you check and adjust tire pressure?
 A) When the tires are warm, using a gauge
 B) After a run, letting air out if it reads high
@@ -208,7 +208,7 @@ D) Any time, by thumping the tire with a billy
 ANSWER: C
 WHY: Check and adjust pressure when the tires are cool, with a tire pressure gauge.
 LEVEL: basic
-[C03-015] Chapter 3 | Guide p.58 | guide review Q17
+[C03-015] Chapter 3 | Guide p.59 | guide review Q17
 Q: A tire on your TRAILER is defective if it has less than how much tread?
 A) 3 mm (1/8 in)
 B) 0.8 mm (1/32 in)
@@ -217,7 +217,7 @@ D) 3.5 mm (3/16 in)
 ANSWER: C
 WHY: Trailer tires need at least 1.6 mm. Front tires on a vehicle of 5,500 kg GVW or more need 3 mm; winter tires need 3.5 mm.
 LEVEL: hard
-[C03-015b] Chapter 3 | Guide p.58 | variant of C03-015
+[C03-015b] Chapter 3 | Guide p.59 | variant of C03-015
 Q: A tire is also defective if it has a cut or snag longer than ___ that is deep enough to expose the ply cords.
 A) 1 cm (3/8 in)
 B) 10 cm (4 in)
@@ -226,7 +226,7 @@ D) 5 cm (2 in)
 ANSWER: C
 WHY: Tread damage longer than 2.5 cm that exposes the cords makes the tire defective.
 LEVEL: hard
-[C03-015c] Chapter 3 | Guide p.58 | variant of C03-015
+[C03-015c] Chapter 3 | Guide p.59 | variant of C03-015
 Q: Radial and bias-ply tires may be:
 A) never used on the same vehicle
 B) on the same vehicle, but not on the same axle
@@ -235,7 +235,7 @@ D) on the same axle, if they're the same size
 ANSWER: B
 WHY: They may be on the same vehicle but not on the same axle (and mixing isn't recommended).
 LEVEL: hard
-[C03-015d] Chapter 3 | Guide p.58 | own
+[C03-015d] Chapter 3 | Guide p.59 | own
 Q: After changing a wheel, what should you do?
 A) Recheck the nuts with a torque wrench after a short drive
 B) Retorque the nuts only if you later see rust streaks
@@ -244,7 +244,7 @@ D) Recheck the nuts at the next scheduled service
 ANSWER: A
 WHY: Recheck wheel nuts after a short drive, always with a torque wrench. Wheel separations are a real danger.
 LEVEL: standard
-[C03-016] Chapter 3 | Guide p.60 | guide review Q18
+[C03-016] Chapter 3 | Guide p.61 | guide review Q18
 Q: Your vehicle breaks down on the highway. Where should you place your warning devices?
 A) About 30 m behind only
 B) About 100 m behind only
@@ -253,16 +253,16 @@ D) About 30 m ahead and 30 m behind
 ANSWER: D
 WHY: Move as far off the road as possible and place devices about 30 m ahead and behind. More, farther out, is good practice.
 LEVEL: standard
-[C03-016b] Chapter 3 | Guide p.60 | variant of C03-016
+[C03-016b] Chapter 3 | Guide p.61 | variant of C03-016
 Q: In daylight, what is the minimum warning equipment for a disabled commercial vehicle that must carry it?
-A) One red flag at least 30 x 30 cm, placed 30 m behind
+A) One red flag at least 30 x 30 cm, placed 30 m behind the vehicle
 B) Four-way flashers, plus one red flag at least 30 x 30 cm
 C) Two red lanterns, one 30 m ahead and one 30 m behind
-D) Two red flags at least 30 x 30 cm, or two approved daylight devices
+D) Two red flags (30 x 30 cm) or two approved daylight devices
 ANSWER: D
 WHY: In daylight: two red flags at least 30 x 30 cm, or two devices approved for daylight use (such as flares, fuses and reflectors). Red lanterns are for night.
 LEVEL: hard
-[C03-017] Chapter 3 | Guide p.66 | guide review Q19
+[C03-017] Chapter 3 | Guide p.67 | own
 Q: Your vehicle catches fire under the hood. What should you do?
 A) Keep the hood shut; aim from underneath or through the radiator
 B) Keep the hood shut; spray water in through the grille
@@ -271,7 +271,7 @@ D) Open the hood fully; aim at the base of the flames
 ANSWER: A
 WHY: Opening the hood feeds the fire air. Fight it from underneath or through the radiator, with the wind at your back. Don't use water on fuel or oil fires.
 LEVEL: hard
-[C03-017b] Chapter 3 | Guide p.66 | variant of C03-017
+[C03-017b] Chapter 3 | Guide p.67 | variant of C03-017
 Q: If your vehicle carries a fire extinguisher, how often should you check it?
 A) Monthly
 B) Yearly
@@ -280,7 +280,7 @@ D) Daily
 ANSWER: D
 WHY: If your vehicle carries firefighting equipment, check it daily, and know how to use it.
 LEVEL: standard
-[C03-018] Chapter 3 | Guide p.50 | own
+[C03-018] Chapter 3 | Guide p.51 | own
 Q: You park a truck and trailer facing downhill. It has a manual transmission. Which gear do you leave it in?
 A) The highest forward gear
 B) Reverse
@@ -570,8 +570,8 @@ WHY: Pass vulnerable road users no closer than 1 m where the limit is 50 km/h or
 LEVEL: hard
 [C03-038b] Chapter 3 | Guide p.50 | variant of C03-038
 Q: To give a cyclist room, may you cross a single or double yellow centre line?
-A) No, never across a double line
-B) Only a single line, never a double
+A) No, not across a double line
+B) Across a single line, but not a double
 C) Yes, if it's safe; signal first
 D) Only if the cyclist waves you by
 ANSWER: C
@@ -617,7 +617,7 @@ LEVEL: standard
 Q: You drive out of an alley onto a highway. What must you do?
 A) Slow down at the sidewalk, then merge with the traffic
 B) Stop before the sidewalk, then yield to pedestrians and traffic
-C) Stop at the edge of the road, just past the sidewalk
+C) Stop at the edge of the road, just past the sidewalk, then merge
 D) Stop only if there's a stop sign at the exit
 ANSWER: B
 WHY: Stop before you cross the sidewalk area, then yield to pedestrians and to vehicles on the highway.
@@ -943,7 +943,7 @@ Q: What's the main risk of driving faster than the traffic flow?
 A) Other drivers will start to tailgate and pass you
 B) Your brakes cool down too much between your stops
 C) You can't keep a safe following distance or stop safely
-D) None, as long as you stay under the limit
+D) You use more fuel, but there's no safety risk
 ANSWER: C
 WHY: Driving faster than the flow means less following distance, more lane changes and decisions, and more fatigue.
 LEVEL: basic

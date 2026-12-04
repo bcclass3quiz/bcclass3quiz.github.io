@@ -20,15 +20,6 @@ D) Yellow
 ANSWER: C
 WHY: Blue is the control (service) line; red is the supply (emergency) line.
 LEVEL: standard
-[C09-001] Chapter 9 | Guide p.189 | own
-Q: Operating a vehicle with defective brakes, including excess pushrod stroke, can bring a fine of up to:
-A) $2,000
-B) $1,000
-C) $500
-D) $5,000
-ANSWER: A
-WHY: Up to $2,000. You must check slack adjusters, manual and automatic, daily.
-LEVEL: hard
 [C08-003] Chapter 8 | Guide p.145 | own
 Q: Why do heavy commercial vehicles use air brakes instead of hydraulic brakes?
 A) They keep working with the engine shut off for hours
@@ -85,7 +76,7 @@ WHY: The pushrod pushes the slack adjuster, which rotates the s-cam to force the
 LEVEL: standard
 [C08-009] Chapter 8 | Guide p.150 | own
 Q: When does the air compressor run?
-A) Whenever the engine is running
+A) Always, whenever the engine is running
 B) Only when reservoir pressure is low
 C) Only when the governor signals it
 D) Only when you press the brake pedal
@@ -194,7 +185,7 @@ ANSWER: B
 WHY: Air can only flow one way, so a failure in the compressor, discharge line or supply reservoir won't drain the primary and secondary reservoirs. Choosing the higher pressure is the two-way check valve.
 LEVEL: standard
 [C08-021] Chapter 8 | Guide p.160 | own
-Q: A line breaks and the primary reservoir loses all its air. What happens when you brake?
+Q: In a typical dual system, a line breaks and the primary reservoir loses all its air. What happens when you brake?
 A) No service brakes work, so the spring brakes apply
 B) Only the steering axle brakes apply; stopping takes longer
 C) All brakes still work normally from the secondary tank
@@ -242,7 +233,7 @@ LEVEL: standard
 Q: Why can't you rely on the service air brakes for parking?
 A) Holding them on wears out the compressor
 B) Air can leak away and the vehicle could roll
-C) They overheat if held on for a long time
+C) They can overheat if held on for a long time
 D) They only hold on the drive axles
 ANSWER: B
 WHY: Parking on air alone is unreliable and illegal. Any leak or failure would lose the air. Parking brakes must hold mechanically and not depend on air pressure.
@@ -297,7 +288,7 @@ Q: To avoid compounding the brakes during a pre-trip, you should:
 A) Release the spring brakes before a heavy brake application
 B) Use the hand valve instead of the foot valve
 C) Apply the spring brakes before a heavy brake application
-D) Make all brake applications with the engine off
+D) Apply the foot valve and the hand valve together
 ANSWER: A
 WHY: Always release the spring brakes before a heavy brake application. A light application of under 30 to 40 psi to keep the vehicle from rolling isn't harmful.
 LEVEL: standard
@@ -305,10 +296,10 @@ LEVEL: standard
 Q: When is caging (manually releasing) a spring parking brake appropriate?
 A) Before parking on a steep hill overnight
 B) During the brake adjustment check on a pre-trip
-C) Whenever you need to move a vehicle with low air
-D) Only in an emergency, with the wheels blocked first
+C) As a normal way to release the parking brakes
+D) By a mechanic making a repair, or to tow a vehicle that has lost all its air
 ANSWER: D
-WHY: Caging is for mechanics or emergencies only, such as towing a vehicle that has lost all its air. Block the wheels first; once caged, that wheel has no parking brake.
+WHY: Caging is for mechanics making a repair, or to release the brakes when all air is lost and the vehicle must be towed. Block the wheels first; once caged, that wheel has no parking brake.
 LEVEL: basic
 [C08-033] Chapter 8 | Guide p.166 | own
 Q: In a dual system, what does the two-way check valve supplying the parking brake control do?
@@ -454,7 +445,16 @@ D) "Slippery road" all winter
 ANSWER: B
 WHY: Keep it in the normal (dry road) position. Use "slippery road" (reduced front braking) only when weather and road conditions make it essential for safety.
 LEVEL: standard
-[C09-002] Chapter 9 | Guide p.189 | own
+[C09-001] Chapter 9 | Guide p.189 | guide review Q3
+Q: Operating a vehicle with defective brakes, including excess pushrod stroke, can bring a fine of up to:
+A) $2,000
+B) $1,000
+C) $500
+D) $5,000
+ANSWER: A
+WHY: Up to $2,000. You must check slack adjusters, manual and automatic, daily.
+LEVEL: hard
+[C09-002] Chapter 9 | Guide p.189 | guide review Q2
 Q: Who is ultimately responsible for making sure the brakes are properly adjusted before the vehicle moves?
 A) Whoever last adjusted them
 B) The carrier's safety officer
@@ -490,16 +490,16 @@ D) 3 inches (76 mm)
 ANSWER: A
 WHY: A Type 30 has 2 1/2 inches of maximum stroke. A Type 30LS (long stroke) has 3 inches. 1 3/4 inches is the manual adjustment limit.
 LEVEL: hard
-[C09-006] Chapter 9 | Guide p.191 | own
+[C09-006] Chapter 9 | Guide p.191 | guide review Q4
 Q: Why is a brake that's barely in adjustment dangerous on a long downgrade?
-A) Hot air in the chamber loses pressure
+A) Hot air in the chamber can lose pressure
 B) Hot drums expand, so the chamber can bottom out
 C) Hot drums contract and lock the brake on
 D) Hot linings shrink, so the slack adjuster backs off
 ANSWER: B
 WHY: Cast iron drums expand when hot, so the pushrod has to travel farther. A brake that seemed fine when cool can bottom out and lose its braking power.
 LEVEL: standard
-[C09-007] Chapter 9 | Guide p.191 | own
+[C09-007] Chapter 9 | Guide p.191 | guide review Q6
 Q: What's the first thing to do before checking brake adjustment?
 A) Drain all the air reservoirs
 B) Park safely and block the wheels
@@ -508,7 +508,7 @@ D) Apply the spring parking brakes
 ANSWER: B
 WHY: Block the wheels first. Then have full air pressure, spring brakes released, and the engine off so you can hear leaks.
 LEVEL: basic
-[C09-008] Chapter 9 | Guide p.192 | own
+[C09-008] Chapter 9 | Guide p.192 | guide review Q7
 Q: Using the applied stroke method, how much brake application pressure should you hold?
 A) 60 to 70 psi
 B) 90 to 100 psi
@@ -544,7 +544,7 @@ D) The chamber is a long stroke type
 ANSWER: A
 WHY: The marking shows when pushrod travel is excessive and needs immediate attention. Don't wait until it's visible before adjusting.
 LEVEL: basic
-[C09-012] Chapter 9 | Guide p.194 | own
+[C09-012] Chapter 9 | Guide p.194 | guide review Q8
 Q: While turning a manual slack adjuster's adjusting bolt, how do you know you're turning it the right way?
 A) The cam turns the way it does when the brakes release
 B) The cam turns the way it does when the brakes apply
@@ -564,7 +564,7 @@ WHY: Backing off about 1/3 turn gives the correct running clearance. Make sure t
 LEVEL: hard
 [C09-014] Chapter 9 | Guide p.195 | own
 Q: Do automatic slack adjusters need to be checked?
-A) Yes, daily; too much stroke means a mechanic must repair it
+A) Yes, daily; too much stroke means the brake needs repair
 B) No, they adjust themselves as the linings wear
 C) Only at the annual inspection
 D) Yes, daily; too much stroke means you adjust it yourself

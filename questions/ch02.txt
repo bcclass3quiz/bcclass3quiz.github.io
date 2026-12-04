@@ -26,7 +26,7 @@ B) 6 times
 C) 4 times
 D) 2 times
 ANSWER: A
-WHY: Weight ×2 and speed ×4 combine: 2 × 4 = 8 times the stopping power.
+WHY: Doubling weight needs 2 times the stopping power and doubling speed needs 4 times, so doubling both needs 2 × 4 = 8 times.
 LEVEL: standard
 [C02-002] Chapter 2 | Guide p.17 | guide review Q2
 Q: How is the heat produced by braking got rid of?
@@ -47,8 +47,8 @@ ANSWER: C
 WHY: Overheated drums expand away from the linings, so the brakes lose effectiveness. Avoid it by using a lower gear on downgrades instead of riding the brakes. The delay before air brakes apply is brake lag.
 LEVEL: basic
 [C02-004] Chapter 2 | Guide p.25 | guide review Q5
-Q: Which of these is most likely to cause a combination vehicle to jackknife?
-A) Braking too hard, or trailer-only, on a slippery road
+Q: Which of these can cause a combination vehicle to jackknife?
+A) Braking too hard, or with only the trailer brakes, on a slippery road
 B) Using a lower gear than usual on a downgrade
 C) Driving through deep water without braking
 D) Riding the brakes on a long downgrade
@@ -101,20 +101,20 @@ ANSWER: D
 WHY: Reduce speed before the water. A slight constant drag on the brakes while you drive through keeps water out of the drums and shoes.
 LEVEL: standard
 [C02-012] Chapter 2 | Guide p.17 | guide review Q1
-Q: What's the final factor that decides whether a vehicle will move or stop?
-A) The engine's power and the gearing
-B) The friction between the linings and the drums
+Q: According to the guide, what's the final factor that decides whether a vehicle will move or stop?
+A) The engine's power and gearing
+B) The size of the brake chambers
 C) The contact between the tires and the road
-D) The air pressure available to the brakes
+D) The air pressure in the reservoirs
 ANSWER: C
 WHY: A vehicle won't go or stop without traction. The final factor is the contact between the vehicle and the road through the tires.
 LEVEL: standard
 [C02-013] Chapter 2 | Guide p.19 | own (gap check)
 Q: Total stopping distance in a vehicle with air brakes is made up of:
-A) Perception, reaction and braking time
-B) Reaction, brake lag and braking time
+A) Perception, reaction, braking and recovery time
+B) Reaction, brake lag, braking and cooling time
 C) Perception, reaction, brake lag and braking time
-D) Perception, brake lag and braking time
+D) Perception, brake lag, braking and coasting time
 ANSWER: C
 WHY: Perception time + reaction time + brake lag time + braking time = total stopping time. Brake lag is what air brakes add compared with a car.
 LEVEL: standard
@@ -137,7 +137,7 @@ ANSWER: C
 WHY: Most brake components work best around 120 °C and should not go over 250 °C.
 LEVEL: hard
 [C02-015] Chapter 2 | Guide p.20 | own (gap check)
-Q: What are the top two factors for commercial drivers in police-reported casualty crashes?
+Q: According to the guide's B.C. collision statistics, what are the top two factors for commercial drivers in police-reported casualty crashes?
 A) Driving without due care and attention, and unsafe speed
 B) Unsafe speed, and brakes out of adjustment
 C) Driving without due care and attention, and impairment
@@ -147,19 +147,19 @@ WHY: Driving without due care and attention and unsafe speed are the top two fac
 LEVEL: hard
 [C02-016] Chapter 2 | Guide p.22 | own (gap check)
 Q: What are the four main types of retarders?
-A) Exhaust, driveline, wheel and compression
-B) Engine, exhaust, transmission and air
-C) Engine, hydraulic, spring and electric
+A) Exhaust, driveline, wheel-mounted and compression-release
+B) Engine, exhaust, transmission and trailer air
+C) Engine, hydraulic, spring-applied and electric
 D) Engine, exhaust, hydraulic driveline and electric driveline
 ANSWER: D
 WHY: The four main types are engine, exhaust, hydraulic driveline and electric driveline retarders.
 LEVEL: standard
 [C02-016b] Chapter 2 | Guide p.22 | variant of C02-016
 Q: A town has posted signs restricting the use of engine brakes. What do you do?
-A) Use it only if your muffler is in good shape
-B) Use it only on steep downgrades in town
+A) Use it if your muffler is in good shape
+B) Use it on steep downgrades in town
 C) Obey the signs and don't use the engine brake
-D) Use it only during daytime hours
+D) Use it during daytime hours
 ANSWER: C
 WHY: Many municipalities post signs restricting engine retarders or engine brakes. Obey these signs.
 LEVEL: basic
@@ -213,7 +213,7 @@ Q: What are runaway lanes for?
 A) Letting slow trucks move aside on a climb
 B) Pulling over to chain up out of traffic
 C) Pulling over to check your brakes before a hill
-D) Slowing and stopping a vehicle whose brakes fail downhill
+D) Stopping a vehicle whose brakes fail on a downgrade
 ANSWER: D
 WHY: Runaway lanes help slow and stop vehicles whose brakes fail on a downgrade. Use them only for that.
 LEVEL: basic
@@ -230,7 +230,7 @@ LEVEL: standard
 Q: Which statement about ABS is TRUE?
 A) ABS lets you stop sooner on every surface
 B) ABS lets you drive faster safely on slippery roads
-C) On some surfaces, like gravel, ABS can take longer to stop
+C) On gravel, ABS can take longer to stop
 D) ABS means you can follow more closely safely
 ANSWER: C
 WHY: ABS doesn't let you drive faster or stop sooner. On gravel, braking distance may be longer. It helps you keep steering control.

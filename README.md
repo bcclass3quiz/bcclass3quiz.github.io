@@ -69,7 +69,7 @@ Pick chapters, pick how many questions, and go. At the end you can review and re
 | Path | What it is |
 |---|---|
 | `study-notes/` | Quick cheat sheet and newcomer study guide (Markdown; built into pages in `docs/`) |
-| `questions/class3-questions.txt` | The question bank, plain text. This is the file to edit. |
+| `questions/ch01.txt` ... `ch11.txt` | The question bank, plain text, one file per chapter (see `questions/README.md`). These are the files to edit. |
 | `tools/quiz-template.html` | The quiz page (HTML, CSS, JavaScript) without data |
 | `tools/build.py` | Checks the question file and builds the quiz page |
 | `tools/make_pics.py` | Draws the pictures (SVG) into `tools/pics/` |

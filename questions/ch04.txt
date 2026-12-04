@@ -1,0 +1,187 @@
+======================================================================
+CHAPTER 4: FUEL-EFFICIENT DRIVING
+======================================================================
+[C04-001] Chapter 4 | Guide p.69 | guide review Q1
+Q: By using fuel-efficient driving techniques, how much can you improve your fuel economy?
+A) Up to 10%
+B) Up to 50%
+C) Up to 20%
+D) Up to 30%
+ANSWER: D
+WHY: Fuel-efficient driving habits can improve fuel economy by up to 30%.
+[C04-002] Chapter 4 | Guide p.70 | guide review Q3
+Q: How long should a diesel engine idle to warm up in normal (above 0 °C) temperatures?
+A) Under 1 minute
+B) 15 to 20 minutes
+C) 3 to 5 minutes
+D) 7 to 10 minutes
+ANSWER: C
+WHY: 3 to 5 minutes, or 7 to 10 minutes below 0 °C. Any longer wastes fuel and can damage the engine.
+[C04-002b] Chapter 4 | Guide p.70 | variant of C04-002
+Q: Below 0 °C, how long should you let the engine warm up?
+A) 7 to 10 minutes
+B) 15 to 20 minutes
+C) 30 minutes or more
+D) 3 to 5 minutes
+ANSWER: A
+WHY: Below 0 °C, warm up for 7 to 10 minutes. Then drive gently, keeping the r.p.m. down for several kilometres.
+[C04-003] Chapter 4 | Guide p.72 | guide review Q4
+Q: You'll be stopped at a truck stop for a while. What's best for fuel use and the engine?
+A) Idle for the first 30 minutes, then shut it off
+B) Leave it idling at a higher r.p.m.
+C) Leave it idling so it stays warm
+D) Turn the engine off
+ANSWER: D
+WHY: Turning the engine off is more economical than leaving it running. Idling can burn up to 4 L of fuel per hour, adds wear and makes unnecessary emissions.
+[C04-004] Chapter 4 | Guide p.73 | own
+Q: Every 10 psi (69 kPa) a tire is underinflated wastes about how much fuel?
+A) 1%
+B) 10%
+C) 5%
+D) 3%
+ANSWER: A
+WHY: Each 10 psi of underinflation wastes about 1% of fuel, and wears the tire faster.
+[C04-005] Chapter 4 | Guide p.74 | guide review Q7
+Q: Between 90 and 100 km/h, roughly how much of your fuel goes into overcoming air resistance?
+A) About 25%
+B) About 50%
+C) About 15 to 20%
+D) About 75%
+ANSWER: B
+WHY: About half the fuel at 90 to 100 km/h overcomes air resistance. That's why aerodynamic features can save 15 to 20%.
+[C04-006] Chapter 4 | Guide p.71 | own
+Q: Compared with driving at 90 km/h, driving at 105 km/h uses about:
+A) 40% more fuel
+B) 5% more fuel
+C) 20% more fuel
+D) 10% more fuel
+ANSWER: C
+WHY: At 105 km/h you're going about 15% faster than at 90 km/h, but you use about 20% more fuel.
+[C04-007] Chapter 4 | Guide p.70 | own (gap check)
+Q: How should you start a cold heavy-duty diesel engine?
+A) Hold the throttle about halfway down
+B) Use a shot of ether every cold start
+C) Pump the throttle a few times first
+D) Keep your foot off the throttle
+ANSWER: D
+WHY: Use zero throttle and don't pump it; pumping isn't effective and wastes fuel. Use ether only sparingly, if the manual allows it, because it can damage the engine.
+[C04-008] Chapter 4 | Guide p.70 | own (gap check)
+Q: Driving on snow-covered roads can increase fuel use by about:
+A) 15 to 20 per cent
+B) 5 to 10 per cent
+C) 40 to 50 per cent
+D) 25 to 35 per cent
+ANSWER: A
+WHY: Snow-covered roads can increase fuel consumption by 15 to 20 per cent.
+[C04-009] Chapter 4 | Guide p.70 | own (gap check)
+Q: You fuelled up with summer fuel in California and are heading back to the B.C. interior in winter. What's the concern?
+A) It isn't legal to use in B.C.
+B) It can cause engine problems in cold weather
+C) It burns faster, so you'll need more stops
+D) It reduces engine power on long climbs
+ANSWER: B
+WHY: Summer fuel can improve economy by up to 3 per cent, but can cause engine problems in cold weather. Use the right fuel for the season and where you're going.
+[C04-010] Chapter 4 | Guide p.70 | own (gap check)
+Q: Which route is usually the most fuel-efficient?
+A) A flat multi-lane highway
+B) A shorter mountainous highway
+C) Suburban roads that avoid the highway
+D) A flat two-lane highway
+ANSWER: A
+WHY: A flat multi-lane highway beats a flat two-lane highway (by 4 to 11%), a mountainous highway (by up to 18%) and suburban roads (by 25 to 35%).
+[C04-011] Chapter 4 | Guide p.71 | own (gap check)
+Q: For fuel economy, how should you run the engine?
+A) In a lower gear, at a higher r.p.m.
+B) In whatever gear keeps the turbo boost high
+C) In the highest gear range, at a low r.p.m.
+D) Close to maximum governed r.p.m.
+ANSWER: C
+WHY: Run in the highest gear range to keep the r.p.m. low, and shift before maximum governed r.p.m.
+[C04-011b] Chapter 4 | Guide p.71 | variant of C04-011
+Q: Why should you always use the clutch when shifting?
+A) Skipping it overheats the clutch brake
+B) Skipping it makes the engine lug and waste fuel
+C) Skipping it can wear the teeth on the transmission gears
+D) Skipping it can stall the engine at low speeds
+ANSWER: C
+WHY: Failing to use the clutch can wear down the gear teeth. Smooth shifting can improve operating costs by 30 per cent.
+[C04-012] Chapter 4 | Guide p.71 | own (gap check)
+Q: You're going over the top of a hill. What's the fuel-smart move?
+A) Keep the throttle on to carry speed into the descent
+B) Shift up a gear and let the truck roll down
+C) Back off the throttle and shift up for the descent
+D) Back off the throttle and select a lower gear for the descent
+ANSWER: D
+WHY: Back off the throttle at the top and pick a lower gear to go down.
+[C04-013] Chapter 4 | Guide p.72 | own (gap check)
+Q: You see a red light ahead that's been red for a while. What's most fuel-efficient?
+A) Coast in neutral up to the light
+B) Ease off the throttle and slow down gradually
+C) Speed up slightly so you'll arrive as it changes
+D) Keep your speed, then brake firmly near the line
+ANSWER: B
+WHY: Let off the throttle early. If the light turns green before you arrive, you avoid a full stop, which saves fuel.
+[C04-014] Chapter 4 | Guide p.73 | own (gap check)
+Q: How often should you do en route inspections, including tires and cargo?
+A) At least every hour
+B) At least every three hours
+C) At least once per shift
+D) At least every five hours
+ANSWER: B
+WHY: Monitor your gauges and do en route inspections, including tires and cargo, at least every three hours.
+[C04-015] Chapter 4 | Guide p.73 | own (gap check)
+Q: How do air leaks affect fuel efficiency?
+A) The compressor runs longer, which uses more fuel
+B) The brakes drag, which adds rolling resistance
+C) The engine fan runs more to cool the compressor
+D) They don't affect fuel use, only braking
+ANSWER: A
+WHY: Air leaks reduce air brake effectiveness and make the compressor run longer, lowering fuel efficiency.
+[C04-016] Chapter 4 | Guide p.73 | own (gap check)
+Q: Low-viscosity lubricants such as synthetic motor oil can improve fuel economy by up to:
+A) 15 per cent
+B) 1 per cent
+C) 4 per cent
+D) 10 per cent
+ANSWER: C
+WHY: Low-viscosity lubricants can improve fuel economy by up to 4 per cent.
+[C04-017] Chapter 4 | Guide p.74 | own (gap check)
+Q: Two trucks can carry the same payload. Which saves more fuel?
+A) The lighter one
+B) The one with more horsepower
+C) The one with taller gearing
+D) The heavier one
+ANSWER: A
+WHY: The lighter truck gives better fuel economy and lower operating costs.
+[C04-018] Chapter 4 | Guide p.75 | own (gap check)
+Q: Which tire tread design is more fuel-efficient on drive and steering axles?
+A) Rib tread
+B) Mixed rib and lug
+C) Lug tread
+D) Block tread
+ANSWER: A
+WHY: Rib tread is more fuel-efficient than lug tread. Super-single tires on drive axles also have low rolling resistance and are lighter.
+[C04-019] Chapter 4 | Guide p.75 | own (gap check)
+Q: How can you load a flatbed to save fuel?
+A) Stack it high at the front to block the wind
+B) Load most of it at the rear
+C) Keep it low, but leave it uncovered
+D) Keep the load low and cover it with a tarp
+ANSWER: D
+WHY: Keeping the load low and tarped improves aerodynamics and reduces fuel use.
+[C04-020] Chapter 4 | Guide p.75 | own (gap check)
+Q: What do fuel heaters do?
+A) Help the oil circulate on cold starts
+B) Keep the engine warm while parked
+C) Prevent fuel gelling in cold weather
+D) Warm the cab without idling
+ANSWER: C
+WHY: Fuel heaters prevent gelling. Oil pan and block heaters help cold starts and oil circulation.
+[C04-021] Chapter 4 | Guide p.75 | own (gap check)
+Q: Which of these increases aerodynamic drag on a tractor-trailer?
+A) Wheels that aren't aligned and tracking parallel
+B) Side skirts and a rear air dam on the trailer
+C) A trailer gap reducer
+D) A sloped hood and rounded fenders
+ANSWER: A
+WHY: Misaligned wheels add drag. Aerodynamic features like skirts, air dams and gap reducers can improve economy 15 to 20 per cent.

@@ -1,0 +1,243 @@
+======================================================================
+CHAPTER 2: BRAKING AND STOPPING
+======================================================================
+[C02-001] Chapter 2 | Guide p.20 | guide review Q3
+Q: If the weight of a vehicle is doubled, how many times must its stopping power increase?
+A) 3 times
+B) 8 times
+C) 4 times
+D) 2 times
+ANSWER: D
+WHY: Double the weight needs double the stopping power. Double the speed needs 4 times. Double both needs 8 times.
+[C02-001b] Chapter 2 | Guide p.20 | variant of C02-001
+Q: If you double your speed, how many times must your stopping power increase?
+A) 2 times
+B) 8 times
+C) 4 times
+D) 3 times
+ANSWER: C
+WHY: Stopping power goes up with the square of speed: double the speed needs 4 times the stopping power.
+[C02-001c] Chapter 2 | Guide p.20 | variant of C02-001
+Q: You double both the weight and the speed of a vehicle. How many times must its stopping power increase?
+A) 8 times
+B) 6 times
+C) 4 times
+D) 2 times
+ANSWER: A
+WHY: Weight ×2 and speed ×4 combine: 2 × 4 = 8 times the stopping power.
+[C02-002] Chapter 2 | Guide p.17 | guide review Q2
+Q: How is the heat produced by braking got rid of?
+A) Through the brake drums or rotors into the air
+B) Through the brake linings into the axle
+C) Through the wheel bearings and hubs
+D) Through the tires into the road surface
+ANSWER: A
+WHY: Braking turns motion into heat. The drums (or rotors) absorb it and pass it to the surrounding air.
+[C02-003] Chapter 2 | Guide p.21 | guide review Q4
+Q: What is brake fade?
+A) The delay before air brakes start to apply
+B) Brakes pulling to one side when they're wet
+C) Loss of braking power when the brakes overheat
+D) Loss of braking power when air pressure drops
+ANSWER: C
+WHY: Overheated drums expand away from the linings, so the brakes lose effectiveness. Avoid it by using a lower gear on downgrades instead of riding the brakes. The delay before air brakes apply is brake lag.
+[C02-004] Chapter 2 | Guide p.25 | guide review Q5
+Q: Which of these is most likely to cause a combination vehicle to jackknife?
+A) Braking too hard, or trailer-only, on a slippery road
+B) Using a lower gear than usual on a downgrade
+C) Driving through deep water without braking
+D) Riding the brakes on a long downgrade
+ANSWER: A
+WHY: Poor braking, too much brake force, misuse of retarders, or braking with only the trailer brakes on slippery roads can lock wheels and cause a jackknife. Riding the brakes causes brake fade; water causes wet, weak brakes.
+[C02-005] Chapter 2 | Guide p.25 | guide review Q6
+Q: What does an anti-lock braking system (ABS) do?
+A) Stops the drive wheels spinning when you accelerate
+B) Applies the brakes if you get too close to a vehicle
+C) Shortens your stopping distance on every surface
+D) Keeps the wheels from locking so you can still steer
+ANSWER: D
+WHY: ABS prevents wheel lock-up so you keep steering control. It doesn't always stop you faster; on gravel it can take longer. Limiting wheel spin under power is traction control (ATC).
+[C02-005b] Chapter 2 | Guide p.26 | variant of C02-005
+Q: How should you brake in an emergency in a vehicle with ABS?
+A) Firm, continuous pressure; don't pump the pedal
+B) Pump the pedal so the wheels don't lock
+C) Firm pressure, easing off if the pedal shudders
+D) Light, steady pressure so the ABS doesn't kick in
+ANSWER: A
+WHY: Apply firm, hard, continuous pressure until you stop. Pumping turns the system on and off. Noise, pedal movement and shudder are normal; keep the pressure on.
+[C02-006] Chapter 2 | Guide p.27 | guide review Q6 (ATC part)
+Q: What does automatic traction control (ATC) do?
+A) Reduces drive-wheel spin when accelerating on slippery roads
+B) Applies the trailer brakes if the trailer starts to sway
+C) Prevents the wheels from locking when you brake hard
+D) Keeps the vehicle from rolling back on a hill
+ANSWER: A
+WHY: ATC uses the ABS wheel sensors to detect a spinning drive wheel. It brakes that wheel or cuts engine power. ABS is about braking; ATC is about accelerating.
+[C02-007] Chapter 2 | Guide p.24 | own
+Q: On a long downgrade, which gear should you use?
+A) The same gear you'd use to climb the same hill
+B) A lower gear than you'd use to climb the same hill
+C) Your current gear; downshift once your speed builds
+D) A higher gear, using the brakes to hold your speed
+ANSWER: B
+WHY: Choose a gear lower than the one you'd climb with, before you start down, so the engine holds you back and the brakes stay cool. You're more likely to miss a shift once you're on the grade.
+[C02-008] Chapter 2 | Guide p.25 | own
+Q: You can't avoid driving through a large pool of water on the road. What should you do?
+A) Slow down first, then pump the brakes while you're in the water
+B) Keep your speed so you don't bog down, then test the brakes after
+C) Slow down first, then stay off the brakes until you're through
+D) Slow down first, then keep a slight drag on the brakes through it
+ANSWER: D
+WHY: Reduce speed before the water. A slight constant drag on the brakes while you drive through keeps water out of the drums and shoes.
+[C02-012] Chapter 2 | Guide p.17 | guide review Q1
+Q: What's the final factor that decides whether a vehicle will move or stop?
+A) The engine's power and the gearing
+B) The friction between the linings and the drums
+C) The contact between the tires and the road
+D) The air pressure available to the brakes
+ANSWER: C
+WHY: A vehicle won't go or stop without traction. The final factor is the contact between the vehicle and the road through the tires.
+[C02-013] Chapter 2 | Guide p.19 | own (gap check)
+Q: Total stopping distance in a vehicle with air brakes is made up of:
+A) Perception, reaction and braking time
+B) Reaction, brake lag and braking time
+C) Perception, reaction, brake lag and braking time
+D) Perception, brake lag and braking time
+ANSWER: C
+WHY: Perception time + reaction time + brake lag time + braking time = total stopping time. Brake lag is what air brakes add compared with a car.
+[C02-013b] Chapter 2 | Guide p.19 | variant of C02-013
+Q: About how long is an average driver's reaction time?
+A) 4/10 of a second
+B) 1/10 of a second
+C) 3/4 of a second
+D) 1 second
+ANSWER: C
+WHY: About 3/4 of a second to perceive the hazard, and another 3/4 of a second to react. 4/10 of a second is the air brake lag.
+[C02-014] Chapter 2 | Guide p.21 | own (gap check)
+Q: At about what temperature do most brake components work best?
+A) 50 °C
+B) 250 °C
+C) 120 °C
+D) 500 °C
+ANSWER: C
+WHY: Most brake components work best around 120 °C and should not go over 250 °C.
+[C02-015] Chapter 2 | Guide p.20 | own (gap check)
+Q: What are the top two factors for commercial drivers in police-reported casualty crashes?
+A) Driving without due care and attention, and unsafe speed
+B) Unsafe speed, and brakes out of adjustment
+C) Driving without due care and attention, and impairment
+D) Driver fatigue, and following too closely
+ANSWER: A
+WHY: Driving without due care and attention and unsafe speed are the top two factors.
+[C02-016] Chapter 2 | Guide p.22 | own (gap check)
+Q: What are the four main types of retarders?
+A) Exhaust, driveline, wheel and compression
+B) Engine, exhaust, transmission and air
+C) Engine, hydraulic, spring and electric
+D) Engine, exhaust, hydraulic driveline and electric driveline
+ANSWER: D
+WHY: The four main types are engine, exhaust, hydraulic driveline and electric driveline retarders.
+[C02-016b] Chapter 2 | Guide p.22 | variant of C02-016
+Q: A town has posted signs restricting the use of engine brakes. What do you do?
+A) Use it only if your muffler is in good shape
+B) Use it only on steep downgrades in town
+C) Obey the signs and don't use the engine brake
+D) Use it only during daytime hours
+ANSWER: C
+WHY: Many municipalities post signs restricting engine retarders or engine brakes. Obey these signs.
+[C02-016c] Chapter 2 | Guide p.22 | variant of C02-016
+Q: An engine retarder works best at:
+A) Higher engine r.p.m. and lower vehicle speed
+B) Lower engine r.p.m. and lower vehicle speed
+C) Lower engine r.p.m. and higher vehicle speed
+D) Higher engine r.p.m. and higher vehicle speed
+ANSWER: A
+WHY: A retarder is more efficient at a higher engine r.p.m. and a lower vehicle speed, so pick your gear before you start down the hill.
+[C02-016d] Chapter 2 | Guide p.22 | variant of C02-016
+Q: Why be cautious using an engine retarder on slippery roads?
+A) It can overheat the service brakes
+B) It stops working when the road is wet
+C) It can make the trailer brakes apply too hard
+D) It can lock the drive wheels and cause a jackknife
+ANSWER: D
+WHY: Some retarders can lock up the drive wheels on slippery surfaces, stall the engine and cause loss of control or a jackknife.
+[C02-017] Chapter 2 | Guide p.23 | own (gap check)
+Q: How do you stop on an icy road in a vehicle without ABS?
+A) Extremely light pressure, so the wheels don't lock
+B) Pump the brakes hard and fast
+C) Use the trailer brakes only, to stay straight
+D) Firm, steady pressure until you stop
+ANSWER: A
+WHY: Use extremely light pressure. A slowly turning wheel on ice works better than a locked, skidding wheel.
+[C02-018] Chapter 2 | Guide p.23 | own (gap check)
+Q: How do you keep the vehicle from jerking back as it comes to a stop?
+A) Shift to neutral just before you stop
+B) Ease off the brake pedal just before you stop
+C) Set the parking brake just before you stop
+D) Press harder on the pedal just before you stop
+ANSWER: B
+WHY: Reduce pressure on the brake pedal just before the full stop to keep the vehicle from jerking back.
+[C02-019] Chapter 2 | Guide p.25 | own (gap check)
+Q: After driving through water, how do you dry out your brakes?
+A) Apply light pressure for a short distance
+B) Stop and let them air-dry for a few minutes
+C) Drive at highway speed to air-dry them
+D) Pump the brakes hard a few times
+ANSWER: A
+WHY: Test the brakes with slight pressure and keep it on for a short distance to dry them.
+[C02-020] Chapter 2 | Guide p.25 | own (gap check)
+Q: What are runaway lanes for?
+A) Letting slow trucks move aside on a climb
+B) Pulling over to chain up out of traffic
+C) Pulling over to check your brakes before a hill
+D) Slowing and stopping a vehicle whose brakes fail downhill
+ANSWER: D
+WHY: Runaway lanes help slow and stop vehicles whose brakes fail on a downgrade. Use them only for that.
+[C02-021] Chapter 2 | Guide p.25 | own (gap check)
+Q: When do the brakes, tires and suspension of a combination vehicle work best?
+A) Legally loaded, with the load spread properly among the axles
+B) Loaded, with most of the weight at the rear of the trailer
+C) Loaded, with most of the weight over the drive axles
+D) Empty, so there's less weight to stop
+ANSWER: A
+WHY: They work best when legally loaded with the load properly distributed among the axles. Empty, without ABS, the wheels may bounce and lock up, which makes braking harder.
+[C02-022] Chapter 2 | Guide p.26 | own (gap check)
+Q: Which statement about ABS is TRUE?
+A) ABS lets you stop sooner on every surface
+B) ABS lets you drive faster safely on slippery roads
+C) On some surfaces, like gravel, ABS can take longer to stop
+D) ABS means you can follow more closely safely
+ANSWER: C
+WHY: ABS doesn't let you drive faster or stop sooner. On gravel, braking distance may be longer. It helps you keep steering control.
+[C02-023] Chapter 2 | Guide p.26 | own (gap check)
+Q: A full jackknife is when the truck and trailer form an angle to each other of:
+A) 90 degrees or less
+B) 120 to 150 degrees
+C) 180 degrees (a straight line)
+D) 160 to 170 degrees
+ANSWER: A
+WHY: A full jackknife is when the tractor and trailer form an angle of 90 degrees or less. It can happen even at very low speeds.
+[C02-024] Chapter 2 | Guide p.23 | own (gap check)
+Q: Where should you put on tire chains?
+A) On the shoulder once the drive wheels start to spin
+B) Before the hill, after letting some air out of the tires
+C) At the top of the hill, before you go down
+D) At a chain-up area before the steep hill
+ANSWER: D
+WHY: Use a designated chain-up area before the hill. It's very hard to mount chains on a hill, and you should never deflate tires to install chains.
+[C02-025] Chapter 2 | Guide p.21 | own (gap check)
+Q: Compared with a level road, how does a downgrade affect your stopping distance?
+A) It shortens it, because the load presses on the tires
+B) It lengthens it only on wet or icy roads
+C) It lengthens it, because of gravity
+D) It has no effect if your brakes are adjusted
+ANSWER: C
+WHY: Going downhill you need a longer stopping distance because of gravity. Going uphill you stop in a shorter distance.
+[C02-011] Chapter 2 | Guide p.19 | guide review ch2 Q9 (air brakes)
+Q: About how long is brake lag in an air brake system?
+A) 1 1/2 seconds
+B) 1/10 of a second
+C) 4/10 of a second
+D) 3/4 of a second
+ANSWER: C
+WHY: Air takes about 4/10 of a second to reach the brakes, adding to your stopping distance. 3/4 of a second is a driver's reaction time.

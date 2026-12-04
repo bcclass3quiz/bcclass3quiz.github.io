@@ -2,14 +2,14 @@
 """Build docs/index.html from the question file and the quiz template.
 
 Usage: python3 tools/build.py
-Reads  questions/class3-questions.txt, tools/quiz-template.html and tools/pics/*.svg
+Reads  questions/ch*.txt (one file per chapter), tools/quiz-template.html and tools/pics/*.svg
 Writes docs/index.html (a single self-contained file, works offline).
 """
 import json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / "questions" / "class3-questions.txt"
+QDIR = ROOT / "questions"
 TPL = ROOT / "tools" / "quiz-template.html"
 OUT = ROOT / "docs" / "index.html"
 PICS = ROOT / "tools" / "pics"
@@ -21,35 +21,45 @@ CHAPTERS = {
     "8-9": "Air brakes", "10": "Pre-trip inspections",
     "11": "Signs, signals and markings",
 }
+# which file each chapter's questions live in
+CH_FILE = {"1": "ch01.txt", "2": "ch02.txt", "3": "ch03.txt", "4": "ch04.txt", "5": "ch05.txt",
+           "7": "ch07.txt", "8-9": "ch08-09.txt", "10": "ch10.txt", "11": "ch11.txt"}
 HEAD = re.compile(r"^\[(C(\d\d)-(\d+)([a-z]*))\]\s*Chapter ([\d-]+)\s*\|\s*Guide p\.(\d+)\s*\|\s*(.*)$")
 
-def parse(text):
+def parse(files):
+    """files: list of (file name, text). Returns (questions, list of problems)."""
     qs, cur, errors = [], None, []
-    for n, raw in enumerate(text.splitlines(), 1):
-        line = raw.strip()
-        m = HEAD.match(line)
-        if m:
-            if cur: qs.append(cur)
-            qid, chnum = m.group(1), int(m.group(2))
-            ch = "8-9" if chnum in (8, 9) else str(chnum)
-            cur = {"id": qid, "group": f"C{m.group(2)}-{m.group(3)}", "ch": ch,
-                   "page": int(m.group(6)), "src": m.group(7), "opts": [], "line": n}
-            continue
-        if cur is None or not line:
-            continue
-        if line.startswith("Q:"): cur["q"] = line[2:].strip()
-        elif re.match(r"^[A-D]\)", line): cur["opts"].append(line[2:].strip())
-        elif line.startswith("ANSWER:"): cur["ans"] = "ABCD".index(line.split(":")[1].strip())
-        elif line.startswith("WHY:"): cur["why"] = line[4:].strip()
-        elif line.startswith("IMG:"): cur["img"] = line[4:].strip()
-        elif line.startswith("LINK:"): cur.setdefault("links", []).append(line[5:].strip())
-        elif line.startswith("="): qs.append(cur); cur = None
-    if cur: qs.append(cur)
+    for fname, text in files:
+        for n, raw in enumerate(text.splitlines(), 1):
+            line = raw.strip()
+            m = HEAD.match(line)
+            if m:
+                if cur: qs.append(cur)
+                qid, chnum = m.group(1), int(m.group(2))
+                ch = "8-9" if chnum in (8, 9) else str(chnum)
+                cur = {"id": qid, "group": f"C{m.group(2)}-{m.group(3)}", "ch": ch,
+                       "page": int(m.group(6)), "src": m.group(7), "opts": [], "line": f"{fname}:{n}", "file": fname}
+                if m.group(5).isdigit() and int(m.group(5)) != chnum:
+                    errors.append(f"{qid} ({fname}:{n}): header says Chapter {m.group(5)} but the ID says chapter {chnum}")
+                if fname != CH_FILE[ch]:
+                    errors.append(f"{qid} ({fname}:{n}): belongs in {CH_FILE[ch]}")
+                continue
+            if cur is None or not line:
+                continue
+            if line.startswith("Q:"): cur["q"] = line[2:].strip()
+            elif re.match(r"^[A-D]\)", line): cur["opts"].append(line[2:].strip())
+            elif line.startswith("ANSWER:"): cur["ans"] = "ABCD".index(line.split(":")[1].strip())
+            elif line.startswith("WHY:"): cur["why"] = line[4:].strip()
+            elif line.startswith("IMG:"): cur["img"] = line[4:].strip()
+            elif line.startswith("LINK:"): cur.setdefault("links", []).append(line[5:].strip())
+            elif line.startswith("="): qs.append(cur); cur = None
+        if cur: qs.append(cur); cur = None
     for q in qs:
         for k in ("q", "ans", "why"):
-            if k not in q: errors.append(f"{q['id']} (line {q['line']}): missing {k}")
-        if len(q["opts"]) != 4: errors.append(f"{q['id']}: has {len(q['opts'])} options")
-        del q["line"]
+            if k not in q: errors.append(f"{q['id']} ({q['line']}): missing {k}")
+        if len(q["opts"]) != 4: errors.append(f"{q['id']} ({q['line']}): has {len(q['opts'])} options")
+        if len(set(q["opts"])) != len(q["opts"]): errors.append(f"{q['id']} ({q['line']}): duplicate options")
+        del q["line"], q["file"]
     ids = [q["id"] for q in qs]
     # LINK lines join groups: linked questions never appear in the same quiz.
     parent = {}
@@ -69,7 +79,11 @@ def parse(text):
     return qs, errors
 
 def main():
-    qs, errors = parse(SRC.read_text(encoding="utf-8"))
+    paths = sorted(QDIR.glob("ch*.txt"))
+    stray = set(CH_FILE.values()) ^ {p.name for p in paths}
+    if stray:
+        print("Question files don't match the chapter list:", *sorted(stray), sep="\n  "); sys.exit(1)
+    qs, errors = parse([(p.name, p.read_text(encoding="utf-8")) for p in paths])
     if errors:
         print("Problems in the question file:", *errors, sep="\n  "); sys.exit(1)
     used = {q["img"] for q in qs if q.get("img")}

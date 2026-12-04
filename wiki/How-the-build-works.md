@@ -31,6 +31,10 @@ The build stops and lists the problems instead of producing a broken quiz. It re
 - a picture name with no matching file
 - a duplicate question ID
 
+## The mock test mix
+
+`tools/mock-test.json` holds the mock test size, how many questions come from each chapter, and optional difficulty limits. The build checks that the counts add up to the size, every chapter is listed, and each chapter has enough topics at the allowed levels.
+
 ## Nothing builds automatically
 
 Pushing to GitHub does not run the build. After you change a question, the template or a study note, run the build and commit the files in `docs/` along with your change. If you forget, the website still shows the old version.

@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 QDIR = ROOT / "questions"
 TPL = ROOT / "tools" / "quiz-template.html"
 OUT = ROOT / "docs" / "index.html"
+MOCK = ROOT / "tools" / "mock-test.json"
 PICS = ROOT / "tools" / "pics"
 
 CHAPTERS = {
@@ -89,9 +90,22 @@ def main():
     qs, errors = parse([(p.name, p.read_text(encoding="utf-8")) for p in paths])
     if errors:
         print("Problems in the question file:", *errors, sep="\n  "); sys.exit(1)
+    mock = json.loads(MOCK.read_text(encoding="utf-8"))
+    mock.pop("_about", None)
+    merrs = []
+    if set(mock["chapters"]) != set(CHAPTERS): merrs.append("mock-test.json chapters must match the chapter list exactly")
+    if sum(c["count"] for c in mock["chapters"].values()) != mock["size"]:
+        merrs.append(f"mock-test.json counts add up to {sum(c['count'] for c in mock['chapters'].values())}, not {mock['size']}")
+    for ch, c in mock["chapters"].items():
+        bad = [l for l in c.get("levels", []) if l not in LEVELS]
+        if bad: merrs.append(f"mock-test.json chapter {ch}: unknown level {bad}")
+        groups = {q["group"] for q in qs if q["ch"] == ch and q["level"] in c.get("levels", LEVELS)}
+        if len(groups) < c["count"]: merrs.append(f"mock-test.json chapter {ch}: wants {c['count']} but only {len(groups)} topics qualify")
+    if merrs:
+        print("Problems in tools/mock-test.json:", *merrs, sep="\n  "); sys.exit(1)
     used = {q["img"] for q in qs if q.get("img")}
     pics = {p.stem: p.read_text(encoding="utf-8").strip() for p in sorted(PICS.glob("*.svg")) if p.stem in used}
-    data = {"chapters": CHAPTERS, "questions": qs, "pics": pics}
+    data = {"chapters": CHAPTERS, "questions": qs, "pics": pics, "mock": mock}
     html = TPL.read_text(encoding="utf-8").replace(
         "/*__DATA__*/null", json.dumps(data, ensure_ascii=False, separators=(",", ":")))
     OUT.parent.mkdir(exist_ok=True)

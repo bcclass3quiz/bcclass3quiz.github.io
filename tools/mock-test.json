@@ -1,0 +1,15 @@
+{
+  "_about": "Draft mix for the 35-question mock test. 'count' is how many questions come from that chapter. 'levels' limits which difficulty levels may be drawn (optional). The real test's mix is not published, so these are an author's estimate. Counts must add up to 'size'.",
+  "size": 35,
+  "chapters": {
+    "1": {"count": 2},
+    "2": {"count": 4},
+    "3": {"count": 7},
+    "4": {"count": 2},
+    "5": {"count": 7},
+    "7": {"count": 3},
+    "8-9": {"count": 4, "levels": ["basic"]},
+    "10": {"count": 3},
+    "11": {"count": 3}
+  }
+}

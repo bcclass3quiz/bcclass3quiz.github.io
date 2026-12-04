@@ -60,7 +60,7 @@ footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 0 30px}
 <footer>Unofficial practice quiz. Not produced or endorsed by ICBC. Always study the official guide.<br><span id="ver"></span></footer>
 <script>
 "use strict";
-const VERSION = "v0.6";
+const VERSION = "v0.7";
 const DATA = /*__DATA__*/null;
 // Built-in pictures (SVG), keyed by the IMG: name in the question file.
 const PICS = DATA.pics || {};
@@ -204,17 +204,17 @@ function buildPool() {
 }
 
 // A mock test: 35 questions from every chapter in proportion to its size, one per topic group.
-function buildMockPool(size) {
-  size = size || 35;
-  const used = new Set(), lists = {};
-  const byCh = {}; shuffle(DATA.questions).forEach(q => (byCh[q.ch] = byCh[q.ch] || []).push(q));
-  chKeys.forEach(c => { lists[c] = (byCh[c] || []).filter(q => !used.has(q.group) && used.add(q.group)); });
-  const total = chKeys.reduce((t, c) => t + lists[c].length, 0), n = Math.min(size, total);
-  const quota = {}, rem = []; let given = 0;
-  chKeys.forEach(c => { const x = n * lists[c].length / total; quota[c] = Math.floor(x); given += quota[c]; rem.push([x - quota[c], c]); });
-  rem.sort((a, b) => b[0] - a[0]);
-  for (let i = 0; given < n && i < rem.length * 3; i++) { const c = rem[i % rem.length][1]; if (quota[c] < lists[c].length) { quota[c]++; given++; } }
-  return shuffle(chKeys.flatMap(c => lists[c].slice(0, quota[c])));
+// Mock test: the chapter mix and any difficulty limits come from tools/mock-test.json (DATA.mock).
+// One question per topic group, so no near-duplicates in a test.
+function buildMockPool() {
+  const used = new Set(), out = [];
+  Object.entries(DATA.mock.chapters).forEach(([c, rule]) => {
+    const ok = rule.levels || null;
+    const cand = shuffle(DATA.questions.filter(q => q.ch === c && (!ok || ok.includes(q.level))));
+    let n = 0;
+    for (const q of cand) { if (n >= rule.count) break; if (used.has(q.group)) continue; used.add(q.group); out.push(q); n++; }
+  });
+  return shuffle(out);
 }
 
 function alertBox(msg) {

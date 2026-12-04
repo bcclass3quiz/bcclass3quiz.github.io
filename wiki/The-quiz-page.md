@@ -37,7 +37,7 @@ Everything is in the browser's local storage, under keys starting `c3q.`. Nothin
 
 The "Mock test" card on the start page builds a 35-question test:
 
-- Questions come from every chapter in proportion to how many each has in the bank, with one question per topic group. The real test's chapter mix isn't published, so this is only an approximation.
+- The number of questions from each chapter is set in `tools/mock-test.json`, with one question per topic group. The real test's chapter mix isn't published, so these weights are the author's estimate; change them and rebuild. A chapter can also be limited to certain difficulty levels: air brakes (chapters 8-9) currently gets 4 questions, all `basic`, to keep the mock test light on them.
 - No right or wrong feedback and no running score until the end. You pick an answer and press Next. Skip, flag and the keyboard shortcuts still work, and skipped questions come back at the end.
 - It is scored out of 35, so a question you never answer counts as wrong. You need 28 (80%) to pass, like the real test.
 - The results page shows Pass or Not yet, with a review of every missed or unanswered question. "Retry missed" then re-asks those as ordinary practice, with feedback.

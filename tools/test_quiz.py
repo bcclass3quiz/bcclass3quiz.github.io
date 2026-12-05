@@ -144,6 +144,15 @@ def first_visit_points_to_study_material(b):
     c.close()
 
 @test
+def chapters_listed_in_order(b):
+    c = Ctx(b)
+    assert c.js("chKeys") == ["1", "2", "3", "4", "5", "7", "8-9", "10", "11"], c.js("chKeys")
+    c.page.click("#gear")
+    boxes = c.js("() => [...document.querySelectorAll('#rep input[type=checkbox]')].map(x => x.value)")
+    assert boxes == c.js("chKeys"), boxes
+    c.close()
+
+@test
 def home_order(b):
     c = Ctx(b)
     c.seed(stats=all_right_stats(c, 0.2))

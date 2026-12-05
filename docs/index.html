@@ -150,7 +150,7 @@ const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { c
 const store = { get(k, d) { try { const v = localStorage.getItem("c3q." + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
                 set(k, v) { try { localStorage.setItem("c3q." + k, JSON.stringify(v)); } catch (e) {} } };
 
-const chKeys = Object.keys(DATA.chapters);
+const chKeys = Object.keys(DATA.chapters).sort((a, b) => parseInt(a) - parseInt(b));   // "8-9" would otherwise sort last
 // Study session settings: which chapters, and how many questions per session.
 const COUNTS = [10, 25, 50, 100];
 function loadSettings() {
@@ -484,7 +484,7 @@ function studyTab() {
    <p class="mute">For anyone new to commercial driving: every topic explained, in the same order as the guide. Each quiz answer links to its section here.</p>
    <a class="btn" href="${noteUrl("study-guide.html")}">Open the study guide</a></div>
   <div class="card"><h2>By chapter</h2>
-   ${chKeys.slice().sort((a, b) => parseInt(a) - parseInt(b)).map(c => `<div class="nrow"><span><b>${chLabel(c)}</b> · ${esc(DATA.chapters[c])}</span><a href="${chGuide(c)}">Guide</a><a href="${chSheet(c)}">Cheat sheet</a></div>`).join("")}</div>`;
+   ${chKeys.map(c => `<div class="nrow"><span><b>${chLabel(c)}</b> · ${esc(DATA.chapters[c])}</span><a href="${chGuide(c)}">Guide</a><a href="${chSheet(c)}">Cheat sheet</a></div>`).join("")}</div>`;
 }
 
 function mockTab() {

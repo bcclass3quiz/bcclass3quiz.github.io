@@ -134,7 +134,7 @@ footer{font-size:.8rem;color:var(--mute);text-align:center;padding:10px 16px 24p
 </div></nav>
 <script>
 "use strict";
-const VERSION = "v1.1.6";
+const VERSION = "v1.1.7";
 const DATA = /*__DATA__*/null;
 // Built-in pictures (SVG), keyed by the IMG: name in the question file.
 const PICS = DATA.pics || {};
@@ -173,7 +173,7 @@ let hist = store.get("hist", []);              // recent quiz scores, newest las
   if (changed) { store.set("stats", stats); store.set("flags", [...flags]); }
 })();
 const byId = {}; DATA.questions.forEach(q => byId[q.id] = q);
-const SITE = "https://jverhaegh-debug.github.io/bc-class3-knowledge-test/";
+const SITE = "https://bcclass3quiz.github.io/";
 // Links into the study guide page; a downloaded copy of this file has no guide next to it, so it uses the website.
 const guideUrl = tid => (/^https?:$/.test(location.protocol) ? "" : SITE) + "study-guide.html#" + tid;
 const guideLink = q => `<a class="tl" href="${guideUrl(q.tid)}" target="_blank" rel="noopener">Read about "${esc(q.topic)}" in the study guide ↗</a>`;

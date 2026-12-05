@@ -101,14 +101,67 @@ def guide_section_is_highlighted(b):
 
 # ---------------------------------------------------------------- menu and home
 @test
-def menu_has_three_tabs(b):
+def menu_has_four_tabs(b):
     c = Ctx(b)
     tabs = c.js("() => [...document.querySelectorAll('#tabs button')].map(x => x.dataset.tab)")
-    assert tabs == ["home", "mock", "progress"], tabs
+    assert tabs == ["home", "study", "mock", "progress"], tabs
     for t in tabs:
         c.page.click(f"#tabs button[data-tab={t}]")
         assert c.js("tab") == t
     c.close()
+
+@test
+def study_tab_links_every_chapter(b):
+    c = Ctx(b)
+    c.page.click("#tabs button[data-tab=study]")
+    links = c.js("() => [...document.querySelectorAll('#app a')].map(a => a.getAttribute('href').replace(SITE, ''))")
+    guide, sheet = (DOCS / "study-guide.html").read_text(), (DOCS / "cheat-sheet.html").read_text()
+    chs = c.js("Object.keys(DATA.chapters)")
+    for page, text in (("study-guide.html", guide), ("cheat-sheet.html", sheet)):
+        assert page in links, f"no link to {page}"
+        ids = [l.split("#")[1] for l in links if l.startswith(page + "#")]
+        assert len(ids) == len(chs), f"{page}: {len(ids)} chapter links for {len(chs)} chapters"
+        for i in ids: assert f'id="{i}"' in text, f"{page} has no section {i}"
+    c.close()
+
+@test
+def chapter_rows_link_to_guide(b):
+    c = Ctx(b)
+    c.seed(stats=all_right_stats(c, 0.5))
+    hrefs = c.js("() => [...document.querySelectorAll('.chread')].map(a => a.getAttribute('href').replace(SITE, ''))")
+    assert hrefs and all(h.startswith("study-guide.html#ch-") for h in hrefs), hrefs
+    c.close()
+
+@test
+def first_visit_points_to_study_material(b):
+    c = Ctx(b)
+    html = c.page.inner_html("#app")
+    assert "cheat-sheet.html" in html and "study-guide.html" in html, "welcome has no study links"
+    c.page.click("#toStudy")
+    assert c.js("tab") == "study"
+    c.seed(stats=all_right_stats(c, 0.2))
+    assert not c.page.query_selector("#toStudy"), "welcome should hide after the first session"
+    c.close()
+
+@test
+def chapters_listed_in_order(b):
+    c = Ctx(b)
+    assert c.js("chKeys") == ["1", "2", "3", "4", "5", "7", "8-9", "10", "11"], c.js("chKeys")
+    c.page.click("#gear")
+    boxes = c.js("() => [...document.querySelectorAll('#rep input[type=checkbox]')].map(x => x.value)")
+    assert boxes == c.js("chKeys"), boxes
+    c.close()
+
+@test
+def site_icons_on_every_page(b):
+    for page in ("index.html", "study-guide.html", "cheat-sheet.html"):
+        html = (DOCS / page).read_text()
+        for f in ("icon.svg", "favicon-32.png", "apple-touch-icon.png", "manifest.webmanifest"):
+            assert f'href="{f}"' in html, f"{page} does not link {f}"
+    for f in ("icon.svg", "favicon-32.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "manifest.webmanifest"):
+        assert (DOCS / f).exists(), f"docs/{f} missing"
+    m = json.loads((DOCS / "manifest.webmanifest").read_text())
+    for i in m["icons"]: assert (DOCS / i["src"]).exists(), i["src"]
 
 @test
 def home_order(b):
@@ -513,7 +566,7 @@ def no_sideways_scrolling(b):
             check("home")
             c.page.click("#gear"); check("settings"); c.page.click("#rclose")
             c.page.click("#fbbtn"); check("feedback"); c.page.click("#rclose")
-            for t in ["mock", "progress"]: c.page.click(f"#tabs button[data-tab={t}]"); check(t)
+            for t in ["study", "mock", "progress"]: c.page.click(f"#tabs button[data-tab={t}]"); check(t)
             c.page.click("#tabs button[data-tab=home]"); c.page.click("#study"); c.answer(False); check("question")
             c.page.click("#report"); check("report"); c.page.click("#rclose")
             c.page.click("#quit"); check("results")

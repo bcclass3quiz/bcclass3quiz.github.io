@@ -4,7 +4,7 @@ The whole quiz is one file, `tools/quiz-template.html`: the layout (CSS), the qu
 
 ## Screens
 
-A bottom menu switches between **Home**, **Mock test** and **Progress**. The top bar has the feedback button and a link to the study guide. Both bars are hidden during a quiz so the question gets the whole screen. Colours follow the device's light or dark mode.
+A bottom menu switches between **Home**, **Study**, **Mock test** and **Progress**. The top bar has the feedback button and a link to the study guide. Both bars are hidden during a quiz so the question gets the whole screen. Colours follow the device's light or dark mode.
 
 ## How a study session is chosen
 
@@ -83,7 +83,7 @@ The pass mark comes from ICBC's [knowledge test tip sheet](https://www.icbc.com/
 
 The code is in the `<script>` at the bottom of the template. The main functions are `start(tab)` (shows a menu screen: `home()`, `mockTab()`, `progress()`), `ask()` (a question), `answer()`, `next()` and `finish()` (results). Also: `readiness()` and `READY` (mock test unlock), `studySession()` and `openSettings()` (study sessions), `GOAL` and `streak()` (daily goal), `openReport()` and `openFeedback()` (the popups), `MAIL` (the email address for reports).
 
-The version label (`VERSION`) is near the top of the script. Versions continue in the `1.1.x` range (currently `1.1.7`). Raise the number when you release a change.
+The version label (`VERSION`) is near the top of the script. Versions continue in the `1.1.x` range (currently `1.1.8`). Site icons: source `tools/icons/icon.svg`; run `python3 tools/icons/make_icons.py` after changing it, and the build copies the icons and app manifest into `docs/`. Raise the number when you release a change.
 
 After any change, rebuild (`python3 tools/build.py`) and try the page in a browser at desktop and phone width.
 

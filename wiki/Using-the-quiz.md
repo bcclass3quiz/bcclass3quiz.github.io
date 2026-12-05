@@ -8,7 +8,7 @@
 
 ## How to study with it
 
-The menu at the bottom has three screens:
+The menu at the bottom has four screens (Home, Study, Mock test, Progress); Study links the quick cheat sheet and the study guide, by chapter.
 
 - **Home:** your path to the mock test, the **Study session** button and its settings (the grey gear), today's goal, weak spots, flagged questions and your score per chapter.
 - **Mock test:** the 35-question practice test, once it is unlocked.

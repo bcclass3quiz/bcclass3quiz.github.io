@@ -140,7 +140,7 @@ def main():
         print("Problems in tools/mock-test.json:", *merrs, sep="\n  "); sys.exit(1)
     used = {q["img"] for q in qs if q.get("img")}
     pics = {p.stem: p.read_text(encoding="utf-8").strip() for p in sorted(PICS.glob("*.svg")) if p.stem in used}
-    data = {"chapters": CHAPTERS, "questions": qs, "pics": pics, "mock": mock, "renamed": RENAMED}
+    data = {"chapters": CHAPTERS, "notes": note_anchors(), "questions": qs, "pics": pics, "mock": mock, "renamed": RENAMED}
     html = TPL.read_text(encoding="utf-8").replace(
         "/*__DATA__*/null", json.dumps(data, ensure_ascii=False, separators=(",", ":")))
     OUT.parent.mkdir(exist_ok=True)
@@ -148,6 +148,18 @@ def main():
     print(f"Built {OUT.relative_to(ROOT)}: {len(qs)} questions, {OUT.stat().st_size/1024:.0f} KB")
 
 NOTES = ROOT / "study-notes"
+def note_anchors():
+    """Chapter key -> anchor id of that chapter on each study page, so the quiz can link to it."""
+    out = {c: {} for c in CHAPTERS}
+    for src, key, pat in (("study-guide.md", "guide", r"^## (Chapter (\d+): .+)$"),
+                          ("quick-cheat-sheet.md", "sheet", r"^## ((\d+)\. .+)$")):
+        for h, n in re.findall(pat, (NOTES / src).read_text(encoding="utf-8"), flags=re.M):
+            ch = next((c for c in CHAPTERS if n in c.split("-")), None)
+            if ch and key not in out[ch]: out[ch][key] = "ch-" + _slug(h.strip())
+    missing = [f"{c} ({k})" for c in CHAPTERS for k in ("guide", "sheet") if k not in out[c]]
+    if missing: sys.exit("study pages have no section for chapter " + ", ".join(missing))
+    return out
+
 NOTE_PAGES = {"quick-cheat-sheet.md": "cheat-sheet.html", "study-guide.md": "study-guide.html"}
 NOTE_CSS = """
 :root{--ink:#1d2733;--mute:#5f6b7a;--line:#e3e8ee;--acc:#0b63c4;--acc-soft:#e8f1fc;--bg:#f4f6f9;--card:#fff;--hl:#fff4d6}

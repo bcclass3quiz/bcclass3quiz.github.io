@@ -145,6 +145,9 @@ def main():
         "/*__DATA__*/null", json.dumps(data, ensure_ascii=False, separators=(",", ":")))
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(html, encoding="utf-8")
+    import shutil   # site icons and app manifest (source in tools/icons/)
+    for f in ("icon.svg", "favicon-32.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "manifest.webmanifest"):
+        shutil.copy(ROOT / "tools" / "icons" / f, OUT.parent / f)
     print(f"Built {OUT.relative_to(ROOT)}: {len(qs)} questions, {OUT.stat().st_size/1024:.0f} KB")
 
 NOTES = ROOT / "study-notes"
@@ -246,6 +249,7 @@ def build_notes():
                       [("index.html", "Practice quiz"), ("cheat-sheet.html", "Quick cheat sheet"), ("study-guide.html", "Study guide")])
         html = (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
                 f'<meta name="viewport" content="width=device-width, initial-scale=1"><title>{title}</title>'
+                f'<link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b63c4">'
                 f'<style>{NOTE_CSS}</style></head><body>'
                 f'<div class="top"><div class="in"><b>BC Class 3 Knowledge Test</b>{nav}</div></div>'
                 f'<header class="hero"><div class="in"><h1>{sub or heading}</h1><p>{heading}. Chapter by chapter, with page references to ICBC&rsquo;s <i>Driving Commercial Vehicles</i> guide.</p></div></header>'

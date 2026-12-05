@@ -153,6 +153,17 @@ def chapters_listed_in_order(b):
     c.close()
 
 @test
+def site_icons_on_every_page(b):
+    for page in ("index.html", "study-guide.html", "cheat-sheet.html"):
+        html = (DOCS / page).read_text()
+        for f in ("icon.svg", "favicon-32.png", "apple-touch-icon.png", "manifest.webmanifest"):
+            assert f'href="{f}"' in html, f"{page} does not link {f}"
+    for f in ("icon.svg", "favicon-32.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "manifest.webmanifest"):
+        assert (DOCS / f).exists(), f"docs/{f} missing"
+    m = json.loads((DOCS / "manifest.webmanifest").read_text())
+    for i in m["icons"]: assert (DOCS / i["src"]).exists(), i["src"]
+
+@test
 def home_order(b):
     c = Ctx(b)
     c.seed(stats=all_right_stats(c, 0.2))

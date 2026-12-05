@@ -1,8 +1,8 @@
 # BC Class 3 Knowledge Test Practice
 
-## ▶ [Start the practice quiz](https://jverhaegh-debug.github.io/bc-class3-knowledge-test/)
+## ▶ [Start the practice quiz](https://bcclass3quiz.github.io/)
 
-**https://jverhaegh-debug.github.io/bc-class3-knowledge-test/** (works on any phone, no account needed)
+**https://bcclass3quiz.github.io/** (works on any phone, no account needed)
 
 A free, open-source practice quiz for the **British Columbia Class 3 learner's knowledge test**. It has 489 multiple-choice questions built from ICBC's *Driving Commercial Vehicles* guide. Every answer explains why and gives the guide page to read, so you learn the material instead of memorising answers. It is one small HTML file that works offline, with no account and no tracking.
 

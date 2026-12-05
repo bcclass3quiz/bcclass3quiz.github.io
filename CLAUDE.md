@@ -1,6 +1,6 @@
 # CLAUDE.md: quick map for working on this repo
 
-Practice quiz for the **BC Class 3 learner's knowledge test**, built from ICBC's *Driving Commercial Vehicles* guide. Live at https://jverhaegh-debug.github.io/bc-class3-knowledge-test/ (GitHub Pages serves `docs/` on `main`). The product is finished; work is mostly bug fixes and question corrections from user reports. The wiki (`wiki/`) has the full detail; this page is the short version.
+Practice quiz for the **BC Class 3 learner's knowledge test**, built from ICBC's *Driving Commercial Vehicles* guide. Live at https://bcclass3quiz.github.io/ (GitHub Pages serves `docs/` on `main`). The product is finished; work is mostly bug fixes and question corrections from user reports. The wiki (`wiki/`) has the full detail; this page is the short version.
 
 ## Build and test
 
@@ -49,7 +49,7 @@ CSS uses variables (`--acc`, `--ink`, `--card`, `--line`, `--mute`, `--ok`, `--b
 - **Question IDs are saved progress.** Never reuse an ID; a rename needs an entry in `tools/renamed.json`. Questions sharing a number (`C05-012`, `C05-012b`) are one topic group.
 - **Mock test:** no review aids (topic, study guide links, right/wrong) while it runs. The small red "Report a problem" link is allowed, but its popup and email must not reveal the topic or the answer.
 - **Versions:** raise `VERSION` in the template for every app change, in the `1.1.x` range. Docs-only changes don't need a new version.
-- **Releases:** one squash commit per release on `main`, titled `v1.1.x: ... (#PR)`. Open PRs with `gh api repos/jverhaegh-debug/bc-class3-knowledge-test/pulls` (`gh pr create` doesn't work in Claude sessions).
+- **Releases:** one squash commit per release on `main`, titled `v1.1.x: ... (#PR)`. Open PRs with `gh api repos/bcclass3quiz/bcclass3quiz.github.io/pulls` (`gh pr create` doesn't work in Claude sessions).
 - Reports arrive by email (to `MAIL`) or as GitHub issues; the quiz has no GitHub sending.
 
 ## Planned

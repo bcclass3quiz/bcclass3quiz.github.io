@@ -1,10 +1,10 @@
 # Using the quiz
 
-**Online:** https://jverhaegh-debug.github.io/bc-class3-knowledge-test/ (works on any phone, no account needed)
+**Online:** https://bcclass3quiz.github.io/ (works on any phone, no account needed)
 
 **Offline:** download `docs/index.html` and open it in Safari, Chrome or Firefox. Email and file-preview apps may show the page without running it, so open it in the browser instead.
 
-**Study notes:** [Quick cheat sheet](https://jverhaegh-debug.github.io/bc-class3-knowledge-test/cheat-sheet.html) for experienced drivers, and [Study guide](https://jverhaegh-debug.github.io/bc-class3-knowledge-test/study-guide.html) for newcomers.
+**Study notes:** [Quick cheat sheet](https://bcclass3quiz.github.io/cheat-sheet.html) for experienced drivers, and [Study guide](https://bcclass3quiz.github.io/study-guide.html) for newcomers.
 
 ## How to study with it
 

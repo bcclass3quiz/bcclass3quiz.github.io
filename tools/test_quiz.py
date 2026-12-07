@@ -66,7 +66,7 @@ def loads_without_errors(b):
     c = Ctx(b)
     assert c.page.inner_text("#ver").startswith(c.js("VERSION")), "version not shown"
     assert re.fullmatch(r"v1\.1\.\d+", c.js("VERSION")), "version not in the 1.1.x range"
-    assert c.js("DATA.questions.length") == 489
+    assert c.js("DATA.questions.length") == 491
     c.close()
 
 @test
@@ -376,7 +376,7 @@ def readiness_rules(b):
 def readiness_threshold_edges(b):
     c = Ctx(b)
     need = c.js("Math.ceil(READY.topics * ALL_GROUPS.size)")
-    assert need == 318, need
+    assert need == 319, need
     s = all_right_stats(c, 1.0)
     # exactly 80% overall right: mark 20% of tried questions wrong, spread over chapters so each stays >= 70%
     ids = sorted(s); wrong = ids[::5]

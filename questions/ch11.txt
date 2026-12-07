@@ -355,7 +355,7 @@ LEVEL: standard
 TOPIC: Reading signs
 [C11-035] Chapter 11 | Guide p.241 | own (picture)
 Q: What does this sign warn of?
-IMG: sign-curve-right
+IMG: sign-curve-ahead
 A) The right lane ends ahead
 B) A hidden side road on the right
 C) A winding road ahead

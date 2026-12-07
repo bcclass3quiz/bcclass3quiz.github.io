@@ -87,7 +87,7 @@
 - **Slow on hills:** use your four-way flashers. (p.31)
 - **Can't keep up:** drive in the right lane. On a freeway with 3 or more lanes each way, use the right or centre lane. (p.31, p.45)
 - **Tailgater:** let them pass. (p.31)
-- **Someone signalling to pass you:** slow down and give them room, but don't wave them by. (p.50)
+- **Someone signalling to pass you:** slow down and give them room, but don't wave them by. (p.51)
 - **Danger zone:** the distance you travel before you can stop. Shorten it by slowing down and covering the brake. (p.32)
 
 **Turning and off-tracking**
@@ -133,12 +133,14 @@
 - **Need throttle to move off loaded:** your gear is too high.
 - **Before a curve:** pick a gear that lets you pull through it.
 
-**Cyclists** (p.49, p.50)
+**Cyclists and other vulnerable road users** (p.49, p.50)
+- **Who counts:** a cycle, motorcycle, animal driven vehicle, electric kick scooter, wheelchair or mobility scooter.
+- **Can't pass safely yet:** slow to their speed, stay back and give them space.
 - **Passing room:** at least **1 m** where the limit is 50 km/h or less; **1.5 m** where it's over 50.
 - **Centre line:** you may cross a yellow centre line to give room, if it's safe and you signal first.
 - **Wind blast:** your truck's turbulence can pull cyclists in or push them off the road.
 
-**Parking on hills** (p.50, p.51)
+**Parking on hills** (p.51)
 - **Downhill, any vehicle:** wheels right, toward the edge.
 - **Tractor-trailer uphill:** wheels left, always.
 - **Single truck uphill:** with a curb, wheels left; with no curb, wheels right.
@@ -149,7 +151,7 @@
 - Don't change lanes or pass in or near intersections.
 - **Alleys and lanes:** max **20 km/h**. Stop before the sidewalk when coming out.
 
-**Railway crossings** (p.53, p.54, p.55)
+**Railway crossings** (p.54, p.55)
 - **Stop:** 5 to 15 m back.
 - **Don't shift gears** on the tracks.
 - **Time needed:** at least **10 seconds** of clear track to cross.
@@ -169,10 +171,10 @@
   - Rear and trailer tires: **1.6 mm**.
   - Winter tires: **3.5 mm**.
 - **Cut longer than 2.5 cm** that exposes the cords: defective. (p.59)
-- **Pressure:** check when cold, with a gauge. (p.57)
-- **Under-inflated:** heats up and wears the edges. **Over-inflated:** wears the centre. (p.57, p.58)
-- **Radial and bias-ply:** OK on the same vehicle, never on the same axle. (p.58)
-- **After a wheel change:** retighten the nuts after a short drive. (p.58)
+- **Pressure:** check when cold, with a gauge. (p.58)
+- **Under-inflated:** heats up and wears the edges. **Over-inflated:** wears the centre. (p.58)
+- **Radial and bias-ply:** OK on the same vehicle, never on the same axle. (p.59)
+- **After a wheel change:** retighten the nuts after a short drive. (p.59)
 - **Rust streaks** at wheel nuts: loose nut or cracked rim. (p.60)
 - **Loose or missing nuts, stripped studs, rim cracks:** don't drive. (p.60)
 
@@ -202,7 +204,7 @@
 
 - **Savings from good habits:** up to **30%**. (p.69)
 - **Idling:** burns about 4 L an hour. Shut it off. (p.70)
-- **Cool-down after a highway run:** 3 to 5 minutes (7 to 10 below 0 °C). (p.50)
+- **Cool-down after a highway run:** 3 to 5 minutes (7 to 10 below 0 °C). (p.51)
 - **Cold start:** zero throttle. Ether only if the manual allows it. (p.70)
 - **Snow-covered roads:** add 15 to 20% fuel use. (p.70)
 - **Speed:** 105 km/h uses about **20%** more fuel than 90 km/h. (p.71)

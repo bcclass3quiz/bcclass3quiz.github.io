@@ -32,7 +32,7 @@ The home, Mock test and Progress screens show each step and which chapters are h
 
 ## What's in it
 
-- 489 multiple-choice questions covering the Class 3 study chapters of ICBC's *Driving Commercial Vehicles* guide: 1, 2, 3, 4, 5, 7, 8, 9, 10 and 11, including air brakes
+- 491 multiple-choice questions covering the Class 3 study chapters of ICBC's *Driving Commercial Vehicles* guide: 1, 2, 3, 4, 5, 7, 8, 9, 10 and 11, including air brakes
 - Every question shows its chapter, study guide topic and ID. Every answer explains why, gives the guide page, and links to the study guide section, which is highlighted when it opens
 - After a quiz, links to the study guide sections for the questions you missed
 - Signs, traffic lights, lane signals and road lines shown as pictures

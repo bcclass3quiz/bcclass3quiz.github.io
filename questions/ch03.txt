@@ -171,7 +171,7 @@ ANSWER: C
 WHY: Turbulence in front, beside the cab, at the back of the trailer and right behind can pull cyclists and small vehicles toward you or push them off the road. Slow down until they're clear.
 LEVEL: hard
 TOPIC: Cyclists and pedestrians
-[C03-012] Chapter 3 | Guide p.50 | guide review Q14
+[C03-012] Chapter 3 | Guide p.51 | guide review Q14
 Q: Another driver signals that they want to pass you. What should you do?
 A) Move onto the shoulder to let them by
 B) Slow down and give them room
@@ -1092,3 +1092,23 @@ ANSWER: C
 WHY: One extinguisher is required on all school buses, all public passenger vehicles, and limited passenger vehicles seating more than 10. Vehicles carrying explosives need two.
 LEVEL: standard
 TOPIC: Fires
+[C03-104] Chapter 3 | Guide p.50 | own
+Q: Which of these counts as a vulnerable road user when you pass?
+A) A pickup towing a trailer
+B) A wheelchair or mobility scooter
+C) A passenger van
+D) A tow truck
+ANSWER: B
+WHY: The guide lists a cycle, a motorcycle, an animal driven vehicle, an electric kick scooter, and a wheelchair or mobility scooter.
+LEVEL: basic
+TOPIC: Cyclists and pedestrians
+[C03-105] Chapter 3 | Guide p.50 | own
+Q: You come up behind a cyclist and can't pass safely yet. What do you do?
+A) Honk so they move over
+B) Pass anyway, keeping at least 1 m
+C) Slow to their speed, stay back, and pass when it's safe
+D) Move up close so they speed up
+ANSWER: C
+WHY: If you can't pass safely, slow down to the speed of the vulnerable road user, stay back and give them space until you can pass safely.
+LEVEL: standard
+TOPIC: Cyclists and pedestrians

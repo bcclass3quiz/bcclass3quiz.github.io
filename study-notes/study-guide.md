@@ -142,7 +142,7 @@
 - If you can't keep up, drive in the **right lane**. On a freeway with three or more lanes each way, use the right or centre lane. (p.31, p.45)
 - **Going under 40 km/h?** Show a **slow moving vehicle sign** (the red-orange triangle). (p.31)
 - **Crawling up or down hills?** Use your four-way flashers. (p.31)
-- A tailgater is safest **in front of you**. Let them pass. If someone signals that they want to pass, slow down and give them room, but don't wave them by. (p.31, p.50)
+- A tailgater is safest **in front of you**. Let them pass. If someone signals that they want to pass, slow down and give them room, but don't wave them by. (p.31, p.51)
 
 **Your danger zone** (p.32)
 - The stretch of road you'll cover before you can stop.
@@ -201,6 +201,8 @@
 - If you need throttle to move off with a loaded diesel, you're in **too high a gear**. (p.48)
 
 ### Cyclists and pedestrians
+- Vulnerable road users are a cycle, a motorcycle, an animal driven vehicle, an electric kick scooter, and a wheelchair or mobility scooter. (p.50)
+- If you can't pass one safely, slow to their speed, stay back and give them space until you can. (p.50)
 - Give cyclists at least **1 m** where the limit is 50 km/h or less, and **1.5 m** where it's over 50. (p.50)
 - You may cross a yellow centre line to give them room, if it's safe and you signal first. (p.50)
 - The wind from a big truck can **pull a cyclist in or push them off the road**. (p.49)
@@ -210,15 +212,15 @@
 - **Facing downhill**, any vehicle: turn the wheels **right**, toward the edge. (p.51)
 - **Tractor-trailer facing uphill:** wheels **left**, curb or no curb. (p.51)
 - **Single truck facing uphill:** with a curb, wheels left; with no curb, wheels right. (p.51)
-- Manual transmission: **lowest forward gear** facing uphill, **reverse** facing downhill. A two-speed axle goes in **low**. Set all parking brakes. (p.50, p.51)
+- Manual transmission: **lowest forward gear** facing uphill, **reverse** facing downhill. A two-speed axle goes in **low**. Set all parking brakes. (p.51)
 
 ### Intersections, alleys and railways
 - Don't change lanes or pass in or right before an intersection. (p.53)
 - Lanes and alleys: max **20 km/h**. Coming out, stop before the sidewalk and yield. (p.53)
-- At a railway crossing, stop **5 to 15 m** back. Look and listen. **Don't shift gears** while crossing; a stall on the tracks can be fatal. (p.53)
+- At a railway crossing, stop **5 to 15 m** back. Look and listen. **Don't shift gears** while crossing; a stall on the tracks can be fatal. (p.54)
 - Only cross if the track is clear for at least **10 seconds** of crossing time, longer with a long vehicle or several tracks. (p.54)
 - Never park within **15 m** of the nearest rail. (p.54)
-- Buses with passengers and vehicles carrying explosive, poisonous, flammable, combustible or corrosive loads must stop at every uncontrolled main railway crossing. (p.53)
+- Buses with passengers and vehicles carrying explosive, poisonous, flammable, combustible or corrosive loads must stop at every uncontrolled main railway crossing. (p.54)
 - **Humpback** (raised) crossings can catch low-bed trailers and low-hanging gear. (p.55)
 
 ### Conditions, night and wildlife
@@ -236,10 +238,10 @@
 - A cut or snag longer than **2.5 cm** that shows the cords also makes a tire defective.
 
 **More tire points:**
-- Check pressure when tires are **cool**, with a gauge. (p.57)
-- **Under-inflated** tires flex, heat up, wear the edges and can burst. **Over-inflated** tires wear the centre and grip less. (p.57, p.58)
-- Radial and bias-ply tires may be on the same vehicle but **never on the same axle**. (p.58)
-- After changing a wheel, recheck the nuts with a torque wrench after a short drive. (p.58)
+- Check pressure when tires are **cool**, with a gauge. (p.58)
+- **Under-inflated** tires flex, heat up, wear the edges and can burst. **Over-inflated** tires wear the centre and grip less. (p.58)
+- Radial and bias-ply tires may be on the same vehicle but **never on the same axle**. (p.59)
+- After changing a wheel, recheck the nuts with a torque wrench after a short drive. (p.59)
 - **Rust streaks** around wheel nuts can mean a loose nut or a cracked rim. Loose or missing nuts, stripped studs or rim cracks mean **don't drive**. (p.60)
 - Driving on a flat can start a **tire fire**. (p.58)
 - **Disk wheels:** loose or missing lug nuts, stripped studs or rim cracks mean don't drive. Paint flakes around nuts mean investigate further. (p.60)
@@ -255,11 +257,11 @@
 - **Seatbelts:** correct use of a lap and shoulder belt is estimated to reduce the likelihood of death in a crash by 50 per cent. (p.62)
 
 ### Fires
-- **Never open the hood** on an engine fire; it feeds the fire air. Aim the extinguisher from underneath or through the grille, with the wind at your back. (p.66)
+- **Never open the hood** on an engine fire; it feeds the fire air. Aim the extinguisher from underneath or through the grille, with the wind at your back. (p.67)
 - **Never use water** on fuel or oil fires; it spreads them. (p.67)
 - Extinguisher types: **BC** for grease, oil, gasoline and electrical fires; **ABC** also handles paper, wood and cloth. Don't use a **CO₂** extinguisher in a closed space; you could smother yourself. (p.67)
 - Dragging brakes can heat up and ignite grease in the hubs after you stop. (p.67)
-- Trucks hauling explosives carry **two** extinguishers. Check extinguishers **daily**. (p.66, p.68)
+- Trucks hauling explosives carry **two** extinguishers. Check extinguishers **daily**. (p.67, p.68)
 - When fuelling, shut the engine off and keep the nozzle touching the filler pipe to ground it. (p.66)
 
 ---

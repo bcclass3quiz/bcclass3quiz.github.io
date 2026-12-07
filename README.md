@@ -4,7 +4,7 @@
 
 **https://bcclass3quiz.github.io/** (works on any phone, no account needed)
 
-A free, open-source practice quiz for the **British Columbia Class 3 learner's knowledge test**. It has 489 multiple-choice questions built from ICBC's *Driving Commercial Vehicles* guide. Every answer explains why and gives the guide page to read, so you learn the material instead of memorising answers. It is one small HTML file that works offline, with no account and no tracking.
+A free, open-source practice quiz for the **British Columbia Class 3 learner's knowledge test**. It has 491 multiple-choice questions built from ICBC's *Driving Commercial Vehicles* guide. Every answer explains why and gives the guide page to read, so you learn the material instead of memorising answers. It is one small HTML file that works offline, with no account and no tracking.
 
 It pushes you to study properly: study sessions work through the topics you haven't seen yet, a daily goal and streak keep you going, and the 35-question mock test only unlocks once you have studied most of the topics and score well in every chapter.
 
@@ -12,7 +12,7 @@ It pushes you to study properly: study sessions work through the topics you have
 
 Every question is written from the guide and cites the page. Every answer key and number was checked against the guide text, then the whole bank was reviewed a second time, with unclear or arguable wording fixed. We also reduced the cues that give an answer away, such as the right option being the longest. The full story is on the [Quality and accuracy](wiki/Quality-and-accuracy.md) wiki page.
 
-It was created together with Claude, an AI assistant from Anthropic, so mistakes can still slip through.
+The questions, study notes and pictures were drafted with Claude, an AI assistant from Anthropic, then gone over and checked against the guide (edition MV2677, 10/2026) by the maintainer. The sign and road-line pictures are our own redrawings, not ICBC's originals. Mistakes can still slip through.
 
 ## Your feedback helps
 
